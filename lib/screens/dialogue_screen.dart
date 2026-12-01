@@ -7,6 +7,7 @@ import '../core/pane.dart';
 import '../core/theme.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
+import '../services/usage.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/affix_text.dart';
 import '../widgets/episode_play_pane.dart';
@@ -227,7 +228,13 @@ class _DialogueScreenState extends State<DialogueScreen> {
             : _open(context),
       );
 
+  bool _logged = false;
+
   Widget _open(BuildContext context) {
+    if (!_logged) {
+      _logged = true; // 열람 기록 — 잠긴 동안은 여기 오지 않고, 맞춤 회화(목록 밖)는 세지 않는다
+      if (DialogueService.instance.byId(d.id) != null) Usage.dialogue(d.id);
+    }
     final wide = isWide(context);
     return Scaffold(
       backgroundColor: AppColors.washi,

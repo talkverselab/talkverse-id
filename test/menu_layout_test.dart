@@ -58,8 +58,8 @@ void main() {
       await open(t, size, const LearnScreen());
       await t.pump();
       expect(find.text('언어감각 익히기'), findsOneWidget);
-      await t.scrollUntilVisible(find.text('절벽 단어 R1~R5'), 200);
-      expect(find.text('절벽 단어 R1~R5'), findsOneWidget);
+      await t.scrollUntilVisible(find.text('절벽 단어 L0A~L3'), 200);
+      expect(find.text('절벽 단어 L0A~L3'), findsOneWidget);
       expect(find.text('외국어에서 온 말'), findsOneWidget);
       expect(find.text('회화 노트'), findsNothing);
       expect(t.takeException(), isNull);

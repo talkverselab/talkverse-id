@@ -331,15 +331,15 @@ class CurriculumService {
     _fetch(); // 뒤에서 서버 판 확인(기다리지 않음)
   }
 
-  /// 이용권 없이 열리는 문법 스텝·언어감각 급 수(커리큘럼 JSON 최상위, 없으면 2·1).
-  int freeSteps = 2, freeSenseLevels = 1;
+  /// 이용권 없이 열리는 문법 스텝·언어감각 급 수(커리큘럼 JSON 최상위, 없으면 2·5).
+  int freeSteps = 2, freeSenseLevels = 5;
 
   /// 잠긴 단계인가(이용권이 있으면 늘 열림).
   bool stageLocked(String key) => !(stageOf(key)?.free ?? true) && !Entitlement.premium;
 
   void _apply(Map<String, dynamic>? content) {
     freeSteps = (content?['freeSteps'] as num?)?.toInt() ?? 2;
-    freeSenseLevels = (content?['freeSenseLevels'] as num?)?.toInt() ?? 1;
+    freeSenseLevels = (content?['freeSenseLevels'] as num?)?.toInt() ?? 5;
     final st = content == null ? <CurStage>[] : parseStages(content, DialogueService.instance.byId);
     stages = st.isNotEmpty ? st : regionStages();
     contentRev = st.isNotEmpty ? ((content!['rev'] as num?)?.toInt() ?? 0) : -1;
@@ -439,7 +439,7 @@ List<CurStage> parseStages(Map<String, dynamic> j, Dialogue? Function(String) by
 List<CurStage> regionStages() => [
       for (final r in DialogueService.levels)
         if (DialogueService.instance.count(r) > 0)
-          CurStage(r, '$r ${DialogueService.levelKo[r] ?? ''}'.trim(), '', [for (final d in DialogueService.instance.list(region: r)) d.id], free: r == 'R0' || r == 'R1'),
+          CurStage(r, DialogueService.levelKo[r] ?? r, '', [for (final d in DialogueService.instance.list(region: r)) d.id], free: r == 'R0' || r == 'R1'),
     ];
 
 /// 옛 진도의 레벨 값(R0~R5) → 단계(기본 대응 R0·R1 → 1, Rn → n). 맞는 단계가 없으면 첫 단계.

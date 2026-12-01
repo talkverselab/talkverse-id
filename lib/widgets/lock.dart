@@ -8,7 +8,7 @@ import '../data/purchase.dart';
 import '../services/dialogue_service.dart';
 
 /// 이용권 잠금(~/talkverse/PAYWALL_SPEC.md, 2026-11-23). 잠긴 곳은 숨기지 않고 자물쇠 → 결제 화면.
-/// 무료 = 회화 1단계 편(R0·R1, 옛 이야기 L1 포함) · 커리큘럼 1단계 · 언어감각 1급 · 글자·발음·단어 기본. 유료 = 그 밖의 단계·편·급.
+/// 무료 = 회화 1단계 편(R0·R1, 옛 이야기 L1 포함) · 커리큘럼 1단계 · 언어감각 S5 까지(서버 freeSenseLevels) · 글자·발음·단어 기본. 유료 = 그 밖의 단계·편·급.
 const paidRegions = {'R2', 'R3', 'R4', 'R5'};
 
 bool dialogueLocked(Dialogue d) => !Entitlement.premium && paidRegions.contains(d.region);

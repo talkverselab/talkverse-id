@@ -5,6 +5,7 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/curriculum_service.dart';
+import '../services/usage.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../widgets/indo_decor.dart';
@@ -456,6 +457,12 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _stop = false;
 
   Dialogue get d => widget.dialogue;
+
+  @override
+  void initState() {
+    super.initState();
+    Usage.dialogue(d.id); // 열람 기록(회화 화면과 같은 ID)
+  }
 
   @override
   void dispose() {

@@ -3,6 +3,7 @@ import '../embed.dart' show switchLanguage;
 import '../widgets/legal_links.dart';
 
 import 'about_screen.dart';
+import '../widgets/usage_rate_tile.dart';
 import 'login_screen.dart';
 
 import '../core/constants.dart';
@@ -103,6 +104,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           const _SectionTitle('계정'),
           const SizedBox(height: 8),
           _account(),
+          ValueListenableBuilder<Map<String, dynamic>?>(valueListenable: Account.user, builder: (_, u, _) => UsageRateTile(key: ValueKey(u == null))),
           const SizedBox(height: 8),
           _Box(
             child: Column(

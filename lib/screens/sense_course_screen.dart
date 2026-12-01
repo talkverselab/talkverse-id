@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import '../services/script_sync.dart';
+import '../services/usage.dart';
 import 'package:video_player/video_player.dart';
 
 import '../core/l10n.dart';
@@ -21,6 +22,9 @@ import 'loanword_screen.dart';
 /// 내용은 간단하게 시작해 차차 늘린다 — 회차를 늘리려면 JSON 에 lessons 만 더하면 된다.
 const _kDoneKey = 'sense_course_done';
 const _kAsset = 'assets/data/grammar/sense_course.json';
+
+/// 화면 이름 S1~S10(S = Session, VI_STANDARD §2) — 내부 id·page id·영상 주소는 L<n> 그대로.
+String senseLabel(String id) => id.replaceFirst(RegExp(r'^L(?=\d)'), 'S');
 
 class SenseCourse {
   static Map<String, dynamic>? _cache;
@@ -42,6 +46,10 @@ class SenseCourse {
   /// 보일 스텝(급): 회차가 하나도 없는 스텝은 숨긴다 — 서버 원고에 내용이 생기면 저절로 나타난다(2026-11-23).
   static List<Map<String, dynamic>> levels(Map<String, dynamic> d) =>
       [for (final lv in ((d['levels'] as List?) ?? const []).cast<Map<String, dynamic>>()) if (((lv['lessons'] as List?) ?? const []).isNotEmpty) lv];
+
+  /// 이용권 없이 열리는 급 수를 넘은 급의 회차인가(참고·다른 메뉴 단추는 늘 열림 — PAYWALL_SPEC 2026-11-23).
+  static bool locked(Map<String, dynamic> d, Map<String, dynamic> lv, Map<String, dynamic> ls) =>
+      !Entitlement.premium && ls['open'] == null && ls['kind'] != 'ref' && levels(d).indexOf(lv) >= CurriculumService.instance.freeSenseLevels;
 
   /// 모든 회차를 순서대로 (레벨, 회차) 쌍으로.
   static List<(Map<String, dynamic>, Map<String, dynamic>)> flat(Map<String, dynamic> d) => [
@@ -78,9 +86,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     });
   }
 
-  /// 이용권 없이 열리는 급 수를 넘은 급의 회차인가(참고·다른 메뉴 단추는 늘 열림 — PAYWALL_SPEC 2026-11-23).
-  bool _locked(Map<String, dynamic> lv, Map<String, dynamic> ls) =>
-      !Entitlement.premium && ls['open'] == null && ls['kind'] != 'ref' && SenseCourse.levels(_data!).indexOf(lv) >= CurriculumService.instance.freeSenseLevels;
+  bool _locked(Map<String, dynamic> lv, Map<String, dynamic> ls) => SenseCourse.locked(_data!, lv, ls);
 
   Future<void> _open(int index) async {
     final (lv0, ls) = SenseCourse.flat(_data!)[index];
@@ -123,7 +129,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in SenseCourse.levels(d)) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
+        child: Text('${senseLabel('${lv['id']}')}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -200,13 +206,20 @@ class SenseLessonScreen extends StatefulWidget {
 }
 
 class _SenseLessonScreenState extends State<SenseLessonScreen> {
+  Map<String, dynamic>? _data;
   List<(Map<String, dynamic>, Map<String, dynamic>)>? _all;
 
   @override
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      final all = SenseCourse.flat(d);
+      setState(() {
+        _data = d;
+        _all = all;
+      });
+      if (widget.index < all.length) Usage.sense('${all[widget.index].$2['id']}'); // 열람 기록 — 잠긴 회차는 여기 오지 않는다
     });
   }
 
@@ -223,6 +236,8 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       nextIdx++;
     }
     if (nextIdx < all.length) {
+      // 다음 회가 잠긴 급이면 결제 화면(목록에서 여는 것과 같은 기준, 12-01)
+      if (!await unlockOrPay(context, SenseCourse.locked(_data!, all[nextIdx].$1, all[nextIdx].$2)) || !mounted) return;
       Navigator.of(context).pushReplacement(
           MaterialPageRoute(builder: (_) => SenseLessonScreen(index: nextIdx)));
     } else {
@@ -246,7 +261,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel('${lv['id']}')} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),

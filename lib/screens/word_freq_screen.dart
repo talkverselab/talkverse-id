@@ -26,6 +26,13 @@ class WordFreqScreen extends StatefulWidget {
 const int kWordCap = 2000;
 const int kUnit = 20;
 
+/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01). 내부 키는 R1~R5 그대로.
+const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+String cliffLabel(String region) {
+  final n = RegExp(r'^R([1-5])$').firstMatch(region);
+  return n == null ? region : kCliffNames[int.parse(n.group(1)!) - 1];
+}
+
 class _WordFreqScreenState extends State<WordFreqScreen> {
   List<WordEntry> _words = [];
   List<WordEntry> _conv = [];
@@ -35,11 +42,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   static const Map<String, _Region> _regions = {
     'ALL': _Region('전체', AppColors.sumi),
-    'R1': _Region('R1 · 1-104', AppColors.beni),
-    'R2': _Region('R2 · 105-139', AppColors.beniLight),
-    'R3': _Region('R3 · 140-249', AppColors.kinDeep),
-    'R4': _Region('R4 · 250-523', AppColors.matcha),
-    'R5': _Region('R5 · 524-2000', AppColors.muted),
+    'R1': _Region('L0A · 1-104', AppColors.beni),
+    'R2': _Region('L0B · 105-139', AppColors.beniLight),
+    'R3': _Region('L1 · 140-249', AppColors.kinDeep),
+    'R4': _Region('L2 · 250-523', AppColors.matcha),
+    'R5': _Region('L3 · 524-2000', AppColors.muted),
     'C': _Region('회화', AppColors.ai),
   };
 
@@ -223,7 +230,7 @@ class _UnitBlock extends StatelessWidget {
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                     decoration: BoxDecoration(color: region.color, borderRadius: BorderRadius.circular(2)),
-                    child: Text(isConv ? '회화' : first.region, style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
+                    child: Text(isConv ? '회화' : cliffLabel(first.region), style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
                   ),
               ],
             ),

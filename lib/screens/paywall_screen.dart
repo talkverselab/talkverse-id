@@ -5,6 +5,8 @@ import '../core/platform.dart';
 import '../core/theme.dart';
 import '../data/account.dart';
 import '../data/purchase.dart';
+import '../services/curriculum_service.dart';
+import '../services/usage.dart';
 import '../widgets/legal_links.dart';
 import 'login_screen.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive;
@@ -78,10 +80,10 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                   _row(Icons.check_circle, tr('회화 2단계 이상(중급·고급·최상급) 편')),
-                  _row(Icons.check_circle, tr('언어감각 익히기 2급 이상')),
+                  _row(Icons.check_circle, trf('언어감각 익히기 S{0} 이상', [CurriculumService.instance.freeSenseLevels + 1])),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
-                  _row(Icons.check_circle_outline, tr('1단계 회화·커리큘럼 1단계·언어감각 1급과 글자·발음·어근·접사·단어 기본은 무료'), muted: true),
+                  _row(Icons.check_circle_outline, trf('1단계 회화·커리큘럼 1단계·언어감각 S{0}까지와 글자·발음·어근·접사·단어 기본은 무료', [CurriculumService.instance.freeSenseLevels]), muted: true),
                   if (noStore) ...[
                     const SizedBox(height: 10),
                     Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), key: const ValueKey('paywall-nostore'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
@@ -150,6 +152,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4),
                   ),
+                  Text(Usage.storeRefundLine, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.4)),
                   const LegalLinks(),
                 ]),
               ),
