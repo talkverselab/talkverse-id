@@ -184,6 +184,10 @@ def kind(t):
 
 
 ranked = cnt.most_common()
+with open(f'{out}/lang_{label}_freq_full.csv', 'w', encoding='utf-8', newline='') as fo:  # 전체 빈도표(word,freq) — 절벽구간 새 끊는 법(12-01)은 2,500위 밖 꼬리까지 필요
+    wr = csv.writer(fo)
+    wr.writerow(['word', 'freq'])
+    wr.writerows(ranked)
 rows = []
 acc = 0.0
 for i, (t, c) in enumerate(ranked[:2500], 1):

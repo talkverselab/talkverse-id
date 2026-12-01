@@ -36,6 +36,12 @@
 - §5 음성 11-29 전편 끝(해당 작업 없음). §6 맞춤 회화 메뉴 숨김이라 해당 없음.
 - 남음: §1 끝의 「회화 ↔ 구간 어긋남 재기」(`tools/coverage.py` 는 옛 구간 경계라 고쳐야 함), 회화 단계 옮기기는 사용자 확정 뒤. 전용 iOS 빌드는 계속 멈춤.
 
+## 2026-12-01 절벽구간 분석 아티팩트(uk 전달 — 분석만, 앱 구간·단원·기록 키는 그대로)
+- 아티팩트 https://claude.ai/artifact/YYq7RLDiWqdKktATDSpFyo (비공개 — 다른 사람이 보려면 사용자가 공유). 끝 순위 L0A 103 · L0B 138 · L1 626 · L2 2,425 · L3 3,347 · L4 4,932(누적 54.9/60.0/82.0/92.8/94.6/96.4%).
+- 회화 75편(643줄): 아는 낱말 누적 50.2/54.8/84.5/95.3/96.9/98.3%, 통째로 읽히는 줄 3.0/4.5/41.4/77.0/84.1/91.0%, 회화가 담은 구간 낱말 100/83/58/11/4/3%.
+- 다시 만들기: 전체 빈도표 `~/corpus/id/full/lang_id_freq_full.csv`(31,939종, 저장소 밖 — data/corpus 는 .gitignore. 사본이 data/corpus/cliff_v2/ 에도 있음. 없어지면 `tools/corpus/cliff_id.py` 를 다시 돌리면 나옴, 약 20분) → `~/.venvs/id-corpus/bin/python tools/freq/cliff_report_id.py <그 표> <출력 폴더>` → `tools/freq/cliff_page_id.html` 의 `/*DATA*/null` 자리에 cliff_id.json 을 넣어 게시(낱말 목록 cliff_id_words.json 은 곁 파일). 새로 게시할 때는 위 주소를 `url` 로.
+- 전 언어 적용 공지가 오면: 앱 구간 경계(104·139·249·523)와 `tools/coverage.py` 를 이 값으로.
+
 ## 2026-11-29 임시 파일 정리(uk 전달, NOTICES 11-29)
 - 지움: `ios/Pods`·`.wrangler/`·`tools/**/__pycache__`·세션 scratchpad — 약 0.4MB(build/·.dart_tool/·android/.gradle 은 이미 없었음). M6 여유 80GB.
 - 남김: `~/tts_work/id`(11-29 uk 가 돌린 75편 원본), `data/tts/audio_id.json` 는 uk 확인 뒤 커밋(11-29 전편 75편 음성 색인), `ios/Podfile*`(지울 후보), 위 「커밋 안 한 변경」 목록.
