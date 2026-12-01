@@ -37,9 +37,11 @@
 - 남음: §1 끝의 「회화 ↔ 구간 어긋남 재기」(`tools/coverage.py` 는 옛 구간 경계라 고쳐야 함), 회화 단계 옮기기는 사용자 확정 뒤. 전용 iOS 빌드는 계속 멈춤.
 
 ## 2026-12-01 절벽구간 분석 아티팩트(uk 전달 — 분석만, 앱 구간·단원·기록 키는 그대로)
-- 아티팩트 https://claude.ai/artifact/YYq7RLDiWqdKktATDSpFyo (비공개 — 다른 사람이 보려면 사용자가 공유). 끝 순위 L0A 103 · L0B 138 · L1 626 · L2 2,425 · L3 3,347 · L4 4,932(누적 54.9/60.0/82.0/92.8/94.6/96.4%).
-- 회화 75편(643줄): 아는 낱말 누적 50.2/54.8/84.5/95.3/96.9/98.3%, 통째로 읽히는 줄 3.0/4.5/41.4/77.0/84.1/91.0%, 회화가 담은 구간 낱말 100/83/58/11/4/3%.
-- 다시 만들기: 전체 빈도표 `~/corpus/id/full/lang_id_freq_full.csv`(31,939종, 저장소 밖 — data/corpus 는 .gitignore. 사본이 data/corpus/cliff_v2/ 에도 있음. 없어지면 `tools/corpus/cliff_id.py` 를 다시 돌리면 나옴, 약 20분) → `~/.venvs/id-corpus/bin/python tools/freq/cliff_report_id.py <그 표> <출력 폴더>` → `tools/freq/cliff_page_id.html` 의 `/*DATA*/null` 자리에 cliff_id.json 을 넣어 게시(낱말 목록 cliff_id_words.json 은 곁 파일). 새로 게시할 때는 위 주소를 `url` 로.
+- 아티팩트 https://claude.ai/artifact/YYq7RLDiWqdKktATDSpFyo (비공개 — 다른 사람이 보려면 사용자가 공유). **원형(레마) 기준 끝 순위 L0A 85 · L0B 111 · L1 385 · L2 1,031 · L3 1,345 · L4 1,885**(누적 54.9/59.9/82.0/92.8/94.6/96.4%). 처음 낸 값(103·138·626·2,425·3,347·4,932)은 이름·입말 꼴이 따로 세어진 것이라 폐기.
+- 원형 묶기 `tools/freq/lemma_id.py`: 31,939종 → 10,175종. 입말 꼴을 표준 어근에(nyari → N- + cari, bener → benar, bantuin → bantu + -in, kubilang → ku- + bilang), 사전에 없는 이름·외국어·오타 18,627종(등장의 6.02%)은 뺌. 사람이 뜻을 단 입말 낱말(nggak·udah 등)은 남김. 좁게 잡아도 잘못 묶인 것이 조금 남음(ngaku → kaku 등, 꼬리 쪽).
+- 회화 75편(643줄): 아는 낱말 누적 44.8/51.7/78.1/91.4/93.4/95.7%, 통째로 읽히는 줄 1.4/3.4/28.0/60.5/68.4/78.7%, 회화가 담은 구간 낱말 100/100/75/31/13/9%.
+- 다시 만들기: `~/.venvs/id-corpus/bin/python tools/freq/cliff_report_id.py ~/corpus/id/full/lang_id_freq_full.csv <출력 폴더>` → `tools/freq/cliff_page_id.html` 의 `/*DATA*/null` 자리에 cliff_id.json 을 넣어 게시(낱말 목록 cliff_id_words.json 은 곁 파일, 새 대화에서는 위 주소를 `url` 로).
+- 횟수 표 두 개(묶기 전·후)는 저장소 밖: M6 `~/corpus/id/full/` + PC `D:\OneDrive\app project\talkverse-id\freq\`(12-01 백업). 없어지면 `tools/corpus/cliff_id.py` 로 다시 셈(약 20분, 말뭉치 원본 `~/corpus/id/id_raw.zip`).
 - 전 언어 적용 공지가 오면: 앱 구간 경계(104·139·249·523)와 `tools/coverage.py` 를 이 값으로.
 
 ## 2026-11-29 임시 파일 정리(uk 전달, NOTICES 11-29)

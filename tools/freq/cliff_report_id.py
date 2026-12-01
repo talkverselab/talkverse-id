@@ -2,6 +2,7 @@
 """절벽구간 분석(2026-12-01 방식) — 끝 순위·경사도 + 지금 회화와의 맞춤 → JSON 두 개(아티팩트 데이터).
   ~/.venvs/id-corpus/bin/python tools/freq/cliff_report_id.py <전체 빈도표.csv(word,freq)> <출력 폴더>
 분석만 한다. 앱의 구간·단원·기록 키는 바꾸지 않는다.
+- 빈도표는 먼저 tools/freq/lemma_id.py 로 원형에 묶는다(사전에 없는 이름·외국어·오타는 뺌).
 - 끝 순위: ~/talkverse/vi/tools/freq/cliff_levels.py 와 같은 계산(아래 levels). 단위 = 어근 1 + 접사 각 1(절벽 v2 와 같은 쪼개기).
 - 회화: assets/data/dialogues/R*/ 편의 턴 대사(id). 줄 = 한 턴. 문장부호·{name}·그 편 등장인물 이름은 뺀다.
   낱말은 빈도표와 같은 쪼개기(tools/corpus/cliff_id.py 의 analyze)로 어근·접사 토큰으로 바꿔 순위와 맞춘다.
@@ -36,10 +37,29 @@ def levels(f):
     return [a, b, l1, l2, l3, l4]
 
 
-rows = list(csv.DictReader(open(table, encoding='utf-8-sig')))
-words = [r['word'] for r in rows]; f = [int(r['freq']) for r in rows]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lemma_id as LM
+raw = [(r['word'], int(r['freq'])) for r in csv.DictReader(open(table, encoding='utf-8-sig'))]
+grouped, dropped, MP = LM.build(raw)          # 원형으로 다시 묶고, 사전에 없는 이름·외국어·오타는 뺀다
+ROOTF = {w: c for w, c in raw if w in LM.DICT}
+ranked = grouped.most_common()
+words = [w for w, _ in ranked]; f = [c for _, c in ranked]
 tot = sum(f); E = levels(f); rank = {w: i + 1 for i, w in enumerate(words)}
 lvl_of = lambda rk: next((i for i, e in enumerate(E) if rk <= e), len(E))  # 6 = L4 밖
+
+
+def lemma(w):
+    """회화 낱말 → 빈도표와 같은 원형 토큰들. 가린 이름은 [] (셈에서 뺌), 묶지 못한 낯선 말은 그대로(= 모르는 낱말)."""
+    o = []
+    for t in analyze(w):
+        if t in MP:
+            m = MP[t]
+            o += m if m is not None else ([] if t in LM.HIDDEN else [t])
+        elif LM.is_affix(t) or t in LM.DICT:
+            o.append(t)
+        else:
+            o += LM.regroup(t, 1, ROOTF) or [t]
+    return o
 
 # 회화
 eps = []
@@ -49,10 +69,10 @@ for p in sorted(glob.glob(f'{R}/assets/data/dialogues/R*/*/*.json')):
     lines = []
     for t in d['turns']:
         s = re.sub(r'\{[^}]*\}|\([^)]*\)', ' ', t.get('id') or '').lower()
-        toks = [x for w in WORD.findall(s) if w not in skip for x in analyze(w)]
+        toks = [x for w in WORD.findall(s) if w not in skip for x in lemma(w)]
         if toks:
             lines.append([lvl_of(rank[x]) if x in rank else 7 for x in toks])  # 7 = 빈도표에 없음
-    eps.append((d['id'], d.get('region', ''), lines, {x for t in d['turns'] for w in WORD.findall(re.sub(r'\{[^}]*\}|\([^)]*\)', ' ', t.get('id') or '').lower()) if w not in skip for x in analyze(w)}))
+    eps.append((d['id'], d.get('region', ''), lines, {x for t in d['turns'] for w in WORD.findall(re.sub(r'\{[^}]*\}|\([^)]*\)', ' ', t.get('id') or '').lower()) if w not in skip for x in lemma(w)}))
 alltok = [x for _, _, ls, _ in eps for l in ls for x in l]
 alllines = [l for _, _, ls, _ in eps for l in ls]
 used = set().union(*[s for *_, s in eps])
@@ -95,13 +115,14 @@ regions = [{'region': rg, 'label': KO.get(rg, rg), 'tokens': len(v), 'known': [r
 ko = {}
 for r in csv.DictReader(open(f'{R}/assets/data/freq/lang_id_cliff2000.csv', encoding='utf-8')):
     ko[r['word']] = r['ko'] if r['kind'] != 'hidden' else ''
+ko.update({'N-': '입말 능동 접두사(meN- 의 입말 꼴: nyari·nunggu)', '-in': '입말 접미사(-kan·-i 의 입말 꼴: bantuin)', 'ku-': '내가 ~(aku 의 붙는 꼴: kubilang)'})
 os.makedirs(out, exist_ok=True)
-json.dump({'lang': 'id', 'types': len(words), 'tokens': tot, 'episodes': len(eps), 'turns': len(alllines), 'dialogueTokens': len(alltok),
+json.dump({'lang': 'id', 'types': len(words), 'tokens': tot, 'rawTypes': len(raw), 'droppedTypes': sum(v is None for v in MP.values()), 'droppedShare': round(dropped / sum(c for _, c in raw) * 100, 2), 'episodes': len(eps), 'turns': len(alllines), 'dialogueTokens': len(alltok),
            'outside': round(sum(x >= 6 for x in alltok) / len(alltok) * 100, 1), 'ends': E, 'levels': levels_out, 'charts': charts, 'regions': regions},
           open(f'{out}/cliff_id.json', 'w', encoding='utf-8'), ensure_ascii=False)
 json.dump([[i + 1, words[i], ko.get(words[i], ''), lvl_of(i + 1), 1 if words[i] in used else 0] for i in range(E[-1])],
           open(f'{out}/cliff_id_words.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-print('끝 순위', E)
+print('끝 순위', E, '· 낱말 종류', len(raw), '→', len(words), '· 뺀 몫', round(dropped / sum(c for _, c in raw) * 100, 2), '%')
 for o in levels_out:
     print(o)
 print('회화', len(eps), '편', len(alllines), '줄', len(alltok), '토큰 · L4 밖', sum(x >= 6 for x in alltok))

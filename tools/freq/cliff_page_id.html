@@ -98,18 +98,19 @@ ul { margin: 0; padding-left: 1.2em; max-width: 68ch; } li { margin: 2px 0; }
 
   <section>
     <h2>구간별 낱말</h2>
-    <p class="note">순위 · 낱말 · 뜻. 굵은 낱말은 지금 회화에 나옵니다. 인도네시아어는 로마자라 독음 칸이 없습니다. 2,000위 밖과 가린 낱말(이름·조각)은 뜻이 비어 있습니다.</p>
+    <p class="note">순위 · 낱말 · 뜻. 굵은 낱말은 지금 회화에 나옵니다. 인도네시아어는 로마자라 독음 칸이 없습니다. 앱 단어 목록에 아직 없는 낱말은 뜻이 비어 있습니다.</p>
     <div class="wordlist" id="wordlist"></div>
   </section>
 
   <section>
     <h2>계산 방법</h2>
     <ul>
+      <li>원형으로 묶기: 모든 낱말을 어근 사전으로 어근과 접사로 쪼갭니다. 입말 꼴도 표준 어근에 묶습니다(nyari → cari, bener → benar, bantuin → bantu + -in). 사전에 없는 말은 사람이 뜻을 확인한 입말 낱말(nggak·udah 등)만 남기고, 사람 이름·외국어·오타·조각은 뺍니다.</li>
       <li>단위: 어근 1개 = 1, 접사·접어도 각각 1(makanan = makan + -an). 중첩은 어근 1 + 중첩 표지 1.</li>
       <li>L0A·L0B: 전체 빈도 합의 55%·60% 직전 순위.</li>
       <li>L1: L0를 뺀 나머지를 100%로 놓고 55% 직전 순위.</li>
       <li>L2·L3·L4: L0·L1을 뺀 나머지를 100%로 놓고 60%·70%·80% 직전 순위. 그 뒤는 「L4 밖」.</li>
-      <li>회화: 대사를 빈도표와 같은 방법으로 어근·접사로 쪼개 순위와 맞췄습니다. 문장부호, 학습자 이름 자리, 그 편 등장인물 이름은 뺐습니다.</li>
+      <li>회화: 대사를 빈도표와 같은 방법으로 어근·접사로 쪼개 순위와 맞췄습니다. 문장부호, 학습자 이름 자리, 그 편 등장인물 이름은 뺐습니다. 빈도표에 없는 낯선 말은 모르는 낱말로 셉니다.</li>
     </ul>
   </section>
 </main>
@@ -121,7 +122,7 @@ const el = (t, h, c) => { const e = document.createElement(t); if (c) e.classNam
 const L = D.levels;
 
 document.getElementById('lead').textContent =
-  `빈도표 ${N(D.types)}종(${N(D.tokens)}토큰)을 12월 1일 방식으로 끊었습니다. 끝 순위는 ${D.ends.map(N).join(' · ')}위이고, L4까지 전체의 ${L[5].cum}%를 덮습니다. 지금 회화 ${D.episodes}편(${N(D.turns)}줄)의 대사 낱말은 L4까지 알면 ${L[5].known}%를 압니다.`;
+  `원형(어근)으로 묶은 빈도표 ${N(D.types)}종(${N(D.tokens)}토큰)을 12월 1일 방식으로 끊었습니다. 사전에 없는 사람 이름·외국어·오타 ${N(D.droppedTypes)}종(전체 등장의 ${D.droppedShare}%)은 셈에서 뺐습니다. 끝 순위는 ${D.ends.map(N).join(' · ')}위이고, L4까지 전체의 ${L[5].cum}%를 덮습니다. 지금 회화 ${D.episodes}편(${N(D.turns)}줄)의 대사 낱말은 L4까지 알면 ${L[5].known}%를 압니다.`;
 
 const ends = document.getElementById('ends');
 L.forEach(l => ends.append(el('div', `<b>${l.level} 끝</b><span>${N(l.to)}</span><small>누적 ${l.cum}%</small>`, 'end')));
