@@ -29,6 +29,13 @@
   - 가볍게 다듬을 편(반전은 살리고 일상 표현 보강): `life_a4`(양파 「스무 개 더」), `work_a2`(사장님께 「자기야」·「나 죽었어」), `friends_a2`(이웃이 두드리는데 「더 크게」).
   - 고칠 때 줄마다 감정 열을 넣고, 장면이 바뀌는 편만 그림·Grok 프롬프트를 새로 만든다(나머지는 이미 통과한 그림 유지).
 
+## 2026-12-01 베트남어 기준(VI_STANDARD) 맞춤 — 다음 세션은 여기부터
+- 커밋 a35e375. §1 절벽구간 화면 이름 L0A·L0B·L1·L2·L3(`cliffLabel`, word_freq_screen), 내부 키 R1~R5 그대로. 회화 단계는 화면에 왕초보·초보 등 한국어 이름만 나와 바꿀 글자 없음(R 글자가 나오던 커리큘럼 비상 목록만 이름으로).
+- §2 언어감각 S1~S10(`senseLabel`). 각주 1곳도 S3 로(원고 rev 9, 서버 확인). §3 무료 S5: 앱 기본값·`assets/curriculum_id.json` rev 4(서버 rev 3 도 5). 결제 화면 문구는 서버 값을 따라감. 「마침 · 다음 회」로 잠긴 급이 열리던 빈틈도 막음.
+- §4 열람 기록(`lib/usage_log.dart` 공용 사본, `lib/services/usage.dart`), 내 정보 열람률 칸, 결제 화면 한 줄. 화면 목록 `tool/usage_catalog.json`(90화면: 무료 54·유료 36) — 내용·잠금이 바뀌면 `python3 tools/usage_catalog_id.py` 뒤 uk 에 알림.
+- §5 음성 11-29 전편 끝(해당 작업 없음). §6 맞춤 회화 메뉴 숨김이라 해당 없음.
+- 남음: §1 끝의 「회화 ↔ 구간 어긋남 재기」(`tools/coverage.py` 는 옛 구간 경계라 고쳐야 함), 회화 단계 옮기기는 사용자 확정 뒤. 전용 iOS 빌드는 계속 멈춤.
+
 ## 2026-11-29 임시 파일 정리(uk 전달, NOTICES 11-29)
 - 지움: `ios/Pods`·`.wrangler/`·`tools/**/__pycache__`·세션 scratchpad — 약 0.4MB(build/·.dart_tool/·android/.gradle 은 이미 없었음). M6 여유 80GB.
 - 남김: `~/tts_work/id`(11-29 uk 가 돌린 75편 원본), `data/tts/audio_id.json` 는 uk 확인 뒤 커밋(11-29 전편 75편 음성 색인), `ios/Podfile*`(지울 후보), 위 「커밋 안 한 변경」 목록.
