@@ -3,7 +3,7 @@
   ~/.venvs/id-corpus/bin/python tools/freq/cliff_report_id.py <전체 빈도표.csv(word,freq)> <출력 폴더>
 분석만 한다. 앱의 구간·단원·기록 키는 바꾸지 않는다.
 - 빈도표는 먼저 tools/freq/lemma_id.py 로 원형에 묶는다(사전에 없는 이름·외국어·오타는 뺌).
-- 끝 순위: ~/talkverse/vi/tools/freq/cliff_levels.py 와 같은 계산(아래 levels). 단위 = 어근 1 + 접사 각 1(절벽 v2 와 같은 쪼개기).
+- 끝 순위: 두 가지 — 베트남어 확정 방식(12-02, ~/talkverse/vi/tools/freq/cliff_levels.py 와 같은 계산)과 12-01 방식. 단위 = 어근 1 + 접사 각 1(절벽 v2 와 같은 쪼개기).
 - 회화: assets/data/dialogues/R*/ 편의 턴 대사(id). 줄 = 한 턴. 문장부호·{name}·그 편 등장인물 이름은 뺀다.
   낱말은 빈도표와 같은 쪼개기(tools/corpus/cliff_id.py 의 analyze)로 어근·접사 토큰으로 바꿔 순위와 맞춘다.
 """
@@ -30,7 +30,16 @@ def ends(f, start, targets):
     return o
 
 
-def levels(f):
+def levels_vi(f):
+    """베트남어 확정 방식(12-02): L2·L3 = 나머지의 30·60%, L4 = 그 뒤 낱말 1,200개."""
+    a, b = ends(f, 0, [55, 60])
+    (l1,) = ends(f, b, [55])
+    l2, l3 = ends(f, l1, [30, 60])
+    return [a, b, l1, l2, l3, min(l3 + 1200, len(f))]
+
+
+def levels_1201(f):
+    """12-01 방식: L2·L3·L4 = 나머지의 60·70·80%."""
     a, b = ends(f, 0, [55, 60])
     (l1,) = ends(f, b, [55])
     l2, l3, l4 = ends(f, l1, [60, 70, 80])
@@ -44,8 +53,8 @@ grouped, dropped, MP = LM.build(raw)          # 원형으로 다시 묶고, 사�
 ROOTF = {w: c for w, c in raw if w in LM.DICT}
 ranked = grouped.most_common()
 words = [w for w, _ in ranked]; f = [c for _, c in ranked]
-tot = sum(f); E = levels(f); rank = {w: i + 1 for i, w in enumerate(words)}
-lvl_of = lambda rk: next((i for i, e in enumerate(E) if rk <= e), len(E))  # 6 = L4 밖
+tot = sum(f); rank = {w: i + 1 for i, w in enumerate(words)}
+NONE = 10 ** 9   # 빈도표에 없는 낱말의 순위
 
 
 def lemma(w):
@@ -61,7 +70,7 @@ def lemma(w):
             o += LM.regroup(t, 1, ROOTF) or [t]
     return o
 
-# 회화
+# 회화 — 줄마다 토큰의 빈도 순위
 eps = []
 for p in sorted(glob.glob(f'{R}/assets/data/dialogues/R*/*/*.json')):
     d = json.load(open(p, encoding='utf-8'))
@@ -71,27 +80,18 @@ for p in sorted(glob.glob(f'{R}/assets/data/dialogues/R*/*/*.json')):
         s = re.sub(r'\{[^}]*\}|\([^)]*\)', ' ', t.get('id') or '').lower()
         toks = [x for w in WORD.findall(s) if w not in skip for x in lemma(w)]
         if toks:
-            lines.append([lvl_of(rank[x]) if x in rank else 7 for x in toks])  # 7 = 빈도표에 없음
-    eps.append((d['id'], d.get('region', ''), lines, {x for t in d['turns'] for w in WORD.findall(re.sub(r'\{[^}]*\}|\([^)]*\)', ' ', t.get('id') or '').lower()) if w not in skip for x in lemma(w)}))
-alltok = [x for _, _, ls, _ in eps for l in ls for x in l]
-alllines = [l for _, _, ls, _ in eps for l in ls]
-used = set().union(*[s for *_, s in eps])
+            lines.append(toks)
+    eps.append((d['id'], d.get('region', ''), lines))
+alllines = [[rank.get(x, NONE) for x in l] for _, _, ls in eps for l in ls]
+alltok = [x for l in alllines for x in l]
+used = {x for _, _, ls in eps for l in ls for x in l}
+KO = {'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'}
+by_region = {}
+for _, rg, ls in eps:
+    by_region.setdefault(rg, []).extend(rank.get(x, NONE) for l in ls for x in l)
 
-levels_out, prev = [], 0
-for i, (name, end) in enumerate(zip(NAMES, E)):
-    share = sum(f[prev:end]) / tot * 100
-    band = words[prev:end]
-    levels_out.append({
-        'level': name, 'from': prev + 1, 'to': end, 'words': end - prev, 'share': round(share, 2), 'cum': round(sum(f[:end]) / tot * 100, 2),
-        'per100': round(share / (end - prev) * 100, 2),
-        'known': round(sum(x <= i for x in alltok) / len(alltok) * 100, 1),                 # 그 구간까지 알면 회화 토큰 중 아는 비율
-        'lines': round(sum(all(x <= i for x in l) for l in alllines) / len(alllines) * 100, 1),  # 모르는 낱말 없이 읽히는 줄
-        'held': round(sum(w in used for w in band) / len(band) * 100, 1),                     # 회화가 담은 그 구간 낱말
-    })
-    prev = end
 
-# 그래프 점(순위, 누적 %) — 세 가지 기준. 순위는 촘촘→성기게.
-def curve(start, upto):
+def curve(start, upto, E):
     base = sum(f[start:]); pts, s, step = [], 0, 1
     for i in range(start, upto):
         s += f[i]
@@ -100,29 +100,46 @@ def curve(start, upto):
             pts.append([i + 1, round(s / base * 100, 2)])
         step = 1 if n < 60 else 5 if n < 400 else 20
     return pts
-upto = min(len(f), int(E[-1] * 1.25))
-charts = [
-    {'key': 'all', 'title': 'L0 포함 — 전체 누적', 'start': 0, 'cuts': [[NAMES[0], E[0], 55], [NAMES[1], E[1], 60]], 'pts': curve(0, upto)},
-    {'key': 'noL0', 'title': 'L0 제외 — 나머지를 100%로', 'start': E[1], 'cuts': [[NAMES[2], E[2], 55]], 'pts': curve(E[1], upto)},
-    {'key': 'noL01', 'title': 'L0·L1 제외 — 나머지를 100%로', 'start': E[2], 'cuts': [[NAMES[3], E[3], 60], [NAMES[4], E[4], 70], [NAMES[5], E[5], 80]], 'pts': curve(E[2], upto)},
-]
-by_region = {}
-for _, rg, ls, _ in eps:
-    by_region.setdefault(rg, []).extend(x for l in ls for x in l)
-KO = {'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'}
-regions = [{'region': rg, 'label': KO.get(rg, rg), 'tokens': len(v), 'known': [round(sum(x <= i for x in v) / len(v) * 100, 1) for i in range(6)]} for rg, v in sorted(by_region.items())]
 
+
+def scheme(key, title, note, E, tail_cuts, out_name):
+    lv, prev = [], 0
+    for name, end in zip(NAMES, E):
+        share = sum(f[prev:end]) / tot * 100
+        band = words[prev:end]
+        lv.append({'level': name, 'from': prev + 1, 'to': end, 'words': end - prev, 'share': round(share, 2), 'cum': round(sum(f[:end]) / tot * 100, 2),
+                   'per100': round(share / (end - prev) * 100, 2),
+                   'known': round(sum(x <= end for x in alltok) / len(alltok) * 100, 1),                 # 그 구간까지 알면 회화 토큰 중 아는 비율
+                   'lines': round(sum(all(x <= end for x in l) for l in alllines) / len(alllines) * 100, 1),  # 모르는 낱말 없이 읽히는 줄
+                   'held': round(sum(w in used for w in band) / len(band) * 100, 1)})                     # 회화가 담은 그 구간 낱말
+        prev = end
+    upto = min(len(f), int(E[-1] * 1.25))
+    base3 = sum(f[E[2]:])
+    charts = [
+        {'title': 'L0 포함 — 전체 누적', 'start': 0, 'cuts': [[NAMES[0], E[0], '55%'], [NAMES[1], E[1], '60%']], 'pts': curve(0, upto, E)},
+        {'title': 'L0 제외 — 나머지를 100%로', 'start': E[1], 'cuts': [[NAMES[2], E[2], '55%']], 'pts': curve(E[1], upto, E)},
+        {'title': 'L0·L1 제외 — 나머지를 100%로', 'start': E[2], 'cuts': [[NAMES[3 + i], E[3 + i], c or f"{sum(f[E[2]:E[3 + i]]) / base3 * 100:.0f}%"] for i, c in enumerate(tail_cuts)], 'pts': curve(E[2], upto, E)},
+    ]
+    return {'key': key, 'title': title, 'note': note, 'outName': out_name, 'ends': E, 'levels': lv, 'charts': charts,
+            'outside': round(sum(x > E[-1] for x in alltok) / len(alltok) * 100, 1),
+            'regions': [{'label': KO.get(rg, rg), 'tokens': len(v), 'known': [round(sum(x <= e for x in v) / len(v) * 100, 1) for e in E]} for rg, v in sorted(by_region.items())]}
+
+
+S = [scheme('vi', '베트남어 확정 방식(12-02)', 'L2·L3 = L0·L1을 뺀 나머지의 30%·60% 직전, L4 = 그 뒤 낱말 1,200개. L4 끝이 학습 범위의 끝입니다.', levels_vi(f), ['30%', '60%', None], '학습범위 밖'),
+     scheme('d1201', '12-01 방식', 'L2·L3·L4 = L0·L1을 뺀 나머지의 60%·70%·80% 직전.', levels_1201(f), ['60%', '70%', '80%'], 'L4 밖')]
 ko = {}
 for r in csv.DictReader(open(f'{R}/assets/data/freq/lang_id_cliff2000.csv', encoding='utf-8')):
     ko[r['word']] = r['ko'] if r['kind'] != 'hidden' else ''
 ko.update({'N-': '입말 능동 접두사(meN- 의 입말 꼴: nyari·nunggu)', '-in': '입말 접미사(-kan·-i 의 입말 꼴: bantuin)', 'ku-': '내가 ~(aku 의 붙는 꼴: kubilang)'})
 os.makedirs(out, exist_ok=True)
-json.dump({'lang': 'id', 'types': len(words), 'tokens': tot, 'rawTypes': len(raw), 'droppedTypes': sum(v is None for v in MP.values()), 'droppedShare': round(dropped / sum(c for _, c in raw) * 100, 2), 'episodes': len(eps), 'turns': len(alllines), 'dialogueTokens': len(alltok),
-           'outside': round(sum(x >= 6 for x in alltok) / len(alltok) * 100, 1), 'ends': E, 'levels': levels_out, 'charts': charts, 'regions': regions},
+json.dump({'lang': 'id', 'types': len(words), 'tokens': tot, 'rawTypes': len(raw), 'droppedTypes': sum(v is None for v in MP.values()), 'droppedShare': round(dropped / sum(c for _, c in raw) * 100, 2),
+           'episodes': len(eps), 'turns': len(alllines), 'dialogueTokens': len(alltok), 'schemes': S},
           open(f'{out}/cliff_id.json', 'w', encoding='utf-8'), ensure_ascii=False)
-json.dump([[i + 1, words[i], ko.get(words[i], ''), lvl_of(i + 1), 1 if words[i] in used else 0] for i in range(E[-1])],
+top = max(x['ends'][-1] for x in S)
+json.dump([[i + 1, words[i], ko.get(words[i], ''), 1 if words[i] in used else 0] for i in range(top)],
           open(f'{out}/cliff_id_words.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-print('끝 순위', E, '· 낱말 종류', len(raw), '→', len(words), '· 뺀 몫', round(dropped / sum(c for _, c in raw) * 100, 2), '%')
-for o in levels_out:
-    print(o)
-print('회화', len(eps), '편', len(alllines), '줄', len(alltok), '토큰 · L4 밖', sum(x >= 6 for x in alltok))
+print('낱말 종류', len(raw), '→', len(words), '· 뺀 몫', round(dropped / sum(c for _, c in raw) * 100, 2), '%', '· 회화', len(eps), '편', len(alllines), '줄', len(alltok), '토큰')
+for x in S:
+    print(x['title'], x['ends'], '밖', x['outside'])
+    for o in x['levels']:
+        print(' ', o)
