@@ -4,7 +4,7 @@
 본보기 ~/talkverse/_shared/cliff_progress_sample_vi.html · ~/talkverse/vi/tools/review/progress_vi.py (읽기만). 스타일은 그 페이지 것을 그대로 쓴다.
 차례: ① 레벨의 뜻과 회화 목표 ② 레벨별 낱말 목표 ③ 구간 표·끊는 법(+ 고를 안 · 구간별 특징) ④ 그래프 3개(3,000 낱말까지) ⑤ 낱말 목록. 회화별 커버율은 넣지 않는다.
 **구간은 사용자 확정 전** — ①② 와 ③④⑤ 는 베트남어 확정 방식으로 낸 값(임시)이고, 12-01 방식 값은 「고를 안」 표에 함께 둔다. 분석만 한다(앱 구간·단원·기록 키는 그대로)."""
-import contextlib, datetime, html, io, json, os, runpy, sys, tempfile
+import contextlib, datetime, html, io, json, os, re, runpy, sys, tempfile
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, f'{R}/tools')
 from rd_id import rd
@@ -136,16 +136,27 @@ lists = ''.join(f'<details class="lv"><summary><span class="dot {col[n]}"></span
 lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{N(E[5] + 1)}~{N(XM)}위만 보임</span></summary><ul class="tiles">{tiles(E[5], XM)}</ul></details>'
 nog = sum(not KOG.get(w) for w in words[:E[5]])
 sample = open(os.path.expanduser('~/talkverse/_shared/cliff_progress_sample_vi.html'), encoding='utf-8').read()
-style = sample[sample.index('<meta'):sample.index('<main>')].replace('Be+Vietnam+Pro:wght@400;600;800&family=', '').replace('"Be Vietnam Pro",', '')
+style = re.sub(r'<title>.*?</title>|<meta charset[^>]*>|<meta name="viewport"[^>]*>|</?(head|body|html)[^>]*>', '', sample[sample.index('<meta'):sample.index('<main>')], flags=re.S).replace('Be+Vietnam+Pro:wght@400;600;800&family=', '').replace('"Be Vietnam Pro",', '')
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 neps = len(EP)
-page = f'''<title>인도네시아어 절벽구간과 진행률</title>
-{style}<main>
+# 새 회화 리뷰 진행(사용자 12-02 저녁 「진행률 아티팩트에 리뷰진행률도 올려 아티팩트 링크도 달아주고」) — 새 회화는 아직 쓰지 않았다(Grok 정지).
+NEW = {'L1': (0, 0, 0), 'L2': (0, 0, 0), 'L3': (0, 0, 0)}   # (쓴 편, 사용자 리뷰 마침, 앱에 넣음) — 새 회화를 쓰면 여기를 고친다
+OLD_REVIEW = 'https://talkverse.uk/talkverse/review/id/'
+rrow = ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(NEW[l][0], GOAL[l][2], col[l])}</td><td>{NEW[l][1]}편</td><td>{NEW[l][2]}편</td><td class="tx">리뷰 페이지 없음 — 초안 {NEW[l][0]}편</td></tr>' for l in ('L1', 'L2', 'L3'))
+rrow = (f'<tr><th><span class="dot c0"></span>L0</th><td class="m">{meter(len(l0s), len(l0s), "c0")}</td><td>—</td><td>{len(l0s)}문장</td>'
+        f'<td class="tx">리뷰 없이 바로 게시(사용자 12-02) — 검수 페이지 없음</td></tr>') + rrow
+review = f'''<section><h2>새 회화 리뷰 진행</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 수 / 목표</th><th>사용자 리뷰 마침</th><th>앱에 넣음</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>{rrow}</tbody></table></div>
+<p class="mut" style="margin-top:10px">새 회화는 아직 쓰지 않았습니다. 언어 세션의 Grok 이 멈춰 있어서, 풀리면 절벽구간 낱말에 맞춰 쓰고 편마다 판정·메모 칸이 있는 리뷰 페이지를 만들어 여기에 링크합니다. 옛 회화 {neps}편의 리뷰 페이지는 <a href="{OLD_REVIEW}">talkverse.uk/talkverse/review/id</a> 입니다(새 레벨 기준 전의 것).</p></section>'''
+page = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>인도네시아어 절벽구간과 진행률</title>
+{style}</head><body><main>
 <header><h1>인도네시아어 절벽구간과 진행률</h1>
 <p class="mut">{now} 기준입니다. <b>절벽구간은 아직 확정 전입니다.</b> 이 페이지의 값은 베트남어에서 확정한 끊는 법으로 낸 임시 값(L0 1~{N(E[1])}위 · L1 ~{N(E[2])} · L2 ~{N(E[3])} · L3 ~{N(E[4])} · L4 ~{N(E[5])}위, 원형으로 묶은 낱말 단위)이고, 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {neps}편입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{"".join(drow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">확정 전이라 옛 회화 {neps}편을 임시로 나눠 본 것입니다. 옛 회화는 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두고, 쓸 만한 편만 L1~L3에 남깁니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화는 아직 쓰지 않았습니다. 인도네시아어는 방언판이 없어 마지막 칸에 음성을 적었습니다.</p></section>
+{review}
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{"".join(wrow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화·L0 문장에든 나오는 낱말 수입니다. 가르치지 않을 낱말(제외)은 아직 고르지 않아 0입니다. 접사도 낱말 하나로 셉니다(makanan = makan + -an).</p></section>
@@ -168,6 +179,6 @@ page = f'''<title>인도네시아어 절벽구간과 진행률</title>
 <section><h2>낱말 목록 — {N(E[5])}위가 기준(임시)</h2>
 <p class="mut">{N(E[5] + 1)}위부터는 「학습범위 밖」으로 두었습니다. 가르치지 않을 낱말은 아직 고르지 않았습니다. 뜻이 비어 있는 낱말 {N(nog)}개는 아직 뜻풀이를 만들지 않은 것입니다. 독음은 규칙으로 바꾼 것이라 원어민 확인 전입니다. 접사에는 독음을 달지 않았습니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
-</main>'''
+</main></body></html>'''
 open(out_html, 'w', encoding='utf-8').write(page)
 print({l: cnt[l] for l in LV}, {l: (WS[l]['learn'], WS[l]['upto'], WS[l]['any']) for l in LV}, len(page))

@@ -36,6 +36,11 @@
 - §5 음성 11-29 전편 끝(해당 작업 없음). §6 맞춤 회화 메뉴 숨김이라 해당 없음.
 - 남음: §1 끝의 「회화 ↔ 구간 어긋남 재기」(`tools/coverage.py` 는 옛 구간 경계라 고쳐야 함), 회화 단계 옮기기는 사용자 확정 뒤. 전용 iOS 빌드는 계속 멈춤.
 
+## 2026-12-02 저녁 — 계정 바뀜·리뷰 진행 구역·학습자 이름(uk 전달)
+- **진행률 아티팩트 새 주소(이 계정): https://claude.ai/artifact/VWgeVWfQQwKk4FRvE16FcA** — 옛 주소 YYq7RLDiWqdKktATDSpFyo 는 옛 계정이라 이 계정에서 못 엶(지우지 않음). 만들기 `~/.venvs/id-corpus/bin/python tools/review/progress_id.py <폴더>/index.html` → publish_files(slug e6e4e280-aada-4b3f-81bd-9f4b69e55b17, 다시 올릴 때 base_version 필요).
+- 「새 회화 리뷰 진행」 구역: 새 회화는 아직 0편(Grok 정지) → 「리뷰 페이지 없음 — 초안 0편」, L0 는 리뷰 없이 게시. 새 회화를 쓰면 `progress_id.py` 의 NEW 를 고치고, **편마다 판정·메모 칸(아티팩트 db 저장)이 있는 리뷰 페이지**를 만들어 링크.
+- 학습자 이름 전 언어 Alex(남)·Stella(여), 한국 이름·출신 문장 금지: L0 두 문장(s102·s111)을 나라 없이(d7e85ea, 원고 rev 11, 00:30 전), 이름 정하지 않으면 Alex·Stella(72f7def), 프롬프트 규칙(e0d9069). 옛 회화 대사의 Korea 2곳(write_r1_batch4·write_r3_batch1 편)은 사용자 말 있을 때까지 그대로.
+
 ## 2026-12-02 L0 「자주 쓰는 문장」 게시(uk 전달 — 사용자 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」)
 - 앱: 학습 탭 → 기초 → 「L0 자주 쓰는 문장」(`lib/screens/l0_course_screen.dart`). 200문장, 하루 20문장 × 10일. 2일차부터 맨 위에 누적 복습(플래시카드: 뜻 → 뒤집기 → 「알아요」/「다음에 다시」, 「달성률 보기」로 언제든 끝), 달성률·칭찬만. 무료. 열람 기록 `l0/day<n>`, 화면 목록 100개(무료 64·유료 36).
 - 원고: `assets/data/sentences/id_l0_sentences.json`(서버 원고 rev 10 에도 올림 — 새 빌드 없이 고칠 수 있음). **고치는 곳 = `tools/freq/l0_build_id.py` 의 S** → `~/.venvs/id-corpus/bin/python tools/freq/l0_build_id.py` → `python3 tools/script_publish.py --publish`. sid 는 다시 매기지 말 것. 검수용 사본 `data/review/l0/L0_id.json`(day·묶음 포함).
