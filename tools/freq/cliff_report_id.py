@@ -31,12 +31,19 @@ def ends(f, start, targets):
     return o
 
 
+POP = 2500
+
+
 def levels_vi(f):
     """베트남어 확정 방식(12-02): L2·L3 = 나머지의 30·60%, L4 = 그 뒤 낱말 1,200개."""
     a, b = ends(f, 0, [55, 60])
     (l1,) = ends(f, b, [55])
-    l2, l3 = ends(f, l1, [30, 60])
-    return [a, b, l1, l2, l3, min(l3 + 1200, len(f))]
+    # 사용자 확정(12-02 밤 id 창 「어근 1,330개」): L0A·L0B = 전체의 55·60%(그대로). 그 뒤는 이탈리아어 조건 —
+    # 상위 POP 어근을 모집단으로, L0 를 뺀 나머지의 55% = L1, L1 을 뺀 나머지의 60·70·80% = L2·L3·L4. (「L3 뒤 1,200개」는 베트남어 전용)
+    g = f[:POP]
+    (l1,) = ends(g, b, [55])
+    l2, l3, l4 = ends(g, l1, [60, 70, 80])
+    return [a, b, l1, l2, l3, l4]
 
 
 def levels_1201(f):
@@ -137,7 +144,7 @@ def scheme(key, title, note, E, tail_cuts, out_name):
             'regions': [{'label': KO.get(rg, rg), 'tokens': len(v), 'known': [round(sum(x <= e for x in v) / len(v) * 100, 1) for e in E]} for rg, v in sorted(by_region.items())]}
 
 
-S = [scheme('vi', '베트남어 확정 방식(12-02)', 'L2·L3 = L0·L1을 뺀 나머지의 30%·60% 직전, L4 = 그 뒤 낱말 1,200개. L4 끝이 학습 범위의 끝입니다.', levels_vi(f), ['30%', '60%', None], '학습범위 밖'),
+S = [scheme('vi', '확정 안(12-02 밤)', '상위 2,500 어근을 모집단으로 L1 = L0를 뺀 나머지의 55%, L2·L3·L4 = L1까지 뺀 나머지의 60%·70%·80% 직전. L4 끝이 학습 범위의 끝입니다.', levels_vi(f), [None, None, None], '학습범위 밖'),
      scheme('d1201', '12-01 방식', 'L2·L3·L4 = L0·L1을 뺀 나머지의 60%·70%·80% 직전.', levels_1201(f), ['60%', '70%', '80%'], 'L4 밖')]
 ko = {}
 for r in csv.DictReader(open(f'{R}/assets/data/freq/lang_id_cliff2000.csv', encoding='utf-8')):

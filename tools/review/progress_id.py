@@ -85,15 +85,15 @@ bar1 = ''.join(f'<span class="{col[x["level"]]}" style="flex:{x["words"]}" title
 bar2 = ''.join(f'<span class="{col[x["level"]]}" style="flex:{x["share"]:.1f}" title="{x["level"]}"><b>{x["level"]}</b></span>' for x in LVL) + f'<span class="rest" style="flex:{100 - LVL[5]["cum"]:.1f}"></span>'
 crow = ''.join(f'<tr><th><span class="dot {col[x["level"]]}"></span>{x["level"]}</th><td>{N(x["from"])}~{N(x["to"])}위</td><td>{N(x["words"])}</td><td>{x["share"]:.1f}%p</td><td>{x["cum"]:.1f}%</td><td>{x["per100"]:.1f}</td><td class="grp">{x["known"]:.1f}%</td></tr>' for x in LVL)
 crow += f'<tr><th><span class="dot c4"></span>학습범위 밖</th><td>{N(E[5] + 1)}위~</td><td>{N(len(words) - E[5])}</td><td>{100 - LVL[5]["cum"]:.1f}%p</td><td>100%</td><td>—</td><td class="grp">—</td></tr>'
-pick = ''.join(f'<tr><th>{e(s["title"])}{"<span class=sub>이 페이지의 값(임시)</span>" if s is SV else ""}</th>' + ''.join(f'<td>{N(x)}</td>' for x in s['ends']) + f'<td>{N(s["ends"][5])}낱말</td><td>{s["levels"][5]["cum"]:.1f}%</td><td class="grp">{s["levels"][5]["known"]:.1f}%</td></tr>' for s in (SV, S12))
+pick = ''.join(f'<tr><th>{e(s["title"])}{"<span class=sub>이 페이지의 값</span>" if s is SV else ""}</th>' + ''.join(f'<td>{N(x)}</td>' for x in s['ends']) + f'<td>{N(s["ends"][5])}낱말</td><td>{s["levels"][5]["cum"]:.1f}%</td><td class="grp">{s["levels"][5]["known"]:.1f}%</td></tr>' for s in (SV, S12))
 fr = lambda a, b: f'{N(F[a])}~{N(F[b - 1])}번'
-FEAT = [   # 구간별 특징 — 숫자는 빈도표에서, 설명은 낱말을 보고 적은 것(2026-12-02)
-    ('L0A', '말의 뼈대', f'대명사, 부정·의문·대답, 문장을 잇는 말, 가장 흔한 호칭. 낱말 하나가 {fr(0, E[0])} 나옵니다.', 'aku · tidak · apa · sudah · mau · jangan · kalau · siapa'),
-    ('L0B', '뼈대 마무리', f'때(nanti · tadi)·이유·정도를 말하는 틀과 가장 흔한 동사. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다. {fr(E[0], E[1])}.', 'belum · karena · masih · nanti · bilang · makan · pergi · tolong'),
-    ('L1', '기본 동사·형용사', f'몸으로 하는 동작, 가족·호칭, 시간, 기분을 말하는 낱말과 입말 어기사(kok · dong). {fr(E[1], E[2])}.', 'minum · takut · sakit · besok · adik · nama · selalu · sebentar'),
-    ('L2', '생활 낱말', f'옷·물건·몸, 사람 사이의 일, 움직임을 말하는 낱말. 입말 꼴(liat · pake)도 섞여 있습니다. {fr(E[2], E[3])}.', 'baju · barang · kunci · muka · pindah · jatuh · malu · istirahat'),
-    ('L3', '장면 낱말', f'방향·장소·나라 이름, 판단과 평가, 장면마다 다른 물건 이름. {fr(E[3], E[4])}이라 한 편에 한두 번만 나옵니다.', 'kiri · timur · bahaya · bersih · nasi · wajah · tolak · tepat'),
-    ('L4', '분야 낱말', f'일·돈·여행·음식 같은 분야에 들어가야 쓰는 낱말. {fr(E[4], E[5])}뿐이라 순위가 우연에 가깝습니다. 뜻풀이가 아직 없는 낱말이 많습니다.', 'manajer · sidang · cuti · dompet · koran · traktir · segar · ban'),
+FEAT = [   # 구간별 특징 — 숫자는 빈도표에서, 설명은 낱말을 보고 적은 것(2026-12-02 밤, 확정 구간 기준)
+    ('L0A', '말의 뼈대', f'대명사, 부정·의문·대답, 문장을 잇는 말, 가장 흔한 호칭과 동사. 낱말 하나가 {fr(0, E[0])} 나옵니다.', 'aku · tidak · apa · sudah · mau · jangan · kalau · siapa'),
+    ('L0B', '뼈대 마무리', f'허락·바람·짐작을 말하는 틀과 그다음으로 흔한 동사. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다. {fr(E[0], E[1])}.', 'boleh · ingin · mungkin · pasti · baru · minta · ikut · nama'),
+    ('L1', '기본 동사·형용사', f'몸으로 하는 동작, 가족·호칭, 시간, 기분을 말하는 낱말과 입말 어기사(kok · dong). {fr(E[1], E[2])}.', 'minum · takut · sakit · besok · adik · jatuh · selalu · sebentar'),
+    ('L2', '생활 낱말', f'물건·몸·방향, 사람 사이의 일, 판단과 평가를 말하는 낱말. 가장 큰 구간입니다. {fr(E[2], E[3])}.', 'baju · kunci · kiri · bersih · gampang · malas · pindah · peduli'),
+    ('L3', '장면 낱말', f'나이·관계·상황을 말하는 낱말과 장면마다 다른 것들 이름. {fr(E[3], E[4])}이라 한 편에 한두 번만 나옵니다.', 'dewasa · usia · situasi · kereta · belanja · bosan · musuh · kisah'),
+    ('L4', '분야 낱말', f'여행·돈·일 같은 분야에 들어가야 쓰는 낱말. {fr(E[4], E[5])}뿐이라 순위가 우연에 가깝습니다.', 'bandara · bioskop · tunai · paket · kursi · telur · tukar · sederhana'),
 ]
 frow = ''.join(f'<tr><th><span class="dot {col[n]}"></span>{n}</th><td class="tx"><b>{t}</b></td><td class="tx">{d}</td><td class="tx" lang="id">{x}</td></tr>' for n, t, d, x in FEAT)
 
@@ -158,10 +158,10 @@ page = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name
 <title>인도네시아어 절벽구간과 진행률</title>
 {style}</head><body><main>
 <header><h1>인도네시아어 절벽구간과 진행률</h1>
-<p class="mut">{now} 기준입니다. <b>절벽구간은 아직 확정 전입니다.</b> 이 페이지의 값은 베트남어에서 확정한 끊는 법으로 낸 임시 값(L0 1~{N(E[1])}위 · L1 ~{N(E[2])} · L2 ~{N(E[3])} · L3 ~{N(E[4])} · L4 ~{N(E[5])}위, 원형으로 묶은 낱말 단위)이고, 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {neps}편입니다.</p></header>
+<p class="mut">{now} 기준입니다. 절벽구간은 12월 2일 밤 이 값으로 정했습니다(L0 1~{N(E[1])}위 · L1 ~{N(E[2])} · L2 ~{N(E[3])} · L3 ~{N(E[4])} · L4 ~{N(E[5])}위, 어근 단위). 인도네시아어는 어근 하나가 접사로 여러 낱말이 되므로(ajar → belajar · mengajar · pelajaran) 학습 범위를 어근 {N(E[5])}개로 잡았습니다. 회화는 {neps}편입니다.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{"".join(drow(l) for l in LV)}</tbody></table></div>
-<p class="mut" style="margin-top:10px">확정 전이라 옛 회화 {neps}편을 임시로 나눠 본 것입니다. 옛 회화는 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두고, 쓸 만한 편만 L1~L3에 남깁니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화는 아직 쓰지 않았습니다. 인도네시아어는 방언판이 없어 마지막 칸에 음성을 적었습니다.</p></section>
+<p class="mut" style="margin-top:10px">옛 회화 {neps}편을 새 구간으로 나눠 본 것입니다(앱에는 아직 반영 전). 옛 회화는 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두고, 쓸 만한 편만 L1~L3에 남깁니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화는 아직 쓰지 않았습니다. 인도네시아어는 방언판이 없어 마지막 칸에 음성을 적었습니다.</p></section>
 {review}
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{"".join(wrow(l) for l in LV)}</tbody></table></div>
@@ -170,19 +170,19 @@ page = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 <div class="bars" style="margin-top:6px"><span class="lab">낱말 수</span><div class="bar">{bar1}</div><span class="lab">덮는 몫</span><div class="bar">{bar2}</div></div>
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 {neps}편에서 아는 낱말(누적)</th></tr></thead><tbody>{crow}</tbody></table></div>
-<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 이 안이면 학습 범위는 1~{N(E[5])}위이고, 그 뒤는 학습범위 밖입니다.</p>
-<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개.</p>
+<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{N(E[5])}위이고, 그 뒤는 학습범위 밖입니다.</p>
+<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. 그 뒤는 상위 2,500 어근을 모집단으로 놓고, L1은 L0를 뺀 나머지의 55%, L2 · L3 · L4는 L1까지 뺀 나머지의 60 · 70 · 80%(이탈리아어·러시아어와 같은 조건).</p>
 <p class="mut" style="margin-top:6px">세는 법: 모든 낱말을 어근 사전으로 어근과 접사로 쪼개 원형에 묶었습니다. 입말 꼴도 표준 어근에 묶고(nyari → cari, bener → benar), 같은 말의 철자 변이는 하나로 합쳤습니다(gak·ngga·enggak → nggak). 접사(meN-·-nya·-an 등)는 낱말 순위에서 뺐습니다. 감탄사·지명·약어·종교 인사·사람 이름·조각은 「제외」로 따로 모았습니다. 사전에 없는 사람 이름·외국어·오타 {N(sum(v is None for v in G["MP"].values()))}종(전체 등장의 {G["dropped"] / sum(c for _, c in G["raw"]) * 100:.2f}%)은 셈에서 뺐습니다. 남은 낱말은 {N(len(words))}종입니다.</p>
-<h2 style="margin-top:22px">고를 안 — 확정 전</h2><div class="tw"><table><thead><tr><th>안</th><th>L0A</th><th>L0B</th><th>L1</th><th>L2</th><th>L3</th><th>L4</th><th>학습 범위</th><th>전체 누적</th><th class="grp">회화에서 아는 낱말</th></tr></thead><tbody>{pick}</tbody></table></div>
-<p class="mut" style="margin-top:8px">L0A · L0B · L1은 두 안이 같습니다. 12-01 방식은 L0 · L1을 뺀 나머지의 60 · 70 · 80%에서 끊습니다.</p>
+<h2 style="margin-top:22px">견준 안</h2><div class="tw"><table><thead><tr><th>안</th><th>L0A</th><th>L0B</th><th>L1</th><th>L2</th><th>L3</th><th>L4</th><th>학습 범위</th><th>전체 누적</th><th class="grp">회화에서 아는 낱말</th></tr></thead><tbody>{pick}</tbody></table></div>
+<p class="mut" style="margin-top:8px">L0A · L0B는 두 안이 같습니다. 12-01 방식은 모집단을 자르지 않고 전체 낱말로 같은 비율을 낸 것이라 뒤 구간이 훨씬 깁니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div></section>
 <section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{chart(0, [E[0], E[1]], ['c0', 'c1', 'c4'], 'L0 포함')}{leg(['L0A', 'L0B', '그 뒤'])}</div>
 <p class="mut" style="margin-top:8px">세로는 전체 회화에서 차지하는 누적 몫입니다. 낱말 {N(E[1])}개가 {c1:.0f}%를 덮습니다.</p></section>
 <section><h2>그래프 2 — L0 제외, {N(E[1] + 1)}위부터 남은 낱말로</h2><div class="fig">{chart(E[1], [E[2]], ['c2', 'c4'], 'L0 제외')}{leg(['L1', '그 뒤'])}</div>
-<p class="mut" style="margin-top:8px">L0가 덮는 {c1:.0f}%를 빼고 남은 {100 - c1:.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {N(E[2])}위가 L1의 끝입니다.</p></section>
+<p class="mut" style="margin-top:8px">L0가 덮는 {c1:.0f}%를 빼고 남은 {100 - c1:.0f}%를 100%로 놓았습니다. 그래프는 전체 낱말 기준이라 선의 %는 모집단(상위 2,500 어근) 기준 55%보다 낮게 보입니다. {N(E[2])}위가 L1의 끝입니다.</p></section>
 <section><h2>그래프 3 — L0 · L1 제외, {N(E[2] + 1)}위부터 남은 낱말로</h2><div class="fig">{chart(E[2], [E[3], E[4], E[5]], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')}{leg(['L2', 'L3', 'L4', '학습범위 밖'])}</div>
-<p class="mut" style="margin-top:8px">L0 · L1이 덮는 {c2:.0f}%를 빼고 남은 {100 - c2:.0f}%를 100%로 놓았습니다. 30%와 60%에서 끊어 L2 · L3가 되고, 그 뒤 1,200개가 L4입니다.</p></section>
-<section><h2>낱말 목록 — {N(E[5])}위가 기준(임시)</h2>
+<p class="mut" style="margin-top:8px">L0 · L1이 덮는 {c2:.0f}%를 빼고 남은 {100 - c2:.0f}%를 100%로 놓았습니다. 모집단(상위 2,500 어근) 기준 60% · 70% · 80% 자리에서 끊어 L2 · L3 · L4가 됩니다. 그래프의 %는 전체 낱말 기준입니다.</p></section>
+<section><h2>낱말 목록 — {N(E[5])}위가 기준</h2>
 <p class="mut">{N(E[5] + 1)}위부터는 「학습범위 밖」으로 두었습니다. 가르치지 않을 낱말은 순위에서 빼고 맨 아래 「제외」에 이유와 함께 모았습니다(지우지 않음). 뜻이 비어 있는 낱말 {N(nog)}개는 아직 뜻풀이를 만들지 않은 것입니다. 독음은 규칙으로 바꾼 것이라 원어민 확인 전입니다. 접사에는 독음을 달지 않았습니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
 </main></body></html>'''
