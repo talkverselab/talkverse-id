@@ -72,7 +72,7 @@ ul { margin: 0; padding-left: 1.2em; max-width: 68ch; } li { margin: 2px 0; }
 
   <section>
     <h2>고를 안</h2>
-    <p class="note">절벽구간은 아직 확정 전입니다. 아래 두 안 가운데 하나를 고르면, 이 페이지 앞쪽에 레벨의 뜻과 회화 목표 · 레벨별 낱말 목표 · 회화별 커버율을 더합니다. 단추를 누르면 그 안으로 아래 표와 그래프가 바뀝니다.</p>
+    <p class="note">절벽구간은 아직 확정 전입니다. 아래 두 안 가운데 하나를 고르면, 이 페이지 앞쪽에 레벨의 뜻과 회화 목표 · 레벨별 낱말 목표를 더합니다. 단추를 누르면 그 안으로 아래 표와 그래프가 바뀝니다.</p>
     <div class="scroll"><table id="pick"></table></div>
     <div class="seg" role="group" aria-label="끊는 법" id="seg"></div>
     <p class="note" id="segnote"></p>
@@ -100,12 +100,6 @@ ul { margin: 0; padding-left: 1.2em; max-width: 68ch; } li { margin: 2px 0; }
     <h2>지금 회화가 담은 구간 낱말</h2>
     <p class="note">각 구간의 낱말 가운데 지금 회화에 한 번이라도 나오는 낱말의 비율입니다.</p>
     <div class="bars" id="held"></div>
-  </section>
-
-  <section>
-    <h2>지금 회화 단계별로 아는 낱말</h2>
-    <p class="note">앱의 지금 회화 묶음마다, 각 구간까지 알 때 대사 낱말의 몇 %를 아는지입니다.</p>
-    <div class="scroll"><table id="reg"></table></div>
   </section>
 
   <section>
@@ -182,8 +176,6 @@ function render(S) {
     `<tr><td class="out">${S.outName}</td><td class="out">${N(L[5].to + 1)}–${N(D.types)}</td><td class="out">${N(D.types - L[5].to)}</td><td class="out">${(100 - L[5].cum).toFixed(2)}%p</td><td class="out">100%</td><td class="out">–</td><td class="out">회화 낱말의 ${S.outside}%</td><td class="out">–</td></tr></tbody>`;
   $('charts').replaceChildren(...S.charts.map((c, i) => chart(c, i, S)));
   $('held').replaceChildren(...L.flatMap(l => [el('b', l.level), el('div', `<i style="width:${l.held}%"></i>`, 'track'), el('span', `${l.held.toFixed(1)}% <span class="note">(${N(l.words)}개 중)</span>`)]));
-  $('reg').innerHTML = `<thead><tr><th>회화 묶음</th><th>대사 낱말</th>${L.map(l => `<th>${l.level}까지</th>`).join('')}</tr></thead><tbody>` +
-    S.regions.map(r => `<tr><td>${r.label}</td><td>${N(r.tokens)}</td>${r.known.map(k => `<td>${k.toFixed(1)}%</td>`).join('')}</tr>`).join('') + '</tbody>';
   $('wordlist').replaceChildren(...L.map(l => {
     const d = el('details', `<summary>${l.level}<small>${N(l.from)}–${N(l.to)}위 · ${N(l.words)}개 · 회화에 ${l.held.toFixed(0)}%</small></summary><div class="words"></div>`);
     d.addEventListener('toggle', async () => {
