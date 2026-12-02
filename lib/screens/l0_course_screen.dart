@@ -8,13 +8,13 @@ import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/script_sync.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/usage.dart';
 
 /// L0 자주 쓰는 문장 — 200문장, 하루 20문장 × 10일(사용자 2026-12-02, 베트남어앱 「L0 자주 쓰는 문장」 과정이 본보기).
 /// 2일차부터 **맨 위에 누적 복습**(전날까지 배운 문장 플래시카드: 뜻을 보고 말해 본 뒤 뒤집고, 아는 문장만 체크).
 /// 달성률 = 복습한 문장 가운데 체크한 문장의 비율 — 낮아도 그대로 보여 주고 칭찬만 한다. 「달성률 보기」로 언제든 끝낸다.
-/// 원고 `assets/data/sentences/id_l0_sentences.json`(서버 원고로 덮어쓸 수 있음). 녹음이 오기 전까지는 기기 TTS. 무료.
+/// 원고 `assets/data/sentences/id_l0_sentences.json`(서버 원고로 덮어쓸 수 있음). 소리 = 서버 음성 목록의 `l0_` 줄을 문장 글자로 찾아 녹음, 없으면 기기 TTS. 무료.
 class L0Item {
   final String sid, id, rd, ko;
   const L0Item(this.sid, this.id, this.rd, this.ko);
@@ -69,8 +69,8 @@ class L0Data {
           : '여기까지 온 것만으로도 잘하고 있어요. 다시 보면 더 늘어요!';
 }
 
-/// 읽어 주기 — 실패해도(소리 장치 없음 등) 화면은 그대로.
-void _say(String text) => TtsService.instance.speak(text).catchError((_) {});
+/// 읽어 주기(녹음이 있으면 녹음, 없으면 기기 TTS) — 실패해도(소리 장치 없음 등) 화면은 그대로.
+void _say(String text) => speakSentence(text).catchError((_) {});
 
 /// 날짜 목록.
 class L0CourseScreen extends StatefulWidget {
@@ -195,7 +195,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop().catchError((_) {});
+    DialogueAudio.instance.stop().catchError((_) {});
     super.dispose();
   }
 

@@ -41,7 +41,7 @@
 - 원고: `assets/data/sentences/id_l0_sentences.json`(서버 원고 rev 10 에도 올림 — 새 빌드 없이 고칠 수 있음). **고치는 곳 = `tools/freq/l0_build_id.py` 의 S** → `~/.venvs/id-corpus/bin/python tools/freq/l0_build_id.py` → `python3 tools/script_publish.py --publish`. sid 는 다시 매기지 말 것. 검수용 사본 `data/review/l0/L0_id.json`(day·묶음 포함).
 - L0 낱말(원형 1~111위) 111개가 모두 문장에 나옴(100%). 문장 낱말의 약 86%가 L0.
 - 스스로 한 번 훑음(뜻·어색한 문장·독음). 원어민·Gemini 검수는 안 거침. 독음은 규칙 변환.
-- 음성: 지금은 기기 TTS. 녹음은 uk 의 음성 묶음에 문장 목록을 넘김 — **녹음이 오면 앱에서 틀게 하는 연결은 아직 없음**(회화 음성처럼 색인 → 재생으로 붙여야 함).
+- 음성: 서버 음성 목록(`auth.talkverse.uk/art/id/audio/manifest`)에서 편 id 가 `l0_` 로 시작하는 줄을 **문장 글자**로 찾아 녹음을 틀고, 없으면 기기 TTS(`speakSentence`, dialogue_audio.dart). 녹음은 uk 가 12-02 밤 음성 묶음에 넣음(episode `l0_day<N>`). 문장을 고치면 그 문장은 녹음이 다시 올 때까지 TTS.
 - 그림: 그리지 않음 — 사용자가 이 창에서 직접 말할 때까지.
 
 ## 2026-12-01 절벽구간 분석 아티팩트(uk 전달 — 분석만, 앱 구간·단원·기록 키는 그대로)

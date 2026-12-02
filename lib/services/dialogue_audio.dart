@@ -34,6 +34,29 @@ class DialogueAudio {
     final l = line(episodeId, turn);
     if (l == null) return false;
     if (tl != null && !sameLine(l.text, tl)) return false; // 옛 녹음 → TTS(uk 전달 사용자 지시 2026-11-22)
+    return playLine(l, rate: rate, tag: '$episodeId/$turn');
+  }
+
+  /// L0 자주 쓰는 문장 — 서버 음성 목록에서 편 id 가 `l0_` 로 시작하는 줄을 **문장 글자**로 찾는다(uk 2026-12-02, 베트남어앱 방식).
+  /// 학습자 성별 판이 먼저, 없으면 다른 판. 녹음에 대사 글자가 없는 줄은 쓰지 않는다(어느 문장인지 알 수 없음).
+  AudioLine? sentenceLine(String text) {
+    final want = LearnerPrefs.isFemale ? 'f' : 'm';
+    AudioLine? other;
+    for (final e in ContentSync.instance.audioIndex.entries) {
+      if (!e.key.startsWith('l0_')) continue;
+      for (final voices in e.value.values) {
+        for (final v in voices.entries) {
+          if (v.value.text.trim().isEmpty || !sameLine(v.value.text, text)) continue;
+          if (v.key == want) return v.value;
+          other ??= v.value;
+        }
+      }
+    }
+    return other;
+  }
+
+  Future<bool> playLine(AudioLine? l, {double rate = 1.0, String tag = ''}) async {
+    if (l == null) return false;
     final my = ++_gen;
     try {
       await TtsService.instance.stop();
@@ -57,7 +80,7 @@ class DialogueAudio {
       }
       return true;
     } catch (e) {
-      debugPrint('DialogueAudio: 재생 실패 $episodeId/$turn $e');
+      debugPrint('DialogueAudio: 재생 실패 $tag $e');
       return false;
     }
   }
@@ -78,6 +101,12 @@ Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {
   if (await DialogueAudio.instance.play(d.id, t.num, rate: rate, tl: t.tl)) return;
   final s = t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   await TtsService.instance.speakAs(s, gender: d.voiceGender(t.speaker), rate: rate * 0.45);
+}
+
+/// L0 문장 하나 읽기: 녹음이 있으면 그것, 없으면 기기 TTS.
+Future<void> speakSentence(String text) async {
+  if (await DialogueAudio.instance.playLine(DialogueAudio.instance.sentenceLine(text), tag: 'l0')) return;
+  await TtsService.instance.speak(text);
 }
 
 String _norm(String s) => s.toLowerCase().replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'[^a-z0-9]'), '');
