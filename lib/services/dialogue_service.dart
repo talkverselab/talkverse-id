@@ -106,10 +106,10 @@ class Dialogue {
   /// 화면에 보일 장면 설명 — 원고의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111, 2026-11-18).
   String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
 
-  /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 「나」).
+  /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 Alex·Stella).
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
-    if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '나';
+    if (raw.contains('{name}')) return LearnerPrefs.displayName;
     return raw.replaceAll(RegExp(r'[{}]'), '');
   }
 

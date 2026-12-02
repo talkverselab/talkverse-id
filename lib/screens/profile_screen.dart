@@ -83,7 +83,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ListTile(
                     leading: _leadIcon(Icons.badge_outlined),
                     title: const Text('이름', style: TextStyle(fontWeight: FontWeight.w700)),
-                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '없음 — 회화에서 「○○」로 보여요',
+                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '정하지 않음 — 회화에서 「${LearnerPrefs.displayName}」로 보여요',
                         style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
                     trailing: const Icon(Icons.edit_outlined, color: AppColors.merah, size: 18),
                     onTap: () => _editName(context),
