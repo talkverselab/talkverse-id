@@ -1,0 +1,1205 @@
+{
+"rev_note": "고치는 곳 = tools/freq/l0_build_id.py",
+"sentences": [
+{
+"sid": "s001",
+"id": "Apa kabar?",
+"rd": "아빠 까바르?",
+"ko": "잘 지내요?"
+},
+{
+"sid": "s002",
+"id": "Baik, terima kasih. Kamu bagaimana?",
+"rd": "바익, 뜨리마 까시흐. 까무 바가이마나?",
+"ko": "잘 지내요, 고마워요. 당신은요?"
+},
+{
+"sid": "s003",
+"id": "Selamat pagi, Pak.",
+"rd": "슬라맛 빠기, 빡.",
+"ko": "안녕하세요(아침), 선생님."
+},
+{
+"sid": "s004",
+"id": "Selamat malam, Bu.",
+"rd": "슬라맛 말람, 부.",
+"ko": "안녕하세요(밤), 아주머니."
+},
+{
+"sid": "s005",
+"id": "Sampai jumpa lagi, ya.",
+"rd": "삼빠이 줌빠 라기, 야.",
+"ko": "또 봐요."
+},
+{
+"sid": "s006",
+"id": "Sampai nanti!",
+"rd": "삼빠이 난띠!",
+"ko": "이따 봐요!"
+},
+{
+"sid": "s007",
+"id": "Hati-hati di jalan, ya.",
+"rd": "하띠-하띠 디 잘란, 야.",
+"ko": "조심히 가요."
+},
+{
+"sid": "s008",
+"id": "Sudah makan belum?",
+"rd": "수다흐 마깐 블룸?",
+"ko": "밥 먹었어요?"
+},
+{
+"sid": "s009",
+"id": "Sudah, tadi di rumah.",
+"rd": "수다흐, 따디 디 루마흐.",
+"ko": "네, 아까 집에서 먹었어요."
+},
+{
+"sid": "s010",
+"id": "Belum, nanti saja.",
+"rd": "블룸, 난띠 사자.",
+"ko": "아직요, 이따가요."
+},
+{
+"sid": "s011",
+"id": "Mau ke mana?",
+"rd": "마우 끄 마나?",
+"ko": "어디 가요?"
+},
+{
+"sid": "s012",
+"id": "Dari mana?",
+"rd": "다리 마나?",
+"ko": "어디서 오는 길이에요?"
+},
+{
+"sid": "s013",
+"id": "Lagi apa?",
+"rd": "라기 아빠?",
+"ko": "뭐 하고 있어요?"
+},
+{
+"sid": "s014",
+"id": "Lama tidak bertemu!",
+"rd": "라마 띠닥 브르뜨무!",
+"ko": "오랜만이에요!"
+},
+{
+"sid": "s015",
+"id": "Ayo masuk dulu.",
+"rd": "아요 마숙 둘루.",
+"ko": "자, 일단 들어와요."
+},
+{
+"sid": "s016",
+"id": "Aku pergi dulu, ya.",
+"rd": "아꾸 쁘르기 둘루, 야.",
+"ko": "나 먼저 갈게요."
+},
+{
+"sid": "s017",
+"id": "Saya pulang dulu, Bu.",
+"rd": "사야 뿔랑 둘루, 부.",
+"ko": "저 먼저 들어가 보겠습니다, 아주머니."
+},
+{
+"sid": "s018",
+"id": "Sampai besok, teman-teman!",
+"rd": "삼빠이 베속, 뜨만-뜨만!",
+"ko": "내일 봐, 얘들아!"
+},
+{
+"sid": "s019",
+"id": "Siapa namamu?",
+"rd": "시아빠 나마무?",
+"ko": "이름이 뭐예요?"
+},
+{
+"sid": "s020",
+"id": "Ini teman saya.",
+"rd": "이니 뜨만 사야.",
+"ko": "이쪽은 제 친구예요."
+},
+{
+"sid": "s021",
+"id": "Terima kasih banyak.",
+"rd": "뜨리마 까시흐 바냑.",
+"ko": "정말 고맙습니다."
+},
+{
+"sid": "s022",
+"id": "Makasih, ya.",
+"rd": "마까시흐, 야.",
+"ko": "고마워."
+},
+{
+"sid": "s023",
+"id": "Sama-sama.",
+"rd": "사마-사마.",
+"ko": "천만에요."
+},
+{
+"sid": "s024",
+"id": "Maaf, saya terlambat.",
+"rd": "마아프, 사야 뜨르람밧.",
+"ko": "죄송해요, 제가 늦었어요."
+},
+{
+"sid": "s025",
+"id": "Maaf, aku tidak tahu.",
+"rd": "마아프, 아꾸 띠닥 따후.",
+"ko": "미안, 나는 몰랐어."
+},
+{
+"sid": "s026",
+"id": "Maafin aku, ya.",
+"rd": "마아핀 아꾸, 야.",
+"ko": "나 용서해 줘."
+},
+{
+"sid": "s027",
+"id": "Tidak apa-apa.",
+"rd": "띠닥 아빠-아빠.",
+"ko": "괜찮아요."
+},
+{
+"sid": "s028",
+"id": "Nggak apa-apa, kok.",
+"rd": "응각 아빠-아빠, 꼭.",
+"ko": "괜찮아, 정말."
+},
+{
+"sid": "s029",
+"id": "Bukan salahmu.",
+"rd": "부깐 살라흐무.",
+"ko": "네 잘못이 아니야."
+},
+{
+"sid": "s030",
+"id": "Maaf, bisa bilang sekali lagi?",
+"rd": "마아프, 비사 빌랑 스깔리 라기?",
+"ko": "죄송한데 한 번만 더 말해 줄래요?"
+},
+{
+"sid": "s031",
+"id": "Terima kasih sudah mau datang.",
+"rd": "뜨리마 까시흐 수다흐 마우 다땅.",
+"ko": "와 줘서 고마워요."
+},
+{
+"sid": "s032",
+"id": "Tolong maafkan saya.",
+"rd": "똘롱 마아프깐 사야.",
+"ko": "부디 저를 용서해 주세요."
+},
+{
+"sid": "s033",
+"id": "Aku yang salah, bukan kamu.",
+"rd": "아꾸 양 살라흐, 부깐 까무.",
+"ko": "잘못한 건 나야, 네가 아니야."
+},
+{
+"sid": "s034",
+"id": "Jangan dipikirkan.",
+"rd": "장안 디삐끼르깐.",
+"ko": "마음에 두지 마요."
+},
+{
+"sid": "s035",
+"id": "Kamu baik sekali.",
+"rd": "까무 바익 스깔리.",
+"ko": "너 정말 착하다."
+},
+{
+"sid": "s036",
+"id": "Maaf ya, tadi aku lagi makan.",
+"rd": "마아프 야, 따디 아꾸 라기 마깐.",
+"ko": "미안, 아까 밥 먹는 중이었어."
+},
+{
+"sid": "s037",
+"id": "Terima kasih untuk semuanya.",
+"rd": "뜨리마 까시흐 운뚝 스무아냐.",
+"ko": "모든 것에 감사해요."
+},
+{
+"sid": "s038",
+"id": "Tak apa, kita masih punya banyak waktu.",
+"rd": "딱 아빠, 끼따 마시흐 뿌냐 바냑 왁뚜.",
+"ko": "괜찮아, 우리 아직 시간 많아."
+},
+{
+"sid": "s039",
+"id": "Sayang sekali, ya.",
+"rd": "사양 스깔리, 야.",
+"ko": "정말 아쉽네요."
+},
+{
+"sid": "s040",
+"id": "Tidak usah, terima kasih.",
+"rd": "띠닥 우사흐, 뜨리마 까시흐.",
+"ko": "괜찮습니다, 고마워요."
+},
+{
+"sid": "s041",
+"id": "Iya, benar.",
+"rd": "이야, 브나르.",
+"ko": "응, 맞아."
+},
+{
+"sid": "s042",
+"id": "Ya, saya tahu.",
+"rd": "야, 사야 따후.",
+"ko": "네, 알아요."
+},
+{
+"sid": "s043",
+"id": "Tidak, bukan itu.",
+"rd": "띠닥, 부깐 이뚜.",
+"ko": "아니요, 그게 아니에요."
+},
+{
+"sid": "s044",
+"id": "Enggak, ah.",
+"rd": "엥각, 아흐.",
+"ko": "아니, 싫어."
+},
+{
+"sid": "s045",
+"id": "Gak tahu.",
+"rd": "각 따후.",
+"ko": "몰라."
+},
+{
+"sid": "s046",
+"id": "Aku nggak tahu apa-apa.",
+"rd": "아꾸 응각 따후 아빠-아빠.",
+"ko": "나는 아무것도 몰라."
+},
+{
+"sid": "s047",
+"id": "Benar juga, sih.",
+"rd": "브나르 주가, 시흐.",
+"ko": "그것도 맞는 말이네."
+},
+{
+"sid": "s048",
+"id": "Kan sudah aku bilang.",
+"rd": "깐 수다흐 아꾸 빌랑.",
+"ko": "내가 말했잖아."
+},
+{
+"sid": "s049",
+"id": "Jadi begitu.",
+"rd": "자디 브기뚜.",
+"ko": "그렇군요."
+},
+{
+"sid": "s050",
+"id": "Sama saja.",
+"rd": "사마 사자.",
+"ko": "똑같아요."
+},
+{
+"sid": "s051",
+"id": "Bisa jadi.",
+"rd": "비사 자디.",
+"ko": "그럴 수도 있죠."
+},
+{
+"sid": "s052",
+"id": "Sudah, sudah.",
+"rd": "수다흐, 수다흐.",
+"ko": "됐어, 됐어."
+},
+{
+"sid": "s053",
+"id": "Ya sudah, kalau begitu.",
+"rd": "야 수다흐, 깔라우 브기뚜.",
+"ko": "그럼 됐어요."
+},
+{
+"sid": "s054",
+"id": "Tentu saja bisa.",
+"rd": "뜬뚜 사자 비사.",
+"ko": "물론 되죠."
+},
+{
+"sid": "s055",
+"id": "Belum tahu, nanti aku kasih tahu.",
+"rd": "블룸 따후, 난띠 아꾸 까시흐 따후.",
+"ko": "아직 몰라, 나중에 알려 줄게."
+},
+{
+"sid": "s056",
+"id": "Itu dia!",
+"rd": "이뚜 디아!",
+"ko": "바로 그거야!"
+},
+{
+"sid": "s057",
+"id": "Bukan begitu maksudku.",
+"rd": "부깐 브기뚜 막숫꾸.",
+"ko": "내 말은 그게 아니야."
+},
+{
+"sid": "s058",
+"id": "Masa, sih?",
+"rd": "마사, 시흐?",
+"ko": "설마?"
+},
+{
+"sid": "s059",
+"id": "Terserah kamu saja.",
+"rd": "뜨르스라흐 까무 사자.",
+"ko": "네 마음대로 해."
+},
+{
+"sid": "s060",
+"id": "Aku juga.",
+"rd": "아꾸 주가.",
+"ko": "나도."
+},
+{
+"sid": "s061",
+"id": "Ini apa?",
+"rd": "이니 아빠?",
+"ko": "이게 뭐예요?"
+},
+{
+"sid": "s062",
+"id": "Itu siapa?",
+"rd": "이뚜 시아빠?",
+"ko": "저 사람은 누구예요?"
+},
+{
+"sid": "s063",
+"id": "Ada apa?",
+"rd": "아다 아빠?",
+"ko": "무슨 일이에요?"
+},
+{
+"sid": "s064",
+"id": "Kenapa kamu tidak bilang dari tadi?",
+"rd": "끄나빠 까무 띠닥 빌랑 다리 따디?",
+"ko": "왜 아까부터 말 안 했어?"
+},
+{
+"sid": "s065",
+"id": "Kamu di mana sekarang?",
+"rd": "까무 디 마나 스까랑?",
+"ko": "너 지금 어디야?"
+},
+{
+"sid": "s066",
+"id": "Rumahmu di mana?",
+"rd": "루마흐무 디 마나?",
+"ko": "집이 어디예요?"
+},
+{
+"sid": "s067",
+"id": "Kamu mau makan apa?",
+"rd": "까무 마우 마깐 아빠?",
+"ko": "뭐 먹고 싶어?"
+},
+{
+"sid": "s068",
+"id": "Ini punya siapa?",
+"rd": "이니 뿌냐 시아빠?",
+"ko": "이거 누구 거예요?"
+},
+{
+"sid": "s069",
+"id": "Bagaimana kalau kita pergi sekarang?",
+"rd": "바가이마나 깔라우 끼따 쁘르기 스까랑?",
+"ko": "우리 지금 가는 게 어때요?"
+},
+{
+"sid": "s070",
+"id": "Kamu sudah tahu belum?",
+"rd": "까무 수다흐 따후 블룸?",
+"ko": "너 벌써 알고 있었어?"
+},
+{
+"sid": "s071",
+"id": "Ada yang bisa saya bantu?",
+"rd": "아다 양 비사 사야 반뚜?",
+"ko": "제가 도와드릴 일이 있을까요?"
+},
+{
+"sid": "s072",
+"id": "Kalian mau ke mana?",
+"rd": "깔리안 마우 끄 마나?",
+"ko": "너희 어디 가?"
+},
+{
+"sid": "s073",
+"id": "Mereka itu siapa?",
+"rd": "므르까 이뚜 시아빠?",
+"ko": "저 사람들은 누구예요?"
+},
+{
+"sid": "s074",
+"id": "Kau melihat apa?",
+"rd": "까우 믈리핫 아빠?",
+"ko": "너 뭘 보고 있어?"
+},
+{
+"sid": "s075",
+"id": "Lo lagi di mana, sih?",
+"rd": "로 라기 디 마나, 시흐?",
+"ko": "너 대체 어디야?"
+},
+{
+"sid": "s076",
+"id": "Kenapa belum pulang?",
+"rd": "끄나빠 블룸 뿔랑?",
+"ko": "왜 아직 안 들어갔어?"
+},
+{
+"sid": "s077",
+"id": "Yang mana?",
+"rd": "양 마나?",
+"ko": "어느 거요?"
+},
+{
+"sid": "s078",
+"id": "Ada berapa orang?",
+"rd": "아다 브라빠 오랑?",
+"ko": "몇 명이에요?"
+},
+{
+"sid": "s079",
+"id": "Kamu pernah ke sini?",
+"rd": "까무 쁘르나흐 끄 시니?",
+"ko": "여기 와 본 적 있어?"
+},
+{
+"sid": "s080",
+"id": "Benar tidak?",
+"rd": "브나르 띠닥?",
+"ko": "맞아요, 아니에요?"
+},
+{
+"sid": "s081",
+"id": "Tolong bantu saya.",
+"rd": "똘롱 반뚜 사야.",
+"ko": "저 좀 도와주세요."
+},
+{
+"sid": "s082",
+"id": "Bantuin aku dong.",
+"rd": "반뚜인 아꾸 동.",
+"ko": "나 좀 도와줘."
+},
+{
+"sid": "s083",
+"id": "Tolong ambilkan itu.",
+"rd": "똘롱 암빌깐 이뚜.",
+"ko": "저것 좀 집어 주세요."
+},
+{
+"sid": "s084",
+"id": "Sini, aku bantu.",
+"rd": "시니, 아꾸 반뚜.",
+"ko": "이리 줘, 내가 도울게."
+},
+{
+"sid": "s085",
+"id": "Ayo kita makan!",
+"rd": "아요 끼따 마깐!",
+"ko": "우리 밥 먹자!"
+},
+{
+"sid": "s086",
+"id": "Ayo, kita pergi sekarang.",
+"rd": "아요, 끼따 쁘르기 스까랑.",
+"ko": "자, 우리 지금 가자."
+},
+{
+"sid": "s087",
+"id": "Tunggu sebentar, ya.",
+"rd": "뚱구 스븐따르, 야.",
+"ko": "잠깐만 기다려 줘."
+},
+{
+"sid": "s088",
+"id": "Jangan lupa makan.",
+"rd": "장안 루빠 마깐.",
+"ko": "밥 먹는 거 잊지 마."
+},
+{
+"sid": "s089",
+"id": "Jangan ke mana-mana, ya.",
+"rd": "장안 끄 마나-마나, 야.",
+"ko": "아무 데도 가지 마."
+},
+{
+"sid": "s090",
+"id": "Jangan bilang siapa-siapa.",
+"rd": "장안 빌랑 시아빠-시아빠.",
+"ko": "아무한테도 말하지 마."
+},
+{
+"sid": "s091",
+"id": "Lihat ini dulu.",
+"rd": "리핫 이니 둘루.",
+"ko": "이것 먼저 봐."
+},
+{
+"sid": "s092",
+"id": "Makanlah dulu.",
+"rd": "마깐라흐 둘루.",
+"ko": "먼저 드세요."
+},
+{
+"sid": "s093",
+"id": "Kasih tahu aku kalau sudah sampai.",
+"rd": "까시흐 따후 아꾸 깔라우 수다흐 삼빠이.",
+"ko": "도착하면 나한테 알려 줘."
+},
+{
+"sid": "s094",
+"id": "Bisa tolong lihat ini sebentar?",
+"rd": "비사 똘롱 리핫 이니 스븐따르?",
+"ko": "이것 좀 잠깐 봐 줄 수 있어요?"
+},
+{
+"sid": "s095",
+"id": "Silakan duduk, Pak.",
+"rd": "실라깐 두둑, 빡.",
+"ko": "앉으세요, 선생님."
+},
+{
+"sid": "s096",
+"id": "Temani aku sebentar.",
+"rd": "뜨마니 아꾸 스븐따르.",
+"ko": "잠깐 나랑 같이 있어 줘."
+},
+{
+"sid": "s097",
+"id": "Sudah, jangan dipikirin lagi.",
+"rd": "수다흐, 장안 디삐끼린 라기.",
+"ko": "됐어, 더 생각하지 마."
+},
+{
+"sid": "s098",
+"id": "Kamu harus makan yang banyak.",
+"rd": "까무 하루스 마깐 양 바냑.",
+"ko": "너 많이 먹어야 해."
+},
+{
+"sid": "s099",
+"id": "Sini, lihat!",
+"rd": "시니, 리핫!",
+"ko": "이리 와, 봐!"
+},
+{
+"sid": "s100",
+"id": "Tolong kasih ini ke ibu.",
+"rd": "똘롱 까시흐 이니 끄 이부.",
+"ko": "이것 좀 어머니께 드려 줘."
+},
+{
+"sid": "s101",
+"id": "Aku sayang kamu.",
+"rd": "아꾸 사양 까무.",
+"ko": "사랑해."
+},
+{
+"sid": "s102",
+"id": "Saya orang Korea.",
+"rd": "사야 오랑 꼬레아.",
+"ko": "저는 한국 사람이에요."
+},
+{
+"sid": "s103",
+"id": "Saya belum bisa bahasa Indonesia.",
+"rd": "사야 블룸 비사 바하사 인도네시아.",
+"ko": "저는 아직 인도네시아어를 못해요."
+},
+{
+"sid": "s104",
+"id": "Aku masih di rumah.",
+"rd": "아꾸 마시흐 디 루마흐.",
+"ko": "나 아직 집이야."
+},
+{
+"sid": "s105",
+"id": "Gue lagi di jalan.",
+"rd": "구에 라기 디 잘란.",
+"ko": "나 가는 길이야."
+},
+{
+"sid": "s106",
+"id": "Aku mau pulang.",
+"rd": "아꾸 마우 뿔랑.",
+"ko": "나 집에 가고 싶어."
+},
+{
+"sid": "s107",
+"id": "Aku sudah di sini dari tadi.",
+"rd": "아꾸 수다흐 디 시니 다리 따디.",
+"ko": "나 아까부터 여기 있었어."
+},
+{
+"sid": "s108",
+"id": "Saya punya dua anak.",
+"rd": "사야 뿌냐 두아 아낙.",
+"ko": "저는 아이가 둘 있어요."
+},
+{
+"sid": "s109",
+"id": "Ini rumahku.",
+"rd": "이니 루마흐꾸.",
+"ko": "여기가 우리 집이야."
+},
+{
+"sid": "s110",
+"id": "Aku dan dia sudah lama berteman.",
+"rd": "아꾸 단 디아 수다흐 라마 브르뜨만.",
+"ko": "나랑 그 애는 오래된 친구야."
+},
+{
+"sid": "s111",
+"id": "Kami dari Korea.",
+"rd": "까미 다리 꼬레아.",
+"ko": "저희는 한국에서 왔어요."
+},
+{
+"sid": "s112",
+"id": "Kita sama, ya.",
+"rd": "끼따 사마, 야.",
+"ko": "우리 똑같네."
+},
+{
+"sid": "s113",
+"id": "Aku tahu kamu bisa.",
+"rd": "아꾸 따후 까무 비사.",
+"ko": "네가 할 수 있다는 거 알아."
+},
+{
+"sid": "s114",
+"id": "Aku belum pernah ke sana.",
+"rd": "아꾸 블룸 쁘르나흐 끄 사나.",
+"ko": "나 거기 아직 가 본 적 없어."
+},
+{
+"sid": "s115",
+"id": "Saya bekerja di sini.",
+"rd": "사야 브끄르자 디 시니.",
+"ko": "저는 여기서 일해요."
+},
+{
+"sid": "s116",
+"id": "Aku lagi nunggu teman.",
+"rd": "아꾸 라기 눙구 뜨만.",
+"ko": "나 친구 기다리는 중이야."
+},
+{
+"sid": "s117",
+"id": "Aku lebih suka yang ini.",
+"rd": "아꾸 르비흐 수까 양 이니.",
+"ko": "나는 이게 더 좋아."
+},
+{
+"sid": "s118",
+"id": "Dia orangnya baik.",
+"rd": "디아 오랑냐 바익.",
+"ko": "그 사람은 사람이 좋아."
+},
+{
+"sid": "s119",
+"id": "Aku harus pergi sekarang.",
+"rd": "아꾸 하루스 쁘르기 스까랑.",
+"ko": "나 지금 가야 해."
+},
+{
+"sid": "s120",
+"id": "Kau tak tahu apa-apa tentang aku.",
+"rd": "까우 딱 따후 아빠-아빠 뜬땅 아꾸.",
+"ko": "너는 나에 대해 아무것도 몰라."
+},
+{
+"sid": "s121",
+"id": "Ibu sudah pulang?",
+"rd": "이부 수다흐 뿔랑?",
+"ko": "어머니 들어오셨어요?"
+},
+{
+"sid": "s122",
+"id": "Bapak dan ibu ada di rumah?",
+"rd": "바빡 단 이부 아다 디 루마흐?",
+"ko": "아버지 어머니 집에 계세요?"
+},
+{
+"sid": "s123",
+"id": "Ibu lagi masak di rumah.",
+"rd": "이부 라기 마삭 디 루마흐.",
+"ko": "어머니는 집에서 요리 중이세요."
+},
+{
+"sid": "s124",
+"id": "Anak-anak sudah makan semua.",
+"rd": "아낙-아낙 수다흐 마깐 스무아.",
+"ko": "아이들은 다 밥 먹었어요."
+},
+{
+"sid": "s125",
+"id": "Mas, tolong lihat ini.",
+"rd": "마스, 똘롱 리핫 이니.",
+"ko": "형(오빠), 이것 좀 봐 줘요."
+},
+{
+"sid": "s126",
+"id": "Anaknya sudah dua.",
+"rd": "아낙냐 수다흐 두아.",
+"ko": "그 집은 아이가 벌써 둘이에요."
+},
+{
+"sid": "s127",
+"id": "Mereka teman-teman saya.",
+"rd": "므르까 뜨만-뜨만 사야.",
+"ko": "그들은 제 친구들이에요."
+},
+{
+"sid": "s128",
+"id": "Banyak orang di sini.",
+"rd": "바냑 오랑 디 시니.",
+"ko": "여기 사람이 많네요."
+},
+{
+"sid": "s129",
+"id": "Semua orang sudah tahu.",
+"rd": "스무아 오랑 수다흐 따후.",
+"ko": "모든 사람이 이미 알아요."
+},
+{
+"sid": "s130",
+"id": "Dia sudah seperti ibu bagi saya.",
+"rd": "디아 수다흐 스쁘르띠 이부 바기 사야.",
+"ko": "그분은 저에게 어머니 같은 분이에요."
+},
+{
+"sid": "s131",
+"id": "Dia bukan orang sini.",
+"rd": "디아 부깐 오랑 시니.",
+"ko": "그 사람은 여기 사람이 아니에요."
+},
+{
+"sid": "s132",
+"id": "Kata ibu, kita harus pulang sekarang.",
+"rd": "까따 이부, 끼따 하루스 뿔랑 스까랑.",
+"ko": "어머니가 우리 지금 집에 가야 한대."
+},
+{
+"sid": "s133",
+"id": "Pak, ini anak saya.",
+"rd": "빡, 이니 아낙 사야.",
+"ko": "선생님, 이 아이가 제 아이예요."
+},
+{
+"sid": "s134",
+"id": "Bu, saya mau bilang sesuatu.",
+"rd": "부, 사야 마우 빌랑 스수아뚜.",
+"ko": "아주머니, 드릴 말씀이 있어요."
+},
+{
+"sid": "s135",
+"id": "Temanmu yang tadi itu siapa?",
+"rd": "뜨만무 양 따디 이뚜 시아빠?",
+"ko": "아까 그 친구는 누구야?"
+},
+{
+"sid": "s136",
+"id": "Bapak saya pekerja keras.",
+"rd": "바빡 사야 쁘끄르자 끄라스.",
+"ko": "저희 아버지는 열심히 일하는 분이에요."
+},
+{
+"sid": "s137",
+"id": "Dia anak pertama.",
+"rd": "디아 아낙 쁘르따마.",
+"ko": "그 애가 첫째예요."
+},
+{
+"sid": "s138",
+"id": "Kalian berdua sama saja.",
+"rd": "깔리안 브르두아 사마 사자.",
+"ko": "너희 둘은 똑같아."
+},
+{
+"sid": "s139",
+"id": "Ibunya baik sekali sama aku.",
+"rd": "이부냐 바익 스깔리 사마 아꾸.",
+"ko": "그 애 어머니는 나한테 정말 잘해 주셔."
+},
+{
+"sid": "s140",
+"id": "Dia sudah punya pacar.",
+"rd": "디아 수다흐 뿌냐 빠짜르.",
+"ko": "그 사람은 벌써 애인이 있어."
+},
+{
+"sid": "s141",
+"id": "Aku mau yang ini satu.",
+"rd": "아꾸 마우 양 이니 사뚜.",
+"ko": "이걸로 하나 주세요."
+},
+{
+"sid": "s142",
+"id": "Ini berapa?",
+"rd": "이니 브라빠?",
+"ko": "이거 얼마예요?"
+},
+{
+"sid": "s143",
+"id": "Ada yang lebih murah?",
+"rd": "아다 양 르비흐 무라흐?",
+"ko": "더 싼 거 있어요?"
+},
+{
+"sid": "s144",
+"id": "Makanannya enak sekali.",
+"rd": "마까난냐 에낙 스깔리.",
+"ko": "음식이 정말 맛있어요."
+},
+{
+"sid": "s145",
+"id": "Mau makan di sini atau dibungkus?",
+"rd": "마우 마깐 디 시니 아따우 디붕꾸스?",
+"ko": "여기서 드세요, 포장하세요?"
+},
+{
+"sid": "s146",
+"id": "Makan di sini aja.",
+"rd": "마깐 디 시니 아자.",
+"ko": "여기서 먹을게요."
+},
+{
+"sid": "s147",
+"id": "Saya mau membeli dua.",
+"rd": "사야 마우 믐블리 두아.",
+"ko": "두 개 사고 싶어요."
+},
+{
+"sid": "s148",
+"id": "Jangan pedas, ya.",
+"rd": "장안 뻬다스, 야.",
+"ko": "안 맵게 해 주세요."
+},
+{
+"sid": "s149",
+"id": "Aku sudah kenyang.",
+"rd": "아꾸 수다흐 끄냥.",
+"ko": "나 벌써 배불러."
+},
+{
+"sid": "s150",
+"id": "Minumannya apa?",
+"rd": "미누만냐 아빠?",
+"ko": "음료는 뭘로 하시겠어요?"
+},
+{
+"sid": "s151",
+"id": "Satu lagi, Mas.",
+"rd": "사뚜 라기, 마스.",
+"ko": "하나 더 주세요.(젊은 남자 직원에게)"
+},
+{
+"sid": "s152",
+"id": "Ini untuk kamu.",
+"rd": "이니 운뚝 까무.",
+"ko": "이건 네 거야."
+},
+{
+"sid": "s153",
+"id": "Kita makan apa nanti malam?",
+"rd": "끼따 마깐 아빠 난띠 말람?",
+"ko": "우리 오늘 저녁에 뭐 먹어?"
+},
+{
+"sid": "s154",
+"id": "Aku buatkan makanan, ya.",
+"rd": "아꾸 부앗깐 마까난, 야.",
+"ko": "내가 밥 해 줄게."
+},
+{
+"sid": "s155",
+"id": "Bisa bayar pakai kartu?",
+"rd": "비사 바야르 빠까이 까르뚜?",
+"ko": "카드로 계산할 수 있어요?"
+},
+{
+"sid": "s156",
+"id": "Tidak ada yang lain?",
+"rd": "띠닥 아다 양 라인?",
+"ko": "다른 건 없어요?"
+},
+{
+"sid": "s157",
+"id": "Sudah semua, itu saja.",
+"rd": "수다흐 스무아, 이뚜 사자.",
+"ko": "다 됐어요, 그게 전부예요."
+},
+{
+"sid": "s158",
+"id": "Pembelinya banyak sekali.",
+"rd": "쁨블리냐 바냑 스깔리.",
+"ko": "사는 사람이 정말 많네요."
+},
+{
+"sid": "s159",
+"id": "Aku lagi nyari makanan yang enak.",
+"rd": "아꾸 라기 냐리 마까난 양 에낙.",
+"ko": "나 맛있는 음식 찾는 중이야."
+},
+{
+"sid": "s160",
+"id": "Ini dibuat dari apa?",
+"rd": "이니 디부앗 다리 아빠?",
+"ko": "이건 뭘로 만든 거예요?"
+},
+{
+"sid": "s161",
+"id": "Sekarang sudah malam.",
+"rd": "스까랑 수다흐 말람.",
+"ko": "지금 벌써 밤이에요."
+},
+{
+"sid": "s162",
+"id": "Nanti saja, aku lagi sibuk.",
+"rd": "난띠 사자, 아꾸 라기 시북.",
+"ko": "나중에, 나 지금 바빠."
+},
+{
+"sid": "s163",
+"id": "Dulu aku tinggal di sini.",
+"rd": "둘루 아꾸 띵갈 디 시니.",
+"ko": "예전에 나 여기 살았어."
+},
+{
+"sid": "s164",
+"id": "Dari sini ke rumahmu jauh tidak?",
+"rd": "다리 시니 끄 루마흐무 자우흐 띠닥?",
+"ko": "여기서 너희 집까지 멀어?"
+},
+{
+"sid": "s165",
+"id": "Aku sudah sampai di rumah.",
+"rd": "아꾸 수다흐 삼빠이 디 루마흐.",
+"ko": "나 집에 도착했어."
+},
+{
+"sid": "s166",
+"id": "Kita terus saja dari sini.",
+"rd": "끼따 뜨루스 사자 다리 시니.",
+"ko": "여기서 그냥 쭉 가면 돼요."
+},
+{
+"sid": "s167",
+"id": "Sampai kapan kamu di sini?",
+"rd": "삼빠이 까빤 까무 디 시니?",
+"ko": "너 언제까지 여기 있어?"
+},
+{
+"sid": "s168",
+"id": "Aku masih ada di sini sampai besok.",
+"rd": "아꾸 마시흐 아다 디 시니 삼빠이 베속.",
+"ko": "나 내일까지는 여기 있어."
+},
+{
+"sid": "s169",
+"id": "Tadi dia ada di sini.",
+"rd": "따디 디아 아다 디 시니.",
+"ko": "아까 그 사람 여기 있었어요."
+},
+{
+"sid": "s170",
+"id": "Sudah lama sekali.",
+"rd": "수다흐 라마 스깔리.",
+"ko": "정말 오래됐어요."
+},
+{
+"sid": "s171",
+"id": "Ini yang kedua kalinya.",
+"rd": "이니 양 끄두아 깔리냐.",
+"ko": "이번이 두 번째예요."
+},
+{
+"sid": "s172",
+"id": "Dari dulu sampai sekarang masih sama.",
+"rd": "다리 둘루 삼빠이 스까랑 마시흐 사마.",
+"ko": "예전부터 지금까지 여전히 똑같아요."
+},
+{
+"sid": "s173",
+"id": "Perjalanannya masih jauh.",
+"rd": "쁘르잘라난냐 마시흐 자우흐.",
+"ko": "갈 길이 아직 멀어요."
+},
+{
+"sid": "s174",
+"id": "Sebentar lagi sampai.",
+"rd": "스븐따르 라기 삼빠이.",
+"ko": "조금만 더 가면 도착해요."
+},
+{
+"sid": "s175",
+"id": "Aku ke sana sekarang.",
+"rd": "아꾸 끄 사나 스까랑.",
+"ko": "나 지금 거기로 갈게."
+},
+{
+"sid": "s176",
+"id": "Terus, kamu bilang apa?",
+"rd": "뜨루스, 까무 빌랑 아빠?",
+"ko": "그래서, 너는 뭐라고 했어?"
+},
+{
+"sid": "s177",
+"id": "Setelah itu kita pulang.",
+"rd": "스뜰라흐 이뚜 끼따 뿔랑.",
+"ko": "그다음에 우리 집에 가자."
+},
+{
+"sid": "s178",
+"id": "Kalau sudah sampai, bilang, ya.",
+"rd": "깔라우 수다흐 삼빠이, 빌랑, 야.",
+"ko": "도착하면 말해 줘."
+},
+{
+"sid": "s179",
+"id": "Satu kali lagi saja.",
+"rd": "사뚜 깔리 라기 사자.",
+"ko": "딱 한 번만 더."
+},
+{
+"sid": "s180",
+"id": "Tadi malam aku tidak bisa tidur.",
+"rd": "따디 말람 아꾸 띠닥 비사 띠두르.",
+"ko": "어젯밤에 나 잠을 못 잤어."
+},
+{
+"sid": "s181",
+"id": "Aku tidak mau.",
+"rd": "아꾸 띠닥 마우.",
+"ko": "나는 싫어."
+},
+{
+"sid": "s182",
+"id": "Aku tidak bisa.",
+"rd": "아꾸 띠닥 비사.",
+"ko": "나는 못 해."
+},
+{
+"sid": "s183",
+"id": "Aku belum tahu harus bagaimana.",
+"rd": "아꾸 블룸 따후 하루스 바가이마나.",
+"ko": "어떻게 해야 할지 아직 모르겠어."
+},
+{
+"sid": "s184",
+"id": "Aku pikir juga begitu.",
+"rd": "아꾸 삐끼르 주가 브기뚜.",
+"ko": "나도 그렇게 생각해."
+},
+{
+"sid": "s185",
+"id": "Karena itu aku bilang jangan.",
+"rd": "까르나 이뚜 아꾸 빌랑 장안.",
+"ko": "그래서 내가 하지 말라고 했잖아."
+},
+{
+"sid": "s186",
+"id": "Tapi aku masih sayang sama dia.",
+"rd": "따삐 아꾸 마시흐 사양 사마 디아.",
+"ko": "하지만 난 아직 그 사람을 사랑해."
+},
+{
+"sid": "s187",
+"id": "Kalau kamu mau, aku juga mau.",
+"rd": "깔라우 까무 마우, 아꾸 주가 마우.",
+"ko": "네가 원하면 나도 좋아."
+},
+{
+"sid": "s188",
+"id": "Aku akan selalu ada untukmu.",
+"rd": "아꾸 아깐 슬랄루 아다 운뚝무.",
+"ko": "나는 항상 네 곁에 있을게."
+},
+{
+"sid": "s189",
+"id": "Semua akan baik-baik saja.",
+"rd": "스무아 아깐 바익-바익 사자.",
+"ko": "다 잘될 거야."
+},
+{
+"sid": "s190",
+"id": "Yang benar saja!",
+"rd": "양 브나르 사자!",
+"ko": "말도 안 돼!"
+},
+{
+"sid": "s191",
+"id": "Aku senang sekali bisa bertemu dengan kamu.",
+"rd": "아꾸 스낭 스깔리 비사 브르뜨무 등안 까무.",
+"ko": "너를 만나게 돼서 정말 기뻐."
+},
+{
+"sid": "s192",
+"id": "Itu bukan urusanmu.",
+"rd": "이뚜 부깐 우루산무.",
+"ko": "그건 네가 상관할 일이 아니야."
+},
+{
+"sid": "s193",
+"id": "Udah, nggak usah dipikirin.",
+"rd": "우다흐, 응각 우사흐 디삐끼린.",
+"ko": "됐어, 생각할 필요 없어."
+},
+{
+"sid": "s194",
+"id": "Gue gak mau tahu.",
+"rd": "구에 각 마우 따후.",
+"ko": "난 알고 싶지 않아."
+},
+{
+"sid": "s195",
+"id": "Kamu harus percaya sama aku.",
+"rd": "까무 하루스 쁘르짜야 사마 아꾸.",
+"ko": "너 나를 믿어야 해."
+},
+{
+"sid": "s196",
+"id": "Ini terlalu banyak untuk saya.",
+"rd": "이니 뜨르랄루 바냑 운뚝 사야.",
+"ko": "이건 저한테 너무 많아요."
+},
+{
+"sid": "s197",
+"id": "Dia yang terbaik.",
+"rd": "디아 양 뜨르바익.",
+"ko": "그 사람이 최고야."
+},
+{
+"sid": "s198",
+"id": "Aku cuma mau lihat kamu bahagia.",
+"rd": "아꾸 쭈마 마우 리핫 까무 바하기아.",
+"ko": "나는 그저 네가 행복한 걸 보고 싶어."
+},
+{
+"sid": "s199",
+"id": "Apa pun yang terjadi, kita harus terus bersama.",
+"rd": "아빠 뿐 양 뜨르자디, 끼따 하루스 뜨루스 브르사마.",
+"ko": "무슨 일이 있어도 우리는 계속 함께해야 해."
+},
+{
+"sid": "s200",
+"id": "Tidak ada yang tahu kecuali kita berdua.",
+"rd": "띠닥 아다 양 따후 끄쭈알리 끼따 브르두아.",
+"ko": "우리 둘 말고는 아무도 몰라."
+}
+]
+}

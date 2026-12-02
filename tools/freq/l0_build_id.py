@@ -8,7 +8,9 @@ L0 낱말 = 원형으로 묶은 빈도표의 1~111위(전체 누적 60% 직전).
 import csv, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, f'{R}/tools'); sys.path.insert(0, f'{R}/tools/freq')
+import rd_id
 from rd_id import rd
+rd_id.E_STRONG.add('indonesia')   # 인도네시아(강한 e)
 
 S = [  # (id, 묶음, 문장, 뜻)
  ('s001', '인사', 'Apa kabar?', '잘 지내요?'),
@@ -168,7 +170,7 @@ S = [  # (id, 묶음, 문장, 뜻)
  ('s148', '먹기·사기', 'Jangan pedas, ya.', '안 맵게 해 주세요.'),
  ('s149', '먹기·사기', 'Aku sudah kenyang.', '나 벌써 배불러.'),
  ('s150', '먹기·사기', 'Minumannya apa?', '음료는 뭘로 하시겠어요?'),
- ('s151', '먹기·사기', 'Satu lagi, Mas.', '하나 더요, 형.'),
+ ('s151', '먹기·사기', 'Satu lagi, Mas.', '하나 더 주세요.(젊은 남자 직원에게)'),
  ('s152', '먹기·사기', 'Ini untuk kamu.', '이건 네 거야.'),
  ('s153', '먹기·사기', 'Kita makan apa nanti malam?', '우리 오늘 저녁에 뭐 먹어?'),
  ('s154', '먹기·사기', 'Aku buatkan makanan, ya.', '내가 밥 해 줄게.'),
@@ -225,10 +227,14 @@ S = [  # (id, 묶음, 문장, 뜻)
 if __name__ == '__main__':
     table = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/corpus/id/full/lang_id_freq_full.csv')
     assert len({s[0] for s in S}) == len(S) and len({s[2] for s in S}) == len(S), '겹치는 id·문장'
-    out = {'_meta': 'L0 자주 쓰는 문장 200개 초안(Claude, 2026-12-02). Gemini·Grok 검수 전, 음성·앱 반영 전. 하루 20문장 × 10일. 독음은 규칙 변환(원어민 검수 전). 고치는 곳 = tools/freq/l0_build_id.py',
+    out = {'_meta': 'L0 자주 쓰는 문장 200개 초안(Claude, 2026-12-02). 사용자 12-02 「L0는 리뷰없이 바로 게시」 — 스스로 한 번 훑고 게시, 녹음 전까지 기기 TTS. 하루 20문장 × 10일. 독음은 규칙 변환(원어민 검수 전). 고치는 곳 = tools/freq/l0_build_id.py',
            'sentences': [{'sid': i, 'day': n // 20 + 1, 'group': g, 'id': t, 'rd': rd(t), 'ko': k} for n, (i, g, t, k) in enumerate(S)]}
     os.makedirs(f'{R}/data/review/l0', exist_ok=True)
     json.dump(out, open(f'{R}/data/review/l0/L0_id.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # 앱이 읽는 원고(서버 원고로도 올라감 — tools/script_publish.py)
+    os.makedirs(f'{R}/assets/data/sentences', exist_ok=True)
+    json.dump({'rev_note': '고치는 곳 = tools/freq/l0_build_id.py', 'sentences': [{k: s[k] for k in ('sid', 'id', 'rd', 'ko')} for s in out['sentences']]},
+              open(f'{R}/assets/data/sentences/id_l0_sentences.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     # 커버 값 — 절벽구간 분석과 같은 원형 묶기
     import io, contextlib, runpy, tempfile
     sys.argv = ['cliff_report_id.py', table, tempfile.mkdtemp()]

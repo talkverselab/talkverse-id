@@ -10,6 +10,7 @@ import 'about_screen.dart';
 import 'curriculum_screen.dart';
 import 'custom_script_screen.dart';
 import 'affix_screen.dart';
+import 'l0_course_screen.dart';
 import 'loanword_screen.dart';
 import 'sense_course_screen.dart';
 import 'alphabet_screen.dart';
@@ -311,6 +312,7 @@ class LearnScreen extends StatelessWidget {
 
   static final List<_LessonItem> _lessons = [
     _LessonItem('기초', '알파벳과 발음', '모음·자음·겹글자·끝소리 · 탭하면 IPA·입모양·한국어 비교', Icons.abc, AppColors.beni, (_) => const AlphabetScreen()),
+    _LessonItem('기초', 'L0 자주 쓰는 문장', '정말 많이 쓰는 문장 200개 · 하루 20문장 · 누적 복습', Icons.record_voice_over_outlined, AppColors.ai, (_) => const L0CourseScreen()),
     _LessonItem('기초', '어근 core', 'kata dasar → 파생어 가족', Icons.spa_outlined, AppColors.sogan, (_) => const RootsScreen()),
     _LessonItem('문법', '언어감각 익히기', '급마다 영상 → 외울 대화 10줄 + 참고', Icons.psychology_outlined, AppColors.ai, (_) => const SenseCourseScreen()),
     _LessonItem('문법', '접사 체계', 'meN- / ber- / di- / ter- / -kan / -i / -an / ke-an', Icons.account_tree_outlined, AppColors.affixMe, (_) => const AffixScreen()),

@@ -95,6 +95,7 @@ flutter:
     - assets/data/dialogues/R4/love/
     - assets/data/grammar/affixes.json
     - assets/data/grammar/sense_course.json
+    - assets/data/sentences/id_l0_sentences.json
     - assets/data/vocab/loanwords.json
     - assets/data/roots/kata_dasar_core.json
     - assets/data/roots/kata_conv.json
