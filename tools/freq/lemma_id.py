@@ -7,7 +7,7 @@ tools/corpus/cliff_id.py 가 낸 표는 이미 어근 + 접사로 쪼개져 있�
     ku-(kubilang → ku- + bilang), 그리고 분석기가 놓친 글말 접사(menangis → meN- + tangis).
  3) 그래도 사전에 없으면: 앱 절벽 단어 목록에서 사람이 뜻을 단 낱말(nggak·udah 같은 입말 낱말)만 남기고, 나머지(사람 이름·외국어·오타·조각)는 셈에서 뺀다.
 """
-import csv, os, sys
+import csv, json, os, sys
 from collections import Counter
 import Sastrawi
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -66,6 +66,37 @@ def regroup(w, c, rootfreq):
                     if best is None or key < best[0]:
                         best = (key, ([morph] if morph else []) + [root] + st)
     return best[1] if best else None
+
+
+# 12-02 사용자 확정(「세 가지 다 고침」): 절벽 순위에는 배울 낱말만 둔다.
+#  ① 접사·접어·중첩 표지는 낱말 순위에서 뺀다(접사 체계 메뉴와 L0 문장으로 배움).
+#  ② 같은 말의 철자 변이는 한 낱말로 합친다(대표 꼴 하나).
+#  ③ 감탄사·지명·나라 이름·약어·종교 인사는 「○○로 제외」(목록에는 남기되 순위·구간 계산에서 뺌).
+VARIANT = {'gak': 'nggak', 'ngga': 'nggak', 'ga': 'nggak', 'enggak': 'nggak', 'lu': 'lo', 'elo': 'lo', 'gua': 'gue', 'ma': 'sama',
+           'pake': 'pakai', 'belom': 'belum', 'males': 'malas', 'pinter': 'pintar', 'trus': 'terus', 'yaudah': 'ya', 'udahlah': 'udah',
+           'hei': 'hai', 'hey': 'hai', 'liat': 'lihat', 'kasi': 'kasih', 'mba': 'mbak', 'kemaren': 'kemarin', 'pingin': 'ingin', 'pengin': 'ingin',
+           'nyokap': 'nyokap', 'astagfirullahaladzim': 'astaghfirullah', 'astaghfirullahaladzim': 'astaghfirullah', 'alaikumsalam': 'waalaikumsalam'}
+EXCLUDE = {}
+for why, ws in (('감탄사', 'oh eh ah hah ha nah yah woi wah wow hmm heh ih wkwk hehe ssst hahaha ups aduh astaga'),
+                ('지명·나라 이름', 'jakarta jawa bali jogja surabaya eropa jerman jepang amerika korea bandung belanda cina china indonesia inggris arab malaysia singapura thailand perancis'),
+                ('약어', 'sd smp sma tv hp sms dll pt dr km'),
+                ('종교 인사', 'asalamualaikum assalamualaikum waalaikumsalam astaghfirullah insyaallah allahu alhamdulillah bismillah amin')):
+    for x in ws.split():
+        EXCLUDE[x] = why
+# 뜻풀이 파일(data/freq/gloss_extra_id.json)에서 「제외:이유」로 적은 낱말(사람 이름·조각·외국어 등)
+_GX = os.path.join(R, 'data/freq/gloss_extra_id.json')
+GLOSS_EXTRA = json.load(open(_GX, encoding='utf-8')) if os.path.exists(_GX) else {}
+for x, v in GLOSS_EXTRA.items():
+    if v.startswith('제외:'):
+        EXCLUDE[x] = v[3:]
+
+
+def learn_token(t):
+    """빈도표·회화 토큰 → 절벽 순위에 쓰는 낱말. 접사는 None, 제외 낱말은 ('제외', 이유)."""
+    if is_affix(t):
+        return None
+    t = VARIANT.get(t, t)
+    return ('제외', EXCLUDE[t], t) if t in EXCLUDE else t
 
 
 def build(rows):

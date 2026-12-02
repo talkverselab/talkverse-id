@@ -66,7 +66,8 @@ def plan(l):
 WS, cum = {}, set(l0)
 for l in LV:
     learn = words[START[l]:END[l]]; cum |= seen[l]
-    WS[l] = dict(learn=len(learn), ex=0, upto=sum(w in cum for w in learn), any=sum(w in allseen for w in learn))
+    lo, hi = (F[END[l] - 1], F[START[l]] if START[l] else 10 ** 12)
+    WS[l] = dict(learn=len(learn), ex=sum(lo <= c <= hi for c in G['EXCL'].values()), upto=sum(w in cum for w in learn), any=sum(w in allseen for w in learn))
 
 
 def wrow(l):
@@ -86,9 +87,8 @@ crow = ''.join(f'<tr><th><span class="dot {col[x["level"]]}"></span>{x["level"]}
 crow += f'<tr><th><span class="dot c4"></span>학습범위 밖</th><td>{N(E[5] + 1)}위~</td><td>{N(len(words) - E[5])}</td><td>{100 - LVL[5]["cum"]:.1f}%p</td><td>100%</td><td>—</td><td class="grp">—</td></tr>'
 pick = ''.join(f'<tr><th>{e(s["title"])}{"<span class=sub>이 페이지의 값(임시)</span>" if s is SV else ""}</th>' + ''.join(f'<td>{N(x)}</td>' for x in s['ends']) + f'<td>{N(s["ends"][5])}낱말</td><td>{s["levels"][5]["cum"]:.1f}%</td><td class="grp">{s["levels"][5]["known"]:.1f}%</td></tr>' for s in (SV, S12))
 fr = lambda a, b: f'{N(F[a])}~{N(F[b - 1])}번'
-aff0 = sum(is_affix(w) for w in words[:E[0]])
 FEAT = [   # 구간별 특징 — 숫자는 빈도표에서, 설명은 낱말을 보고 적은 것(2026-12-02)
-    ('L0A', '말의 뼈대', f'접사와 접어({aff0}개: meN- · -nya · -an · ber- · di- 등), 대명사, 부정·의문·대답, 문장을 잇는 말. 낱말 하나가 {fr(0, E[0])} 나옵니다.', 'meN- · -nya · aku · tidak · apa · sudah · mau · jangan'),
+    ('L0A', '말의 뼈대', f'대명사, 부정·의문·대답, 문장을 잇는 말, 가장 흔한 호칭. 낱말 하나가 {fr(0, E[0])} 나옵니다.', 'aku · tidak · apa · sudah · mau · jangan · kalau · siapa'),
     ('L0B', '뼈대 마무리', f'때(nanti · tadi)·이유·정도를 말하는 틀과 가장 흔한 동사. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다. {fr(E[0], E[1])}.', 'belum · karena · masih · nanti · bilang · makan · pergi · tolong'),
     ('L1', '기본 동사·형용사', f'몸으로 하는 동작, 가족·호칭, 시간, 기분을 말하는 낱말과 입말 어기사(kok · dong). {fr(E[1], E[2])}.', 'minum · takut · sakit · besok · adik · nama · selalu · sebentar'),
     ('L2', '생활 낱말', f'옷·물건·몸, 사람 사이의 일, 움직임을 말하는 낱말. 입말 꼴(liat · pake)도 섞여 있습니다. {fr(E[2], E[3])}.', 'baju · barang · kunci · muka · pindah · jatuh · malu · istirahat'),
@@ -134,6 +134,12 @@ def tiles(a, b):
 bands = [(x['level'], x['from'] - 1, x['to']) for x in LVL]
 lists = ''.join(f'<details class="lv"><summary><span class="dot {col[n]}"></span><b>{n}</b><span class="sm">{N(a + 1)}~{N(b)}위 · 학습 {N(b - a)}개</span></summary><ul class="tiles">{tiles(a, b)}</ul></details>' for n, a, b in bands)
 lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{N(E[5] + 1)}~{N(XM)}위만 보임</span></summary><ul class="tiles">{tiles(E[5], XM)}</ul></details>'
+EXR = {}
+for x, c in G['EXCL'].most_common():
+    EXR.setdefault(G['LM'].EXCLUDE.get(x, '기타'), []).append((x, c))
+for why, xs in EXR.items():
+    li = ''.join(f'<li class="x"><span class="rk">{c:,}번</span><span class="vi" lang="id">{e(x)}</span><span class="ko">{e(why)}로 제외</span></li>' for x, c in xs[:300])
+    lists += f'<details class="lv"><summary><span class="dot c4"></span><b>제외 — {e(why)}</b><span class="sm">{N(len(xs))}개{" · 많이 나온 300개만 보임" if len(xs) > 300 else ""}</span></summary><ul class="tiles">{li}</ul></details>'
 nog = sum(not KOG.get(w) for w in words[:E[5]])
 sample = open(os.path.expanduser('~/talkverse/_shared/cliff_progress_sample_vi.html'), encoding='utf-8').read()
 style = re.sub(r'<title>.*?</title>|<meta charset[^>]*>|<meta name="viewport"[^>]*>|</?(head|body|html)[^>]*>', '', sample[sample.index('<meta'):sample.index('<main>')], flags=re.S).replace('Be+Vietnam+Pro:wght@400;600;800&family=', '').replace('"Be Vietnam Pro",', '')
@@ -159,14 +165,14 @@ page = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name
 {review}
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{"".join(wrow(l) for l in LV)}</tbody></table></div>
-<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화·L0 문장에든 나오는 낱말 수입니다. 가르치지 않을 낱말(제외)은 아직 고르지 않아 0입니다. 접사도 낱말 하나로 셉니다(makanan = makan + -an).</p></section>
+<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {WS["L1"]["learn"]}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화·L0 문장에든 나오는 낱말 수입니다. 「제외」는 같은 빈도 자리에 있었지만 가르치지 않는 낱말(사람 이름·지명·감탄사·약어·외국어·조각) 수이고, 학습 낱말에는 들어가지 않습니다. 접사(meN-·-nya·-an 등)는 낱말 순위에서 빼고 「접사 체계」 메뉴와 L0 문장으로 배웁니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 <div class="bars" style="margin-top:6px"><span class="lab">낱말 수</span><div class="bar">{bar1}</div><span class="lab">덮는 몫</span><div class="bar">{bar2}</div></div>
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 {neps}편에서 아는 낱말(누적)</th></tr></thead><tbody>{crow}</tbody></table></div>
 <p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 이 안이면 학습 범위는 1~{N(E[5])}위이고, 그 뒤는 학습범위 밖입니다.</p>
 <p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개.</p>
-<p class="mut" style="margin-top:6px">세는 법: 모든 낱말을 어근 사전으로 어근과 접사로 쪼개 원형에 묶었습니다. 입말 꼴도 표준 어근에 묶습니다(nyari → cari, bener → benar). 사전에 없는 사람 이름·외국어·오타 {N(sum(v is None for v in G["MP"].values()))}종(전체 등장의 {G["dropped"] / sum(c for _, c in G["raw"]) * 100:.2f}%)은 셈에서 뺐습니다. 남은 낱말은 {N(len(words))}종입니다.</p>
+<p class="mut" style="margin-top:6px">세는 법: 모든 낱말을 어근 사전으로 어근과 접사로 쪼개 원형에 묶었습니다. 입말 꼴도 표준 어근에 묶고(nyari → cari, bener → benar), 같은 말의 철자 변이는 하나로 합쳤습니다(gak·ngga·enggak → nggak). 접사(meN-·-nya·-an 등)는 낱말 순위에서 뺐습니다. 감탄사·지명·약어·종교 인사·사람 이름·조각은 「제외」로 따로 모았습니다. 사전에 없는 사람 이름·외국어·오타 {N(sum(v is None for v in G["MP"].values()))}종(전체 등장의 {G["dropped"] / sum(c for _, c in G["raw"]) * 100:.2f}%)은 셈에서 뺐습니다. 남은 낱말은 {N(len(words))}종입니다.</p>
 <h2 style="margin-top:22px">고를 안 — 확정 전</h2><div class="tw"><table><thead><tr><th>안</th><th>L0A</th><th>L0B</th><th>L1</th><th>L2</th><th>L3</th><th>L4</th><th>학습 범위</th><th>전체 누적</th><th class="grp">회화에서 아는 낱말</th></tr></thead><tbody>{pick}</tbody></table></div>
 <p class="mut" style="margin-top:8px">L0A · L0B · L1은 두 안이 같습니다. 12-01 방식은 L0 · L1을 뺀 나머지의 60 · 70 · 80%에서 끊습니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frow}</tbody></table></div></section>
@@ -177,7 +183,7 @@ page = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name
 <section><h2>그래프 3 — L0 · L1 제외, {N(E[2] + 1)}위부터 남은 낱말로</h2><div class="fig">{chart(E[2], [E[3], E[4], E[5]], ['c3', 'c5', 'c6', 'c4'], 'L0·L1 제외')}{leg(['L2', 'L3', 'L4', '학습범위 밖'])}</div>
 <p class="mut" style="margin-top:8px">L0 · L1이 덮는 {c2:.0f}%를 빼고 남은 {100 - c2:.0f}%를 100%로 놓았습니다. 30%와 60%에서 끊어 L2 · L3가 되고, 그 뒤 1,200개가 L4입니다.</p></section>
 <section><h2>낱말 목록 — {N(E[5])}위가 기준(임시)</h2>
-<p class="mut">{N(E[5] + 1)}위부터는 「학습범위 밖」으로 두었습니다. 가르치지 않을 낱말은 아직 고르지 않았습니다. 뜻이 비어 있는 낱말 {N(nog)}개는 아직 뜻풀이를 만들지 않은 것입니다. 독음은 규칙으로 바꾼 것이라 원어민 확인 전입니다. 접사에는 독음을 달지 않았습니다.</p>
+<p class="mut">{N(E[5] + 1)}위부터는 「학습범위 밖」으로 두었습니다. 가르치지 않을 낱말은 순위에서 빼고 맨 아래 「제외」에 이유와 함께 모았습니다(지우지 않음). 뜻이 비어 있는 낱말 {N(nog)}개는 아직 뜻풀이를 만들지 않은 것입니다. 독음은 규칙으로 바꾼 것이라 원어민 확인 전입니다. 접사에는 독음을 달지 않았습니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
 </main></body></html>'''
 open(out_html, 'w', encoding='utf-8').write(page)

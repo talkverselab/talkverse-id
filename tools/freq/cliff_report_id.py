@@ -8,6 +8,7 @@
   낱말은 빈도표와 같은 쪼개기(tools/corpus/cliff_id.py 의 analyze)로 어근·접사 토큰으로 바꿔 순위와 맞춘다.
 """
 import csv, glob, json, os, re, sys
+from collections import Counter
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 table, out = sys.argv[1], sys.argv[2]
 # 쪼개기 함수만 빌려 온다(말뭉치를 읽는 부분 앞까지)
@@ -51,7 +52,13 @@ import lemma_id as LM
 raw = [(r['word'], int(r['freq'])) for r in csv.DictReader(open(table, encoding='utf-8-sig'))]
 grouped, dropped, MP = LM.build(raw)          # 원형으로 다시 묶고, 사전에 없는 이름·외국어·오타는 뺀다
 ROOTF = {w: c for w, c in raw if w in LM.DICT}
-ranked = grouped.most_common()
+learn, EXCL = Counter(), Counter()   # 12-02: 접사 빼고 · 철자 변이 합치고 · 제외 낱말은 따로
+for t, c in grouped.items():
+    x = LM.learn_token(t)
+    if x is None: continue
+    if isinstance(x, tuple): EXCL[x[2]] += c
+    else: learn[x] += c
+ranked = learn.most_common()
 words = [w for w, _ in ranked]; f = [c for _, c in ranked]
 tot = sum(f); rank = {w: i + 1 for i, w in enumerate(words)}
 NONE = 10 ** 9   # 빈도표에 없는 낱말의 순위
@@ -68,7 +75,12 @@ def lemma(w):
             o.append(t)
         else:
             o += LM.regroup(t, 1, ROOTF) or [t]
-    return o
+    out = []
+    for t in o:                      # 순위와 같은 낱말로(접사·제외 낱말은 회화 낱말 셈에서 뺌)
+        x = LM.learn_token(t)
+        if x is not None and not isinstance(x, tuple):
+            out.append(x)
+    return out
 
 # 회화 — 줄마다 토큰의 빈도 순위
 eps = []
@@ -130,6 +142,7 @@ S = [scheme('vi', '베트남어 확정 방식(12-02)', 'L2·L3 = L0·L1을 뺀 �
 ko = {}
 for r in csv.DictReader(open(f'{R}/assets/data/freq/lang_id_cliff2000.csv', encoding='utf-8')):
     ko[r['word']] = r['ko'] if r['kind'] != 'hidden' else ''
+ko.update({k: v for k, v in LM.GLOSS_EXTRA.items() if not v.startswith('제외:')})
 ko.update({'N-': '입말 능동 접두사(meN- 의 입말 꼴: nyari·nunggu)', '-in': '입말 접미사(-kan·-i 의 입말 꼴: bantuin)', 'ku-': '내가 ~(aku 의 붙는 꼴: kubilang)'})
 os.makedirs(out, exist_ok=True)
 json.dump({'lang': 'id', 'types': len(words), 'tokens': tot, 'rawTypes': len(raw), 'droppedTypes': sum(v is None for v in MP.values()), 'droppedShare': round(dropped / sum(c for _, c in raw) * 100, 2),

@@ -41,6 +41,13 @@
 - 「새 회화 리뷰 진행」 구역: 새 회화는 아직 0편(Grok 정지) → 「리뷰 페이지 없음 — 초안 0편」, L0 는 리뷰 없이 게시. 새 회화를 쓰면 `progress_id.py` 의 NEW 를 고치고, **편마다 판정·메모 칸(아티팩트 db 저장)이 있는 리뷰 페이지**를 만들어 링크.
 - 학습자 이름 전 언어 Alex(남)·Stella(여), 한국 이름·출신 문장 금지: L0 두 문장(s102·s111)을 나라 없이(d7e85ea, 원고 rev 11, 00:30 전), 이름 정하지 않으면 Alex·Stella(72f7def), 프롬프트 규칙(e0d9069). 옛 회화 대사의 Korea 2곳(write_r1_batch4·write_r3_batch1 편)은 사용자 말 있을 때까지 그대로.
 
+## 2026-12-02 저녁 — 절벽구간 다시 계산(사용자 이 창 「절벽구간 지금 안 좋은것 같아」 → 「세 가지 다 고침」)
+- 고친 것(`tools/freq/lemma_id.py` VARIANT·EXCLUDE·learn_token): ① 접사·접어·중첩 표지는 낱말 순위에서 뺌 ② 같은 말의 철자 변이를 합침(gak·ngga·enggak → nggak 등) ③ 감탄사·지명·약어·종교 인사·사람 이름·조각·외국어는 「○○로 제외」(목록에는 남김).
+- **새 끝 순위(베트남어 방식, 아직 확정 전) 99 · 128 · 429 · 644 · 1,124 · 2,324**(12-01 방식이면 99·128·429·1,124·1,453·2,001). 앞의 85·111·385·585·1,031·2,231 은 폐기.
+- 뜻풀이·제외 표 `data/freq/gloss_extra_id.json`(945개: 뜻 약 850, 「제외:이유」 약 95) — 학습 범위 2,324위 안에 뜻 없는 낱말 7개만 남음. 뜻은 Claude 가 단 것(원어민 검수 전).
+- L0 낱말이 128개로 바뀌어 L0 문장 19개를 고침(hai·ingin·mbak·oke·pasti·ayah·boleh·baru·memang·sendiri·mungkin·minta·pada·hari·laku·hanya·ikut·dalam·cuma) → 128/128. 원고 rev 12, 00:30 전 커밋.
+- 임시 분류 옛 회화 75편: L1 7 · L2 5 · L3 7 · L4 56. 앱 구간·단원·기록 키는 그대로.
+
 ## 2026-12-02 L0 「자주 쓰는 문장」 게시(uk 전달 — 사용자 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」)
 - 앱: 학습 탭 → 기초 → 「L0 자주 쓰는 문장」(`lib/screens/l0_course_screen.dart`). 200문장, 하루 20문장 × 10일. 2일차부터 맨 위에 누적 복습(플래시카드: 뜻 → 뒤집기 → 「알아요」/「다음에 다시」, 「달성률 보기」로 언제든 끝), 달성률·칭찬만. 무료. 열람 기록 `l0/day<n>`, 화면 목록 100개(무료 64·유료 36).
 - 원고: `assets/data/sentences/id_l0_sentences.json`(서버 원고 rev 10 에도 올림 — 새 빌드 없이 고칠 수 있음). **고치는 곳 = `tools/freq/l0_build_id.py` 의 S** → `~/.venvs/id-corpus/bin/python tools/freq/l0_build_id.py` → `python3 tools/script_publish.py --publish`. sid 는 다시 매기지 말 것. 검수용 사본 `data/review/l0/L0_id.json`(day·묶음 포함).

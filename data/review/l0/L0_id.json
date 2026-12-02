@@ -109,17 +109,17 @@
    "sid": "s014",
    "day": 1,
    "group": "인사",
-   "id": "Lama tidak bertemu!",
-   "rd": "라마 띠닥 브르뜨무!",
-   "ko": "오랜만이에요!"
+   "id": "Hai, lama tidak bertemu!",
+   "rd": "하이, 라마 띠닥 브르뜨무!",
+   "ko": "안녕, 오랜만이야!"
   },
   {
    "sid": "s015",
    "day": 1,
    "group": "인사",
-   "id": "Ayo masuk dulu.",
-   "rd": "아요 마숙 둘루.",
-   "ko": "자, 일단 들어와요."
+   "id": "Ayo masuk ke dalam dulu.",
+   "rd": "아요 마숙 끄 달람 둘루.",
+   "ko": "자, 일단 안으로 들어와요."
   },
   {
    "sid": "s016",
@@ -373,9 +373,9 @@
    "sid": "s047",
    "day": 3,
    "group": "대답·맞장구",
-   "id": "Benar juga, sih.",
-   "rd": "브나르 주가, 시흐.",
-   "ko": "그것도 맞는 말이네."
+   "id": "Memang benar, sih.",
+   "rd": "므망 브나르, 시흐.",
+   "ko": "정말 그렇긴 해."
   },
   {
    "sid": "s048",
@@ -405,8 +405,8 @@
    "sid": "s051",
    "day": 3,
    "group": "대답·맞장구",
-   "id": "Bisa jadi.",
-   "rd": "비사 자디.",
+   "id": "Mungkin saja.",
+   "rd": "뭉낀 사자.",
    "ko": "그럴 수도 있죠."
   },
   {
@@ -429,9 +429,9 @@
    "sid": "s054",
    "day": 3,
    "group": "대답·맞장구",
-   "id": "Tentu saja bisa.",
-   "rd": "뜬뚜 사자 비사.",
-   "ko": "물론 되죠."
+   "id": "Pasti bisa.",
+   "rd": "빠스띠 비사.",
+   "ko": "분명히 할 수 있어."
   },
   {
    "sid": "s055",
@@ -469,9 +469,9 @@
    "sid": "s059",
    "day": 3,
    "group": "대답·맞장구",
-   "id": "Terserah kamu saja.",
-   "rd": "뜨르스라흐 까무 사자.",
-   "ko": "네 마음대로 해."
+   "id": "Oke, terserah kamu saja.",
+   "rd": "오께, 뜨르스라흐 까무 사자.",
+   "ko": "좋아, 네 마음대로 해."
   },
   {
    "sid": "s060",
@@ -661,9 +661,9 @@
    "sid": "s083",
    "day": 5,
    "group": "부탁·권유",
-   "id": "Tolong ambilkan itu.",
-   "rd": "똘롱 암빌깐 이뚜.",
-   "ko": "저것 좀 집어 주세요."
+   "id": "Aku mau minta tolong.",
+   "rd": "아꾸 마우 민따 똘롱.",
+   "ko": "부탁 좀 할게요."
   },
   {
    "sid": "s084",
@@ -765,9 +765,9 @@
    "sid": "s096",
    "day": 5,
    "group": "부탁·권유",
-   "id": "Temani aku sebentar.",
-   "rd": "뜨마니 아꾸 스븐따르.",
-   "ko": "잠깐 나랑 같이 있어 줘."
+   "id": "Aku ikut kamu, ya.",
+   "rd": "아꾸 이꿋 까무, 야.",
+   "ko": "나 너 따라갈게."
   },
   {
    "sid": "s097",
@@ -845,9 +845,9 @@
    "sid": "s106",
    "day": 6,
    "group": "나·너",
-   "id": "Aku mau pulang.",
-   "rd": "아꾸 마우 뿔랑.",
-   "ko": "나 집에 가고 싶어."
+   "id": "Aku mau pulang sendiri.",
+   "rd": "아꾸 마우 뿔랑 슨디리.",
+   "ko": "나 혼자 집에 갈래."
   },
   {
    "sid": "s107",
@@ -1085,9 +1085,9 @@
    "sid": "s136",
    "day": 7,
    "group": "가족·사람",
-   "id": "Bapak saya pekerja keras.",
-   "rd": "바빡 사야 쁘끄르자 끄라스.",
-   "ko": "저희 아버지는 열심히 일하는 분이에요."
+   "id": "Ayah saya masih bekerja.",
+   "rd": "아야흐 사야 마시흐 브끄르자.",
+   "ko": "저희 아버지는 아직 일하세요."
   },
   {
    "sid": "s137",
@@ -1189,9 +1189,9 @@
    "sid": "s149",
    "day": 8,
    "group": "먹기·사기",
-   "id": "Aku sudah kenyang.",
-   "rd": "아꾸 수다흐 끄냥.",
-   "ko": "나 벌써 배불러."
+   "id": "Aku baru saja makan.",
+   "rd": "아꾸 바루 사자 마깐.",
+   "ko": "나 방금 밥 먹었어."
   },
   {
    "sid": "s150",
@@ -1205,9 +1205,9 @@
    "sid": "s151",
    "day": 8,
    "group": "먹기·사기",
-   "id": "Satu lagi, Mas.",
-   "rd": "사뚜 라기, 마스.",
-   "ko": "하나 더 주세요.(젊은 남자 직원에게)"
+   "id": "Satu lagi, Mbak.",
+   "rd": "사뚜 라기, 음박.",
+   "ko": "하나 더 주세요.(젊은 여자 직원에게)"
   },
   {
    "sid": "s152",
@@ -1237,9 +1237,9 @@
    "sid": "s155",
    "day": 8,
    "group": "먹기·사기",
-   "id": "Bisa bayar pakai kartu?",
-   "rd": "비사 바야르 빠까이 까르뚜?",
-   "ko": "카드로 계산할 수 있어요?"
+   "id": "Boleh bayar pakai kartu?",
+   "rd": "볼레흐 바야르 빠까이 까르뚜?",
+   "ko": "카드로 계산해도 돼요?"
   },
   {
    "sid": "s156",
@@ -1285,9 +1285,9 @@
    "sid": "s161",
    "day": 9,
    "group": "때·곳",
-   "id": "Sekarang sudah malam.",
-   "rd": "스까랑 수다흐 말람.",
-   "ko": "지금 벌써 밤이에요."
+   "id": "Hari ini aku di rumah saja.",
+   "rd": "하리 이니 아꾸 디 루마흐 사자.",
+   "ko": "오늘은 그냥 집에 있어."
   },
   {
    "sid": "s162",
@@ -1397,9 +1397,9 @@
    "sid": "s175",
    "day": 9,
    "group": "때·곳",
-   "id": "Aku ke sana sekarang.",
-   "rd": "아꾸 끄 사나 스까랑.",
-   "ko": "나 지금 거기로 갈게."
+   "id": "Aku ingin ke sana sekali lagi.",
+   "rd": "아꾸 잉인 끄 사나 스깔리 라기.",
+   "ko": "거기 한 번 더 가고 싶어."
   },
   {
    "sid": "s176",
@@ -1429,8 +1429,8 @@
    "sid": "s179",
    "day": 9,
    "group": "때·곳",
-   "id": "Satu kali lagi saja.",
-   "rd": "사뚜 깔리 라기 사자.",
+   "id": "Cuma satu kali lagi saja.",
+   "rd": "쭈마 사뚜 깔리 라기 사자.",
    "ko": "딱 한 번만 더."
   },
   {
@@ -1461,9 +1461,9 @@
    "sid": "s183",
    "day": 10,
    "group": "생각·마음",
-   "id": "Aku belum tahu harus bagaimana.",
-   "rd": "아꾸 블룸 따후 하루스 바가이마나.",
-   "ko": "어떻게 해야 할지 아직 모르겠어."
+   "id": "Aku belum tahu harus melakukan apa.",
+   "rd": "아꾸 블룸 따후 하루스 믈라꾸깐 아빠.",
+   "ko": "뭘 해야 할지 아직 모르겠어."
   },
   {
    "sid": "s184",
@@ -1509,9 +1509,9 @@
    "sid": "s189",
    "day": 10,
    "group": "생각·마음",
-   "id": "Semua akan baik-baik saja.",
-   "rd": "스무아 아깐 바익-바익 사자.",
-   "ko": "다 잘될 거야."
+   "id": "Pada akhirnya semua akan baik-baik saja.",
+   "rd": "빠다 악히르냐 스무아 아깐 바익-바익 사자.",
+   "ko": "결국엔 다 잘될 거야."
   },
   {
    "sid": "s190",
@@ -1581,8 +1581,8 @@
    "sid": "s198",
    "day": 10,
    "group": "생각·마음",
-   "id": "Aku cuma mau lihat kamu bahagia.",
-   "rd": "아꾸 쭈마 마우 리핫 까무 바하기아.",
+   "id": "Aku hanya mau lihat kamu bahagia.",
+   "rd": "아꾸 하냐 마우 리핫 까무 바하기아.",
    "ko": "나는 그저 네가 행복한 걸 보고 싶어."
   },
   {
