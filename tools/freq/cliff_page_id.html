@@ -1,5 +1,5 @@
 <meta name="claude:viewport-fit-sides" content="cover">
-<title>인도네시아어 절벽구간 분석</title>
+<title>인도네시아어 절벽구간과 진행률</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
 /* 배치: 한 단 보고서 — 요약 숫자 줄 → 합친 안 표 → 그래프 세 개(세로로) → 회화 맞춤 → 접어 둔 낱말 목록 */
@@ -66,12 +66,14 @@ ul { margin: 0; padding-left: 1.2em; max-width: 68ch; } li { margin: 2px 0; }
 
 <main>
   <header>
-    <h1>인도네시아어 절벽구간 분석</h1>
+    <h1>인도네시아어 절벽구간과 진행률</h1>
     <p class="lead" id="lead"></p>
   </header>
 
   <section>
-    <h2>끊는 법 고르기</h2>
+    <h2>고를 안</h2>
+    <p class="note">절벽구간은 아직 확정 전입니다. 아래 두 안 가운데 하나를 고르면, 이 페이지 앞쪽에 레벨의 뜻과 회화 목표 · 레벨별 낱말 목표 · 회화별 커버율을 더합니다. 단추를 누르면 그 안으로 아래 표와 그래프가 바뀝니다.</p>
+    <div class="scroll"><table id="pick"></table></div>
     <div class="seg" role="group" aria-label="끊는 법" id="seg"></div>
     <p class="note" id="segnote"></p>
   </section>
@@ -196,6 +198,8 @@ function render(S) {
   }));
 }
 
+$('pick').innerHTML = `<thead><tr><th>안</th><th>L0A</th><th>L0B</th><th>L1</th><th>L2</th><th>L3</th><th>L4</th><th>학습 범위</th><th>전체 누적</th><th>회화에서 아는 낱말</th></tr></thead><tbody>` +
+  D.schemes.map(S => `<tr><td>${S.title}</td>${S.ends.map(e => `<td>${N(e)}</td>`).join('')}<td>${N(S.ends[5])}낱말</td><td>${S.levels[5].cum.toFixed(1)}%</td><td>${S.levels[5].known.toFixed(1)}%</td></tr>`).join('') + '</tbody>';
 const seg = $('seg');
 D.schemes.forEach((S, i) => {
   const b = el('button', `${S.title} — ${S.ends.slice(3).map(N).join(' · ')}`); b.type = 'button'; b.id = 'scheme-' + S.key;
