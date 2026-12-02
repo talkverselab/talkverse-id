@@ -813,9 +813,9 @@
    "sid": "s102",
    "day": 6,
    "group": "나·너",
-   "id": "Saya orang Korea.",
-   "rd": "사야 오랑 꼬레아.",
-   "ko": "저는 한국 사람이에요."
+   "id": "Saya orang asing.",
+   "rd": "사야 오랑 아싱.",
+   "ko": "저는 외국인이에요."
   },
   {
    "sid": "s103",
@@ -885,9 +885,9 @@
    "sid": "s111",
    "day": 6,
    "group": "나·너",
-   "id": "Kami dari Korea.",
-   "rd": "까미 다리 꼬레아.",
-   "ko": "저희는 한국에서 왔어요."
+   "id": "Kami dari luar negeri.",
+   "rd": "까미 다리 루아르 느그리.",
+   "ko": "저희는 외국에서 왔어요."
   },
   {
    "sid": "s112",

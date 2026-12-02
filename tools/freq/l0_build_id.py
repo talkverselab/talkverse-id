@@ -119,7 +119,7 @@ S = [  # (id, 묶음, 문장, 뜻)
  ('s100', '부탁·권유', 'Tolong kasih ini ke ibu.', '이것 좀 어머니께 드려 줘.'),
 
  ('s101', '나·너', 'Aku sayang kamu.', '사랑해.'),
- ('s102', '나·너', 'Saya orang Korea.', '저는 한국 사람이에요.'),
+ ('s102', '나·너', 'Saya orang asing.', '저는 외국인이에요.'),
  ('s103', '나·너', 'Saya belum bisa bahasa Indonesia.', '저는 아직 인도네시아어를 못해요.'),
  ('s104', '나·너', 'Aku masih di rumah.', '나 아직 집이야.'),
  ('s105', '나·너', 'Gue lagi di jalan.', '나 가는 길이야.'),
@@ -128,7 +128,7 @@ S = [  # (id, 묶음, 문장, 뜻)
  ('s108', '나·너', 'Saya punya dua anak.', '저는 아이가 둘 있어요.'),
  ('s109', '나·너', 'Ini rumahku.', '여기가 우리 집이야.'),
  ('s110', '나·너', 'Aku dan dia sudah lama berteman.', '나랑 그 애는 오래된 친구야.'),
- ('s111', '나·너', 'Kami dari Korea.', '저희는 한국에서 왔어요.'),
+ ('s111', '나·너', 'Kami dari luar negeri.', '저희는 외국에서 왔어요.'),
  ('s112', '나·너', 'Kita sama, ya.', '우리 똑같네.'),
  ('s113', '나·너', 'Aku tahu kamu bisa.', '네가 할 수 있다는 거 알아.'),
  ('s114', '나·너', 'Aku belum pernah ke sana.', '나 거기 아직 가 본 적 없어.'),
