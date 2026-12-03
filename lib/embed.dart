@@ -6,6 +6,8 @@ import 'screens/sense_course_screen.dart';
 import 'core/constants.dart';
 import 'core/embed_env.dart';
 import 'core/theme.dart';
+import 'core/ui_lang.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'data/account.dart';
 import 'data/db/app_database.dart';
 import 'data/db/seed_loader.dart';
@@ -71,6 +73,7 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
+  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다(12-03)
   // 그림(단어 그림·장면 컷)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final view = WidgetsBinding.instance.platformDispatcher.views.first;
   final large = view.physicalSize.shortestSide / view.devicePixelRatio >= 600;
@@ -89,13 +92,30 @@ class IndoUniverseApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: AppInfo.appName,
-      debugShowCheckedModeBanner: false,
-      theme: AppTheme.light(),
-      darkTheme: AppTheme.dark(),
-      themeMode: ThemeMode.light,
-      home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+    // 화면 언어가 바뀌면 앱을 처음부터 다시 그린다 — const 화면까지 새 언어로 나오게(12-03)
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
+      builder: (context, lang, _) => MaterialApp(
+        key: ValueKey('app-$lang-${UiLang.chosen}'),
+        title: AppInfo.appName,
+        debugShowCheckedModeBanner: false,
+        theme: AppTheme.light(),
+        darkTheme: AppTheme.dark(),
+        themeMode: ThemeMode.light,
+        home: syncFirst ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
+      ),
     );
   }
+}
+
+/// 처음 켰을 때 한 번 화면 언어를 고른다(이 앱은 로그인 없이 시작하므로 첫 화면에서). 그 뒤에는 프로필 → 설정에서 바꾼다.
+class _FirstLang extends StatefulWidget {
+  const _FirstLang();
+  @override
+  State<_FirstLang> createState() => _FirstLangState();
+}
+
+class _FirstLangState extends State<_FirstLang> {
+  @override
+  Widget build(BuildContext context) => UiLang.chosen ? const MainScreen() : UiLangSelectScreen(onDone: () => setState(() {}));
 }

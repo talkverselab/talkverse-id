@@ -1,9 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import '../embed.dart' show switchLanguage;
 import '../widgets/legal_links.dart';
 
 import 'about_screen.dart';
 import '../widgets/usage_rate_tile.dart';
+import 'ui_lang_select_screen.dart';
 import 'login_screen.dart';
 
 import '../core/constants.dart';
@@ -153,6 +155,17 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             const SizedBox(height: 8),
           ],
+          _Box(
+            child: ListTile(
+              key: const ValueKey('ui-lang'),
+              leading: _leadIcon(Icons.language),
+              title: const Text('화면 언어', style: TextStyle(fontWeight: FontWeight.w700)),
+              subtitle: Text('${UiLang.nameOf(UiLang.code)} — ${UiLang.tr('탭해서 변경')}', style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
+              trailing: const Icon(Icons.chevron_right, color: AppColors.merah, size: 18),
+              onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const UiLangSelectScreen())),
+            ),
+          ),
+          const SizedBox(height: 8),
           ValueListenableBuilder<bool>(
             valueListenable: LearnerPrefs.reading,
             builder: (context, on, _) => _Box(
