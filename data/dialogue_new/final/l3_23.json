@@ -1,0 +1,176 @@
+{
+ "id": "l3_23",
+ "level": "L3",
+ "part": "학교·일",
+ "title": "뒷장이 있었다고?",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, nomor satu kamu jawab apa?",
+   "ko": "{name}, 1번 뭐라고 했어?",
+   "emotion": "excited",
+   "base": "{name}, nomor satu kamu jawab apa?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Bumi mengelilingi matahari, jawabannya B, kan?",
+   "ko": "지구가 태양 주위를 돈다, 답 B 맞지?",
+   "emotion": "neutral",
+   "base": "Bumi mengelilingi matahari, jawabannya B, kan?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Sama! Kalau nomor lima, yang soal tekanan udara?",
+   "ko": "나도! 5번은, 기압 문제?",
+   "emotion": "excited",
+   "base": "Sama! Kalau nomor lima, yang soal tekanan udara?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aku pilih C, kamu juga?",
+   "ko": "난 C 골랐어, 너도?",
+   "emotion": "cheerful",
+   "base": "Aku pilih C, kamu juga?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "C juga! Wah, kita kompak banget hari ini.",
+   "ko": "나도 C! 와, 우리 오늘 완전 잘 맞네.",
+   "emotion": "excited",
+   "base": "C juga! Wah, kita kompak banget hari ini.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Berarti misi lulus bareng kita berhasil, dong.",
+   "ko": "그럼 우리 같이 통과하기 미션은 성공이네.",
+   "emotion": "cheerful",
+   "base": "Berarti misi lulus bareng kita berhasil, dong.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sini, aku peluk dulu, teman seperjuanganku!",
+   "ko": "이리 와, 한번 안아 보자, 내 전우여!",
+   "emotion": "excited",
+   "base": "Sini, aku peluk dulu, teman seperjuanganku!",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh, jangan senang dulu, syarat lulusnya berapa sih?",
+   "ko": "야, 좋아하긴 아직 일러, 합격 기준이 몇 점이야?",
+   "emotion": "worried",
+   "base": "Eh, jangan senang dulu, syarat lulusnya berapa sih?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Minimal tujuh puluh, aman lah kita.",
+   "ko": "최소 칠십 점, 우린 안전하지.",
+   "emotion": "cheerful",
+   "base": "Minimal tujuh puluh, aman lah kita.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Terus esai di halaman belakang kamu tulis apa?",
+   "ko": "그럼 뒷장 서술형은 뭐라고 썼어?",
+   "emotion": "neutral",
+   "base": "Terus esai di halaman belakang kamu tulis apa?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Halaman belakang? Memangnya ada halaman belakang?",
+   "ko": "뒷장? 뒷장이 있었다고?",
+   "emotion": "surprised",
+   "base": "Halaman belakang? Memangnya ada halaman belakang?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ada, nilainya tiga puluh persen, Dimas.",
+   "ko": "있었지, 배점이 삼십 퍼센트야, Dimas.",
+   "emotion": "worried",
+   "base": "Ada, nilainya tiga puluh persen, Dimas.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Ya ampun, pantas aku selesai paling cepat.",
+   "ko": "세상에, 어쩐지 내가 제일 먼저 끝났더라.",
+   "emotion": "sad",
+   "base": "Ya ampun, pantas aku selesai paling cepat.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Pelukannya aku kembalikan, ya, buat menghibur.",
+   "ko": "아까 그 포옹 돌려줄게, 위로하는 셈 치고.",
+   "emotion": "gentle",
+   "base": "Pelukannya aku kembalikan, ya, buat menghibur.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Peluk yang lama, aku butuh.",
+   "ko": "오래 안아 줘, 나 지금 필요해.",
+   "emotion": "sad",
+   "base": "Peluk yang lama, aku butuh.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "kompak banget",
+   "ko": "완전 잘 맞는다, 손발이 척척 — 생각이나 행동이 딱 맞을 때"
+  },
+  {
+   "id": "jangan senang dulu",
+   "ko": "좋아하긴 아직 일러 — 섣불리 기뻐하는 상대를 말릴 때"
+  },
+  {
+   "id": "aman lah kita",
+   "ko": "우린 안전하지 — 걱정할 것 없다고 장담할 때"
+  },
+  {
+   "id": "Memangnya ada",
+   "ko": "~가 있기는 했어? — 몰랐던 사실에 놀라 되물을 때"
+  },
+  {
+   "id": "Ya ampun",
+   "ko": "세상에, 맙소사 — 놀라거나 기가 막힐 때"
+  },
+  {
+   "id": "pantas aku selesai paling cepat",
+   "ko": "어쩐지 내가 제일 먼저 끝났더라 — pantas 로 '어쩐지' 하고 뒤늦게 깨달을 때"
+  }
+ ],
+ "dictation": [
+  5,
+  8,
+  13
+ ],
+ "kick": "답이 척척 맞아 얼싸안았는데 디마스는 배점 삼십 퍼센트짜리 뒷장을 통째로 못 봤다"
+}

@@ -1,0 +1,101 @@
+{
+ "id": "l1_40",
+ "level": "L1",
+ "part": "마음",
+ "title": "끝나지 않는 잘 자",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, aku udah ngantuk, nih.",
+   "ko": "Ayu, 나 이제 졸려.",
+   "emotion": "gentle",
+   "base": "Ayu, aku udah ngantuk, nih.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Sama. Besok pagi kita lanjut ya.",
+   "ko": "나도. 내일 아침에 이어서 얘기하자.",
+   "emotion": "gentle",
+   "base": "Sama. Besok pagi kita lanjut ya.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Oke. Selamat tidur, mimpi indah.",
+   "ko": "그래. 잘 자, 좋은 꿈 꿔.",
+   "emotion": "gentle",
+   "base": "Oke. Selamat tidur, mimpi indah.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Eh, ngomong-ngomong, tadi kamu makan apa?",
+   "ko": "아, 그건 그렇고, 아까 뭐 먹었어?",
+   "emotion": "cheerful",
+   "base": "Eh, ngomong-ngomong, tadi kamu makan apa?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, katanya mau tidur?",
+   "ko": "어, 잔다며?",
+   "emotion": "tsukkomi",
+   "base": "Lho, katanya mau tidur?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Belum sempat tanya tadi.",
+   "ko": "아까 물어볼 틈이 없었거든.",
+   "emotion": "shy",
+   "base": "Belum sempat tanya tadi.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Nasi goreng. Udah, jangan baca chat lagi!",
+   "ko": "볶음밥. 됐지, 이제 채팅 그만 봐!",
+   "emotion": "amused",
+   "base": "Nasi goreng. Udah, jangan baca chat lagi!",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Iya, iya. Eh, satu lagi!",
+   "ko": "알았어, 알았어. 아, 하나만 더!",
+   "emotion": "teasing",
+   "base": "Iya, iya. Eh, satu lagi!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Selamat tidur, mimpi indah",
+   "ko": "잘 자, 좋은 꿈 꿔 — 자기 전 인사 통째로"
+  },
+  {
+   "id": "ngomong-ngomong",
+   "ko": "그건 그렇고 — 화제를 바꿀 때"
+  },
+  {
+   "id": "katanya mau tidur",
+   "ko": "잔다며 — 「katanya + 문장」으로 상대가 한 말을 되짚을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  8
+ ],
+ "kick": "잘 자라고 인사한 뒤에도 Ayu 의 「하나만 더」가 끝나지 않는다"
+}

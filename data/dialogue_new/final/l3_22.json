@@ -1,0 +1,180 @@
+{
+ "id": "l3_22",
+ "level": "L3",
+ "part": "학교·일",
+ "title": "밤새 공부한 과목이",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, kamu udah sampai bab berapa?",
+   "ko": "Nadia, 너 몇 단원까지 했어?",
+   "emotion": "neutral",
+   "base": "Nadia, kamu udah sampai bab berapa?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Baru bab dua, soal ciri-ciri makhluk hidup.",
+   "ko": "이제 2단원, 생물의 특징 부분.",
+   "emotion": "sad",
+   "base": "Baru bab dua, soal ciri-ciri makhluk hidup.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aduh, masih ada enam bab lagi, lho.",
+   "ko": "아이고, 아직 여섯 단원이나 남았는데.",
+   "emotion": "worried",
+   "base": "Aduh, masih ada enam bab lagi, lho.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tenang, aku rela begadang sampai pagi kok.",
+   "ko": "괜찮아, 난 아침까지 기꺼이 밤새울 거야.",
+   "emotion": "cheerful",
+   "base": "Tenang, aku rela begadang sampai pagi kok.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lima menit lalu kamu pura-pura baca sambil merem.",
+   "ko": "너 오 분 전에 눈 감고 읽는 척했잖아.",
+   "emotion": "teasing",
+   "base": "Lima menit lalu kamu pura-pura baca sambil merem.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Jangan asal menuduh, itu namanya menghafal dalam hati.",
+   "ko": "함부로 몰아가지 마, 그건 속으로 외우는 거야.",
+   "emotion": "tsukkomi",
+   "base": "Jangan asal menuduh, itu namanya menghafal dalam hati.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Ya udah, coba sebutin ciri makhluk hidup.",
+   "ko": "그래 그럼, 생물의 특징 말해 봐.",
+   "emotion": "amused",
+   "base": "Ya udah, coba sebutin ciri makhluk hidup.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Bernapas, makan, terus… butuh kopi.",
+   "ko": "숨 쉬고, 먹고, 그리고… 커피가 필요해.",
+   "emotion": "amused",
+   "base": "Bernapas, makan, terus… butuh kopi.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Itu sih ciri-ciri kamu, bukan makhluk hidup.",
+   "ko": "그건 생물이 아니라 네 특징이지.",
+   "emotion": "tsukkomi",
+   "base": "Itu sih ciri-ciri kamu, bukan makhluk hidup.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Eh, tunggu, aku cek jadwal ujian dulu.",
+   "ko": "어, 잠깐, 시험 시간표 좀 볼게.",
+   "emotion": "neutral",
+   "base": "Eh, tunggu, aku cek jadwal ujian dulu.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kenapa? Ruangannya pindah ke gedung baru?",
+   "ko": "왜? 시험장이 새 건물로 바뀌었어?",
+   "emotion": "worried",
+   "base": "Kenapa? Ruangannya pindah ke gedung baru?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Bukan, besok ternyata ujian sejarah, bukan biologi.",
+   "ko": "아니, 내일 알고 보니 생물이 아니라 역사 시험이야.",
+   "emotion": "surprised",
+   "base": "Bukan, besok ternyata ujian sejarah, bukan biologi.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Serius? Jadi dari tadi kita belajar apa?",
+   "ko": "진짜? 그럼 우리 여태 뭘 공부한 거야?",
+   "emotion": "shout",
+   "base": "Serius? Jadi dari tadi kita belajar apa?",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Anggap aja pemanasan, sekarang buka buku sejarah.",
+   "ko": "준비운동 했다 치고, 이제 역사책 펴.",
+   "emotion": "flustered",
+   "base": "Anggap aja pemanasan, sekarang buka buku sejarah.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Kopinya dua gelas, ya, sekarang juga.",
+   "ko": "커피 두 잔이다, 지금 당장.",
+   "emotion": "annoyed",
+   "base": "Kopinya dua gelas, ya, sekarang juga.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "rela begadang",
+   "ko": "기꺼이 밤을 새우다 — 힘들어도 하겠다는 각오를 말할 때"
+  },
+  {
+   "id": "pura-pura baca",
+   "ko": "읽는 척하다 — pura-pura + 동사로 '~하는 척'"
+  },
+  {
+   "id": "Jangan asal menuduh",
+   "ko": "함부로 몰아가지 마 — 억울하게 의심받을 때"
+  },
+  {
+   "id": "Ya udah",
+   "ko": "그래 그럼, 알았어 — 한발 물러서거나 다음으로 넘어갈 때"
+  },
+  {
+   "id": "Itu sih",
+   "ko": "그건 말이지 — 상대 말을 받아서 꼬집을 때"
+  },
+  {
+   "id": "dari tadi",
+   "ko": "아까부터, 여태 — 한참 이어진 일을 말할 때"
+  },
+  {
+   "id": "Anggap aja",
+   "ko": "~한 셈 치자 — 실수를 좋게 넘기자고 할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  5,
+  13
+ ],
+ "kick": "밤새 생물을 팠는데 시간표를 보니 내일 시험은 역사"
+}

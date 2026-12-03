@@ -1,0 +1,101 @@
+{
+ "id": "l1_14",
+ "level": "L1",
+ "part": "약속",
+ "title": "열 시는 열 시인데",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, Sabtu aku mau ajak kamu nonton film.",
+   "ko": "{name}, 토요일에 너랑 영화 보러 가고 싶은데.",
+   "emotion": "cheerful",
+   "base": "{name}, Sabtu ini aku ajak nonton film.",
+   "src": "base_fixed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Boleh! Paling enak jam berapa?",
+   "ko": "좋아! 몇 시가 제일 좋아?",
+   "emotion": "excited",
+   "base": "Boleh! Paling enak jam berapa?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Jam sepuluh aja, gimana?",
+   "ko": "열 시 어때?",
+   "emotion": "neutral",
+   "base": "Jam sepuluh aja, gimana?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Oke, jam sepuluh pagi ya.",
+   "ko": "좋아, 아침 열 시지?",
+   "emotion": "cheerful",
+   "base": "Oke, jam sepuluh pagi ya.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pagi? Maksudku jam sepuluh malam.",
+   "ko": "아침? 난 밤 열 시 말한 건데.",
+   "emotion": "surprised",
+   "base": "Pagi? Maksudku jam sepuluh malam.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Malam banget! Aku udah ngantuk.",
+   "ko": "너무 늦잖아! 난 그때 졸려.",
+   "emotion": "tsukkomi",
+   "base": "Malam banget! Aku udah ngantuk.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Ya udah, jam tujuh. Gitu aja?",
+   "ko": "그럼 일곱 시. 그렇게 할까?",
+   "emotion": "gentle",
+   "base": "Ya udah, jam tujuh. Gitu aja?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nah, gitu dong!",
+   "ko": "그래, 그래야지!",
+   "emotion": "cheerful",
+   "base": "Nah, gitu dong!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Paling enak jam berapa?",
+   "ko": "몇 시가 제일 좋아? — 약속 시간을 맞출 때"
+  },
+  {
+   "id": "Maksudku",
+   "ko": "내 말은 — 상대가 잘못 알아들었을 때 바로잡으며"
+  },
+  {
+   "id": "Nah, gitu dong!",
+   "ko": "그래, 그래야지! — 마음에 드는 답이 나왔을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5,
+  7
+ ],
+ "kick": "열 시에 보자는 말을 한 사람은 아침, 한 사람은 밤으로 알아듣는다"
+}

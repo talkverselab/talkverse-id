@@ -1,0 +1,145 @@
+{
+ "id": "l2_18",
+ "level": "L2",
+ "part": "고백",
+ "title": "빙빙 돌던 한마디",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, aku mau ngomong sesuatu, tapi sulit.",
+   "ko": "{name}, 나 할 말이 있는데, 꺼내기가 어렵네.",
+   "emotion": "stiff",
+   "base": "{name}, aku mau ngomong sesuatu, tapi sulit.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Ngomong aja. Aku dengerin kok.",
+   "ko": "말해. 듣고 있어.",
+   "emotion": "gentle",
+   "base": "Ngomong aja. Aku dengerin kok.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Eh, kamu udah makan? Tadi aku masak ikan.",
+   "ko": "저기, 밥은 먹었어? 나 아까 생선 요리했는데.",
+   "emotion": "flustered",
+   "base": "Eh, kamu udah makan? Tadi aku masak ikan.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Raka, itu bukan hal yang mau kamu omongin kan?",
+   "ko": "Raka, 하려던 말이 그건 아니잖아?",
+   "emotion": "tsukkomi",
+   "base": "Raka, itu bukan hal yang mau kamu omongin kan?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Iya sih. Bentar, aku ambil napas dulu.",
+   "ko": "그렇긴 해. 잠깐, 숨 좀 고르고.",
+   "emotion": "flustered",
+   "base": "Iya sih. Bentar, aku ambil napas dulu.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Semangat! Aku nggak akan paksa kamu kok.",
+   "ko": "힘내! 억지로 말하라고는 안 할게.",
+   "emotion": "cheerful",
+   "base": "Semangat! Aku nggak akan paksa kamu kok.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Oke. Jadi gini... eh, nasinya tadi juga enak, lho.",
+   "ko": "좋아. 그러니까... 아, 아까 밥도 맛있게 됐어.",
+   "emotion": "flustered",
+   "base": "Oke. Jadi gini... eh, nasinya tadi juga enak, lho.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Raka! Kalau gitu aku cabut ya, ngantuk nih.",
+   "ko": "Raka! 그럼 나 그만 끊는다, 졸려.",
+   "emotion": "annoyed",
+   "base": "Raka! Kalau gitu aku cabut ya, ngantuk nih.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jangan! Oke, oke. Aku kangen kamu, tiap hari.",
+   "ko": "안 돼! 알았어, 알았어. 나 너 보고 싶어, 매일.",
+   "emotion": "shout",
+   "base": "Jangan! Oke, oke. Aku kangen kamu, tiap hari.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Cuma itu? Dari tadi muter-muter cuma buat itu?",
+   "ko": "그게 다야? 아까부터 그 말 하려고 빙빙 돈 거야?",
+   "emotion": "teasing",
+   "base": "Cuma itu? Dari tadi muter-muter cuma buat itu?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Belum selesai. Aku suka sama kamu, {name}.",
+   "ko": "아직 안 끝났어. 나 너 좋아해, {name}.",
+   "emotion": "shy",
+   "base": "Belum selesai. Aku suka sama kamu, {name}.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Akhirnya... Aku menang taruhan sama diriku sendiri.",
+   "ko": "드디어... 나 혼자 한 내기에서 이겼네.",
+   "emotion": "amused",
+   "base": "Akhirnya... Aku menang taruhan sama diriku sendiri.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Ngomong aja",
+   "ko": "그냥 말해 — 머뭇거리는 사람을 편하게 해 줄 때"
+  },
+  {
+   "id": "Iya sih",
+   "ko": "그렇긴 해 — 상대 말을 마지못해 인정할 때"
+  },
+  {
+   "id": "Jadi gini",
+   "ko": "그러니까 말이야 — 어려운 말을 꺼내기 직전에"
+  },
+  {
+   "id": "aku cabut ya",
+   "ko": "나 간다 — 자리를 뜨겠다는 구어"
+  },
+  {
+   "id": "Aku suka sama kamu",
+   "ko": "나 너 좋아해 — 마음을 고백할 때"
+  }
+ ],
+ "dictation": [
+  5,
+  9,
+  11
+ ],
+ "kick": "생선과 밥 얘기로 빙빙 돌다 터진 고백, 그런데 A 는 이미 혼자 내기를 걸어 두고 있었다."
+}

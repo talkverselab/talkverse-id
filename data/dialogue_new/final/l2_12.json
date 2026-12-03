@@ -1,0 +1,145 @@
+{
+ "id": "l2_12",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "죽보다 빠른 약",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Lho, {name}? Kok kamu bisa sampai kemari?",
+   "ko": "어, {name}? 여기까지 어떻게 왔어?",
+   "emotion": "surprised",
+   "base": "Lho, {name}? Kok kamu bisa sampai kemari?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Katanya kamu sakit. Ini aku bawain bubur ayam.",
+   "ko": "아프다며. 닭죽 사 왔어.",
+   "emotion": "gentle",
+   "base": "Katanya kamu sakit. Ini aku bawain bubur ayam.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aduh, repot-repot. Padahal aku nggak apa-apa kok.",
+   "ko": "아이고, 뭘 이런 걸. 나 괜찮은데.",
+   "emotion": "flustered",
+   "base": "Aduh, repot-repot. Padahal aku nggak apa-apa kok.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Jangan sok kuat. Demam dibiarin itu bahaya, lho.",
+   "ko": "센 척하지 마. 열을 그냥 두면 위험해.",
+   "emotion": "worried",
+   "base": "Jangan sok kuat. Demam dibiarin itu bahaya, lho.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Cuma demam dikit. Masuk dulu, ruang tamunya berantakan.",
+   "ko": "열 조금 나는 거야. 일단 들어와, 거실이 좀 엉망이지만.",
+   "emotion": "shy",
+   "base": "Cuma demam dikit. Masuk dulu, ruang tamunya berantakan.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Biarin. Kamu pakai baju tipis gitu, pantas sakit.",
+   "ko": "괜찮아. 옷을 그렇게 얇게 입으니까 아프지.",
+   "emotion": "annoyed",
+   "base": "Biarin. Kamu pakai baju tipis gitu, pantas sakit.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kamu beli bubur di mana? Wangi banget.",
+   "ko": "죽은 어디서 샀어? 냄새 진짜 좋다.",
+   "emotion": "cheerful",
+   "base": "Kamu beli bubur di mana? Wangi banget.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Di pasar dekat sini. Antrenya panjang, lho.",
+   "ko": "이 근처 시장에서. 줄이 엄청 길었어.",
+   "emotion": "neutral",
+   "base": "Di pasar dekat sini. Antrenya panjang, lho.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kamu antre demi aku? Kepalaku yang berat langsung enteng.",
+   "ko": "나 때문에 줄을 섰어? 무겁던 머리가 바로 가벼워지네.",
+   "emotion": "shy",
+   "base": "Kamu antre demi aku? Kepalaku yang berat langsung enteng.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Itu efek bubur, bukan efek aku.",
+   "ko": "그건 죽 덕분이지, 나 때문이 아니고.",
+   "emotion": "teasing",
+   "base": "Itu efek bubur, bukan efek aku.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Justru efek kamu. Buburnya aja belum aku makan.",
+   "ko": "오히려 네 덕분이야. 죽은 아직 먹지도 않았는걸.",
+   "emotion": "gentle",
+   "base": "Justru efek kamu. Buburnya aja belum aku makan.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ya udah, makan dulu... aku temani.",
+   "ko": "그럼 일단 먹어... 내가 옆에 있을게.",
+   "emotion": "shy",
+   "base": "Ya udah, makan dulu... aku temani.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Katanya kamu sakit",
+   "ko": "아프다며 — 전해 들은 소식을 꺼낼 때"
+  },
+  {
+   "id": "repot-repot",
+   "ko": "뭘 이런 걸 다 — 상대가 수고했을 때 미안해하며"
+  },
+  {
+   "id": "Jangan sok kuat",
+   "ko": "센 척하지 마 — 괜찮은 척하는 사람에게"
+  },
+  {
+   "id": "pantas sakit",
+   "ko": "그러니 아프지 — 까닭을 알겠다고 할 때"
+  },
+  {
+   "id": "aku temani",
+   "ko": "내가 같이 있어 줄게 — 곁을 지켜 주겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6,
+  11
+ ],
+ "kick": "머리가 가벼워진 게 죽 덕분이라 하자, 아직 한 숟갈도 안 먹었다는 Dimas."
+}

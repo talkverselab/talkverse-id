@@ -1,0 +1,101 @@
+{
+ "id": "l1_15",
+ "level": "L1",
+ "part": "약속",
+ "title": "중요한 건 따로 있어",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, besok malam ketemu di mana?",
+   "ko": "Ayu, 내일 저녁에 어디서 볼까?",
+   "emotion": "cheerful",
+   "base": "Ayu, besok malam ketemu di mana?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Di kafe dekat stasiun, lantai tiga.",
+   "ko": "역 근처 카페, 삼 층에서.",
+   "emotion": "neutral",
+   "base": "Di kafe dekat stasiun, lantai tiga.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Yang di atas toko buku itu?",
+   "ko": "그 서점 위에 있는 데?",
+   "emotion": "neutral",
+   "base": "Yang di atas toko buku itu?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Iya. Kopinya paling enak sedunia.",
+   "ko": "응. 거기 커피가 세상에서 제일 맛있어.",
+   "emotion": "excited",
+   "base": "Iya. Kopinya paling enak sedunia.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Jangan bohong, kamu pernah ke sana?",
+   "ko": "거짓말하지 마, 가 본 적 있어?",
+   "emotion": "teasing",
+   "base": "Jangan bohong, kamu pernah ke sana?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Belum sih, cuma lihat fotonya.",
+   "ko": "아직은 아니고, 사진만 봤어.",
+   "emotion": "flustered",
+   "base": "Belum sih, cuma lihat fotonya.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kalau kopinya nggak enak, gimana?",
+   "ko": "커피가 맛없으면 어떡하지?",
+   "emotion": "worried",
+   "base": "Kalau kopinya nggak enak, gimana?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nggak penting. Yang penting ada kamu.",
+   "ko": "상관없어. 네가 있는 게 중요하지.",
+   "emotion": "shy",
+   "base": "Nggak penting. Yang penting ada kamu.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "ketemu di mana",
+   "ko": "어디서 볼까 — 만날 곳을 정할 때"
+  },
+  {
+   "id": "Belum sih",
+   "ko": "아직은 아닌데 — 안 해 봤다고 멋쩍게 털어놓을 때"
+  },
+  {
+   "id": "Yang penting",
+   "ko": "중요한 건 — 정말 중요한 게 뭔지 짚을 때"
+  }
+ ],
+ "dictation": [
+  4,
+  6,
+  8
+ ],
+ "kick": "가 보지도 않은 카페를 자랑하다 걱정하는 Ayu 에게 「네가 있는 게 중요하지」"
+}

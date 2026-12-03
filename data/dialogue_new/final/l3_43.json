@@ -1,0 +1,185 @@
+{
+ "id": "l3_43",
+ "level": "L3",
+ "part": "만남",
+ "title": "아비와 움미",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Santai aja. Keluargaku keluarga Islam biasa, semua ramah kok.",
+   "ko": "편하게 있어. 우리 집은 평범한 이슬람 가정이고 다들 친절해.",
+   "emotion": "gentle",
+   "base": "Santai aja. Keluargaku keluarga Islam biasa, semua ramah kok.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku deg-degan. Aku panggil orang tuamu apa?",
+   "ko": "나 떨려. 너희 부모님을 뭐라고 불러야 해?",
+   "emotion": "worried",
+   "base": "Aku deg-degan. Aku panggil orang tuamu apa?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Panggil Abi sama Ummi aja, kayak aku.",
+   "ko": "나처럼 그냥 아비, 움미라고 불러.",
+   "emotion": "cheerful",
+   "base": "Panggil Abi sama Ummi aja, kayak aku.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Abi dan Ummi. Kukira kamu bilang bokap sama nyokap.",
+   "ko": "아비랑 움미. 난 네가 보캅, 뇨캅이라고 하는 줄 알았어.",
+   "emotion": "teasing",
+   "base": "Abi dan Ummi. Kukira kamu bilang bokap sama nyokap.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Itu kalau sama teman. Di rumah, bokap gue jadi Abi.",
+   "ko": "그건 친구들이랑 있을 때지. 집에서는 우리 아빠가 아비가 돼.",
+   "emotion": "amused",
+   "base": "Itu kalau sama teman. Di rumah, bokap gue jadi Abi.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Rumahnya adem ya. Halamannya lapang banget.",
+   "ko": "집이 시원하고 좋다. 마당이 엄청 넓네.",
+   "emotion": "cheerful",
+   "base": "Rumahnya adem ya. Halamannya lapang banget.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Abi suka tanaman. Dulu beliau kerja di kapal, jadi kangen tanah.",
+   "ko": "아비가 식물을 좋아하셔. 옛날에 배에서 일하셔서 땅이 그리우셨대.",
+   "emotion": "gentle",
+   "base": "Abi suka tanaman. Dulu beliau kerja di kapal, jadi kangen tanah.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Kerja di kapal? Jadi kapten?",
+   "ko": "배에서 일하셨어? 선장이셨어?",
+   "emotion": "surprised",
+   "base": "Kerja di kapal? Jadi kapten?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak.",
+   "ko": "아니, 유람선에서 주스 바를 맡으셨어. 그래서 주스가 맛있어.",
+   "emotion": "amused",
+   "base": "Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Keren. Terus Ummi gimana, katanya habis operasi?",
+   "ko": "멋지다. 그런데 움미는 어떠셔, 수술하셨다며?",
+   "emotion": "worried",
+   "base": "Keren. Terus Ummi gimana, katanya habis operasi?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Udah sehat. Sebulan ini aku yang rawat Ummi di rumah.",
+   "ko": "이제 건강하셔. 이번 한 달은 내가 집에서 움미를 돌봤어.",
+   "emotion": "gentle",
+   "base": "Udah sehat. Sebulan ini aku yang rawat Ummi di rumah.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Pantas di telepon Ummi bilang, putranya baik dan tampan.",
+   "ko": "어쩐지 전화로 움미가 아드님이 착하고 잘생겼다고 하시더라.",
+   "emotion": "teasing",
+   "base": "Pantas di telepon Ummi bilang, putranya baik dan tampan.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Itu Ummi doang yang bilang. Ni, minum dulu jusnya.",
+   "ko": "그건 움미만 하시는 말이야. 자, 주스부터 마셔.",
+   "emotion": "shy",
+   "base": "Itu Ummi doang yang bilang. Ni, minum dulu jusnya.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Makasih. Eh, bapak yang pakai peci itu siapa?",
+   "ko": "고마워. 어, 모자 쓰신 저 아저씨는 누구셔?",
+   "emotion": "neutral",
+   "base": "Makasih. Eh, bapak yang pakai peci itu siapa?",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Itu Ustaz Hasan, guru ngaji adikku. Tuh, adikku berangkat sambil dadah ke kamu.",
+   "ko": "Hasan 선생님이야, 내 동생 쿠란 선생님. 저 봐, 동생이 나가면서 너한테 손 흔든다.",
+   "emotion": "cheerful",
+   "base": "Itu Ustaz Hasan, guru ngaji adikku. Tuh, adikku berangkat sambil dadah ke kamu.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Dadah, Dik! Lho, kok dia panggil aku kakak ipar?",
+   "ko": "잘 가, 얘! 어라, 근데 쟤는 왜 나를 벌써 한 식구처럼 불러?",
+   "emotion": "flustered",
+   "base": "Dadah, Dik! Lho, kok dia panggil aku kakak ipar?",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Santai aja",
+   "ko": "편하게 있어 — 긴장한 사람을 풀어 줄 때"
+  },
+  {
+   "id": "Aku deg-degan",
+   "ko": "나 떨려 — 긴장되거나 설렐 때"
+  },
+  {
+   "id": "Itu kalau sama teman",
+   "ko": "그건 친구들이랑 있을 때지 — 상황에 따라 말이 달라진다고 할 때"
+  },
+  {
+   "id": "katanya habis operasi",
+   "ko": "수술하셨다며 — 들은 소식을 조심스레 확인할 때"
+  },
+  {
+   "id": "Ummi doang yang bilang",
+   "ko": "움미만 하시는 말이야 — 칭찬을 쑥스럽게 넘길 때"
+  },
+  {
+   "id": "minum dulu",
+   "ko": "우선 마셔 — 손님에게 마실 것을 권할 때"
+  }
+ ],
+ "dictation": [
+  5,
+  11,
+  15
+ ],
+ "kick": "처음 인사 온 날, Dimas 의 동생은 벌써 A 를 한 식구로 부르며 손을 흔든다."
+}

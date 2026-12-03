@@ -1,0 +1,145 @@
+{
+ "id": "l2_15",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "세 번째 만에 성공한 요리",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Nah, ini dia. Aku taruh di sini ya.",
+   "ko": "자, 나왔습니다. 여기 놓을게.",
+   "emotion": "cheerful",
+   "base": "Nah, ini dia. Aku taruh di sini ya.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, kamu masak sendiri? Wanginya enak banget.",
+   "ko": "와, 직접 만든 거야? 냄새 진짜 좋다.",
+   "emotion": "excited",
+   "base": "Wah, kamu masak sendiri? Wanginya enak banget.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Resep mbah aku. Tapi awalnya hancur, lho.",
+   "ko": "우리 할머니 레시피야. 근데 처음엔 완전 망했어.",
+   "emotion": "shy",
+   "base": "Resep mbah aku. Tapi awalnya hancur, lho.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Hancur gimana? Ini kelihatannya bagus kok.",
+   "ko": "망했다니? 이건 멀쩡해 보이는데.",
+   "emotion": "surprised",
+   "base": "Hancur gimana? Ini kelihatannya bagus kok.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Itu percobaan ketiga. Jariku aja sampai berdarah.",
+   "ko": "그건 세 번째 거야. 손가락에 피까지 났어.",
+   "emotion": "flustered",
+   "base": "Itu percobaan ketiga. Jariku aja sampai berdarah.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kasihan... Sini, coba aku lihat jarinya.",
+   "ko": "아이고... 이리 줘 봐, 손가락 좀 보자.",
+   "emotion": "worried",
+   "base": "Kasihan... Sini, coba aku lihat jarinya.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Udah nggak apa-apa. Cobain dulu, aku deg-degan.",
+   "ko": "이제 괜찮아. 일단 먹어 봐, 나 떨려.",
+   "emotion": "shy",
+   "base": "Udah nggak apa-apa. Cobain dulu, aku deg-degan.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Hmm... Aduh, pedas! Ini sambal setan ya?",
+   "ko": "음... 아, 매워! 이거 악마 삼발이야?",
+   "emotion": "shout",
+   "base": "Hmm... Aduh, pedas! Ini sambal setan ya?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Maaf! Kepedasan ya? Bentar, aku ambilin minum!",
+   "ko": "미안! 너무 매워? 잠깐만, 물 갖다 줄게!",
+   "emotion": "worried",
+   "base": "Maaf! Kepedasan ya? Bentar, aku ambilin minum!",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Tapi enak kok. Asinnya tepat, aku suka.",
+   "ko": "근데 맛있어. 간이 딱 맞아, 내 입에 맞아.",
+   "emotion": "cheerful",
+   "base": "Tapi enak kok. Asinnya tepat, aku suka.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Beneran? Aku belum pernah masak buat orang lain.",
+   "ko": "진짜? 나 다른 사람한테 요리해 준 거 처음이야.",
+   "emotion": "shy",
+   "base": "Beneran? Aku belum pernah masak buat orang lain.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Berarti aku yang pertama? Aku habisin semua!",
+   "ko": "그럼 내가 처음이네? 싹 다 먹을게!",
+   "emotion": "excited",
+   "base": "Berarti aku yang pertama? Aku habisin semua!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Nah, ini dia",
+   "ko": "자, 여기 나왔어 — 기다리던 걸 내놓을 때"
+  },
+  {
+   "id": "Cobain dulu",
+   "ko": "일단 먹어 봐 — 맛이나 물건을 권할 때"
+  },
+  {
+   "id": "Kepedasan ya",
+   "ko": "너무 매워? — ke-an 으로 \"지나치게 ~하다\"를 물을 때"
+  },
+  {
+   "id": "Tapi enak kok",
+   "ko": "근데 맛있어 — 걱정하는 상대를 안심시킬 때"
+  },
+  {
+   "id": "Aku habisin semua",
+   "ko": "내가 다 먹을게 — 맛있다는 걸 행동으로 보일 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  9
+ ],
+ "kick": "손까지 베어 가며 세 번 만에 만든 요리, 누군가에게 해 준 건 A 가 처음이다."
+}

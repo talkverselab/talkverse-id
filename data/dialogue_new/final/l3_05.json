@@ -1,0 +1,185 @@
+{
+ "id": "l3_05",
+ "level": "L3",
+ "part": "만남",
+ "title": "이틀이 이 주가 된 사람",
+ "b": "여행자",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Permisi, Kak. Kursi ini kosong?",
+   "ko": "실례합니다. 여기 자리 비었나요?",
+   "emotion": "polite",
+   "base": "Permisi, Kak. Kursi ini kosong?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kosong, silakan duduk. Baru sampai di Jogja, ya?",
+   "ko": "네, 앉으세요. 족자에 막 오셨나 봐요?",
+   "emotion": "cheerful",
+   "base": "Kosong, silakan duduk. Baru sampai di Jogja, ya?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Iya, baru tadi pagi. Kakak sudah lama di sini?",
+   "ko": "네, 오늘 아침에요. 여기 오래 계셨어요?",
+   "emotion": "polite",
+   "base": "Iya, baru tadi pagi. Kakak sudah lama di sini?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Rencananya dua hari, eh, sekarang sudah dua minggu.",
+   "ko": "원래 이틀 있으려고 했는데, 어쩌다 보니 벌써 이 주째예요.",
+   "emotion": "amused",
+   "base": "Rencananya dua hari, eh, sekarang sudah dua minggu.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, kok bisa selama itu, Kak?",
+   "ko": "네? 어쩌다 그렇게 오래요?",
+   "emotion": "surprised",
+   "base": "Lho, kok bisa selama itu, Kak?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah.",
+   "ko": "발이 묶였어요. 여기 구득이 최고거든요, 사람들도 다 친절하고요.",
+   "emotion": "cheerful",
+   "base": "Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, saya jadi takut ikut terjebak juga.",
+   "ko": "와, 저도 같이 묶일까 봐 겁나는데요.",
+   "emotion": "amused",
+   "base": "Wah, saya jadi takut ikut terjebak juga.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Hati-hati, ya. Besok saya baru lanjut jalan ke timur.",
+   "ko": "조심하세요. 저는 내일에야 동쪽으로 다시 떠나요.",
+   "emotion": "teasing",
+   "base": "Hati-hati, ya. Besok saya baru lanjut jalan ke timur.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Ke timur? Sampai mana, Kak?",
+   "ko": "동쪽이요? 어디까지 가세요?",
+   "emotion": "neutral",
+   "base": "Ke timur? Sampai mana, Kak?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Naik bus pagi ke Malang, lanjut terus hingga Banyuwangi.",
+   "ko": "아침 버스로 말랑에 갔다가 바뉴왕이까지 쭉 가려고요.",
+   "emotion": "cheerful",
+   "base": "Naik bus pagi ke Malang, lanjut terus hingga Banyuwangi.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, saya juga naik bus pagi ke Malang besok.",
+   "ko": "어, 저도 내일 아침 버스로 말랑 가는데요.",
+   "emotion": "surprised",
+   "base": "Lho, saya juga naik bus pagi ke Malang besok.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Serius? Berarti kita satu bus, dong.",
+   "ko": "진짜요? 그럼 우리 같은 버스네요.",
+   "emotion": "excited",
+   "base": "Serius? Berarti kita satu bus, dong.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Kayaknya iya. Eh, Kakak lagi mencatat apa dari tadi?",
+   "ko": "그런 것 같아요. 그런데 아까부터 뭘 적고 계세요?",
+   "emotion": "neutral",
+   "base": "Kayaknya iya. Eh, Kakak lagi mencatat apa dari tadi?",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Nama orang yang ingin saya temui lagi. Namamu siapa?",
+   "ko": "다시 만나고 싶은 사람들 이름이요. 이름이 뭐예요?",
+   "emotion": "gentle",
+   "base": "Nama orang yang ingin saya temui lagi. Namamu siapa?",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Saya {name}. Wah, saya langsung masuk catatan, nih?",
+   "ko": "{name}예요. 와, 저 바로 수첩에 올라가는 거예요?",
+   "emotion": "shy",
+   "base": "Saya {name}. Wah, saya langsung masuk catatan, nih?",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Masuk, dong. Nomor satu hari ini.",
+   "ko": "올라가죠. 오늘의 일 번이에요.",
+   "emotion": "teasing",
+   "base": "Masuk, dong. Nomor satu hari ini.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "silakan duduk",
+   "ko": "앉으세요 — 자리를 권할 때"
+  },
+  {
+   "id": "kok bisa",
+   "ko": "어쩌다 그렇게 됐어요 — 뜻밖의 얘기에 이유를 물을 때"
+  },
+  {
+   "id": "Hati-hati, ya",
+   "ko": "조심하세요 — 걱정이나 장난 섞인 당부"
+  },
+  {
+   "id": "Berarti kita satu bus",
+   "ko": "그럼 우리 같은 버스네요 — 앞말에서 결론을 끌어낼 때(Berarti ~)"
+  },
+  {
+   "id": "Kayaknya iya",
+   "ko": "그런 것 같아요 — 확실하진 않지만 맞다고 할 때"
+  },
+  {
+   "id": "dari tadi",
+   "ko": "아까부터 — 계속 이어지던 일을 가리킬 때"
+  }
+ ],
+ "dictation": [
+  4,
+  10,
+  14
+ ],
+ "kick": "다시 만나고 싶은 사람 수첩에 오늘의 일 번으로 올라갔다. 내일 버스도 같다."
+}

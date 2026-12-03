@@ -1,0 +1,145 @@
+{
+ "id": "l2_09",
+ "level": "L2",
+ "part": "첫 만남",
+ "title": "영화보다 옆자리",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Filmnya hebat ya! Aku sampai nangis tadi.",
+   "ko": "영화 대단하지! 나 아까 울기까지 했어.",
+   "emotion": "excited",
+   "base": "Filmnya hebat ya! Aku sampai nangis tadi.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Jujur, aku bingung sama ceritanya dari awal.",
+   "ko": "솔직히 난 처음부터 내용이 헷갈렸어.",
+   "emotion": "flustered",
+   "base": "Jujur, aku bingung sama ceritanya dari awal.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Bingung? Kamu nggak ngerti bahasanya ya?",
+   "ko": "헷갈렸어? 말을 못 알아들은 거야?",
+   "emotion": "worried",
+   "base": "Bingung? Kamu nggak ngerti bahasanya ya?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bukan. Aku lebih sering lihat sebelah daripada layar.",
+   "ko": "아니. 화면보다 옆자리를 더 많이 봤거든.",
+   "emotion": "shy",
+   "base": "Bukan. Aku lebih sering lihat sebelah daripada layar.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Sebelah kamu kan aku. Emang ada apa?",
+   "ko": "네 옆자리는 나잖아. 뭐가 있었는데?",
+   "emotion": "surprised",
+   "base": "Sebelah kamu kan aku. Emang ada apa?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kamu nangisnya manis, aku jadi nggak fokus.",
+   "ko": "네가 우는 게 예뻐서 집중이 안 됐어.",
+   "emotion": "shy",
+   "base": "Kamu nangisnya manis, aku jadi nggak fokus.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Ih, bodoh! Aku benci mukaku kalau nangis.",
+   "ko": "어휴, 바보! 난 우는 내 얼굴 진짜 싫단 말이야.",
+   "emotion": "flustered",
+   "base": "Ih, bodoh! Aku benci mukaku kalau nangis.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nggak kok. Eh, popcorn tadi kamu yang bayar ya?",
+   "ko": "아니거든. 어, 아까 팝콘 네가 냈지?",
+   "emotion": "neutral",
+   "base": "Nggak kok. Eh, popcorn tadi kamu yang bayar ya?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Iya, jadi kamu punya utang sama aku.",
+   "ko": "응, 그러니까 너 나한테 빚 있어.",
+   "emotion": "teasing",
+   "base": "Iya, jadi kamu punya utang sama aku.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Oke, ntar aku traktir makan. Mau di mana?",
+   "ko": "좋아, 이따 밥 살게. 어디 갈래?",
+   "emotion": "cheerful",
+   "base": "Oke, ntar aku traktir makan. Mau di mana?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Nggak usah. Bayarnya mesti nonton lagi minggu depan.",
+   "ko": "됐어. 갚는 건 다음 주에 영화 한 번 더 보는 걸로 해.",
+   "emotion": "teasing",
+   "base": "Nggak usah. Bayarnya mesti nonton lagi minggu depan.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Wah, utang kayak gini aku suka.",
+   "ko": "와, 이런 빚은 나도 좋아.",
+   "emotion": "amused",
+   "base": "Wah, utang kayak gini aku suka.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Aku sampai nangis",
+   "ko": "울기까지 했어 — sampai 로 \"그 정도까지\"를 말할 때"
+  },
+  {
+   "id": "Emang ada apa",
+   "ko": "뭐가 있길래 — 까닭이 궁금해 되물을 때"
+  },
+  {
+   "id": "jadi nggak fokus",
+   "ko": "집중이 안 됐다 — 무언가에 정신이 팔렸을 때"
+  },
+  {
+   "id": "kamu punya utang sama aku",
+   "ko": "너 나한테 빚 있어 — 신세 진 걸 장난스럽게 짚을 때"
+  },
+  {
+   "id": "ntar aku traktir",
+   "ko": "이따 내가 살게 — 한턱내겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  6,
+  11
+ ],
+ "kick": "영화 내용을 모르는 까닭은 옆자리만 봤기 때문, 팝콘 빚은 다음 데이트로 갚기로 한다."
+}

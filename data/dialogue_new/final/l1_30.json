@@ -1,0 +1,101 @@
+{
+ "id": "l1_30",
+ "level": "L1",
+ "part": "SNS",
+ "title": "연못에 빠진 사람",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, videonya lucu banget! Perutku sakit.",
+   "ko": "Ayu, 영상 너무 웃겨! 배 아파.",
+   "emotion": "amused",
+   "base": "Ayu, videonya lucu banget! Perutku sakit.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kan! Yang jatuh di kolam itu.",
+   "ko": "그치! 연못에 빠지는 그 사람.",
+   "emotion": "amused",
+   "base": "Kan! Yang jatuh di kolam itu.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Iya! Siapa sih orang itu?",
+   "ko": "응! 그 사람 누구야?",
+   "emotion": "amused",
+   "base": "Iya! Siapa sih orang itu?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Hmm, coba lihat bajunya baik-baik.",
+   "ko": "음, 옷을 잘 한번 봐 봐.",
+   "emotion": "teasing",
+   "base": "Hmm, coba lihat bajunya baik-baik.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Tunggu. Itu kamu sendiri?",
+   "ko": "잠깐. 그거 너야?",
+   "emotion": "surprised",
+   "base": "Tunggu. Itu kamu sendiri?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya. Sepatuku sampai sekarang belum kembali.",
+   "ko": "응. 내 신발은 아직도 못 찾았어.",
+   "emotion": "amused",
+   "base": "Iya. Sepatuku sampai sekarang belum kembali.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kamu berani banget kirim ke aku.",
+   "ko": "이걸 나한테 보내다니 용감하다.",
+   "emotion": "amused",
+   "base": "Kamu berani banget kirim ke aku.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Makanya, jaga rahasia ini ya.",
+   "ko": "그러니까 이건 비밀로 해 줘.",
+   "emotion": "shy",
+   "base": "Makanya, jaga rahasia ini ya.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Perutku sakit",
+   "ko": "배 아파 — 너무 웃어서 배가 아플 때도 쓴다"
+  },
+  {
+   "id": "Siapa sih",
+   "ko": "대체 누구야 — 「의문사 + sih」로 궁금함을 실어 물을 때"
+  },
+  {
+   "id": "jaga rahasia",
+   "ko": "비밀을 지키다 — 남에게 말하지 말라고 부탁할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5,
+  6
+ ],
+ "kick": "연못에 빠지는 웃긴 영상 속 주인공이 보낸 사람 본인이다"
+}

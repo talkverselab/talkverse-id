@@ -1,0 +1,189 @@
+{
+ "id": "l3_20",
+ "level": "L3",
+ "part": "취미",
+ "title": "화면 시간 열한 시간",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, HP-ku isinya game doang. Ada aplikasi yang berguna nggak?",
+   "ko": "Ayu, 내 휴대폰엔 게임밖에 없어. 쓸 만한 앱 없을까?",
+   "emotion": "neutral",
+   "base": "Ayu, HP-ku isinya game doang. Ada aplikasi yang berguna nggak?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Banyak. Tanya aja, aku kan ahli soal beginian.",
+   "ko": "많지. 물어만 봐, 내가 이런 건 전문가잖아.",
+   "emotion": "cheerful",
+   "base": "Banyak. Tanya aja, aku kan ahli soal beginian.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aku sering nyasar kalau naik transportasi umum.",
+   "ko": "나 대중교통만 타면 자꾸 길을 잃어.",
+   "emotion": "sad",
+   "base": "Aku sering nyasar kalau naik transportasi umum.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Pakai yang ikonnya biru ini. Jadwal bus sama kereta ada semua.",
+   "ko": "이 파란 아이콘 앱 써 봐. 버스랑 기차 시간표가 다 나와.",
+   "emotion": "cheerful",
+   "base": "Pakai yang ikonnya biru ini. Jadwal bus sama kereta ada semua.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Wah, mantap. Kalau buat ngatur uang jajan?",
+   "ko": "와, 좋다. 용돈 관리하는 건?",
+   "emotion": "excited",
+   "base": "Wah, mantap. Kalau buat ngatur uang jajan?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Ada juga. Tiap belanja kamu catat, nanti kelihatan borosnya di mana.",
+   "ko": "그것도 있지. 살 때마다 적으면 어디서 돈이 새는지 보여.",
+   "emotion": "cheerful",
+   "base": "Ada juga. Tiap belanja kamu catat, nanti kelihatan borosnya di mana.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Hmm, yang itu kayaknya aku belum siap lihat.",
+   "ko": "음, 그건 아직 볼 마음의 준비가 안 됐어.",
+   "emotion": "worried",
+   "base": "Hmm, yang itu kayaknya aku belum siap lihat.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Harus berani, dong. Sini, aku pasangin sekalian.",
+   "ko": "용기를 내야지. 줘 봐, 내가 한꺼번에 깔아 줄게.",
+   "emotion": "amused",
+   "base": "Harus berani, dong. Sini, aku pasangin sekalian.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Eh, tunggu, jangan buka HP-ku dulu!",
+   "ko": "어, 잠깐, 내 휴대폰 아직 열지 마!",
+   "emotion": "shout",
+   "base": "Eh, tunggu, jangan buka HP-ku dulu!",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Astagfirullah, {name}. Waktu layar kamu sebelas jam sehari?",
+   "ko": "맙소사, {name}. 화면 켜 둔 시간이 하루에 열한 시간이야?",
+   "emotion": "shout",
+   "base": "Astagfirullah, {name}. Waktu layar kamu sebelas jam sehari?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Itu, anu, kemarin kan hari libur.",
+   "ko": "그게, 저기, 어제는 쉬는 날이었잖아.",
+   "emotion": "flustered",
+   "base": "Itu, anu, kemarin kan hari libur.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Ini rata-rata seminggu. Semua aplikasi kamu buka, kecuali aplikasi belajar.",
+   "ko": "이거 일주일 평균이야. 앱이란 앱은 다 열면서 공부 앱만 안 열었네.",
+   "emotion": "tsukkomi",
+   "base": "Ini rata-rata seminggu. Semua aplikasi kamu buka, kecuali aplikasi belajar.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Aduh, ketahuan. Jangan bilang siapa-siapa, ya.",
+   "ko": "아, 들켰다. 아무한테도 말하지 마.",
+   "emotion": "shy",
+   "base": "Aduh, ketahuan. Jangan bilang siapa-siapa, ya.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Oke, satu aplikasi lagi. Ini buat ngunci HP kamu.",
+   "ko": "좋아, 앱 하나만 더. 이건 네 휴대폰 잠그는 앱이야.",
+   "emotion": "stiff",
+   "base": "Oke, satu aplikasi lagi. Ini buat ngunci HP kamu.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Dikunci berapa lama? Satu jam?",
+   "ko": "얼마나 잠그는데? 한 시간?",
+   "emotion": "worried",
+   "base": "Dikunci berapa lama? Satu jam?",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Sampai kamu hafal jadwal bus.",
+   "ko": "네가 버스 시간표 다 외울 때까지.",
+   "emotion": "teasing",
+   "base": "Sampai kamu hafal jadwal bus.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Tanya aja",
+   "ko": "물어만 봐 — 뭐든 답해 주겠다고 할 때"
+  },
+  {
+   "id": "soal beginian",
+   "ko": "이런 쪽 일 — 어떤 분야를 뭉뚱그려 가리킬 때"
+  },
+  {
+   "id": "Wah, mantap",
+   "ko": "와, 좋다 — 마음에 쏙 들 때"
+  },
+  {
+   "id": "Harus berani, dong",
+   "ko": "용기를 내야지 — 망설이는 친구를 떠밀 때"
+  },
+  {
+   "id": "rata-rata",
+   "ko": "평균 — 평균을 말할 때"
+  },
+  {
+   "id": "Aduh, ketahuan",
+   "ko": "아, 들켰다 — 숨기던 게 드러났을 때"
+  },
+  {
+   "id": "Jangan bilang siapa-siapa",
+   "ko": "아무한테도 말하지 마 — 비밀을 지켜 달라고 할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  8,
+  12
+ ],
+ "kick": "쓸 만한 앱을 물었다가 하루 열한 시간 화면 기록을 들키고 휴대폰이 잠겼다."
+}

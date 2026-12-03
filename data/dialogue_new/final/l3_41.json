@@ -1,0 +1,185 @@
+{
+ "id": "l3_41",
+ "level": "L3",
+ "part": "생활",
+ "title": "반얀나무의 정령",
+ "b": "Pak Darto",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Malam begini enaknya cerita seram. Mau dengar cerita dari kampung saya?",
+   "ko": "이런 밤엔 무서운 얘기가 제격이지. 내 고향 얘기 들어 볼래요?",
+   "emotion": "cheerful",
+   "base": "Malam begini enaknya cerita seram. Mau dengar cerita dari kampung saya?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Mau, Pak! Tapi jangan terlalu seram ya, saya penakut.",
+   "ko": "좋아요, 아저씨! 그런데 너무 무섭게는 말고요, 제가 겁이 많아서요.",
+   "emotion": "worried",
+   "base": "Mau, Pak! Tapi jangan terlalu seram ya, saya penakut.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Dulu di kampung ada dukun tua, namanya Mbah Karto.",
+   "ko": "옛날에 마을에 늙은 무당이 있었어요, Karto 어르신이라고.",
+   "emotion": "neutral",
+   "base": "Dulu di kampung ada dukun tua, namanya Mbah Karto.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dukun? Beliau bisa menyembuhkan orang sakit, Pak?",
+   "ko": "무당이요? 그분이 아픈 사람을 낫게 할 수 있었어요?",
+   "emotion": "surprised",
+   "base": "Dukun? Beliau bisa menyembuhkan orang sakit, Pak?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Katanya begitu. Pakde saya pernah diobati beliau waktu menderita demam lama.",
+   "ko": "그렇다더군요. 우리 큰아버지가 열병으로 오래 고생할 때 그분한테 치료받았어요.",
+   "emotion": "neutral",
+   "base": "Katanya begitu. Pakde saya pernah diobati beliau waktu menderita demam lama.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Terus sembuh? Atau cuma kabar yang disebar orang kampung?",
+   "ko": "그래서 나았어요? 아니면 마을 사람들이 퍼뜨린 소문일 뿐이에요?",
+   "emotion": "teasing",
+   "base": "Terus sembuh? Atau cuma kabar yang disebar orang kampung?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sembuh. Tapi Emak saya bilang, itu karena Pakde rajin minum jamu.",
+   "ko": "나았지. 그런데 우리 엄마는 큰아버지가 약초물을 열심히 마셔서라고 하셨어요.",
+   "emotion": "amused",
+   "base": "Sembuh. Tapi Emak saya bilang, itu karena Pakde rajin minum jamu.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Emak Bapak pintar. Terus cerita seramnya di mana?",
+   "ko": "어머님이 현명하시네요. 그럼 무서운 대목은 어디예요?",
+   "emotion": "amused",
+   "base": "Emak Bapak pintar. Terus cerita seramnya di mana?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami.",
+   "ko": "사람들 말이, 우리 집안이 물려받은 땅의 반얀나무에 정령이 산다는 거예요.",
+   "emotion": "stiff",
+   "base": "Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aduh. Wujudnya seperti apa? Bapak pernah lihat arwah atau jin itu?",
+   "ko": "아이고. 어떻게 생겼는데요? 아저씨는 그 혼령이나 정령을 본 적 있어요?",
+   "emotion": "worried",
+   "base": "Aduh. Wujudnya seperti apa? Bapak pernah lihat arwah atau jin itu?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Pernah dengar suaranya. Hai, engkau anak kecil, pulanglah sebelum magrib!",
+   "ko": "목소리는 들어 봤지. 얘, 그대 어린아이야, 해 지기 전에 돌아가거라!",
+   "emotion": "shout",
+   "base": "Pernah dengar suaranya. Hai, engkau anak kecil, pulanglah sebelum magrib!",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Seram banget! Terus Bapak lari pulang?",
+   "ko": "진짜 무섭다! 그래서 집으로 뛰어가셨어요?",
+   "emotion": "surprised",
+   "base": "Seram banget! Terus Bapak lari pulang?",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Lari kencang. Sampai rumah saya teriak, Kek, Nek, ada jin di pohon!",
+   "ko": "냅다 뛰었지. 집에 와서 소리쳤어요, 할아버지, 할머니, 나무에 정령이 있어요!",
+   "emotion": "excited",
+   "base": "Lari kencang. Sampai rumah saya teriak, Kek, Nek, ada jin di pohon!",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Terus kakek dan nenek Bapak bilang apa?",
+   "ko": "그래서 할아버지 할머니가 뭐라고 하셨어요?",
+   "emotion": "excited",
+   "base": "Terus kakek dan nenek Bapak bilang apa?",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Nenek ketawa. Ternyata Kakek mengikat kain putih di pohon, lalu sembunyi.",
+   "ko": "할머니가 웃으셨어. 알고 보니 할아버지가 나무에 흰 천을 묶어 놓고 숨어 계셨던 거야.",
+   "emotion": "amused",
+   "base": "Nenek ketawa. Ternyata Kakek mengikat kain putih di pohon, lalu sembunyi.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Jadi jinnya kakek Bapak sendiri!",
+   "ko": "그럼 정령이 아저씨 할아버지셨네요!",
+   "emotion": "tsukkomi",
+   "base": "Jadi jinnya kakek Bapak sendiri!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Malam begini enaknya",
+   "ko": "이런 밤엔 ~이 제격이지 — 지금 분위기에 딱 맞는 걸 권할 때"
+  },
+  {
+   "id": "saya penakut",
+   "ko": "제가 겁이 많아요 — 무서운 걸 못 본다고 미리 말할 때"
+  },
+  {
+   "id": "Katanya begitu",
+   "ko": "그렇다고들 해요 — 들은 얘기라 확실치 않을 때"
+  },
+  {
+   "id": "Kata orang",
+   "ko": "사람들 말로는 — 떠도는 얘기를 전할 때"
+  },
+  {
+   "id": "sebelum magrib",
+   "ko": "해 지기 전에 — 저녁 기도 시간 전, 아이들을 집에 부르는 때"
+  },
+  {
+   "id": "Ternyata",
+   "ko": "알고 보니 — 뜻밖의 사실이 드러날 때"
+  }
+ ],
+ "dictation": [
+  5,
+  9,
+  15
+ ],
+ "kick": "해 지기 전에 돌아가라던 정령의 정체는, 손주 일찍 들어오게 하려던 할아버지."
+}

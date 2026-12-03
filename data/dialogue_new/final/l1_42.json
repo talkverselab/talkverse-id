@@ -1,0 +1,101 @@
+{
+ "id": "l1_42",
+ "level": "L1",
+ "part": "격식",
+ "title": "빨간 신발의 주인",
+ "b": "Bu Sri",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Anak-anak, mohon sepatu disimpan supaya teras rapi.",
+   "ko": "얘들아, 현관이 깔끔하도록 신발은 넣어 두렴.",
+   "emotion": "polite",
+   "base": "Anak-anak, mohon sepatu disimpan supaya teras rapi.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Baik, Bu. Saya paham dan mohon maaf.",
+   "ko": "네, 아주머니. 알겠습니다, 죄송해요.",
+   "emotion": "polite",
+   "base": "Baik, Bu. Saya paham dan mohon maaf.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Ibu tahu bahwa kalian semua sangat sibuk.",
+   "ko": "너희 모두 아주 바쁘다는 건 아줌마도 안단다.",
+   "emotion": "gentle",
+   "base": "Ibu tahu bahwa kalian semua sangat sibuk.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Tetapi sepatu merah itu bukan milik saya, Bu.",
+   "ko": "그런데 그 빨간 신발은 제 것이 아니에요, 아주머니.",
+   "emotion": "flustered",
+   "base": "Tetapi sepatu merah itu bukan milik saya, Bu.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Namun sepatu itu selalu ada di depan kamarmu.",
+   "ko": "하지만 그 신발은 늘 네 방 앞에 있던걸.",
+   "emotion": "stiff",
+   "base": "Namun sepatu itu selalu ada di depan kamarmu.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Mohon diperiksa dahulu agar tidak salah, Bu.",
+   "ko": "틀리지 않게 먼저 확인해 주세요, 아주머니.",
+   "emotion": "polite",
+   "base": "Mohon diperiksa dahulu agar tidak salah, Bu.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Aduh, maaf! Ternyata itu milik Ibu sendiri.",
+   "ko": "아이고, 미안! 알고 보니 아줌마 거였네.",
+   "emotion": "flustered",
+   "base": "Aduh, maaf! Ternyata itu milik Ibu sendiri.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Pantas sepatunya cantik sekali, Bu!",
+   "ko": "어쩐지 신발이 참 예쁘더라고요!",
+   "emotion": "amused",
+   "base": "Pantas sepatunya cantik sekali, Bu!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Saya paham",
+   "ko": "알겠습니다 — 공지나 설명을 이해했다고 정중히 답할 때"
+  },
+  {
+   "id": "bukan milik saya",
+   "ko": "제 것이 아니에요 — 물건 주인이 내가 아니라고 밝힐 때"
+  },
+  {
+   "id": "agar tidak salah",
+   "ko": "틀리지 않도록 — 확인을 부탁하는 까닭을 댈 때"
+  }
+ ],
+ "dictation": [
+  3,
+  4,
+  6
+ ],
+ "kick": "치우라던 빨간 신발의 주인이 바로 공지를 올린 Bu Sri 본인."
+}

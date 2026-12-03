@@ -1,0 +1,189 @@
+{
+ "id": "l3_16",
+ "level": "L3",
+ "part": "취미",
+ "title": "표는 이미 두 장",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, Sabtu ini kamu ada acara nggak?",
+   "ko": "Ayu, 이번 토요일에 약속 있어?",
+   "emotion": "shy",
+   "base": "Ayu, Sabtu ini kamu ada acara nggak?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Sabtu? Siangnya aku antar bahan masakan ke rumah nenek. Kenapa?",
+   "ko": "토요일? 낮에 할머니 댁에 요리 재료 갖다 드려야 해. 왜?",
+   "emotion": "neutral",
+   "base": "Sabtu? Siangnya aku antar bahan masakan ke rumah nenek. Kenapa?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Ada film baru, ceritanya tentang chef muda. Katanya bagus.",
+   "ko": "새 영화가 나왔는데, 젊은 셰프 이야기래. 재밌다더라.",
+   "emotion": "cheerful",
+   "base": "Ada film baru, ceritanya tentang chef muda. Katanya bagus.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Oh, film yang itu. Kamu mau ngajak aku nonton?",
+   "ko": "아, 그 영화. 나한테 같이 보자는 거야?",
+   "emotion": "teasing",
+   "base": "Oh, film yang itu. Kamu mau ngajak aku nonton?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Iya, kalau kamu mau. Aku yang beli tiketnya.",
+   "ko": "응, 너만 괜찮으면. 표는 내가 살게.",
+   "emotion": "shy",
+   "base": "Iya, kalau kamu mau. Aku yang beli tiketnya.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aduh, sayang banget. Kayaknya nggak bisa, deh.",
+   "ko": "아, 너무 아쉽다. 안 될 것 같아.",
+   "emotion": "sad",
+   "base": "Aduh, sayang banget. Kayaknya nggak bisa, deh.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Oh, gitu. Ya sudah, nggak apa-apa, kok.",
+   "ko": "아, 그렇구나. 그래, 괜찮아.",
+   "emotion": "sad",
+   "base": "Oh, gitu. Ya sudah, nggak apa-apa, kok.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Soalnya aku sudah beli tiketnya. Dua.",
+   "ko": "왜냐면 표는 내가 벌써 샀거든. 두 장.",
+   "emotion": "teasing",
+   "base": "Soalnya aku sudah beli tiketnya. Dua.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Dua? Kamu mau nonton sama siapa?",
+   "ko": "두 장? 누구랑 보려고?",
+   "emotion": "worried",
+   "base": "Dua? Kamu mau nonton sama siapa?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Sama kamu, lah. Aku baru mau ngajak, eh, keduluan.",
+   "ko": "너랑이지. 내가 막 말하려던 참인데 네가 선수 쳤잖아.",
+   "emotion": "amused",
+   "base": "Sama kamu, lah. Aku baru mau ngajak, eh, keduluan.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Ya ampun, Ayu. Aku sudah lemas duluan tadi.",
+   "ko": "세상에, Ayu. 나 방금 다리에 힘 다 풀렸잖아.",
+   "emotion": "flustered",
+   "base": "Ya ampun, Ayu. Aku sudah lemas duluan tadi.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Maaf, maaf. Habis mukamu lucu banget pas tegang.",
+   "ko": "미안, 미안. 너 긴장한 얼굴이 너무 귀여워서.",
+   "emotion": "amused",
+   "base": "Maaf, maaf. Habis mukamu lucu banget pas tegang.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Jahat. Jadi Sabtu jam berapa? Kita naik taksi aja, ya.",
+   "ko": "못됐어. 그래서 토요일 몇 시? 우리 택시 타고 가자.",
+   "emotion": "cheerful",
+   "base": "Jahat. Jadi Sabtu jam berapa? Kita naik taksi aja, ya.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Jam tujuh. Nanti aku kirim alamat rumah nenek, jemput di sana.",
+   "ko": "일곱 시. 이따 할머니 댁 주소 보낼게, 거기로 데리러 와.",
+   "emotion": "cheerful",
+   "base": "Jam tujuh. Nanti aku kirim alamat rumah nenek, jemput di sana.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Siap. Sekalian aku kenalan sama nenekmu, ya.",
+   "ko": "알았어. 간 김에 할머니께 인사도 드릴게.",
+   "emotion": "teasing",
+   "base": "Siap. Sekalian aku kenalan sama nenekmu, ya.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Boleh, tapi siap-siap disuruh makan tiga piring.",
+   "ko": "좋아, 대신 밥 세 그릇 먹을 각오는 하고 와.",
+   "emotion": "amused",
+   "base": "Boleh, tapi siap-siap disuruh makan tiga piring.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "ada acara nggak",
+   "ko": "약속 있어? — 데이트나 약속을 잡기 전에"
+  },
+  {
+   "id": "kalau kamu mau",
+   "ko": "너만 괜찮으면 — 조심스럽게 권할 때"
+  },
+  {
+   "id": "sayang banget",
+   "ko": "너무 아쉽다 — 안타까울 때"
+  },
+  {
+   "id": "Kayaknya nggak bisa",
+   "ko": "안 될 것 같아 — 부드럽게 거절할 때"
+  },
+  {
+   "id": "Oh, gitu",
+   "ko": "아, 그렇구나 — 실망을 감추며 받아들일 때"
+  },
+  {
+   "id": "Sama kamu, lah",
+   "ko": "당연히 너랑이지 — 뻔한 걸 묻는다고 답할 때(~, lah)"
+  },
+  {
+   "id": "siap-siap",
+   "ko": "각오해, 준비해 — 다가올 일을 미리 일러 줄 때"
+  }
+ ],
+ "dictation": [
+  2,
+  10,
+  14
+ ],
+ "kick": "거절당한 줄 알고 풀이 죽었는데, 상대가 먼저 표 두 장을 사 놨다."
+}

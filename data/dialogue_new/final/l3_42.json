@@ -1,0 +1,185 @@
+{
+ "id": "l3_42",
+ "level": "L3",
+ "part": "학교·일",
+ "title": "마지막에 안 사람",
+ "b": "동료",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, data klien untuk rapat siang ini sudah siap?",
+   "ko": "{name} 씨, 오늘 오후 회의에 쓸 고객 자료는 준비됐나요?",
+   "emotion": "polite",
+   "base": "{name}, data klien untuk rapat siang ini sudah siap?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Sedang dalam proses, Kak. Informasi dari pihak klien belum lengkap.",
+   "ko": "진행 중이에요, 선배님. 고객 쪽에서 온 정보가 아직 다 안 왔어요.",
+   "emotion": "worried",
+   "base": "Sedang dalam proses, Kak. Informasi dari pihak klien belum lengkap.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aduh. Ketua tim ingin semua data serta laporannya sebelum pukul dua.",
+   "ko": "이런. 팀장님이 두 시 전까지 자료랑 보고서를 다 달라고 하셨어요.",
+   "emotion": "worried",
+   "base": "Aduh. Ketua tim ingin semua data serta laporannya sebelum pukul dua.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Baik, saya segera tindak lanjuti. Siapa saja yang terlibat dalam rapat?",
+   "ko": "네, 바로 처리하겠습니다. 회의에는 어느 분들이 들어오시나요?",
+   "emotion": "polite",
+   "base": "Baik, saya segera tindak lanjuti. Siapa saja yang terlibat dalam rapat?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pihak klien, wakil direktur, serta tim layanan pelanggan.",
+   "ko": "고객 측, 부사장님, 그리고 고객 서비스 팀이에요.",
+   "emotion": "neutral",
+   "base": "Pihak klien, wakil direktur, serta tim layanan pelanggan.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Wakil direktur juga hadir? Apakah ia sudah menerima informasinya?",
+   "ko": "부사장님도 오세요? 그분은 정보를 이미 받으셨나요?",
+   "emotion": "surprised",
+   "base": "Wakil direktur juga hadir? Apakah ia sudah menerima informasinya?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sudah. Ia justru meminta lokasi rapat dipindahkan.",
+   "ko": "받으셨어요. 오히려 회의 장소를 옮겨 달라고 하셨어요.",
+   "emotion": "stiff",
+   "base": "Sudah. Ia justru meminta lokasi rapat dipindahkan.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Dipindahkan? Lokasi barunya di mana, Kak?",
+   "ko": "옮긴다고요? 새 장소가 어디예요, 선배님?",
+   "emotion": "surprised",
+   "base": "Dipindahkan? Lokasi barunya di mana, Kak?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Di balai warga, karena proyek ini melibatkan masyarakat sekitar.",
+   "ko": "주민 회관이에요, 이번 사업이 주변 지역 주민과 관련돼 있어서요.",
+   "emotion": "neutral",
+   "base": "Di balai warga, karena proyek ini melibatkan masyarakat sekitar.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Saya mengerti. Mohon tunggu, datanya sedang saya periksa sekali lagi.",
+   "ko": "알겠습니다. 잠시만요, 자료를 한 번 더 확인하고 있어요.",
+   "emotion": "polite",
+   "base": "Saya mengerti. Mohon tunggu, datanya sedang saya periksa sekali lagi.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Tolong cepat ya. Klien ini sangat memperhatikan kualitas layanan kita.",
+   "ko": "서둘러 주세요. 이 고객은 우리 서비스 품질을 아주 꼼꼼히 봐요.",
+   "emotion": "worried",
+   "base": "Tolong cepat ya. Klien ini sangat memperhatikan kualitas layanan kita.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Selesai, Kak. Tetapi ada satu nama yang belum saya kenal di daftar ini.",
+   "ko": "끝났어요, 선배님. 그런데 이 명단에 제가 모르는 이름이 하나 있어요.",
+   "emotion": "flustered",
+   "base": "Selesai, Kak. Tetapi ada satu nama yang belum saya kenal di daftar ini.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Nama siapa? Coba saya lihat daftarnya.",
+   "ko": "누구 이름이요? 명단 좀 볼게요.",
+   "emotion": "neutral",
+   "base": "Nama siapa? Coba saya lihat daftarnya.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Di sini tertulis, wakil ketua proyek adalah saya sendiri.",
+   "ko": "여기에 사업 부책임자가 바로 저라고 적혀 있어요.",
+   "emotion": "surprised",
+   "base": "Di sini tertulis, wakil ketua proyek adalah saya sendiri.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Betul. Ketua tim memilih kamu tadi pagi. Selamat!",
+   "ko": "맞아요. 팀장님이 오늘 아침에 {name} 씨를 뽑으셨어요. 축하해요!",
+   "emotion": "cheerful",
+   "base": "Betul. Ketua tim memilih kamu tadi pagi. Selamat!",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Kenapa saya orang terakhir yang tahu?",
+   "ko": "왜 제가 제일 마지막에 아는 거죠?",
+   "emotion": "tsukkomi",
+   "base": "Kenapa saya orang terakhir yang tahu?",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Sedang dalam proses",
+   "ko": "진행 중입니다 — 일이 아직 끝나지 않았다고 보고할 때"
+  },
+  {
+   "id": "saya segera tindak lanjuti",
+   "ko": "바로 처리하겠습니다 — 지시를 받고 후속 조치를 약속할 때"
+  },
+  {
+   "id": "Siapa saja yang terlibat",
+   "ko": "어느 분들이 관련돼 있나요 — 참석자·관계자를 물을 때"
+  },
+  {
+   "id": "Saya mengerti",
+   "ko": "알겠습니다 — 설명을 이해했다고 격식 있게 답할 때"
+  },
+  {
+   "id": "Mohon tunggu",
+   "ko": "잠시만 기다려 주세요 — 정중하게 시간을 달라고 할 때"
+  },
+  {
+   "id": "Coba saya lihat",
+   "ko": "제가 좀 볼게요 — 직접 확인하겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  9
+ ],
+ "kick": "급하게 챙기던 회의 명단에서, 부책임자 자리에 적힌 자기 이름을 발견한 A."
+}

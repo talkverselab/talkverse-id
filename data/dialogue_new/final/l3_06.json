@@ -1,0 +1,180 @@
+{
+ "id": "l3_06",
+ "level": "L3",
+ "part": "만남",
+ "title": "자리 잘못 앉은 인연",
+ "b": "행인",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Permisi, Kak. Numpang tanya, stasiun ke arah mana, ya?",
+   "ko": "실례합니다. 말씀 좀 물을게요, 역이 어느 쪽이죠?",
+   "emotion": "polite",
+   "base": "Permisi, Kak. Numpang tanya, stasiun ke arah mana, ya?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Oh, stasiun. Bapak lurus aja, nanti lewat kampus, terus belok kiri.",
+   "ko": "아, 역이요. 쭉 가시다가 대학교 지나서 왼쪽으로 도세요.",
+   "emotion": "polite",
+   "base": "Oh, stasiun. Bapak lurus aja, nanti lewat kampus, terus belok kiri.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Kira-kira jauh nggak, Kak? Saya agak buru-buru.",
+   "ko": "많이 먼가요? 제가 좀 급해서요.",
+   "emotion": "worried",
+   "base": "Kira-kira jauh nggak, Kak? Saya agak buru-buru.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Jalan kaki sekitar lima belas menit, Pak.",
+   "ko": "걸어서 십오 분쯤 걸려요.",
+   "emotion": "neutral",
+   "base": "Jalan kaki sekitar lima belas menit, Pak.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Waduh, lima belas menit. Kereta istri saya sebentar lagi sampai.",
+   "ko": "아이고, 십오 분. 집사람 기차가 곧 도착하는데.",
+   "emotion": "worried",
+   "base": "Waduh, lima belas menit. Kereta istri saya sebentar lagi sampai.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Oh, mau jemput istri. Pantas Bapak bawa bunga.",
+   "ko": "아, 사모님 마중 가시는군요. 어쩐지 꽃을 드셨더라고요.",
+   "emotion": "amused",
+   "base": "Oh, mau jemput istri. Pantas Bapak bawa bunga.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Iya, hari ini hari khusus. Dulu kami kenalan di stasiun itu.",
+   "ko": "네, 오늘이 특별한 날이라서요. 옛날에 그 역에서 처음 만났거든요.",
+   "emotion": "shy",
+   "base": "Iya, hari ini hari khusus. Dulu kami kenalan di stasiun itu.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Wah, kisahnya romantis banget, Pak.",
+   "ko": "와, 사연이 정말 로맨틱하네요.",
+   "emotion": "excited",
+   "base": "Wah, kisahnya romantis banget, Pak.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Romantis apanya. Dulu saya salah duduk di kursi dia, terus dimarahi.",
+   "ko": "로맨틱은 무슨. 내가 그 사람 자리에 잘못 앉았다가 혼났어요.",
+   "emotion": "amused",
+   "base": "Romantis apanya. Dulu saya salah duduk di kursi dia, terus dimarahi.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Lho, dimarahi kok malah jadi suami istri, Pak?",
+   "ko": "네? 혼나셨는데 어떻게 부부가 되셨어요?",
+   "emotion": "surprised",
+   "base": "Lho, dimarahi kok malah jadi suami istri, Pak?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ya begitulah jodoh, Kak. Aduh, saya harus cepat.",
+   "ko": "인연이 다 그런 거죠. 아이고, 서둘러야겠네.",
+   "emotion": "gentle",
+   "base": "Ya begitulah jodoh, Kak. Aduh, saya harus cepat.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ayo, Pak, saya anter aja. Saya tahu jalan pintas.",
+   "ko": "가시죠, 제가 모셔다드릴게요. 지름길을 알아요.",
+   "emotion": "cheerful",
+   "base": "Ayo, Pak, saya anter aja. Saya tahu jalan pintas.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Wah, terima kasih banyak. Kakak baik sekali.",
+   "ko": "아이고, 정말 고맙습니다. 참 친절하시네요.",
+   "emotion": "gentle",
+   "base": "Wah, terima kasih banyak. Kakak baik sekali.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Sama-sama, Pak. Yang penting Bapak jangan salah kursi lagi.",
+   "ko": "별말씀을요. 이번엔 자리만 잘못 앉지 마세요.",
+   "emotion": "teasing",
+   "base": "Sama-sama, Pak. Yang penting Bapak jangan salah kursi lagi.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Kali ini saya salah jalan saja cukup.",
+   "ko": "이번엔 길 잘못 든 걸로 충분합니다.",
+   "emotion": "amused",
+   "base": "Kali ini saya salah jalan saja cukup.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Numpang tanya",
+   "ko": "말씀 좀 물을게요 — 모르는 사람에게 길을 물을 때 첫마디"
+  },
+  {
+   "id": "Kira-kira jauh nggak",
+   "ko": "많이 먼가요 — 거리나 시간을 어림잡아 물을 때"
+  },
+  {
+   "id": "sebentar lagi sampai",
+   "ko": "곧 도착해요 — 금방 온다고 할 때"
+  },
+  {
+   "id": "Romantis apanya",
+   "ko": "로맨틱은 무슨 — 상대 말을 웃으며 부정할 때(~ apanya)"
+  },
+  {
+   "id": "Ya begitulah jodoh",
+   "ko": "인연이 다 그런 거죠 — 뜻밖의 만남을 두고 하는 굳은 말"
+  },
+  {
+   "id": "jalan pintas",
+   "ko": "지름길 — 빠른 길을 안다고 할 때"
+  },
+  {
+   "id": "Sama-sama",
+   "ko": "별말씀을요 — 고맙다는 말에 답할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  9
+ ],
+ "kick": "로맨틱한 첫 만남의 진실은 남의 자리에 앉았다가 혼난 일."
+}

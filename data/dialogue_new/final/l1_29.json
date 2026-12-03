@@ -1,0 +1,101 @@
+{
+ "id": "l1_29",
+ "level": "L1",
+ "part": "SNS",
+ "title": "거울은 못 속여",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, fotonya bagus. Kelihatan bahagia banget.",
+   "ko": "{name}, 사진 좋다. 엄청 행복해 보여.",
+   "emotion": "cheerful",
+   "base": "{name}, fotonya bagus. Kelihatan bahagia banget.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Makasih! Itu di kamar baruku.",
+   "ko": "고마워! 거기 내 새 방이야.",
+   "emotion": "cheerful",
+   "base": "Makasih! Itu di kamar baruku.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Kamarnya rapi ya, aku iri.",
+   "ko": "방이 깔끔하네, 부럽다.",
+   "emotion": "gentle",
+   "base": "Kamarnya rapi ya, aku iri.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Soalnya cuma rapi di foto.",
+   "ko": "사진에서만 깔끔한 거라서.",
+   "emotion": "shy",
+   "base": "Soalnya cuma rapi di foto.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Maksudnya? Aslinya berantakan?",
+   "ko": "무슨 말이야? 실제론 엉망이야?",
+   "emotion": "surprised",
+   "base": "Maksudnya? Aslinya berantakan?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Semua barang kudorong ke belakang kamera.",
+   "ko": "짐을 전부 카메라 뒤로 밀어 놨어.",
+   "emotion": "flustered",
+   "base": "Semua barang kudorong ke belakang kamera.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Pantas, tumpukan bajunya kelihatan di cermin.",
+   "ko": "어쩐지, 거울에 옷 더미가 보이더라.",
+   "emotion": "teasing",
+   "base": "Pantas, tumpukan bajunya kelihatan di cermin.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Aduh! Fotonya bakal kuhapus sekarang!",
+   "ko": "악! 그 사진 지금 지울 거야!",
+   "emotion": "flustered",
+   "base": "Aduh! Fotonya bakal kuhapus sekarang!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "aku iri",
+   "ko": "부럽다 — 상대가 가진 게 부러울 때"
+  },
+  {
+   "id": "Maksudnya?",
+   "ko": "무슨 말이야? — 상대 말뜻을 되물을 때"
+  },
+  {
+   "id": "Pantas",
+   "ko": "어쩐지 — 이유를 알고 고개를 끄덕일 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  8
+ ],
+ "kick": "짐을 카메라 뒤로 숨겼지만 거울에 옷 더미가 다 비쳤다"
+}

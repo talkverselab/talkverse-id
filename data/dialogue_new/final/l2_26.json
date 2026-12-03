@@ -1,0 +1,145 @@
+{
+ "id": "l2_26",
+ "level": "L2",
+ "part": "다툼",
+ "title": "문 앞의 마르타박",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, kamu masih marah sama aku?",
+   "ko": "{name}, 아직 나한테 화났어?",
+   "emotion": "worried",
+   "base": "{name}, kamu masih marah sama aku?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Menurut kamu sendiri gimana, Raka?",
+   "ko": "네가 보기엔 어떨 것 같아, Raka?",
+   "emotion": "annoyed",
+   "base": "Menurut kamu sendiri gimana, Raka?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aku tahu aku salah. Aku emang nggak sempurna.",
+   "ko": "내가 잘못한 거 알아. 난 원래 부족한 사람이야.",
+   "emotion": "sad",
+   "base": "Aku tahu aku salah. Aku emang nggak sempurna.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Kemarin kamu tega banget ngomong gitu.",
+   "ko": "어제 어떻게 그런 말을 할 수가 있어.",
+   "emotion": "sad",
+   "base": "Kemarin kamu tega banget ngomong gitu.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Maaf. Semalam aku kayak hantu, mondar-mandir nggak tidur.",
+   "ko": "미안해. 어젯밤엔 귀신처럼 서성이면서 한숨도 못 잤어.",
+   "emotion": "worried",
+   "base": "Maaf. Semalam aku kayak hantu, mondar-mandir nggak tidur.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aku juga. Tapi aku malas lihat muka kamu dulu.",
+   "ko": "나도. 근데 당분간 네 얼굴 보기 싫어.",
+   "emotion": "annoyed",
+   "base": "Aku juga. Tapi aku malas lihat muka kamu dulu.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Yah, berarti aku harus pindah dari depan pintumu?",
+   "ko": "아, 그럼 나 네 문 앞에서 비켜야 해?",
+   "emotion": "flustered",
+   "base": "Yah, berarti aku harus pindah dari depan pintumu?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Hah? Jangan bercanda! Coba aku periksa dulu.",
+   "ko": "뭐? 장난치지 마! 내가 확인해 볼게.",
+   "emotion": "surprised",
+   "base": "Hah? Jangan bercanda! Coba aku periksa dulu.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Aku bawa martabak. Sama kunci kamu yang ketinggalan.",
+   "ko": "마르타박 사 왔어. 네가 두고 간 열쇠도.",
+   "emotion": "gentle",
+   "base": "Aku bawa martabak. Sama kunci kamu yang ketinggalan.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kunciku? Pantas dari tadi aku cari-cari!",
+   "ko": "내 열쇠? 어쩐지 아까부터 찾아도 없더라!",
+   "emotion": "surprised",
+   "base": "Kunciku? Pantas dari tadi aku cari-cari!",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Bukain dong. Di luar ada anjing galak, nih.",
+   "ko": "문 좀 열어 줘. 밖에 사나운 개가 있어.",
+   "emotion": "worried",
+   "base": "Bukain dong. Di luar ada anjing galak, nih.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Masuk cepat! Tapi martabaknya masuk duluan ya.",
+   "ko": "빨리 들어와! 근데 마르타박이 먼저 들어오는 거야.",
+   "emotion": "amused",
+   "base": "Masuk cepat! Tapi martabaknya masuk duluan ya.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "kamu masih marah sama aku",
+   "ko": "아직 나한테 화났어 — 다툰 뒤 조심스럽게 말을 걸 때"
+  },
+  {
+   "id": "Aku tahu aku salah",
+   "ko": "내가 잘못한 거 알아 — 잘못을 인정하며 화해를 청할 때"
+  },
+  {
+   "id": "tega banget",
+   "ko": "어떻게 그럴 수가 있어 — 모진 말이나 행동에 서운할 때"
+  },
+  {
+   "id": "Jangan bercanda",
+   "ko": "장난치지 마 — 믿기지 않는 말을 들었을 때"
+  },
+  {
+   "id": "Bukain dong",
+   "ko": "좀 열어 줘 — 문이나 뚜껑을 열어 달라고 조를 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5,
+  9
+ ],
+ "kick": "얼굴 보기 싫다는 답장을 문 앞에서 읽은 Raka — 손에는 마르타박과 A 의 열쇠가 들려 있다."
+}

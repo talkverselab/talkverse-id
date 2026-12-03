@@ -1,0 +1,189 @@
+{
+ "id": "l3_39",
+ "level": "L3",
+ "part": "생활",
+ "title": "약사님도 같은 증상",
+ "b": "약사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Selamat sore, Bu, leher saya kaku dan kepala pusing.",
+   "ko": "안녕하세요, 목이 뻣뻣하고 머리가 어지러워요.",
+   "emotion": "polite",
+   "base": "Selamat sore, Bu, leher saya kaku dan kepala pusing.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Sudah berapa hari begitu, Kak?",
+   "ko": "그런 지 며칠 됐어요?",
+   "emotion": "polite",
+   "base": "Sudah berapa hari begitu, Kak?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Dua hari, Bu, meski sudah tidur tetap pegal.",
+   "ko": "이틀이요, 자고 일어나도 계속 뻐근해요.",
+   "emotion": "sad",
+   "base": "Dua hari, Bu, meski sudah tidur tetap pegal.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tidurnya jam berapa biasanya, Kak?",
+   "ko": "보통 몇 시에 주무세요?",
+   "emotion": "neutral",
+   "base": "Tidurnya jam berapa biasanya, Kak?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Jam tiga pagi, Bu, saya nonton drama sambil tiduran.",
+   "ko": "새벽 세 시요, 누워서 드라마를 봐서요.",
+   "emotion": "shy",
+   "base": "Jam tiga pagi, Bu, saya nonton drama sambil tiduran.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nah, itu dia penyebabnya, bukan penyakit.",
+   "ko": "아, 그게 원인이네요, 병이 아니라.",
+   "emotion": "amused",
+   "base": "Nah, itu dia penyebabnya, bukan penyakit.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tapi ada obatnya, kan, Bu?",
+   "ko": "그래도 약은 있죠?",
+   "emotion": "worried",
+   "base": "Tapi ada obatnya, kan, Bu?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ada koyo sama obat pegal, batasnya tiga hari saja.",
+   "ko": "파스랑 근육통 약 있어요, 딱 사흘까지만 드세요.",
+   "emotion": "polite",
+   "base": "Ada koyo sama obat pegal, batasnya tiga hari saja.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Boleh digabung sama vitamin, Bu?",
+   "ko": "비타민이랑 같이 먹어도 돼요?",
+   "emotion": "polite",
+   "base": "Boleh digabung sama vitamin, Bu?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Boleh, tapi obat utamanya tidur sebelum jam sebelas.",
+   "ko": "돼요, 그런데 제일 좋은 약은 열한 시 전에 자는 거예요.",
+   "emotion": "gentle",
+   "base": "Boleh, tapi obat utamanya tidur sebelum jam sebelas.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aduh, susah, Bu, dramanya lagi seru-serunya.",
+   "ko": "아, 어려워요, 드라마가 지금 한창 재밌거든요.",
+   "emotion": "flustered",
+   "base": "Aduh, susah, Bu, dramanya lagi seru-serunya.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Yang ceritanya dokter jatuh cinta sama tetangganya itu?",
+   "ko": "의사가 이웃이랑 사랑에 빠지는 그 얘기요?",
+   "emotion": "excited",
+   "base": "Yang ceritanya dokter jatuh cinta sama tetangganya itu?",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Lho, Ibu nonton juga?",
+   "ko": "어, 약사님도 보세요?",
+   "emotion": "surprised",
+   "base": "Lho, Ibu nonton juga?",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Makanya leher saya juga pakai koyo, nih.",
+   "ko": "그래서 내 목에도 파스 붙였잖아요.",
+   "emotion": "amused",
+   "base": "Makanya leher saya juga pakai koyo, nih.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Kalau begitu koyonya dua bungkus, Bu, satu buat Ibu.",
+   "ko": "그럼 파스 두 봉지요, 하나는 약사님 거요.",
+   "emotion": "teasing",
+   "base": "Kalau begitu koyonya dua bungkus, Bu, satu buat Ibu.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Jangan kasih bocoran episode terakhir, ya.",
+   "ko": "마지막 회 내용은 미리 말하지 마세요.",
+   "emotion": "teasing",
+   "base": "Jangan kasih bocoran episode terakhir, ya.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "leher saya kaku",
+   "ko": "목이 뻣뻣해요 — 증상을 말할 때"
+  },
+  {
+   "id": "meski sudah tidur",
+   "ko": "잠을 잤는데도 — meski 로 '~인데도'"
+  },
+  {
+   "id": "itu dia penyebabnya",
+   "ko": "바로 그게 원인이네요 — 원인을 짚어 낼 때"
+  },
+  {
+   "id": "Boleh digabung sama",
+   "ko": "~와 같이 먹어도 되나요 — 약을 함께 써도 되는지 물을 때"
+  },
+  {
+   "id": "lagi seru-serunya",
+   "ko": "한창 재밌을 때다 — lagi + 형용사 반복 + nya 로 '한창 ~할 때'"
+  },
+  {
+   "id": "jatuh cinta",
+   "ko": "사랑에 빠지다 — 통째로 외우는 굳은 말"
+  },
+  {
+   "id": "Jangan kasih bocoran",
+   "ko": "스포하지 마 — 내용을 미리 말하지 말라고 할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5,
+  11
+ ],
+ "kick": "밤샘 드라마 때문에 목이 굳었는데, 약사님도 같은 드라마를 보느라 파스를 붙이고 있었다"
+}

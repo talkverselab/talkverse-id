@@ -23,7 +23,7 @@
    "num": 3,
    "speaker": "A",
    "id": "Gunung capek, Raka. Di pantai tinggal duduk, minum kelapa muda.",
-   "ko": "산은 힘들어, 라카. 바다는 앉아서 코코넛만 마시면 돼.",
+   "ko": "산은 힘들어, Raka. 바다는 앉아서 코코넛만 마시면 돼.",
    "emotion": "cheerful"
   },
   {
@@ -107,7 +107,7 @@
    "num": 15,
    "speaker": "A",
    "id": "Danau? Ada airnya, dan biasanya di gunung, Raka.",
-   "ko": "호수? 물도 있고 보통 산에 있잖아, 라카.",
+   "ko": "호수? 물도 있고 보통 산에 있잖아, Raka.",
    "emotion": "tsukkomi"
   },
   {

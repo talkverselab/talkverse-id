@@ -1,0 +1,101 @@
+{
+ "id": "l1_11",
+ "level": "L1",
+ "part": "근황",
+ "title": "아픈데 왜 온라인이야",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, katanya kamu lagi sakit?",
+   "ko": "Nadia, 너 아프다며?",
+   "emotion": "worried",
+   "base": "Nadia, katanya kamu lagi sakit?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Iya, demamku naik dari semalam.",
+   "ko": "응, 어젯밤부터 열이 올랐어.",
+   "emotion": "sad",
+   "base": "Iya, demamku naik dari semalam.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Udah minum obat? Istirahat ya.",
+   "ko": "약은 먹었어? 좀 쉬어.",
+   "emotion": "gentle",
+   "base": "Udah minum obat? Istirahat ya.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Udah, tapi tugasku masih banyak.",
+   "ko": "먹었어, 근데 할 일이 아직 많아.",
+   "emotion": "worried",
+   "base": "Udah, tapi tugasku masih banyak.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Tugas nanti aja, biar cepat sembuh.",
+   "ko": "일은 나중에 해, 빨리 나아야지.",
+   "emotion": "gentle",
+   "base": "Tugas nanti aja, biar cepat sembuh.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aku senang kamu ingat aku.",
+   "ko": "네가 나 생각해 줘서 좋다.",
+   "emotion": "shy",
+   "base": "Aku senang kamu ingat aku.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Iya dong. Eh, kok masih online?",
+   "ko": "당연하지. 어, 근데 왜 아직 접속 중이야?",
+   "emotion": "tsukkomi",
+   "base": "Iya dong. Eh, kok masih online?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ketahuan deh. Iya, aku tidur.",
+   "ko": "들켰네. 알았어, 잘게.",
+   "emotion": "flustered",
+   "base": "Ketahuan deh. Iya, aku tidur.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Udah minum obat?",
+   "ko": "약은 먹었어? — 아픈 사람에게 가장 먼저 묻는 말"
+  },
+  {
+   "id": "biar cepat sembuh",
+   "ko": "빨리 낫게 — 쉬라고 권하며 붙이는 말"
+  },
+  {
+   "id": "Ketahuan deh",
+   "ko": "들켰네 — 몰래 하던 걸 들켰을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5,
+  8
+ ],
+ "kick": "걱정해 줘서 좋다던 Nadia, 쉬지 않고 계속 접속해 있던 걸 들킨다"
+}

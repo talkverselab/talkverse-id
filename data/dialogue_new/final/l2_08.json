@@ -1,0 +1,145 @@
+{
+ "id": "l2_08",
+ "level": "L2",
+ "part": "첫 만남",
+ "title": "놓치지 않게",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Gimana, pasar malamnya keren kan?",
+   "ko": "어때, 야시장 멋지지?",
+   "emotion": "cheerful",
+   "base": "Gimana, pasar malamnya keren kan?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Keren banget! Tapi ramai, aku takut kita kepisah.",
+   "ko": "진짜 멋지다! 근데 사람이 많아서 우리 떨어질까 봐 겁나.",
+   "emotion": "worried",
+   "base": "Keren banget! Tapi ramai, aku takut kita kepisah.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Makanya jalan dekat aku. Eh, bentar, awas motor!",
+   "ko": "그러니까 내 옆에 붙어서 걸어. 어, 잠깐, 오토바이 조심!",
+   "emotion": "shout",
+   "base": "Makanya jalan dekat aku. Eh, bentar, awas motor!",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aduh, hampir kena. Makasih ya, Dimas.",
+   "ko": "아이고, 부딪힐 뻔했네. 고마워, Dimas.",
+   "emotion": "surprised",
+   "base": "Aduh, hampir kena. Makasih ya, Dimas.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Sama-sama. Kamu capek nggak? Mau duduk dulu?",
+   "ko": "뭘. 안 피곤해? 좀 앉았다 갈까?",
+   "emotion": "gentle",
+   "base": "Sama-sama. Kamu capek nggak? Mau duduk dulu?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Belum capek kok. Jalan sama kamu nyaman.",
+   "ko": "아직 괜찮아. 너랑 걸으니까 편해.",
+   "emotion": "shy",
+   "base": "Belum capek kok. Jalan sama kamu nyaman.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nyaman? Wah, aku jadi salah tingkah nih.",
+   "ko": "편하다고? 와, 나 어쩔 줄 모르겠네.",
+   "emotion": "flustered",
+   "base": "Nyaman? Wah, aku jadi salah tingkah nih.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh, satenya abis ya? Padahal aku pengin coba.",
+   "ko": "어, 사테 다 팔렸어? 먹어 보고 싶었는데.",
+   "emotion": "sad",
+   "base": "Eh, satenya abis ya? Padahal aku pengin coba.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Di arah sana masih ada, yuk ke sana.",
+   "ko": "저쪽에 아직 있어. 저기로 가자.",
+   "emotion": "cheerful",
+   "base": "Di arah sana masih ada, yuk ke sana.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Dimas, yang kamu pegang itu tanganku, lho.",
+   "ko": "Dimas, 지금 네가 잡은 거 내 손이야.",
+   "emotion": "flustered",
+   "base": "Dimas, yang kamu pegang itu tanganku, lho.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Katanya takut kepisah. Ya udah, aku pegang aja.",
+   "ko": "떨어질까 봐 겁난다며. 그래서 그냥 잡았지.",
+   "emotion": "teasing",
+   "base": "Katanya takut kepisah. Ya udah, aku pegang aja.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ya udah... jangan dilepas ya.",
+   "ko": "그럼... 놓지 마.",
+   "emotion": "shy",
+   "base": "Ya udah... jangan dilepas ya.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Gimana",
+   "ko": "어때 — 상대의 느낌을 물으며 말을 걸 때"
+  },
+  {
+   "id": "hampir kena",
+   "ko": "맞을 뻔했다 — 아슬아슬하게 피했을 때"
+  },
+  {
+   "id": "salah tingkah",
+   "ko": "어쩔 줄 모르다 — 설레거나 쑥스러워 허둥댈 때"
+  },
+  {
+   "id": "Padahal aku pengin coba",
+   "ko": "먹어 보고 싶었는데 — 기대가 어긋나 아쉬울 때"
+  },
+  {
+   "id": "jangan dilepas ya",
+   "ko": "놓지 마 — 잡은 손이나 물건을 그대로 두라고 할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  11
+ ],
+ "kick": "\"떨어질까 봐 겁난다\"는 말을 핑계 삼아 손을 잡은 Dimas, 그리고 놓지 말라는 A."
+}

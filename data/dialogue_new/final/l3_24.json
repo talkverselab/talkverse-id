@@ -1,0 +1,185 @@
+{
+ "id": "l3_24",
+ "level": "L3",
+ "part": "학교·일",
+ "title": "무섭다던 그 팀장님",
+ "b": "동료",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Permisi, Mbak, saya anak baru, duduknya di sini.",
+   "ko": "실례합니다, 저 신입인데 자리가 여기래요.",
+   "emotion": "polite",
+   "base": "Permisi, Mbak, saya anak baru, duduknya di sini.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Oh, {name}, ya? Selamat datang, silakan duduk.",
+   "ko": "아, {name} 씨죠? 환영해요, 앉으세요.",
+   "emotion": "cheerful",
+   "base": "Oh, {name}, ya? Selamat datang, silakan duduk.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Terima kasih, Mbak, mejanya rapi banget.",
+   "ko": "감사합니다, 책상이 엄청 깔끔하네요.",
+   "emotion": "polite",
+   "base": "Terima kasih, Mbak, mejanya rapi banget.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Itu meja bekas saya dulu, masih enak dipakai.",
+   "ko": "그거 제가 예전에 쓰던 책상이에요, 아직 쓸 만해요.",
+   "emotion": "gentle",
+   "base": "Itu meja bekas saya dulu, masih enak dipakai.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Terus terang, saya deg-degan banget hari ini.",
+   "ko": "솔직히 저 오늘 엄청 떨려요.",
+   "emotion": "flustered",
+   "base": "Terus terang, saya deg-degan banget hari ini.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Santai aja, orang-orang di sini baik-baik kok.",
+   "ko": "편하게 해요, 여기 사람들 다 좋아요.",
+   "emotion": "gentle",
+   "base": "Santai aja, orang-orang di sini baik-baik kok.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tapi katanya sang bos galak banget, ya, Mbak?",
+   "ko": "근데 그 대단하신 팀장님이 엄청 무섭다면서요?",
+   "emotion": "worried",
+   "base": "Tapi katanya sang bos galak banget, ya, Mbak?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Oh ya? Siapa yang bilang begitu?",
+   "ko": "그래요? 누가 그래요?",
+   "emotion": "amused",
+   "base": "Oh ya? Siapa yang bilang begitu?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Satpam di bawah, katanya telat semenit langsung ditegur.",
+   "ko": "아래층 경비 아저씨가요, 일 분만 늦어도 바로 혼난대요.",
+   "emotion": "worried",
+   "base": "Satpam di bawah, katanya telat semenit langsung ditegur.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Hmm, terus penampilannya kayak gimana katanya?",
+   "ko": "흠, 그럼 어떻게 생겼대요?",
+   "emotion": "teasing",
+   "base": "Hmm, terus penampilannya kayak gimana katanya?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Rambut pendek, pakai kacamata, suka baju biru.",
+   "ko": "짧은 머리에 안경 쓰고, 파란 옷을 좋아한대요.",
+   "emotion": "neutral",
+   "base": "Rambut pendek, pakai kacamata, suka baju biru.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Kayak saya dong, kalau begitu?",
+   "ko": "그럼 저 같네요?",
+   "emotion": "teasing",
+   "base": "Kayak saya dong, kalau begitu?",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Eh… jangan-jangan Mbak ini bosnya?",
+   "ko": "어… 설마 그 팀장님이세요?",
+   "emotion": "surprised",
+   "base": "Eh… jangan-jangan Mbak ini bosnya?",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Betul, selamat bergabung di tim saya.",
+   "ko": "맞아요, 우리 팀에 온 걸 환영해요.",
+   "emotion": "amused",
+   "base": "Betul, selamat bergabung di tim saya.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Aduh, maaf, Bu, saya nggak tahu!",
+   "ko": "아이고, 죄송합니다, 팀장님, 몰랐어요!",
+   "emotion": "flustered",
+   "base": "Aduh, maaf, Bu, saya nggak tahu!",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Tenang, saya cuma galak sama yang telat.",
+   "ko": "걱정 마요, 난 지각하는 사람한테만 무서워요.",
+   "emotion": "teasing",
+   "base": "Tenang, saya cuma galak sama yang telat.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Terus terang",
+   "ko": "솔직히 말해서 — 속마음을 털어놓기 전에"
+  },
+  {
+   "id": "deg-degan banget",
+   "ko": "엄청 떨린다, 두근두근하다 — 긴장될 때"
+  },
+  {
+   "id": "Santai aja",
+   "ko": "편하게 해요 — 긴장한 상대를 풀어 줄 때"
+  },
+  {
+   "id": "Siapa yang bilang begitu",
+   "ko": "누가 그래요? — 들은 소문의 출처를 물을 때"
+  },
+  {
+   "id": "jangan-jangan",
+   "ko": "설마, 혹시 — 불길한 짐작이 들 때"
+  },
+  {
+   "id": "selamat bergabung",
+   "ko": "합류를 환영해요 — 새로 온 사람을 맞을 때"
+  }
+ ],
+ "dictation": [
+  5,
+  9,
+  13
+ ],
+ "kick": "무서운 팀장 소문을 털어놓은 상대가 바로 그 팀장님"
+}

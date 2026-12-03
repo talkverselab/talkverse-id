@@ -1,0 +1,145 @@
+{
+ "id": "l2_16",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "등 뒤에서 들리는 소리",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Udah siap? Helmnya aku cek dulu ya.",
+   "ko": "준비됐어? 헬멧 먼저 확인해 줄게.",
+   "emotion": "gentle",
+   "base": "Udah siap? Helmnya aku cek dulu ya.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Jujur, aku belum pernah naik motor. Takut jatuh.",
+   "ko": "솔직히 나 오토바이 처음 타 봐. 떨어질까 봐 무서워.",
+   "emotion": "worried",
+   "base": "Jujur, aku belum pernah naik motor. Takut jatuh.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Gampang kok. Duduk aja, terus pegangan.",
+   "ko": "쉬워. 그냥 앉아서 꽉 잡으면 돼.",
+   "emotion": "cheerful",
+   "base": "Gampang kok. Duduk aja, terus pegangan.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Pegangan di mana? Di belakang sini?",
+   "ko": "어딜 잡아? 여기 뒤쪽?",
+   "emotion": "flustered",
+   "base": "Pegangan di mana? Di belakang sini?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Di pinggang aku aja, biar aman.",
+   "ko": "그냥 내 허리 잡아, 그게 안전해.",
+   "emotion": "shy",
+   "base": "Di pinggang aku aja, biar aman.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aduh, malu... Jangan ngebut, jangan lawan arah ya.",
+   "ko": "아, 쑥스러운데... 과속하지 말고 역주행도 하지 마.",
+   "emotion": "shy",
+   "base": "Aduh, malu... Jangan ngebut, jangan lawan arah ya.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Tenang, ini motor, bukan pesawat. Untung jalannya sepi.",
+   "ko": "걱정 마, 이건 오토바이지 비행기가 아니야. 마침 길도 한산하고.",
+   "emotion": "amused",
+   "base": "Tenang, ini motor, bukan pesawat. Untung jalannya sepi.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Wah, anginnya dingin banget di belakang sini!",
+   "ko": "와, 뒤에 앉으니까 바람 엄청 차다!",
+   "emotion": "surprised",
+   "base": "Wah, anginnya dingin banget di belakang sini!",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Makanya pegangan yang erat, biar hangat.",
+   "ko": "그러니까 꽉 잡아, 따뜻하게.",
+   "emotion": "teasing",
+   "base": "Makanya pegangan yang erat, biar hangat.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Itu alasan kamu aja kan?",
+   "ko": "그거 그냥 네 핑계지?",
+   "emotion": "tsukkomi",
+   "base": "Itu alasan kamu aja kan?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ketahuan ya? Tapi jantungku deg-degannya parah, lho.",
+   "ko": "들켰어? 근데 나 지금 심장 엄청 뛰어.",
+   "emotion": "shy",
+   "base": "Ketahuan ya? Tapi jantungku deg-degannya parah, lho.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kerasa kok... dari belakang sini.",
+   "ko": "느껴져... 여기 뒤에서도.",
+   "emotion": "shy",
+   "base": "Kerasa kok... dari belakang sini.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Udah siap",
+   "ko": "준비됐어 — 출발하기 전에 묻는 말"
+  },
+  {
+   "id": "Gampang kok",
+   "ko": "쉬워 — 겁내는 사람을 안심시킬 때"
+  },
+  {
+   "id": "biar aman",
+   "ko": "안전하게 — biar 로 \"~하도록\"을 말할 때"
+  },
+  {
+   "id": "Jangan ngebut",
+   "ko": "과속하지 마 — 오토바이나 차에 탈 때 하는 당부"
+  },
+  {
+   "id": "Ketahuan ya",
+   "ko": "들켰어? — 속셈이 드러났을 때 웃으며"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  11
+ ],
+ "kick": "춥다는 핑계로 꽉 잡으라던 Dimas 의 뛰는 심장이 등 뒤까지 전해진다."
+}

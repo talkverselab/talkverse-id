@@ -1,0 +1,101 @@
+{
+ "id": "l1_34",
+ "level": "L1",
+ "part": "부탁",
+ "title": "말하다 보니 배고파",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, di Jakarta enaknya makan apa?",
+   "ko": "Ayu, 자카르타에서는 뭘 먹으면 좋아?",
+   "emotion": "cheerful",
+   "base": "Ayu, di Jakarta enaknya makan apa?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Banyak! Nasi uduk, ketoprak, soto Betawi.",
+   "ko": "많지! 나시 우둑, 크토프락, 소토 브타위.",
+   "emotion": "excited",
+   "base": "Banyak! Nasi uduk, ketoprak, soto Betawi.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Maksudnya, yang paling kamu suka?",
+   "ko": "그러니까, 네가 제일 좋아하는 건?",
+   "emotion": "neutral",
+   "base": "Maksudnya, yang paling kamu suka?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nasi uduk. Aku makan tiap pagi.",
+   "ko": "나시 우둑. 난 아침마다 먹어.",
+   "emotion": "cheerful",
+   "base": "Nasi uduk. Aku makan tiap pagi.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Tiap pagi? Nggak bosan?",
+   "ko": "아침마다? 안 질려?",
+   "emotion": "surprised",
+   "base": "Tiap pagi? Nggak bosan?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nggak. Lihat fotonya aja udah lapar mata.",
+   "ko": "안 질려. 사진만 봐도 먹고 싶어져.",
+   "emotion": "amused",
+   "base": "Nggak. Lihat fotonya aja udah lapar mata.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Coba kirim fotonya ke aku.",
+   "ko": "그 사진 나한테도 보내 봐.",
+   "emotion": "cheerful",
+   "base": "Coba kirim fotonya ke aku.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Lima menit ya, aku beli dulu.",
+   "ko": "오 분만, 일단 사 올게.",
+   "emotion": "amused",
+   "base": "Lima menit ya, aku beli dulu.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "enaknya makan apa",
+   "ko": "뭘 먹으면 좋아 — 「enaknya + 동사」로 추천을 구할 때"
+  },
+  {
+   "id": "Nggak bosan?",
+   "ko": "안 질려? — 같은 걸 계속하는 사람에게"
+  },
+  {
+   "id": "lapar mata",
+   "ko": "눈으로 보고 먹고 싶어지는 것 — 배는 안 고픈데 보면 당길 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6,
+  8
+ ],
+ "kick": "사진을 보내 달랬더니 얘기하다 배고파져서 지금 사러 간다"
+}

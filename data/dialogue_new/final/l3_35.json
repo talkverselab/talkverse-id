@@ -1,0 +1,189 @@
+{
+ "id": "l3_35",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "결국 탕비실 라면",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, makan siang di mana kita hari ini?",
+   "ko": "{name}, 오늘 점심 어디서 먹을까?",
+   "emotion": "cheerful",
+   "base": "{name}, makan siang di mana kita hari ini?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Terserah kamu aja, aku ikut.",
+   "ko": "네가 정해, 난 따라갈게.",
+   "emotion": "neutral",
+   "base": "Terserah kamu aja, aku ikut.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Jangan terserah dong, kemarin juga kamu bilang gitu.",
+   "ko": "아무 데나라고 하지 마, 어제도 그랬잖아.",
+   "emotion": "annoyed",
+   "base": "Jangan terserah dong, kemarin juga kamu bilang gitu.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Ya udah, bakso di ujung jalan gimana?",
+   "ko": "그럼 길 끝에 있는 박소 어때?",
+   "emotion": "cheerful",
+   "base": "Ya udah, bakso di ujung jalan gimana?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jam segini pasti ramai banget, antrenya panjang.",
+   "ko": "이 시간엔 분명 엄청 붐벼, 줄이 길어.",
+   "emotion": "worried",
+   "base": "Jam segini pasti ramai banget, antrenya panjang.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kalau restoran sushi yang baru buka?",
+   "ko": "새로 생긴 초밥집은?",
+   "emotion": "excited",
+   "base": "Kalau restoran sushi yang baru buka?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Belum gajian, dompetku lagi tipis.",
+   "ko": "아직 월급 전이야, 지갑이 얇아.",
+   "emotion": "sad",
+   "base": "Belum gajian, dompetku lagi tipis.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nasi padang? Murah, cepat, kenyang.",
+   "ko": "나시 파당은? 싸고 빠르고 든든하잖아.",
+   "emotion": "cheerful",
+   "base": "Nasi padang? Murah, cepat, kenyang.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kemarin udah, masa nasi padang lagi?",
+   "ko": "어제 먹었잖아, 또 나시 파당이야?",
+   "emotion": "tsukkomi",
+   "base": "Kemarin udah, masa nasi padang lagi?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aku sampai bikin daftar, lho, semuanya kamu tolak.",
+   "ko": "내가 목록까지 만들었는데, 네가 다 퇴짜 놨어.",
+   "emotion": "annoyed",
+   "base": "Aku sampai bikin daftar, lho, semuanya kamu tolak.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Habisnya aku bingung, semuanya pengin.",
+   "ko": "그야 나도 모르겠는걸, 다 먹고 싶단 말이야.",
+   "emotion": "flustered",
+   "base": "Habisnya aku bingung, semuanya pengin.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Oke, sekarang aku culik kamu ke tempat pilihanku.",
+   "ko": "좋아, 이제 내가 고른 데로 널 납치할 거야.",
+   "emotion": "teasing",
+   "base": "Oke, sekarang aku culik kamu ke tempat pilihanku.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Boleh, asal bukan mi instan di pantry.",
+   "ko": "좋아, 탕비실 라면만 아니면.",
+   "emotion": "amused",
+   "base": "Boleh, asal bukan mi instan di pantry.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Eh, lihat jam deh, istirahatnya tinggal sepuluh menit.",
+   "ko": "어, 시계 좀 봐, 점심시간 십 분 남았어.",
+   "emotion": "surprised",
+   "base": "Eh, lihat jam deh, istirahatnya tinggal sepuluh menit.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Ya ampun, jadi kita makan apa?",
+   "ko": "세상에, 그럼 우리 뭐 먹어?",
+   "emotion": "worried",
+   "base": "Ya ampun, jadi kita makan apa?",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Mi instan di pantry, ayo cepat.",
+   "ko": "탕비실 라면이지, 빨리 가자.",
+   "emotion": "tsukkomi",
+   "base": "Mi instan di pantry, ayo cepat.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Terserah kamu aja",
+   "ko": "네가 정해, 아무거나 — 결정을 상대에게 넘길 때"
+  },
+  {
+   "id": "Jam segini",
+   "ko": "이 시간엔 — 지금 시간대를 가리킬 때"
+  },
+  {
+   "id": "Belum gajian",
+   "ko": "아직 월급 전이다 — 돈이 없다는 핑계로 자주 쓰는 말"
+  },
+  {
+   "id": "dompetku lagi tipis",
+   "ko": "지갑이 얇다 — 주머니 사정이 안 좋을 때"
+  },
+  {
+   "id": "masa nasi padang lagi",
+   "ko": "또 나시 파당이라고? — masa 로 '설마, 또?' 하고 따질 때"
+  },
+  {
+   "id": "Habisnya",
+   "ko": "그야 ~니까 — 변명하듯 이유를 댈 때"
+  },
+  {
+   "id": "ayo cepat",
+   "ko": "빨리 가자 — 재촉할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  14
+ ],
+ "kick": "고르고 퇴짜 놓다 점심시간이 십 분 남아, 그것만은 싫다던 탕비실 라면으로 끝난다"
+}

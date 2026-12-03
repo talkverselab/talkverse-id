@@ -1,0 +1,101 @@
+{
+ "id": "l1_23",
+ "level": "L1",
+ "part": "취미",
+ "title": "다섯 번 달리는 이유",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka suka olahraga nggak?",
+   "ko": "Raka 는 운동 좋아해?",
+   "emotion": "cheerful",
+   "base": "Raka suka olahraga nggak?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Suka. Aku lari lima kali seminggu.",
+   "ko": "좋아해. 일주일에 다섯 번 달려.",
+   "emotion": "cheerful",
+   "base": "Suka. Aku lari lima kali seminggu.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Betul? Rajin banget kamu!",
+   "ko": "진짜? 너 엄청 부지런하다!",
+   "emotion": "surprised",
+   "base": "Betul? Rajin banget kamu!",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Sebenarnya disuruh dokter, sih.",
+   "ko": "사실은 의사가 시켜서 하는 거야.",
+   "emotion": "shy",
+   "base": "Sebenarnya disuruh dokter, sih.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Oh gitu. Larinya jauh?",
+   "ko": "아 그래. 멀리 달려?",
+   "emotion": "neutral",
+   "base": "Oh gitu. Larinya jauh?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sampai warung depan, terus berhenti.",
+   "ko": "앞 가게까지 가서 멈춰.",
+   "emotion": "amused",
+   "base": "Sampai warung depan, terus berhenti.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Lho, berhenti buat apa?",
+   "ko": "어, 뭐 하려고 멈춰?",
+   "emotion": "surprised",
+   "base": "Lho, berhenti buat apa?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Beli gorengan. Kakiku butuh hadiah.",
+   "ko": "튀김 사려고. 내 다리도 상은 받아야지.",
+   "emotion": "amused",
+   "base": "Beli gorengan. Kakiku butuh hadiah.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "lima kali seminggu",
+   "ko": "일주일에 다섯 번 — 「횟수 + kali + 기간」으로 얼마나 자주인지"
+  },
+  {
+   "id": "Sebenarnya",
+   "ko": "사실은 — 속사정을 털어놓을 때"
+  },
+  {
+   "id": "Oh gitu",
+   "ko": "아 그렇구나 — 가볍게 받는 맞장구"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  6
+ ],
+ "kick": "일주일에 다섯 번 달린다더니 앞 가게에서 멈춰 튀김을 산다"
+}

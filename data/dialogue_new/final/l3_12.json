@@ -1,0 +1,189 @@
+{
+ "id": "l3_12",
+ "level": "L3",
+ "part": "친구",
+ "title": "빌려줄 사람도 빈털터리",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, tolongin aku, dong. Ini darurat banget.",
+   "ko": "Ayu, 나 좀 도와줘. 진짜 급해.",
+   "emotion": "worried",
+   "base": "Ayu, tolongin aku, dong. Ini darurat banget.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kenapa? Mukamu seram banget, kayak habis lihat hantu.",
+   "ko": "왜? 얼굴이 왜 그렇게 무서워, 귀신이라도 본 것 같아.",
+   "emotion": "surprised",
+   "base": "Kenapa? Mukamu seram banget, kayak habis lihat hantu.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kartu ATM-ku ketelan mesin, dompetku kosong.",
+   "ko": "현금 카드를 기계가 먹어 버렸어. 지갑은 텅 비었고.",
+   "emotion": "sad",
+   "base": "Kartu ATM-ku ketelan mesin, dompetku kosong.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Aduh, kasihan. Terus kamu butuh berapa?",
+   "ko": "아이고, 어떡해. 그래서 얼마 필요한데?",
+   "emotion": "worried",
+   "base": "Aduh, kasihan. Terus kamu butuh berapa?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Seratus ribu aja, besok langsung aku balikin.",
+   "ko": "십만 루피아만. 내일 바로 갚을게.",
+   "emotion": "polite",
+   "base": "Seratus ribu aja, besok langsung aku balikin.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Hmm, seratus ribu. Bunganya berapa persen, nih?",
+   "ko": "음, 십만이라. 이자는 몇 퍼센트 줄 건데?",
+   "emotion": "teasing",
+   "base": "Hmm, seratus ribu. Bunganya berapa persen, nih?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Ya ampun, Ayu. Tega banget kamu sama teman sendiri.",
+   "ko": "세상에, Ayu. 친구한테 너무한 거 아니야?",
+   "emotion": "tsukkomi",
+   "base": "Ya ampun, Ayu. Tega banget kamu sama teman sendiri.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Bercanda. Tapi biar sah, kita foto dulu buat bukti.",
+   "ko": "농담이야. 그래도 확실하게 증거 사진은 찍어 두자.",
+   "emotion": "amused",
+   "base": "Bercanda. Tapi biar sah, kita foto dulu buat bukti.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Iya, iya, terserah kamu. Kamu penyelamatku, pasti masuk surga.",
+   "ko": "그래, 그래, 마음대로 해. 넌 내 구세주야, 꼭 천국 갈 거야.",
+   "emotion": "excited",
+   "base": "Iya, iya, terserah kamu. Kamu penyelamatku, pasti masuk surga.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Amin. Bentar, aku ambil dompet dulu.",
+   "ko": "말이라도 고맙네. 잠깐만, 지갑 좀 가져올게.",
+   "emotion": "cheerful",
+   "base": "Amin. Bentar, aku ambil dompet dulu.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Makasih banget, ya. Aku belum makan dari pagi.",
+   "ko": "진짜 고마워. 나 아침부터 아무것도 못 먹었어.",
+   "emotion": "gentle",
+   "base": "Makasih banget, ya. Aku belum makan dari pagi.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Eh, tunggu. Kok dompetku isinya cuma dua puluh ribu?",
+   "ko": "어, 잠깐. 내 지갑에 왜 이만밖에 없지?",
+   "emotion": "surprised",
+   "base": "Eh, tunggu. Kok dompetku isinya cuma dua puluh ribu?",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Hah? Jangan bilang kamu juga lagi bokek.",
+   "ko": "뭐? 설마 너도 빈털터리라는 건 아니지?",
+   "emotion": "shout",
+   "base": "Hah? Jangan bilang kamu juga lagi bokek.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Sebenarnya, tadi aku juga mau pinjam ke kamu.",
+   "ko": "사실 나도 아까 너한테 빌리려고 했어.",
+   "emotion": "flustered",
+   "base": "Sebenarnya, tadi aku juga mau pinjam ke kamu.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Ya sudah, dua puluh ribu cukup buat mi ayam semangkuk.",
+   "ko": "됐다, 이만이면 닭고기 국수 한 그릇은 먹겠네.",
+   "emotion": "amused",
+   "base": "Ya sudah, dua puluh ribu cukup buat mi ayam semangkuk.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Semangkuk berdua. Sah, ya?",
+   "ko": "한 그릇을 둘이서. 확정이지?",
+   "emotion": "teasing",
+   "base": "Semangkuk berdua. Sah, ya?",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "tolongin aku, dong",
+   "ko": "나 좀 도와줘 — 친구에게 급히 부탁할 때"
+  },
+  {
+   "id": "Tega banget",
+   "ko": "너무하네 — 야박하게 구는 친구에게"
+  },
+  {
+   "id": "terserah kamu",
+   "ko": "네 마음대로 해 — 조건을 다 받아들일 때"
+  },
+  {
+   "id": "Makasih banget",
+   "ko": "진짜 고마워 — 친구에게 크게 고마울 때"
+  },
+  {
+   "id": "Jangan bilang",
+   "ko": "설마 ~라는 건 아니지 — 듣기 싫은 예감이 들 때"
+  },
+  {
+   "id": "lagi bokek",
+   "ko": "지금 빈털터리다 — 돈이 없다는 구어 표현"
+  },
+  {
+   "id": "Sah, ya",
+   "ko": "확정이지? — 합의를 도장 찍듯 마무리할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8,
+  13
+ ],
+ "kick": "돈 빌리러 갔더니 상대도 나한테 빌리려던 참, 결국 국수 한 그릇을 둘이서."
+}

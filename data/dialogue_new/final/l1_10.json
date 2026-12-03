@@ -1,0 +1,101 @@
+{
+ "id": "l1_10",
+ "level": "L1",
+ "part": "근황",
+ "title": "주말에 도운 일",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, akhir pekan kemarin ngapain aja?",
+   "ko": "Raka, 지난 주말에 뭐 했어?",
+   "emotion": "cheerful",
+   "base": "Raka, akhir pekan kemarin ngapain aja?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Aku bantu keluarga masak rendang.",
+   "ko": "가족들 른당 만드는 거 도왔어.",
+   "emotion": "cheerful",
+   "base": "Aku bantu keluarga masak rendang.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Wah, kamu bisa masak? Susah nggak?",
+   "ko": "와, 너 요리할 줄 알아? 어렵지 않아?",
+   "emotion": "surprised",
+   "base": "Wah, kamu bisa masak? Susah nggak?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Susah banget. Punyaku terlalu asin.",
+   "ko": "엄청 어려워. 내가 한 건 너무 짰어.",
+   "emotion": "flustered",
+   "base": "Susah banget. Punyaku terlalu asin.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Terus, tetap dimakan?",
+   "ko": "그래서, 그래도 먹었어?",
+   "emotion": "amused",
+   "base": "Terus, tetap dimakan?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nggak. Akhirnya kami pesan ayam goreng.",
+   "ko": "아니. 결국 치킨 시켜 먹었어.",
+   "emotion": "amused",
+   "base": "Nggak. Akhirnya kami pesan ayam goreng.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Jadi kamu bantu apa, dong?",
+   "ko": "그럼 넌 뭘 도운 거야?",
+   "emotion": "teasing",
+   "base": "Jadi kamu bantu apa, dong?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Bantu habisin ayamnya.",
+   "ko": "치킨 다 먹는 거 도왔지.",
+   "emotion": "cheerful",
+   "base": "Bantu habisin ayamnya.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "ngapain aja",
+   "ko": "뭐 하고 지냈어 — 한 일을 두루 물을 때"
+  },
+  {
+   "id": "Susah nggak?",
+   "ko": "어렵지 않아? — 「형용사 + nggak?」로 가볍게 물을 때"
+  },
+  {
+   "id": "Akhirnya",
+   "ko": "결국 — 일이 어떻게 끝났는지 말할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  7
+ ],
+ "kick": "요리를 도왔다더니 결국 도운 건 시킨 치킨을 먹어 치우는 일"
+}

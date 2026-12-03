@@ -1,0 +1,145 @@
+{
+ "id": "l2_11",
+ "level": "L2",
+ "part": "첫 만남",
+ "title": "꿈에 네가 나오면",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, udah sampai rumah belum?",
+   "ko": "{name}, 집에 잘 도착했어?",
+   "emotion": "gentle",
+   "base": "{name}, udah sampai rumah belum?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Udah, baru aja. Kamu sendiri gimana?",
+   "ko": "응, 방금. 너는?",
+   "emotion": "cheerful",
+   "base": "Udah, baru aja. Kamu sendiri gimana?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aku juga udah. Baru mau mandi nih.",
+   "ko": "나도 도착했어. 이제 막 씻으려고.",
+   "emotion": "neutral",
+   "base": "Aku juga udah. Baru mau mandi nih.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Eh, makasih ya bonekanya. Lucu banget.",
+   "ko": "참, 인형 고마워. 진짜 귀엽더라.",
+   "emotion": "cheerful",
+   "base": "Eh, makasih ya bonekanya. Lucu banget.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Sama-sama. Tadi wajah kamu merah banget waktu nerima.",
+   "ko": "뭘. 아까 받을 때 네 얼굴 엄청 빨갰어.",
+   "emotion": "teasing",
+   "base": "Sama-sama. Tadi wajah kamu merah banget waktu nerima.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Itu gara-gara panas, seribu persen bukan gara-gara kamu!",
+   "ko": "그건 더워서 그런 거야, 천 퍼센트 너 때문 아니야!",
+   "emotion": "flustered",
+   "base": "Itu gara-gara panas, seribu persen bukan gara-gara kamu!",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Iya deh, percaya. Aku mandi duluan ya.",
+   "ko": "그래그래, 믿어 줄게. 나 먼저 씻고 올게.",
+   "emotion": "amused",
+   "base": "Iya deh, percaya. Aku mandi duluan ya.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Oke. Eh, Nadia, tadi itu... aku senang banget.",
+   "ko": "응. 저기, Nadia, 오늘... 나 진짜 좋았어.",
+   "emotion": "shy",
+   "base": "Oke. Eh, Nadia, tadi itu... aku senang banget.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Aku juga. Pantas dari tadi aku senyum-senyum sendiri.",
+   "ko": "나도. 어쩐지 아까부터 혼자 실실 웃게 되더라.",
+   "emotion": "shy",
+   "base": "Aku juga. Pantas dari tadi aku senyum-senyum sendiri.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aku doain malam ini kamu mimpi indah.",
+   "ko": "오늘 밤 좋은 꿈 꾸길 빌게.",
+   "emotion": "gentle",
+   "base": "Aku doain malam ini kamu mimpi indah.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Kalau kamu ada di mimpinya, pasti indah.",
+   "ko": "그 꿈에 네가 나오면 분명 좋은 꿈이겠지.",
+   "emotion": "shy",
+   "base": "Kalau kamu ada di mimpinya, pasti indah.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Aduh, sekarang wajahku merah beneran.",
+   "ko": "아, 이번엔 진짜로 얼굴 빨개졌어.",
+   "emotion": "flustered",
+   "base": "Aduh, sekarang wajahku merah beneran.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "udah sampai rumah belum",
+   "ko": "집에 도착했어 — 헤어진 뒤 안부를 물을 때"
+  },
+  {
+   "id": "Kamu sendiri gimana",
+   "ko": "너는 어때 — 같은 질문을 되돌려 줄 때"
+  },
+  {
+   "id": "Iya deh, percaya",
+   "ko": "그래, 믿어 줄게 — 안 믿으면서 넘어가 주는 말"
+  },
+  {
+   "id": "Aku mandi duluan ya",
+   "ko": "나 먼저 씻을게 — 잠깐 자리를 비울 때"
+  },
+  {
+   "id": "senyum-senyum sendiri",
+   "ko": "혼자 실실 웃다 — 좋아서 저절로 웃음이 날 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  11
+ ],
+ "kick": "더워서 빨개졌다던 얼굴이, \"꿈에 네가 나오면 좋은 꿈\"이라는 말에 진짜로 빨개진다."
+}

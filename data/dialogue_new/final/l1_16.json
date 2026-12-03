@@ -1,0 +1,101 @@
+{
+ "id": "l1_16",
+ "level": "L1",
+ "part": "약속",
+ "title": "마음은 벌써 출발",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, maaf, aku telat sepuluh menit.",
+   "ko": "Nadia, 미안, 나 십 분 늦어.",
+   "emotion": "flustered",
+   "base": "Nadia, maaf, aku telat sepuluh menit.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Nggak masalah. Kamu udah di mana?",
+   "ko": "괜찮아. 어디까지 왔어?",
+   "emotion": "gentle",
+   "base": "Nggak masalah. Kamu udah di mana?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Baru turun bus, lalu jalan kaki.",
+   "ko": "방금 버스에서 내렸고, 이제 걸어가.",
+   "emotion": "neutral",
+   "base": "Baru turun bus, lalu jalan kaki.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Oke, tunggu di depan kafe ya.",
+   "ko": "알았어, 카페 앞에서 기다려.",
+   "emotion": "neutral",
+   "base": "Oke, tunggu di depan kafe ya.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, kamu belum sampai juga?",
+   "ko": "어, 너도 아직 안 왔어?",
+   "emotion": "surprised",
+   "base": "Lho, kamu belum sampai juga?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Belum. Aku baru mau mandi.",
+   "ko": "아직. 나 이제 씻으려고.",
+   "emotion": "flustered",
+   "base": "Belum. Aku baru mau mandi.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Hah? Tadi kamu tulis udah berangkat!",
+   "ko": "뭐? 아까 출발했다고 썼잖아!",
+   "emotion": "tsukkomi",
+   "base": "Hah? Tadi kamu tulis udah berangkat!",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Maksudku, hatiku udah berangkat.",
+   "ko": "내 말은, 마음은 벌써 출발했다고.",
+   "emotion": "amused",
+   "base": "Maksudku, hatiku udah berangkat.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Nggak masalah",
+   "ko": "괜찮아, 문제없어 — 상대의 사과를 받아 줄 때"
+  },
+  {
+   "id": "Kamu udah di mana?",
+   "ko": "어디까지 왔어? — 오는 중인 사람에게 위치를 물을 때"
+  },
+  {
+   "id": "udah berangkat",
+   "ko": "벌써 출발했어 — 길을 나섰다고 알릴 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6,
+  7
+ ],
+ "kick": "십 분 늦는다고 사과했더니, 상대는 아직 씻지도 않았다"
+}

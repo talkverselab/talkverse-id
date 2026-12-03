@@ -1,0 +1,145 @@
+{
+ "id": "l2_32",
+ "level": "L2",
+ "part": "가족",
+ "title": "온 마을에 퍼진 소식",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Dari sini kita belok kanan, kemudian lewat hutan kecil.",
+   "ko": "여기서 오른쪽으로 꺾고, 그다음에 작은 숲을 지나.",
+   "emotion": "neutral",
+   "base": "Dari sini kita belok kanan, kemudian lewat hutan kecil.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Desa kamu jauh juga ya. Di sana ada hotel?",
+   "ko": "너희 마을 꽤 멀구나. 거기 호텔은 있어?",
+   "emotion": "worried",
+   "base": "Desa kamu jauh juga ya. Di sana ada hotel?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Hotel? Nggak ada. Kamu tidur di rumah nenekku.",
+   "ko": "호텔? 없어. 넌 우리 할머니 댁에서 자.",
+   "emotion": "amused",
+   "base": "Hotel? Nggak ada. Kamu tidur di rumah nenekku.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Waduh. Tapi alamnya indah banget, kayak di pulau lain.",
+   "ko": "헉. 그래도 자연이 진짜 예쁘다, 다른 섬에 온 것 같아.",
+   "emotion": "excited",
+   "base": "Waduh. Tapi alamnya indah banget, kayak di pulau lain.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Tanahnya subur. Ketika kecil, aku main di sawah itu.",
+   "ko": "땅이 기름져. 어릴 때 난 저 논에서 놀았어.",
+   "emotion": "gentle",
+   "base": "Tanahnya subur. Ketika kecil, aku main di sawah itu.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Lihat, ada burung putih terbang di atas sawah!",
+   "ko": "봐, 하얀 새가 논 위로 날아가!",
+   "emotion": "excited",
+   "base": "Lihat, ada burung putih terbang di atas sawah!",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Itu burung kuntul. Kawan-kawanku dulu suka kejar mereka.",
+   "ko": "저건 백로야. 내 친구들이 옛날에 쫓아다니곤 했지.",
+   "emotion": "amused",
+   "base": "Itu burung kuntul. Kawan-kawanku dulu suka kejar mereka.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh, kenapa banyak orang berdiri di depan gapura?",
+   "ko": "어, 왜 마을 입구에 사람들이 저렇게 많이 서 있어?",
+   "emotion": "surprised",
+   "base": "Eh, kenapa banyak orang berdiri di depan gapura?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Itu warga desa. Mereka mau lihat kamu.",
+   "ko": "마을 주민들이야. 널 보러 나온 거야.",
+   "emotion": "shy",
+   "base": "Itu warga desa. Mereka mau lihat kamu.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Lihat aku? Emangnya kamu bilang apa ke mereka?",
+   "ko": "나를? 도대체 사람들한테 뭐라고 했는데?",
+   "emotion": "flustered",
+   "base": "Lihat aku? Emangnya kamu bilang apa ke mereka?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa.",
+   "ko": "엄마한테만 말했어. 근데 소식이 금세 온 마을에 퍼졌어.",
+   "emotion": "flustered",
+   "base": "Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kabar apa, Dimas? Jawab dulu!",
+   "ko": "무슨 소식인데, Dimas? 대답부터 해!",
+   "emotion": "tsukkomi",
+   "base": "Kabar apa, Dimas? Jawab dulu!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "belok kanan",
+   "ko": "오른쪽으로 꺾다 — 길을 알려 줄 때"
+  },
+  {
+   "id": "jauh juga ya",
+   "ko": "꽤 멀구나 — 생각보다 멀다고 느낄 때"
+  },
+  {
+   "id": "Ketika kecil",
+   "ko": "어릴 때 — 어린 시절 얘기를 꺼낼 때"
+  },
+  {
+   "id": "Emangnya kamu bilang apa",
+   "ko": "도대체 뭐라고 했는데 — 상대가 한 말이 수상할 때 따지는 말"
+  },
+  {
+   "id": "Jawab dulu",
+   "ko": "대답부터 해 — 말을 돌리는 상대를 붙잡을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5,
+  10
+ ],
+ "kick": "엄마한테만 말했다는 「그 소식」 때문에 온 마을이 A 를 구경하러 나왔다."
+}

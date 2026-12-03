@@ -1,0 +1,145 @@
+{
+ "id": "l2_02",
+ "level": "L2",
+ "part": "설렘",
+ "title": "미소가 닮은 바리스타",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, aku ganggu nggak? Lagi sibuk ya?",
+   "ko": "{name}, 나 방해하는 거 아니지? 지금 바빠?",
+   "emotion": "polite",
+   "base": "{name}, aku ganggu nggak? Lagi sibuk ya?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Nggak ganggu kok. Ada apa, Raka?",
+   "ko": "방해 아니야. 무슨 일이야, Raka?",
+   "emotion": "cheerful",
+   "base": "Nggak ganggu kok. Ada apa, Raka?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Sabtu ini kamu bebas nggak? Ngopi yuk.",
+   "ko": "이번 토요일에 시간 돼? 커피 마시러 가자.",
+   "emotion": "shy",
+   "base": "Sabtu ini kamu bebas nggak? Ngopi yuk.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bebas sih. Tapi kafenya jangan yang mahal ya.",
+   "ko": "시간은 되지. 근데 비싼 카페는 말고.",
+   "emotion": "amused",
+   "base": "Bebas sih. Tapi kafenya jangan yang mahal ya.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Tenang, aku tahu tempat rahasia, kopinya enak banget.",
+   "ko": "걱정 마, 내가 아는 비밀 장소가 있어. 커피 진짜 맛있어.",
+   "emotion": "excited",
+   "base": "Tenang, aku tahu tempat rahasia, kopinya enak banget.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tempat rahasia? Kok tiba-tiba ngajak aku sih?",
+   "ko": "비밀 장소? 근데 왜 갑자기 나한테 가자고 해?",
+   "emotion": "teasing",
+   "base": "Tempat rahasia? Kok tiba-tiba ngajak aku sih?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Soalnya senyum baristanya mirip kamu, aku jadi ingat terus.",
+   "ko": "거기 바리스타 미소가 너랑 닮아서, 자꾸 네 생각이 나더라고.",
+   "emotion": "shy",
+   "base": "Soalnya senyum baristanya mirip kamu, aku jadi ingat terus.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Hah? Jadi kamu sering ke sana demi barista itu?",
+   "ko": "뭐? 그럼 그 바리스타 보러 자주 간 거야?",
+   "emotion": "tsukkomi",
+   "base": "Hah? Jadi kamu sering ke sana demi barista itu?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Bukan gitu! Aku cuma pengin lihat senyum yang asli.",
+   "ko": "그게 아니라! 난 그냥 진짜 미소를 보고 싶은 거야.",
+   "emotion": "flustered",
+   "base": "Bukan gitu! Aku cuma pengin lihat senyum yang asli.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Ya udah, aku ikut. Kirim alamatnya ke nomorku ya.",
+   "ko": "알았어, 갈게. 주소는 내 번호로 보내 줘.",
+   "emotion": "cheerful",
+   "base": "Ya udah, aku ikut. Kirim alamatnya ke nomorku ya.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Siap! Oh iya, baristanya bapak-bapak berkumis, lho.",
+   "ko": "좋아! 아 참, 그 바리스타 콧수염 난 아저씨야.",
+   "emotion": "amused",
+   "base": "Siap! Oh iya, baristanya bapak-bapak berkumis, lho.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Jadi senyumku mirip bapak-bapak berkumis?",
+   "ko": "그러니까 내 미소가 콧수염 아저씨랑 닮았다고?",
+   "emotion": "tsukkomi",
+   "base": "Jadi senyumku mirip bapak-bapak berkumis?",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "aku ganggu nggak",
+   "ko": "나 방해하는 거 아니지 — 연락을 시작하며 조심스럽게 묻는 말"
+  },
+  {
+   "id": "Ngopi yuk",
+   "ko": "커피 마시러 가자 — 가볍게 만나자고 할 때"
+  },
+  {
+   "id": "Kok tiba-tiba",
+   "ko": "왜 갑자기 — 뜻밖의 말이나 행동에 되물을 때"
+  },
+  {
+   "id": "Bukan gitu",
+   "ko": "그게 아니라 — 오해를 급히 바로잡을 때"
+  },
+  {
+   "id": "Ya udah",
+   "ko": "그래 알았어 — 받아들이고 넘어갈 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  10
+ ],
+ "kick": "미소가 닮았다며 심쿵하게 해 놓고, 그 바리스타는 콧수염 난 아저씨였다."
+}

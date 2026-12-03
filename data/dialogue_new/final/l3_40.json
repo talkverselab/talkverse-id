@@ -1,0 +1,189 @@
+{
+ "id": "l3_40",
+ "level": "L3",
+ "part": "생활",
+ "title": "한밤의 평화 협정",
+ "b": "Bu Sri",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Lho, {name}, baru pulang jam segini?",
+   "ko": "어, {name}, 이 시간에 이제 들어와?",
+   "emotion": "surprised",
+   "base": "Lho, {name}, baru pulang jam segini?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Eh, Bu Sri! Maaf, Bu, saya pelan-pelan naik tangga.",
+   "ko": "어, 아주머니! 죄송해요, 계단 살살 올라가던 중이었어요.",
+   "emotion": "flustered",
+   "base": "Eh, Bu Sri! Maaf, Bu, saya pelan-pelan naik tangga.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Sudah jam satu pagi, dari mana saja kamu?",
+   "ko": "벌써 새벽 한 시야, 어디 갔다 온 거야?",
+   "emotion": "stiff",
+   "base": "Sudah jam satu pagi, dari mana saja kamu?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Lembur, Bu, terus ketinggalan bus terakhir.",
+   "ko": "야근했어요, 그러다 막차를 놓쳤고요.",
+   "emotion": "sad",
+   "base": "Lembur, Bu, terus ketinggalan bus terakhir.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Kenapa nggak kasih kabar? Ibu kan khawatir.",
+   "ko": "왜 연락을 안 했어? 걱정했잖아.",
+   "emotion": "worried",
+   "base": "Kenapa nggak kasih kabar? Ibu kan khawatir.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Baterai saya habis, Bu, saya juga sebal sendiri.",
+   "ko": "배터리가 나갔어요, 저도 저한테 짜증 나요.",
+   "emotion": "sad",
+   "base": "Baterai saya habis, Bu, saya juga sebal sendiri.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Ya sudah, yang penting kamu selamat sampai rumah.",
+   "ko": "됐어, 무사히 들어왔으면 된 거지.",
+   "emotion": "gentle",
+   "base": "Ya sudah, yang penting kamu selamat sampai rumah.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Tapi Ibu sendiri kok belum tidur?",
+   "ko": "근데 아주머니는 왜 아직 안 주무세요?",
+   "emotion": "neutral",
+   "base": "Tapi Ibu sendiri kok belum tidur?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Ibu… habis nonton sinetron, yang suaminya selingkuh itu.",
+   "ko": "나는… 드라마 보고 나왔어, 남편이 바람피우는 그거.",
+   "emotion": "flustered",
+   "base": "Ibu… habis nonton sinetron, yang suaminya selingkuh itu.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Terus yang di tangan Ibu itu martabak manis, ya?",
+   "ko": "그럼 손에 든 건 달콤한 마르타박이죠?",
+   "emotion": "amused",
+   "base": "Terus yang di tangan Ibu itu martabak manis, ya?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ssst, jangan keras-keras, dokter melarang Ibu makan manis.",
+   "ko": "쉿, 크게 말하지 마, 의사가 단 거 먹지 말랬어.",
+   "emotion": "flustered",
+   "base": "Ssst, jangan keras-keras, dokter melarang Ibu makan manis.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Wah, jadi kita sama-sama ketahuan, nih.",
+   "ko": "와, 그럼 우리 둘 다 들킨 거네요.",
+   "emotion": "teasing",
+   "base": "Wah, jadi kita sama-sama ketahuan, nih.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Begini saja, kita damai, kamu nggak lihat apa-apa.",
+   "ko": "이렇게 하자, 우리 화해하는 거야, 넌 아무것도 못 본 거다.",
+   "emotion": "amused",
+   "base": "Begini saja, kita damai, kamu nggak lihat apa-apa.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Damai ada syaratnya, Bu, saya lapar banget.",
+   "ko": "화해엔 조건이 있어요, 저 엄청 배고파요.",
+   "emotion": "teasing",
+   "base": "Damai ada syaratnya, Bu, saya lapar banget.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Pintar kamu. Ambil dua potong, lalu tidur.",
+   "ko": "영리하네. 두 조각 가져가고 얼른 자.",
+   "emotion": "gentle",
+   "base": "Pintar kamu. Ambil dua potong, lalu tidur.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Tiga, Bu, biar damainya awet.",
+   "ko": "세 조각이요, 평화가 오래가게요.",
+   "emotion": "teasing",
+   "base": "Tiga, Bu, biar damainya awet.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "baru pulang jam segini",
+   "ko": "이 시간에 이제 들어와? — 늦게 온 사람에게 하는 말"
+  },
+  {
+   "id": "dari mana saja",
+   "ko": "어디 갔다 온 거야 — 한참 안 보인 사람에게 물을 때"
+  },
+  {
+   "id": "kasih kabar",
+   "ko": "연락하다, 소식을 전하다 — 늦을 때 알려 달라고 할 때"
+  },
+  {
+   "id": "yang penting",
+   "ko": "중요한 건 ~이다 — 다른 건 됐다고 넘길 때"
+  },
+  {
+   "id": "sama-sama ketahuan",
+   "ko": "둘 다 들켰다 — ketahuan 으로 '들키다'"
+  },
+  {
+   "id": "Begini saja",
+   "ko": "이렇게 하자 — 타협안을 꺼낼 때"
+  },
+  {
+   "id": "kita damai",
+   "ko": "우리 화해하자, 없던 일로 하자 — 서로 눈감아 주기로 할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5,
+  12
+ ],
+ "kick": "늦게 들어와 혼나던 중 아주머니 손의 금지된 야식을 발견하고, 마르타박 세 조각에 평화 협정을 맺는다"
+}

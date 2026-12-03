@@ -1,0 +1,101 @@
+{
+ "id": "l1_32",
+ "level": "L1",
+ "part": "부탁",
+ "title": "잘못 보낸 보고 싶어",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, kangen itu artinya apa?",
+   "ko": "Nadia, 「kangen」이 무슨 뜻이야?",
+   "emotion": "neutral",
+   "base": "Nadia, kangen itu artinya apa?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Artinya rindu. Dapat kata itu dari mana?",
+   "ko": "보고 싶다는 뜻이야. 그 말 어디서 봤어?",
+   "emotion": "surprised",
+   "base": "Artinya rindu. Dapat kata itu dari mana?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Dari chat kamu yang kemarin.",
+   "ko": "어제 네가 보낸 채팅에서.",
+   "emotion": "amused",
+   "base": "Dari chat kamu yang kemarin.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ya Allah, itu salah kirim!",
+   "ko": "어머나, 그거 잘못 보낸 거야!",
+   "emotion": "flustered",
+   "base": "Ya Allah, itu salah kirim!",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Emang harusnya buat siapa?",
+   "ko": "원래 누구한테 보내려던 건데?",
+   "emotion": "teasing",
+   "base": "Emang harusnya buat siapa?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Buat kucingku. Eh, maksudku temanku!",
+   "ko": "우리 고양이한테. 아니, 친구한테!",
+   "emotion": "flustered",
+   "base": "Buat kucingku. Eh, maksudku temanku!",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aman, chatnya udah kusimpan, kok.",
+   "ko": "걱정 마, 그 채팅 잘 저장해 놨어.",
+   "emotion": "teasing",
+   "base": "Aman, chatnya udah kusimpan, kok.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Jangan disimpan! Hapus sekarang!",
+   "ko": "저장하지 마! 지금 지워!",
+   "emotion": "shout",
+   "base": "Jangan disimpan! Hapus sekarang!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "artinya apa",
+   "ko": "무슨 뜻이야 — 낱말 뜻을 물을 때"
+  },
+  {
+   "id": "salah kirim",
+   "ko": "잘못 보냈어 — 메시지를 엉뚱한 사람에게 보냈을 때"
+  },
+  {
+   "id": "Emang harusnya buat siapa?",
+   "ko": "원래 누구한테 보내려던 건데? — 상대의 변명을 캐물을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  5
+ ],
+ "kick": "뜻을 물어본 「kangen」은 어제 Nadia 가 보낸 말, 잘못 보냈다며 허둥댄다"
+}

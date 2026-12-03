@@ -8,17 +8,18 @@ R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 D = f'{R}/data/dialogue_new'
 LIM = {'L1': (3, 8), 'L2': (4, 12), 'L3': (4, 16)}
 norm = lambda s: re.sub(r'[^a-z0-9{} ]', '', s.lower().replace('-', ' '))
-SRC = {'g': 'gemma', 'f': 'gemma_fixed', 'b': 'base'}
-ids = sys.argv[1:] or sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{D}/review/*.json'))
-tot = {'g': 0, 'f': 0, 'b': 0}; bad = 0
+SRC = {'g': 'gemma', 'f': 'gemma_fixed', 'b': 'base', 'c': 'base_fixed'}
+ids = sys.argv[1:] or sorted(os.path.basename(p)[:-5] for p in glob.glob(f'{D}/ep/*.json'))
+tot = {'g': 0, 'f': 0, 'b': 0, 'c': 0}; bad = 0
 for i in ids:
-    d = json.load(open(f'{D}/ep/{i}.json', encoding='utf-8')); P = json.load(open(f'{D}/para/{i}.json', encoding='utf-8')); V = json.load(open(f'{D}/review/{i}.json', encoding='utf-8'))
+    d = json.load(open(f'{D}/ep/{i}.json', encoding='utf-8')); ld = lambda q: json.load(open(q, encoding='utf-8')) if os.path.exists(q) else {}
+    P = ld(f'{D}/para/{i}.json'); V = ld(f'{D}/review/{i}.json')   # 2026-12-03 밤 젬마 바꿔쓰기 그만둠 — 변형·결정이 없는 줄은 밑글 그대로(b), c = 밑글을 직접 고침
     err = []; lo, hi = LIM[d['level']]
     pool = re.findall(r'([a-z]+)\(', re.search(r'이상\): (.*)', open(f'{R}/data/review/prompts/{i}.md', encoding='utf-8').read()).group(1))
     base_text = norm(' '.join(t['id'] for t in d['turns']))
     for t in d['turns']:
         n = str(t['num'])
-        if n not in V: err.append(f'{n}번 결정 없음'); continue
+        if n not in V: V[n] = ['b', t['id']]
         s, text = V[n][0], V[n][1].strip(); ko = V[n][2] if len(V[n]) > 2 and V[n][2] else t['ko']
         if s == 'g' and text not in P.get(n, []): err.append(f'{n}번 g 인데 젬마 변형과 다름')
         if s == 'b' and text != t['id']: err.append(f'{n}번 b 인데 밑글과 다름')
@@ -34,4 +35,4 @@ for i in ids:
     if err:
         bad += 1; print(i, '·', ' | '.join(err)); continue
     json.dump(d, open(f'{D}/final/{i}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('확정', len(ids) - bad, '/', len(ids), '· 줄: 젬마 그대로', tot['g'], '· 젬마를 고침', tot['f'], '· 밑글', tot['b'])
+print('확정', len(ids) - bad, '/', len(ids), '· 줄: 젬마 그대로', tot['g'], '· 젬마를 고침', tot['f'], '· 밑글', tot['b'], '· 밑글을 고침', tot['c'])

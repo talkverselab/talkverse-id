@@ -1,0 +1,101 @@
+{
+ "id": "l1_36",
+ "level": "L1",
+ "part": "마음",
+ "title": "무슨 시험이야",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, besok ujian ya? Semangat!",
+   "ko": "Nadia, 내일 시험이지? 힘내!",
+   "emotion": "cheerful",
+   "base": "Nadia, besok ujian ya? Semangat!",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Makasih. Aku gugup gila, nih.",
+   "ko": "고마워. 나 미치게 떨려.",
+   "emotion": "worried",
+   "base": "Makasih. Aku gugup gila, nih.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kamu kan pintar, tentu aja lulus.",
+   "ko": "넌 똑똑하잖아, 당연히 붙지.",
+   "emotion": "gentle",
+   "base": "Kamu kan pintar, tentu aja lulus.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kalo gagal lagi, aku malu.",
+   "ko": "또 떨어지면 창피해.",
+   "emotion": "sad",
+   "base": "Kalo gagal lagi, aku malu.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lagi? Emang udah berapa kali?",
+   "ko": "또? 대체 몇 번 봤는데?",
+   "emotion": "surprised",
+   "base": "Lagi? Emang udah berapa kali?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Tiga kali, gara-gara tiang kecil.",
+   "ko": "세 번, 작은 기둥 때문에.",
+   "emotion": "flustered",
+   "base": "Tiga kali, gara-gara tiang kecil.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tunggu, ini ujian apa sih?",
+   "ko": "잠깐, 이거 무슨 시험이야?",
+   "emotion": "surprised",
+   "base": "Tunggu, ini ujian apa sih?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ujian SIM motor. Kamu nggak tau?",
+   "ko": "오토바이 면허 시험. 몰랐어?",
+   "emotion": "amused",
+   "base": "Ujian SIM motor. Kamu nggak tau?",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Semangat!",
+   "ko": "힘내! — 시험이나 큰일을 앞둔 사람에게"
+  },
+  {
+   "id": "tentu aja",
+   "ko": "당연히 — 틀림없다고 북돋울 때"
+  },
+  {
+   "id": "gara-gara",
+   "ko": "~ 때문에 — 안 좋은 일의 원인을 댈 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  8
+ ],
+ "kick": "학교 시험인 줄 알고 응원했는데, 기둥 때문에 세 번 떨어진 오토바이 면허 시험이었다"
+}

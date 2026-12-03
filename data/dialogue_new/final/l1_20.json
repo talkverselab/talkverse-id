@@ -1,0 +1,101 @@
+{
+ "id": "l1_20",
+ "level": "L1",
+ "part": "취미",
+ "title": "슬픈 노래 취향",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia suka lagu yang kayak apa?",
+   "ko": "Nadia 는 어떤 노래 좋아해?",
+   "emotion": "cheerful",
+   "base": "Nadia suka lagu yang kayak apa?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Aku suka lagu galau, yang sedih-sedih.",
+   "ko": "난 우울한 노래, 슬픈 게 좋아.",
+   "emotion": "cheerful",
+   "base": "Aku suka lagu galau, yang sedih-sedih.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Lho, kamu habis putus sama pacar?",
+   "ko": "어, 너 애인이랑 헤어졌어?",
+   "emotion": "worried",
+   "base": "Lho, kamu habis putus sama pacar?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Pacar aja nggak punya, kok.",
+   "ko": "애인 자체가 없는데 뭐.",
+   "emotion": "amused",
+   "base": "Pacar aja nggak punya, kok.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Terus kenapa dengar lagu sedih?",
+   "ko": "그럼 왜 슬픈 노래를 들어?",
+   "emotion": "surprised",
+   "base": "Terus kenapa dengar lagu sedih?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Enak didengar sambil minum teh hangat.",
+   "ko": "따뜻한 차 마시면서 들으면 좋거든.",
+   "emotion": "gentle",
+   "base": "Enak didengar sambil minum teh hangat.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aku jadi mau coba juga.",
+   "ko": "나도 한번 들어 보고 싶네.",
+   "emotion": "cheerful",
+   "base": "Aku jadi mau coba juga.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Siapin tisu dulu ya.",
+   "ko": "휴지부터 준비해.",
+   "emotion": "teasing",
+   "base": "Siapin tisu dulu ya.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "yang kayak apa",
+   "ko": "어떤 (종류의) — 취향을 물을 때"
+  },
+  {
+   "id": "habis putus",
+   "ko": "막 헤어진 — 「habis + 동사」로 '막 ~하고 나서'"
+  },
+  {
+   "id": "Aku jadi mau coba juga",
+   "ko": "나도 해 보고 싶어졌어 — 상대 말에 끌릴 때"
+  }
+ ],
+ "dictation": [
+  3,
+  4,
+  6
+ ],
+ "kick": "슬픈 노래만 듣길래 실연했나 했더니 애인도 없이 그냥 취향이다"
+}

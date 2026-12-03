@@ -9,7 +9,7 @@
    "num": 1,
    "speaker": "A",
    "id": "Lho, Nadia? Sejak kapan kamu jadi anggota di sini?",
-   "ko": "어, 나디아? 너 언제부터 여기 회원이었어?",
+   "ko": "어, Nadia? 너 언제부터 여기 회원이었어?",
    "emotion": "surprised"
   },
   {
@@ -79,7 +79,7 @@
    "num": 11,
    "speaker": "A",
    "id": "Nadia, kamu belum keringetan sama sekali.",
-   "ko": "나디아, 너 아직 땀 한 방울도 안 났어.",
+   "ko": "Nadia, 너 아직 땀 한 방울도 안 났어.",
    "emotion": "tsukkomi"
   },
   {

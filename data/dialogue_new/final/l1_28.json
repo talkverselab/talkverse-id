@@ -1,0 +1,101 @@
+{
+ "id": "l1_28",
+ "level": "L1",
+ "part": "SNS",
+ "title": "초가 쉰 살",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Selamat ulang tahun, Nadia!",
+   "ko": "생일 축하해, Nadia!",
+   "emotion": "excited",
+   "base": "Selamat ulang tahun, Nadia!",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Makasih! Tapi aku takut makin tua.",
+   "ko": "고마워! 근데 나이 드는 게 무서워.",
+   "emotion": "amused",
+   "base": "Makasih! Tapi aku takut makin tua.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tenang, kamu masih kelihatan muda.",
+   "ko": "걱정 마, 아직 어려 보여.",
+   "emotion": "gentle",
+   "base": "Tenang, kamu masih kelihatan muda.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Adikku bilang aku kayak tante-tante.",
+   "ko": "동생은 나더러 아줌마 같대.",
+   "emotion": "annoyed",
+   "base": "Adikku bilang aku kayak tante-tante.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Jahat banget! Udah tiup lilin?",
+   "ko": "너무하네! 촛불은 불었어?",
+   "emotion": "amused",
+   "base": "Jahat banget! Udah tiup lilin?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Udah. Kuenya adikku yang pilih.",
+   "ko": "불었어. 케이크는 동생이 골랐어.",
+   "emotion": "cheerful",
+   "base": "Udah. Kuenya adikku yang pilih.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tuh, adikmu baik juga, kan.",
+   "ko": "봐, 동생도 착하네.",
+   "emotion": "gentle",
+   "base": "Tuh, adikmu baik juga, kan.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Lilinnya angka lima puluh, lho.",
+   "ko": "초가 숫자 오십이었다니까.",
+   "emotion": "tsukkomi",
+   "base": "Lilinnya angka lima puluh, lho.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Selamat ulang tahun",
+   "ko": "생일 축하해 — 생일 인사"
+  },
+  {
+   "id": "makin tua",
+   "ko": "점점 나이 들어 — 「makin + 형용사」로 '점점 더'"
+  },
+  {
+   "id": "Jahat banget!",
+   "ko": "너무하네! — 짓궂은 말이나 장난에 대꾸할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  8
+ ],
+ "kick": "케이크를 골라 준 착한 동생인 줄 알았는데 초가 숫자 오십"
+}

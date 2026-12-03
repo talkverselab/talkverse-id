@@ -1,0 +1,180 @@
+{
+ "id": "l3_07",
+ "level": "L3",
+ "part": "만남",
+ "title": "주사 맞고 소리 지른 환자",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, sini dulu. Aku mau kenalin kamu ke temanku.",
+   "ko": "{name}, 이리 와 봐. 내 친구 소개해 줄게.",
+   "emotion": "cheerful",
+   "base": "{name}, sini dulu. Aku mau kenalin kamu ke temanku.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Teman yang mana? Yang pakai baju putih itu?",
+   "ko": "어떤 친구? 저기 흰옷 입은 사람?",
+   "emotion": "neutral",
+   "base": "Teman yang mana? Yang pakai baju putih itu?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya, itu. Dia teman spesial, orangnya baik banget.",
+   "ko": "응, 맞아. 특별한 친구야, 사람 진짜 좋아.",
+   "emotion": "cheerful",
+   "base": "Iya, itu. Dia teman spesial, orangnya baik banget.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Teman spesial? Wah, calon Nyonya Raka, nih?",
+   "ko": "특별한 친구? 오, 미래의 Raka 사모님?",
+   "emotion": "teasing",
+   "base": "Teman spesial? Wah, calon Nyonya Raka, nih?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini.",
+   "ko": "쉿, 아니야. 어릴 때부터 친구야. 이 근처 병원 간호사고.",
+   "emotion": "flustered",
+   "base": "Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Suster? Klinik yang di sebelah apotek itu?",
+   "ko": "간호사? 약국 옆에 있는 그 병원?",
+   "emotion": "worried",
+   "base": "Suster? Klinik yang di sebelah apotek itu?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Iya. Kok mukamu tiba-tiba pucat begitu?",
+   "ko": "응. 근데 너 갑자기 얼굴이 왜 하얘져?",
+   "emotion": "surprised",
+   "base": "Iya. Kok mukamu tiba-tiba pucat begitu?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Minggu lalu aku disuntik di sana, dan aku teriak kencang banget.",
+   "ko": "나 지난주에 거기서 주사 맞았는데, 엄청 크게 소리 질렀거든.",
+   "emotion": "flustered",
+   "base": "Minggu lalu aku disuntik di sana, dan aku teriak kencang banget.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Tunggu, tunggu. Jadi pasien yang teriak itu kamu?",
+   "ko": "잠깐, 잠깐. 그 소리 지른 환자가 너였어?",
+   "emotion": "shout",
+   "base": "Tunggu, tunggu. Jadi pasien yang teriak itu kamu?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Lho, dia cerita ke kamu? Aduh, malu banget aku.",
+   "ko": "뭐, 너한테 얘기했어? 아, 진짜 창피해.",
+   "emotion": "flustered",
+   "base": "Lho, dia cerita ke kamu? Aduh, malu banget aku.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Cerita, dong. Katanya satu klinik sampai kaget.",
+   "ko": "했지. 병원 사람들이 다 놀랐다던데.",
+   "emotion": "amused",
+   "base": "Cerita, dong. Katanya satu klinik sampai kaget.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Aku pulang aja, deh. Bilang aja aku sakit perut.",
+   "ko": "나 그냥 집에 갈래. 배 아프다고 해 줘.",
+   "emotion": "shy",
+   "base": "Aku pulang aja, deh. Bilang aja aku sakit perut.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Eh, jangan. Santai dikit, makanannya juga gratis.",
+   "ko": "야, 가지 마. 좀 편하게 있어, 음식도 공짜잖아.",
+   "emotion": "teasing",
+   "base": "Eh, jangan. Santai dikit, makanannya juga gratis.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Oke, tapi jangan sebut-sebut soal suntik, ya.",
+   "ko": "알았어, 대신 주사 얘기는 꺼내지도 마.",
+   "emotion": "worried",
+   "base": "Oke, tapi jangan sebut-sebut soal suntik, ya.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Telat. Dia sudah lihat kamu, tuh.",
+   "ko": "늦었어. 벌써 너 봤다, 저기.",
+   "emotion": "amused",
+   "base": "Telat. Dia sudah lihat kamu, tuh.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "sini dulu",
+   "ko": "일단 이리 와 봐 — 사람을 가까이 부를 때"
+  },
+  {
+   "id": "mau kenalin kamu ke",
+   "ko": "너를 ~에게 소개해 주려고 — 사람을 소개할 때"
+  },
+  {
+   "id": "Teman dari kecil",
+   "ko": "어릴 때부터 친구 — 오랜 친구라고 말할 때"
+  },
+  {
+   "id": "Tunggu, tunggu",
+   "ko": "잠깐, 잠깐 — 뭔가 알아차리고 말을 끊을 때"
+  },
+  {
+   "id": "malu banget",
+   "ko": "진짜 창피해 — 부끄러운 일이 들통났을 때"
+  },
+  {
+   "id": "Santai dikit",
+   "ko": "좀 편하게 있어 — 긴장한 친구를 풀어 줄 때"
+  },
+  {
+   "id": "jangan sebut-sebut",
+   "ko": "얘기 꺼내지도 마 — 어떤 화제를 입에 올리지 말라고 할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  8,
+  13
+ ],
+ "kick": "소개받을 친구가 지난주 내 비명을 들은 바로 그 간호사."
+}

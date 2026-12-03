@@ -1,0 +1,101 @@
+{
+ "id": "l1_06",
+ "level": "L1",
+ "part": "첫 인사",
+ "title": "사흘 만의 답장",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, maaf ya, baru balas sekarang.",
+   "ko": "Raka, 미안, 이제야 답장하네.",
+   "emotion": "flustered",
+   "base": "Raka, maaf ya, baru balas sekarang.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Wah, akhirnya! Tiga hari kamu diam.",
+   "ko": "와, 드디어! 너 사흘 동안 조용했잖아.",
+   "emotion": "teasing",
+   "base": "Wah, akhirnya! Tiga hari kamu diam.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Maaf, kemarin-kemarin aku nggak ada waktu.",
+   "ko": "미안, 요 며칠 시간이 없었어.",
+   "emotion": "sad",
+   "base": "Maaf, kemarin aku nggak ada waktu.",
+   "src": "base_fixed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Serius? Aku kira kamu marah.",
+   "ko": "진짜? 난 네가 화난 줄 알았어.",
+   "emotion": "worried",
+   "base": "Serius? Aku kira kamu marah.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Nggak kok! Kamu nungguin aku?",
+   "ko": "아니야! 너 나 기다렸어?",
+   "emotion": "surprised",
+   "base": "Nggak kok! Kamu nungguin aku?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nggak juga sih, cuma berharap sedikit.",
+   "ko": "꼭 그런 건 아닌데, 조금 기대는 했지.",
+   "emotion": "shy",
+   "base": "Nggak juga sih, cuma berharap sedikit.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Sedikit itu seberapa banyak?",
+   "ko": "조금이 어느 정도인데?",
+   "emotion": "teasing",
+   "base": "Sedikit itu seberapa banyak?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Cek chat tiap lima menit.",
+   "ko": "오 분마다 채팅 확인하는 정도.",
+   "emotion": "shy",
+   "base": "Cek chat tiap lima menit.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "baru balas sekarang",
+   "ko": "이제야 답장해 — 답이 늦었을 때 사과하며 붙이는 말"
+  },
+  {
+   "id": "Aku kira",
+   "ko": "난 ~인 줄 알았어 — 내 짐작이 틀렸을 때"
+  },
+  {
+   "id": "Nggak juga sih",
+   "ko": "꼭 그런 건 아닌데 — 살짝 부정하며 얼버무릴 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6,
+  8
+ ],
+ "kick": "「조금 기대했다」던 Raka 의 조금은 오 분마다 채팅을 확인하는 것이었다"
+}

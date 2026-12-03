@@ -1,0 +1,145 @@
+{
+ "id": "l2_35",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "천으로 덮인 그림",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Makasih udah hadir di pameran lukisanku ya.",
+   "ko": "내 그림 전시에 와 줘서 고마워.",
+   "emotion": "gentle",
+   "base": "Makasih udah hadir di pameran lukisanku ya.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku pasti dukung kamu. Gambar yang ini bentuknya unik.",
+   "ko": "난 당연히 널 응원하지. 이 그림은 모양이 독특하다.",
+   "emotion": "cheerful",
+   "base": "Aku pasti dukung kamu. Gambar yang ini bentuknya unik.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Itu tarian dari kampungku, aku lukis pakai warna hitam aja.",
+   "ko": "그건 우리 고향 춤이야, 검은색만 써서 그렸어.",
+   "emotion": "neutral",
+   "base": "Itu tarian dari kampungku, aku lukis pakai warna hitam aja.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Hebat. Rupanya kamu mampu bikin hitam jadi hidup.",
+   "ko": "대단해. 넌 검은색도 살아 있게 만들 줄 아는구나.",
+   "emotion": "excited",
+   "base": "Hebat. Rupanya kamu mampu bikin hitam jadi hidup.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan gitu, aku malu. Habis ini band aku main.",
+   "ko": "그러지 마, 부끄러워. 이따가 우리 밴드 공연해.",
+   "emotion": "shy",
+   "base": "Jangan gitu, aku malu. Habis ini band aku main.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kamu main band juga? Aku bangga banget sama kamu.",
+   "ko": "너 밴드도 해? 네가 정말 자랑스럽다.",
+   "emotion": "surprised",
+   "base": "Kamu main band juga? Aku bangga banget sama kamu.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nikmati aja musiknya, jangan lihat aku terus.",
+   "ko": "음악이나 즐겨, 나만 계속 보지 말고.",
+   "emotion": "teasing",
+   "base": "Nikmati aja musiknya, jangan lihat aku terus.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Susah. Eh, lukisan di pojok itu kok ditutup kain?",
+   "ko": "그건 어렵겠는데. 어, 구석에 있는 그림은 왜 천으로 덮여 있어?",
+   "emotion": "surprised",
+   "base": "Susah. Eh, lukisan di pojok itu kok ditutup kain?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jangan ditunjuk! Itu belum boleh dilihat siapa pun.",
+   "ko": "가리키지 마! 그건 아직 아무도 보면 안 돼.",
+   "emotion": "flustered",
+   "base": "Jangan ditunjuk! Itu belum boleh dilihat siapa pun.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kenapa? Rupa orangnya mirip seseorang ya?",
+   "ko": "왜? 그림 속 사람 모습이 누굴 닮았구나?",
+   "emotion": "teasing",
+   "base": "Kenapa? Rupa orangnya mirip seseorang ya?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Itu wajah kamu. Aku belum berani mengucapkan perasaanku.",
+   "ko": "그건 네 얼굴이야. 난 아직 내 마음을 말할 용기가 없어.",
+   "emotion": "shy",
+   "base": "Itu wajah kamu. Aku belum berani mengucapkan perasaanku.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Nggak usah diucapkan. Lukisannya udah bicara.",
+   "ko": "말 안 해도 돼. 그림이 벌써 말했어.",
+   "emotion": "gentle",
+   "base": "Nggak usah diucapkan. Lukisannya udah bicara.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Makasih udah hadir",
+   "ko": "와 줘서 고마워 — 행사에 와 준 사람에게"
+  },
+  {
+   "id": "Jangan gitu, aku malu",
+   "ko": "그러지 마, 부끄러워 — 칭찬이 쑥스러울 때"
+  },
+  {
+   "id": "Aku bangga banget sama kamu",
+   "ko": "네가 정말 자랑스러워 — 상대의 성과를 기뻐해 줄 때"
+  },
+  {
+   "id": "Nikmati aja",
+   "ko": "그냥 즐겨 — 편하게 즐기라고 권할 때"
+  },
+  {
+   "id": "Nggak usah diucapkan",
+   "ko": "말 안 해도 돼 — 말하지 않아도 안다고 할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  8
+ ],
+ "kick": "천으로 덮어 둔 마지막 그림은 A 의 얼굴, 말 못 한 고백을 그림이 대신했다."
+}

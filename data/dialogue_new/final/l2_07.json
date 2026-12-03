@@ -1,0 +1,145 @@
+{
+ "id": "l2_07",
+ "level": "L2",
+ "part": "첫 만남",
+ "title": "한 시간 먼저 온 사람",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}? Wah, akhirnya kita ketemu juga ya!",
+   "ko": "{name}? 와, 드디어 우리 만났네!",
+   "emotion": "excited",
+   "base": "{name}? Wah, akhirnya kita ketemu juga ya!",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Nadia! Maaf telat, tadi hujan deras banget.",
+   "ko": "Nadia! 늦어서 미안, 아까 비가 엄청 왔어.",
+   "emotion": "flustered",
+   "base": "Nadia! Maaf telat, tadi hujan deras banget.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Nggak apa-apa. Aku kira kamu nggak jadi datang.",
+   "ko": "괜찮아. 난 네가 안 오는 줄 알았어.",
+   "emotion": "gentle",
+   "base": "Nggak apa-apa. Aku kira kamu nggak jadi datang.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Mana mungkin! Aku udah latihan ngomong empat hari.",
+   "ko": "그럴 리가! 말하는 연습만 나흘을 했는데.",
+   "emotion": "cheerful",
+   "base": "Mana mungkin! Aku udah latihan ngomong empat hari.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Latihan? Padahal di chat kamu lancar banget.",
+   "ko": "연습? 채팅에서는 엄청 잘하던데.",
+   "emotion": "surprised",
+   "base": "Latihan? Padahal di chat kamu lancar banget.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Di chat doang. Sekarang mulutku kaku banget.",
+   "ko": "채팅에서만 그래. 지금은 입이 완전 굳었어.",
+   "emotion": "shy",
+   "base": "Di chat doang. Sekarang mulutku kaku banget.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bahasa kamu bagus kok. Pintar, cepat belajarnya.",
+   "ko": "너 말 잘해. 똑똑하네, 금방 배우고.",
+   "emotion": "gentle",
+   "base": "Bahasa kamu bagus kok. Pintar, cepat belajarnya.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Makasih. Oh iya, ini ada hadiah kecil buat kamu.",
+   "ko": "고마워. 아 참, 이거 작은 선물이야.",
+   "emotion": "shy",
+   "base": "Makasih. Oh iya, ini ada hadiah kecil buat kamu.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Wah, gantungan kunci! Aku simpan baik-baik ya.",
+   "ko": "와, 열쇠고리네! 잘 간직할게.",
+   "emotion": "excited",
+   "base": "Wah, gantungan kunci! Aku simpan baik-baik ya.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Syukurlah kamu suka. Aku deg-degan dari tadi.",
+   "ko": "마음에 든다니 다행이다. 아까부터 떨렸거든.",
+   "emotion": "shy",
+   "base": "Syukurlah kamu suka. Aku deg-degan dari tadi.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Sama. Aku malah datang sejam lebih awal.",
+   "ko": "나도. 난 오히려 한 시간이나 일찍 왔어.",
+   "emotion": "shy",
+   "base": "Sama. Aku malah datang sejam lebih awal.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Pantas, kopimu udah habis dua gelas!",
+   "ko": "어쩐지, 네 커피가 벌써 두 잔이나 비었더라!",
+   "emotion": "amused",
+   "base": "Pantas, kopimu udah habis dua gelas!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "akhirnya kita ketemu juga",
+   "ko": "드디어 만났네 — 오래 기다린 만남에서 하는 첫마디"
+  },
+  {
+   "id": "Aku kira",
+   "ko": "~인 줄 알았어 — 짐작이 틀렸을 때"
+  },
+  {
+   "id": "Mana mungkin",
+   "ko": "그럴 리가 — 상대의 걱정을 세게 부정할 때"
+  },
+  {
+   "id": "Di chat doang",
+   "ko": "채팅에서만 — doang 으로 \"~뿐\"을 가볍게 말할 때"
+  },
+  {
+   "id": "Syukurlah kamu suka",
+   "ko": "마음에 든다니 다행이다 — 선물을 건넨 뒤에"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  11
+ ],
+ "kick": "늦어서 미안한 A 앞에, 떨려서 한 시간 먼저 와 커피 두 잔을 비운 Nadia."
+}

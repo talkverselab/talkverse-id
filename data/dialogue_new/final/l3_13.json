@@ -1,0 +1,189 @@
+{
+ "id": "l3_13",
+ "level": "L3",
+ "part": "친구",
+ "title": "삼 년 만에 나온 만화책",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, kardus ini berat banget. Isinya apa, sih?",
+   "ko": "Raka, 이 상자 엄청 무거워. 뭐가 든 거야?",
+   "emotion": "annoyed",
+   "base": "Raka, kardus ini berat banget. Isinya apa, sih?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Sori, sori. Itu buku semua. Pelan-pelan aja angkatnya.",
+   "ko": "미안, 미안. 그거 다 책이야. 천천히 들어.",
+   "emotion": "flustered",
+   "base": "Sori, sori. Itu buku semua. Pelan-pelan aja angkatnya.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Katanya barangmu dikit. Ini sudah kardus kedua belas.",
+   "ko": "짐 별로 없다며. 이게 벌써 열두 번째 상자야.",
+   "emotion": "tsukkomi",
+   "base": "Katanya barangmu dikit. Ini sudah kardus kedua belas.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tinggal dikit lagi, kok. Nanti aku traktir es teh.",
+   "ko": "얼마 안 남았어. 이따 아이스티 살게.",
+   "emotion": "cheerful",
+   "base": "Tinggal dikit lagi, kok. Nanti aku traktir es teh.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Es teh doang? Minimal sama bakso, dong.",
+   "ko": "달랑 아이스티? 적어도 박소는 같이 사야지.",
+   "emotion": "annoyed",
+   "base": "Es teh doang? Minimal sama bakso, dong.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Oke, bakso juga. Yang penting kamu jangan kabur.",
+   "ko": "알았어, 박소도. 도망만 가지 마.",
+   "emotion": "amused",
+   "base": "Oke, bakso juga. Yang penting kamu jangan kabur.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Mau kabur gimana, pulangnya aja aku butuh tumpangan kamu.",
+   "ko": "도망을 어떻게 가, 집에 갈 때도 네 오토바이 얻어 타야 하는데.",
+   "emotion": "tsukkomi",
+   "base": "Mau kabur gimana, pulangnya aja aku butuh tumpangan kamu.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Nah, makanya. Eh, kardus yang itu jangan dibuka, ya.",
+   "ko": "거봐, 그러니까. 아, 저 상자는 열지 마.",
+   "emotion": "worried",
+   "base": "Nah, makanya. Eh, kardus yang itu jangan dibuka, ya.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Kenapa? Wah, aku jadi penasaran. Aku buka, ya.",
+   "ko": "왜? 오, 궁금해지는데. 연다?",
+   "emotion": "teasing",
+   "base": "Kenapa? Wah, aku jadi penasaran. Aku buka, ya.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Jangan, {name}! Itu barang pribadi!",
+   "ko": "안 돼, {name}! 그거 개인 물건이야!",
+   "emotion": "shout",
+   "base": "Jangan, {name}! Itu barang pribadi!",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, ini kan komikku yang hilang tiga tahun lalu?",
+   "ko": "어, 이거 삼 년 전에 없어진 내 만화책이잖아?",
+   "emotion": "surprised",
+   "base": "Lho, ini kan komikku yang hilang tiga tahun lalu?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Eh, itu, aku cuma pinjam. Lupa balikin aja.",
+   "ko": "어, 그게, 빌린 거야. 돌려주는 걸 깜빡했을 뿐이야.",
+   "emotion": "flustered",
+   "base": "Eh, itu, aku cuma pinjam. Lupa balikin aja.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Tiga tahun, Raka. Dasar pengkhianat.",
+   "ko": "삼 년이야, Raka. 이 배신자.",
+   "emotion": "annoyed",
+   "base": "Tiga tahun, Raka. Dasar pengkhianat.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Maaf, maaf. Baksonya aku tambah jadi dua mangkuk, deh.",
+   "ko": "미안, 미안. 박소 두 그릇으로 올려 줄게.",
+   "emotion": "flustered",
+   "base": "Maaf, maaf. Baksonya aku tambah jadi dua mangkuk, deh.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Tiga mangkuk, plus es teh yang segar.",
+   "ko": "세 그릇, 거기에 시원한 아이스티까지.",
+   "emotion": "stiff",
+   "base": "Tiga mangkuk, plus es teh yang segar.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Siap, Bos. Komiknya boleh aku pinjam lagi?",
+   "ko": "네, 사장님. 근데 그 만화책 또 빌려도 돼?",
+   "emotion": "teasing",
+   "base": "Siap, Bos. Komiknya boleh aku pinjam lagi?",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Pelan-pelan aja",
+   "ko": "천천히 해 — 서두르지 말라고 할 때"
+  },
+  {
+   "id": "Tinggal dikit lagi",
+   "ko": "얼마 안 남았어 — 거의 끝났다고 달랠 때"
+  },
+  {
+   "id": "Es teh doang",
+   "ko": "달랑 아이스티뿐이야? — 겨우 그것뿐이냐고 투덜댈 때(~ doang)"
+  },
+  {
+   "id": "Nah, makanya",
+   "ko": "거봐, 그러니까 — 상대 말이 내 말을 뒷받침할 때"
+  },
+  {
+   "id": "aku jadi penasaran",
+   "ko": "궁금해지는데 — 하지 말라니 더 하고 싶을 때"
+  },
+  {
+   "id": "Dasar pengkhianat",
+   "ko": "이 배신자 — 친구를 장난스럽게 나무랄 때(Dasar ~)"
+  },
+  {
+   "id": "Siap, Bos",
+   "ko": "네, 알겠습니다 — 친구 요구를 넙죽 받을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  7,
+  12
+ ],
+ "kick": "이삿짐에서 삼 년 전 잃어버린 내 만화책이 나왔는데, 또 빌려 달란다."
+}

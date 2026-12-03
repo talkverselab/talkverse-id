@@ -1,0 +1,189 @@
+{
+ "id": "l3_33",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "온 동네가 아저씨네",
+ "b": "상인",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pak, saya cari oleh-oleh, tapi kereta saya setengah jam lagi.",
+   "ko": "아저씨, 기념품 찾는데요, 기차가 삼십 분 뒤예요.",
+   "emotion": "worried",
+   "base": "Pak, saya cari oleh-oleh, tapi kereta saya setengah jam lagi.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Tenang, Kak, stasiunnya dekat. Buat siapa oleh-olehnya?",
+   "ko": "걱정 마요, 역 가까워요. 누구 줄 선물이에요?",
+   "emotion": "gentle",
+   "base": "Tenang, Kak, stasiunnya dekat. Buat siapa oleh-olehnya?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Buat ibu saya, Pak, yang nggak terlalu berat.",
+   "ko": "어머니 드릴 거요, 너무 무겁지 않은 걸로요.",
+   "emotion": "polite",
+   "base": "Buat ibu saya, Pak, yang nggak terlalu berat.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kalau begitu selendang ini, tenunan tangan asli sini.",
+   "ko": "그럼 이 숄이 좋겠네, 여기서 손으로 짠 거예요.",
+   "emotion": "cheerful",
+   "base": "Kalau begitu selendang ini, tenunan tangan asli sini.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Bagus, Pak. Harganya masuk akal nggak, nih?",
+   "ko": "예쁘네요. 가격은 합리적인가요?",
+   "emotion": "teasing",
+   "base": "Bagus, Pak. Harganya masuk akal nggak, nih?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Dua ratus ribu, itu sudah harga langganan.",
+   "ko": "이십만 루피아, 그게 단골 가격이에요.",
+   "emotion": "cheerful",
+   "base": "Dua ratus ribu, itu sudah harga langganan.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Saya kan baru pertama kali ke sini, Pak.",
+   "ko": "저 여기 처음 왔는데요.",
+   "emotion": "amused",
+   "base": "Saya kan baru pertama kali ke sini, Pak.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Makanya saya kasih harga langganan, biar datang lagi.",
+   "ko": "그러니까 단골 가격을 주는 거지, 또 오라고.",
+   "emotion": "amused",
+   "base": "Makanya saya kasih harga langganan, biar datang lagi.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Bapak pintar banget jualannya. Ya sudah, saya ambil.",
+   "ko": "장사 진짜 잘하시네요. 그럼 살게요.",
+   "emotion": "amused",
+   "base": "Bapak pintar banget jualannya. Ya sudah, saya ambil.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Mau dibungkus kado sekalian? Lima menit saja.",
+   "ko": "선물 포장도 해 줄까요? 오 분이면 돼요.",
+   "emotion": "gentle",
+   "base": "Mau dibungkus kado sekalian? Lima menit saja.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aduh, Pak, nanti saya ketinggalan kereta.",
+   "ko": "아이고, 그러다 기차 놓쳐요.",
+   "emotion": "worried",
+   "base": "Aduh, Pak, nanti saya ketinggalan kereta.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Kalau ketinggalan, penginapan anak saya ada di sebelah.",
+   "ko": "놓치면 바로 옆에 우리 아들네 숙소가 있어요.",
+   "emotion": "teasing",
+   "base": "Kalau ketinggalan, penginapan anak saya ada di sebelah.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Lho, Bapak ini banyak akal, ya!",
+   "ko": "아니, 아저씨 꾀가 참 많으시네요!",
+   "emotion": "tsukkomi",
+   "base": "Lho, Bapak ini banyak akal, ya!",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Kafe di depan itu juga punya menantu saya.",
+   "ko": "앞에 있는 카페도 우리 사위 거예요.",
+   "emotion": "amused",
+   "base": "Kafe di depan itu juga punya menantu saya.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Jangan-jangan stasiunnya juga punya keluarga Bapak?",
+   "ko": "설마 역도 아저씨네 가족 거예요?",
+   "emotion": "teasing",
+   "base": "Jangan-jangan stasiunnya juga punya keluarga Bapak?",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Belum, Kak, itu masih dicicil.",
+   "ko": "아직이요, 그건 할부로 갚는 중이에요.",
+   "emotion": "amused",
+   "base": "Belum, Kak, itu masih dicicil.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "setengah jam lagi",
+   "ko": "삼십 분 뒤 — lagi 로 '앞으로 ~ 뒤'를 말할 때"
+  },
+  {
+   "id": "masuk akal",
+   "ko": "말이 된다, 합리적이다 — 값이나 이유가 납득될 때"
+  },
+  {
+   "id": "harga langganan",
+   "ko": "단골 가격 — 깎아 준 값이라고 할 때"
+  },
+  {
+   "id": "baru pertama kali",
+   "ko": "이번이 처음 — 처음 해 보는 일을 말할 때"
+  },
+  {
+   "id": "Ya sudah, saya ambil",
+   "ko": "그럼 이걸로 살게요 — 사기로 마음먹었을 때"
+  },
+  {
+   "id": "ketinggalan kereta",
+   "ko": "기차를 놓치다 — 탈것을 놓쳤을 때"
+  },
+  {
+   "id": "banyak akal",
+   "ko": "꾀가 많다 — 수완 좋은 사람에게 하는 말"
+  }
+ ],
+ "dictation": [
+  1,
+  8,
+  12
+ ],
+ "kick": "기차를 놓치면 옆 숙소는 아들 것, 앞 카페는 사위 것, 역은 아직 할부 중"
+}

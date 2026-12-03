@@ -1,0 +1,145 @@
+{
+ "id": "l2_10",
+ "level": "L2",
+ "part": "첫 만남",
+ "title": "우산 하나, 인연 하나",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, payungnya kecil banget, bahu kamu basah tuh.",
+   "ko": "Raka, 우산이 너무 작아. 네 어깨 다 젖잖아.",
+   "emotion": "worried",
+   "base": "Raka, payungnya kecil banget, bahu kamu basah tuh.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Nggak apa-apa, aku mah udah biasa kehujanan.",
+   "ko": "괜찮아, 난 비 맞는 거 익숙해.",
+   "emotion": "cheerful",
+   "base": "Nggak apa-apa, aku mah udah biasa kehujanan.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Nggak adil dong, masa aku doang yang kering.",
+   "ko": "그건 불공평하지, 나만 안 젖으면 어떡해.",
+   "emotion": "annoyed",
+   "base": "Nggak adil dong, masa aku doang yang kering.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ya udah, sini lebih dekat, jangan malu-malu.",
+   "ko": "그럼 이리 더 가까이 와, 쑥스러워하지 말고.",
+   "emotion": "teasing",
+   "base": "Ya udah, sini lebih dekat, jangan malu-malu.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Aduh, anginnya kencang, pohon aja sampai goyang!",
+   "ko": "아이고, 바람 세다, 나무까지 흔들려!",
+   "emotion": "surprised",
+   "base": "Aduh, anginnya kencang, pohon aja sampai goyang!",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Pegang payungnya! Kita neduh dulu di pintu toko itu.",
+   "ko": "우산 꽉 잡아! 저 가게 문 앞에서 비 좀 피하자.",
+   "emotion": "shout",
+   "base": "Pegang payungnya! Kita neduh dulu di pintu toko itu.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Hitung sampai tiga ya, terus kita lari.",
+   "ko": "셋까지 세고 같이 뛰는 거야.",
+   "emotion": "excited",
+   "base": "Hitung sampai tiga ya, terus kita lari.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Satu, dua... eh, kok kamu lari duluan? Jahat!",
+   "ko": "하나, 둘... 어, 왜 먼저 뛰어? 너무하네!",
+   "emotion": "tsukkomi",
+   "base": "Satu, dua... eh, kok kamu lari duluan? Jahat!",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Habisnya kamu lambat! Aduh, kita basah semua.",
+   "ko": "네가 느리니까 그렇지! 아, 우리 다 젖었다.",
+   "emotion": "amused",
+   "base": "Habisnya kamu lambat! Aduh, kita basah semua.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Hujan gini, satu payung... kata orang ini jodoh, lho.",
+   "ko": "이런 비에 우산 하나라... 사람들이 이런 걸 인연이라던데.",
+   "emotion": "shy",
+   "base": "Hujan gini, satu payung... kata orang ini jodoh, lho.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kata siapa? Kamu ngarang ya?",
+   "ko": "누가 그래? 네가 지어낸 거지?",
+   "emotion": "teasing",
+   "base": "Kata siapa? Kamu ngarang ya?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Kata aku sendiri, barusan aja.",
+   "ko": "내가 그랬어, 방금 막.",
+   "emotion": "amused",
+   "base": "Kata aku sendiri, barusan aja.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "aku mah udah biasa",
+   "ko": "난 원래 익숙해 — mah 로 \"나야 뭐\"라는 느낌을 줄 때"
+  },
+  {
+   "id": "Nggak adil dong",
+   "ko": "불공평하잖아 — 한쪽만 손해 볼 때 따지는 말"
+  },
+  {
+   "id": "jangan malu-malu",
+   "ko": "쑥스러워하지 마 — 망설이는 사람을 편하게 해 줄 때"
+  },
+  {
+   "id": "kok kamu lari duluan",
+   "ko": "왜 네가 먼저 뛰어 — 약속을 어기고 앞서갈 때"
+  },
+  {
+   "id": "Kata siapa",
+   "ko": "누가 그래 — 못 믿을 말을 들었을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6,
+  10
+ ],
+ "kick": "\"우산 하나면 인연\"이라는 말의 출처는 방금 지어낸 Raka 자신."
+}

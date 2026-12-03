@@ -9,7 +9,7 @@
    "num": 1,
    "speaker": "A",
    "id": "Raka, kardus ini berat banget. Isinya apa, sih?",
-   "ko": "라카, 이 상자 엄청 무거워. 뭐가 든 거야?",
+   "ko": "Raka, 이 상자 엄청 무거워. 뭐가 든 거야?",
    "emotion": "annoyed"
   },
   {
@@ -93,7 +93,7 @@
    "num": 13,
    "speaker": "A",
    "id": "Tiga tahun, Raka. Dasar pengkhianat.",
-   "ko": "삼 년이야, 라카. 이 배신자.",
+   "ko": "삼 년이야, Raka. 이 배신자.",
    "emotion": "annoyed"
   },
   {

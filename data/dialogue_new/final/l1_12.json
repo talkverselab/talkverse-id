@@ -1,0 +1,101 @@
+{
+ "id": "l1_12",
+ "level": "L1",
+ "part": "근황",
+ "title": "지갑을 두고 온 점심",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, lagi makan siang apa?",
+   "ko": "Ayu, 점심 뭐 먹고 있어?",
+   "emotion": "cheerful",
+   "base": "Ayu, lagi makan siang apa?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Cuma kopi. Dompetku ketinggalan di rumah.",
+   "ko": "커피만. 지갑을 집에 두고 왔어.",
+   "emotion": "sad",
+   "base": "Cuma kopi. Dompetku ketinggalan di rumah.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Lho, kok bisa lupa dompet?",
+   "ko": "어, 어쩌다 지갑을 잊어버렸어?",
+   "emotion": "surprised",
+   "base": "Lho, kok bisa lupa dompet?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tadi pagi buru-buru. Kamu makan apa?",
+   "ko": "아침에 급하게 나왔거든. 넌 뭐 먹어?",
+   "emotion": "flustered",
+   "base": "Tadi pagi buru-buru. Kamu makan apa?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Mi goreng. Rasanya enak banget.",
+   "ko": "볶음면. 진짜 맛있어.",
+   "emotion": "cheerful",
+   "base": "Mi goreng. Rasanya enak banget.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Jangan cerita, aku makin lapar.",
+   "ko": "말하지 마, 더 배고파지잖아.",
+   "emotion": "tsukkomi",
+   "base": "Jangan cerita, aku makin lapar.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Eh, akhirnya temanku traktir bakso!",
+   "ko": "어, 결국 친구가 박소 사 준대!",
+   "emotion": "excited",
+   "base": "Eh, akhirnya temanku traktir bakso!",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Besok lupa dompet lagi aja.",
+   "ko": "내일도 지갑 두고 가라.",
+   "emotion": "teasing",
+   "base": "Besok lupa dompet lagi aja.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "kok bisa",
+   "ko": "어쩌다가, 어떻게 그럴 수가 — 뜻밖의 일의 까닭을 물을 때"
+  },
+  {
+   "id": "Tadi pagi buru-buru",
+   "ko": "아침에 급하게 나왔어 — 깜빡한 까닭을 댈 때"
+  },
+  {
+   "id": "Rasanya enak banget",
+   "ko": "진짜 맛있어 — 맛을 칭찬할 때 통째로"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  7
+ ],
+ "kick": "지갑이 없어 커피만 마시다가 친구에게 얻어먹게 되자 「내일도 두고 가라」는 놀림을 받는다"
+}

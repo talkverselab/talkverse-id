@@ -9,7 +9,7 @@
    "num": 1,
    "speaker": "A",
    "id": "Raka, pelan-pelan dong, ini bukan sirkuit balap!",
-   "ko": "라카, 좀 천천히 가, 여기 레이싱 서킷 아니거든!",
+   "ko": "Raka, 좀 천천히 가, 여기 레이싱 서킷 아니거든!",
    "emotion": "shout"
   },
   {
@@ -72,7 +72,7 @@
    "num": 10,
    "speaker": "B",
    "id": "Toko perhiasan, aku mau ambil cincin buat Sinta.",
-   "ko": "보석 가게. 신타 줄 반지 찾으러 가.",
+   "ko": "보석 가게. Sinta 줄 반지 찾으러 가.",
    "emotion": "shy"
   },
   {
@@ -100,7 +100,7 @@
    "num": 14,
    "speaker": "B",
    "id": "Oke, oke, demi Sinta aku pelan-pelan.",
-   "ko": "알았어, 알았어, 신타를 위해서 천천히 갈게.",
+   "ko": "알았어, 알았어, Sinta 를 위해서 천천히 갈게.",
    "emotion": "gentle"
   },
   {

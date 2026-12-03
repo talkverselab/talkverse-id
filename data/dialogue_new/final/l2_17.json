@@ -1,0 +1,145 @@
+{
+ "id": "l2_17",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "내 친구 생일 선물",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, kalau dikasih hadiah, kamu sukanya apa?",
+   "ko": "Ayu, 넌 선물 받는다면 뭐가 좋아?",
+   "emotion": "neutral",
+   "base": "Ayu, kalau dikasih hadiah, kamu sukanya apa?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kok tiba-tiba? Ada apa nih?",
+   "ko": "왜 갑자기? 무슨 일인데?",
+   "emotion": "surprised",
+   "base": "Kok tiba-tiba? Ada apa nih?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Nggak ada apa-apa. Cuma penasaran aja.",
+   "ko": "아무 일도 아니야. 그냥 궁금해서.",
+   "emotion": "flustered",
+   "base": "Nggak ada apa-apa. Cuma penasaran aja.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Hmm, ayam goreng sih nggak pernah aku tolak.",
+   "ko": "음, 프라이드치킨은 내가 거절한 적이 없지.",
+   "emotion": "amused",
+   "base": "Hmm, ayam goreng sih nggak pernah aku tolak.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Serius dong! Masa hadiahnya ayam goreng?",
+   "ko": "진지하게 좀! 선물이 치킨이 뭐야?",
+   "emotion": "tsukkomi",
+   "base": "Serius dong! Masa hadiahnya ayam goreng?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Kadang hadiah kecil pun aku udah senang.",
+   "ko": "가끔은 작은 선물만 받아도 난 좋아.",
+   "emotion": "gentle",
+   "base": "Kadang hadiah kecil pun aku udah senang.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kalau gelang gimana? Atau tas? Atau bunga?",
+   "ko": "팔찌는 어때? 아니면 가방? 아니면 꽃?",
+   "emotion": "excited",
+   "base": "Kalau gelang gimana? Atau tas? Atau bunga?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Wah, idenya banyak banget. Buat siapa sih?",
+   "ko": "와, 아이디어 엄청 많네. 누구 줄 건데?",
+   "emotion": "teasing",
+   "base": "Wah, idenya banyak banget. Buat siapa sih?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Buat... temanku. Ulang tahunnya dua puluh Mei.",
+   "ko": "그게... 내 친구. 생일이 오월 이십 일이야.",
+   "emotion": "flustered",
+   "base": "Buat... temanku. Ulang tahunnya dua puluh Mei.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Lho, kok sama kayak ulang tahunku?",
+   "ko": "어, 왜 내 생일이랑 똑같아?",
+   "emotion": "teasing",
+   "base": "Lho, kok sama kayak ulang tahunku?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kebetulan aja! Demi teman, aku harus serius.",
+   "ko": "우연이야! 친구를 위해서 진지하게 골라야 해.",
+   "emotion": "flustered",
+   "base": "Kebetulan aja! Demi teman, aku harus serius.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Bilang temanmu, hadiahnya kamu aja. Tambah ayam goreng.",
+   "ko": "네 친구한테 전해, 선물은 너면 된대. 치킨도 추가하고.",
+   "emotion": "shy",
+   "base": "Bilang temanmu, hadiahnya kamu aja. Tambah ayam goreng.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Kok tiba-tiba",
+   "ko": "왜 갑자기 — 뜬금없는 질문을 받았을 때"
+  },
+  {
+   "id": "Cuma penasaran aja",
+   "ko": "그냥 궁금해서 — 속셈을 감추며 둘러댈 때"
+  },
+  {
+   "id": "Serius dong",
+   "ko": "진지하게 좀 해 — 장난으로 받는 상대에게"
+  },
+  {
+   "id": "Buat siapa sih",
+   "ko": "누구 줄 건데 — 받는 사람을 캐물을 때"
+  },
+  {
+   "id": "Kebetulan aja",
+   "ko": "그냥 우연이야 — 들킬 것 같을 때 하는 변명"
+  }
+ ],
+ "dictation": [
+  4,
+  8,
+  12
+ ],
+ "kick": "\"친구 생일\"이 자기 생일과 똑같은 걸 다 알면서, 선물은 너면 된다고 답하는 Ayu."
+}

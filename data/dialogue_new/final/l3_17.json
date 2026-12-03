@@ -1,0 +1,189 @@
+{
+ "id": "l3_17",
+ "level": "L3",
+ "part": "취미",
+ "title": "산이냐 바다냐",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Tanggal merah minggu depan kita ke pantai aja, yuk.",
+   "ko": "다음 주 빨간 날에 우리 바다 가자.",
+   "emotion": "cheerful",
+   "base": "Tanggal merah minggu depan kita ke pantai aja, yuk.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pantai lagi? Gunung, dong. Udaranya sejuk, pemandangannya keren.",
+   "ko": "또 바다? 산이지. 공기도 시원하고 경치도 끝내주잖아.",
+   "emotion": "annoyed",
+   "base": "Pantai lagi? Gunung, dong. Udaranya sejuk, pemandangannya keren.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Gunung capek, Raka. Di pantai tinggal duduk, minum kelapa muda.",
+   "ko": "산은 힘들어, Raka. 바다는 앉아서 코코넛만 마시면 돼.",
+   "emotion": "cheerful",
+   "base": "Gunung capek, Raka. Di pantai tinggal duduk, minum kelapa muda.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Di pantai panas, pasirnya masuk ke mana-mana.",
+   "ko": "바다는 덥고, 모래가 온 데 다 들어가.",
+   "emotion": "annoyed",
+   "base": "Di pantai panas, pasirnya masuk ke mana-mana.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sejarah membuktikan, terakhir naik gunung kamu panik lihat kabut.",
+   "ko": "역사가 증명해. 지난번에 산 갔을 때 너 안개 보고 겁먹었잖아.",
+   "emotion": "teasing",
+   "base": "Sejarah membuktikan, terakhir naik gunung kamu panik lihat kabut.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Itu bukan panik, itu waspada. Jangan emosi, dong.",
+   "ko": "그건 겁먹은 게 아니라 조심한 거야. 흥분하지 마.",
+   "emotion": "tsukkomi",
+   "base": "Itu bukan panik, itu waspada. Jangan emosi, dong.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Siapa yang emosi? Aku cuma bicara fakta.",
+   "ko": "누가 흥분했대? 난 사실만 말한 거야.",
+   "emotion": "annoyed",
+   "base": "Siapa yang emosi? Aku cuma bicara fakta.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Oke, jujur aja. Kenapa kamu segitunya nggak mau ke gunung?",
+   "ko": "좋아, 솔직히 말해. 왜 그렇게까지 산이 싫어?",
+   "emotion": "neutral",
+   "base": "Oke, jujur aja. Kenapa kamu segitunya nggak mau ke gunung?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Sebenarnya, aku takut ketinggian.",
+   "ko": "사실 나 높은 데 무서워해.",
+   "emotion": "shy",
+   "base": "Sebenarnya, aku takut ketinggian.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Lho, serius? Kok baru bilang sekarang?",
+   "ko": "어, 진짜? 그걸 왜 이제 말해?",
+   "emotion": "surprised",
+   "base": "Lho, serius? Kok baru bilang sekarang?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Malu. Sekarang giliran kamu, kenapa anti banget sama pantai?",
+   "ko": "창피해서. 이제 네 차례야, 넌 바다가 왜 그렇게 싫은데?",
+   "emotion": "teasing",
+   "base": "Malu. Sekarang giliran kamu, kenapa anti banget sama pantai?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Aku nggak bisa berenang.",
+   "ko": "나 수영 못 해.",
+   "emotion": "flustered",
+   "base": "Aku nggak bisa berenang.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Ya ampun. Jadi dari tadi kita ribut gara-gara sama-sama takut?",
+   "ko": "세상에. 그럼 우리 둘 다 무서워서 여태 싸운 거야?",
+   "emotion": "amused",
+   "base": "Ya ampun. Jadi dari tadi kita ribut gara-gara sama-sama takut?",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Kayaknya iya. Ya sudah, kita cari danau aja.",
+   "ko": "그런 것 같네. 그럼 호수나 찾아보자.",
+   "emotion": "cheerful",
+   "base": "Kayaknya iya. Ya sudah, kita cari danau aja.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Danau? Ada airnya, dan biasanya di gunung, Raka.",
+   "ko": "호수? 물도 있고 보통 산에 있잖아, Raka.",
+   "emotion": "tsukkomi",
+   "base": "Danau? Ada airnya, dan biasanya di gunung, Raka.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Waduh. Di rumah aja, deh.",
+   "ko": "아이고. 그냥 집에 있자.",
+   "emotion": "flustered",
+   "base": "Waduh. Di rumah aja, deh.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Tanggal merah",
+   "ko": "빨간 날, 공휴일 — 달력에 빨갛게 표시된 쉬는 날"
+  },
+  {
+   "id": "Sejarah membuktikan",
+   "ko": "역사가 증명한다 — 지난 일을 근거로 장난스럽게 따질 때"
+  },
+  {
+   "id": "Jangan emosi",
+   "ko": "흥분하지 마 — 열 올리는 상대를 말릴 때"
+  },
+  {
+   "id": "bicara fakta",
+   "ko": "사실을 말하다 — 감정이 아니라 사실이라고 맞설 때"
+  },
+  {
+   "id": "Kok baru bilang sekarang",
+   "ko": "그걸 왜 이제 말해 — 뒤늦은 고백을 들었을 때"
+  },
+  {
+   "id": "gara-gara",
+   "ko": "~ 때문에 — 탓을 돌릴 때 쓰는 구어"
+  },
+  {
+   "id": "Di rumah aja, deh",
+   "ko": "그냥 집에 있자 — 결국 포기하고 물러설 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8,
+  13
+ ],
+ "kick": "한참 싸웠는데 한 명은 고소공포증, 한 명은 맥주병. 결론은 집."
+}

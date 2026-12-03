@@ -1,0 +1,189 @@
+{
+ "id": "l3_31",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "옆 가게 옷이었다",
+ "b": "점원",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Permisi, Mbak, saya mau tukar ukuran baju ini.",
+   "ko": "실례합니다, 이 옷 치수 좀 바꾸고 싶은데요.",
+   "emotion": "polite",
+   "base": "Permisi, Mbak, saya mau tukar ukuran baju ini.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Boleh, Kak, kekecilan atau kebesaran?",
+   "ko": "네, 작으세요, 크세요?",
+   "emotion": "polite",
+   "base": "Boleh, Kak, kekecilan atau kebesaran?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kekecilan, Mbak, napas aja susah.",
+   "ko": "작아요, 숨쉬기도 힘들어요.",
+   "emotion": "flustered",
+   "base": "Kekecilan, Mbak, napas aja susah.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ada struknya, Kak? Syaratnya harus ada struk.",
+   "ko": "영수증 있으세요? 영수증이 있어야 해요.",
+   "emotion": "polite",
+   "base": "Ada struknya, Kak? Syaratnya harus ada struk.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Ada, ini. Saya keliling mal dari siang sampai senja cari tokonya.",
+   "ko": "여기요. 가게 찾느라 낮부터 해 질 때까지 몰을 돌았어요.",
+   "emotion": "sad",
+   "base": "Ada, ini. Saya keliling mal dari siang sampai senja cari tokonya.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sebentar, ya, Kak, saya cek dulu.",
+   "ko": "잠시만요, 확인해 볼게요.",
+   "emotion": "polite",
+   "base": "Sebentar, ya, Kak, saya cek dulu.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tadi satpam ngelihatin saya terus, kayak lihat maling.",
+   "ko": "아까 경비원이 계속 쳐다보더라고요, 도둑 보듯이.",
+   "emotion": "annoyed",
+   "base": "Tadi satpam ngelihatin saya terus, kayak lihat maling.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Maaf, Kak, tapi baju ini bukan dari toko kami.",
+   "ko": "죄송한데요, 이 옷은 저희 매장 게 아니에요.",
+   "emotion": "flustered",
+   "base": "Maaf, Kak, tapi baju ini bukan dari toko kami.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Masa sih? Warnanya sama persis, kok.",
+   "ko": "설마요? 색깔이 똑같은데요.",
+   "emotion": "surprised",
+   "base": "Masa sih? Warnanya sama persis, kok.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Di struknya tertulis nama toko sebelah, Kak.",
+   "ko": "영수증에 옆 가게 이름이 적혀 있어요.",
+   "emotion": "gentle",
+   "base": "Di struknya tertulis nama toko sebelah, Kak.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aduh, pantas dari tadi saya nggak nemu modelnya.",
+   "ko": "아이고, 어쩐지 아까부터 같은 옷이 안 보이더라.",
+   "emotion": "flustered",
+   "base": "Aduh, pantas dari tadi saya nggak nemu modelnya.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Nggak apa-apa, Kak, sering kok yang salah masuk.",
+   "ko": "괜찮아요, 잘못 들어오시는 분 많아요.",
+   "emotion": "gentle",
+   "base": "Nggak apa-apa, Kak, sering kok yang salah masuk.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Mbak jangan tertawa, dong, saya malu banget.",
+   "ko": "웃지 마세요, 저 너무 창피해요.",
+   "emotion": "shy",
+   "base": "Mbak jangan tertawa, dong, saya malu banget.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Maaf, Kak. Tapi di sini modelnya mirip dan lebih murah.",
+   "ko": "죄송해요. 근데 저희 건 비슷한데 더 싸요.",
+   "emotion": "teasing",
+   "base": "Maaf, Kak. Tapi di sini modelnya mirip dan lebih murah.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Jangan bikin saya goyah, Mbak, yang ini saja sudah mahal.",
+   "ko": "흔들리게 하지 마세요, 이것만 해도 비싸게 샀어요.",
+   "emotion": "amused",
+   "base": "Jangan bikin saya goyah, Mbak, yang ini saja sudah mahal.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Tukar di sebelah, belanja di sini.",
+   "ko": "교환은 옆에서, 쇼핑은 여기서요.",
+   "emotion": "cheerful",
+   "base": "Tukar di sebelah, belanja di sini.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "mau tukar ukuran",
+   "ko": "치수를 바꾸고 싶다 — 교환을 요청할 때"
+  },
+  {
+   "id": "kekecilan atau kebesaran",
+   "ko": "너무 작은지 너무 큰지 — ke-an 으로 '지나치게 ~하다'"
+  },
+  {
+   "id": "saya cek dulu",
+   "ko": "먼저 확인해 볼게요 — 잠깐 기다려 달라고 할 때"
+  },
+  {
+   "id": "Masa sih",
+   "ko": "설마요, 그럴 리가 — 믿기지 않을 때"
+  },
+  {
+   "id": "sama persis",
+   "ko": "완전히 똑같다 — 조금도 다르지 않다고 할 때"
+  },
+  {
+   "id": "salah masuk",
+   "ko": "잘못 들어오다 — salah + 동사로 '잘못 ~하다'"
+  },
+  {
+   "id": "saya malu banget",
+   "ko": "너무 창피해요 — 민망한 실수를 했을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  11
+ ],
+ "kick": "해 질 때까지 몰을 돌아 겨우 찾아간 가게가 옆 가게였고, 점원은 그 틈에 영업까지 한다"
+}

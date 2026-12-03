@@ -1,0 +1,101 @@
+{
+ "id": "l1_26",
+ "level": "L1",
+ "part": "SNS",
+ "title": "작년 사진이야",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, foto pantainya bagus banget!",
+   "ko": "Ayu, 바다 사진 진짜 예쁘다!",
+   "emotion": "excited",
+   "base": "Ayu, foto pantainya bagus banget!",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Makasih! Lautnya biru banget, kan?",
+   "ko": "고마워! 바다 엄청 파랗지?",
+   "emotion": "cheerful",
+   "base": "Makasih! Lautnya biru banget, kan?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Iya. Kamu lagi liburan di sana?",
+   "ko": "응. 지금 거기서 휴가 중이야?",
+   "emotion": "neutral",
+   "base": "Iya. Kamu lagi liburan di sana?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nggak. Itu foto tahun lalu.",
+   "ko": "아니. 그거 작년 사진이야.",
+   "emotion": "amused",
+   "base": "Nggak. Itu foto tahun lalu.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, sekarang kamu di mana?",
+   "ko": "어, 그럼 지금은 어디야?",
+   "emotion": "surprised",
+   "base": "Lho, sekarang kamu di mana?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Di kamar. Kipas angin pun mati.",
+   "ko": "방이야. 선풍기마저 고장 났어.",
+   "emotion": "sad",
+   "base": "Di kamar. Kipas angin pun mati.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Mau aku telepon biar nggak bosan?",
+   "ko": "심심하지 않게 전화해 줄까?",
+   "emotion": "gentle",
+   "base": "Mau aku telepon biar nggak bosan?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Terserah, tapi aku belum mandi.",
+   "ko": "마음대로 해, 근데 나 아직 안 씻었어.",
+   "emotion": "flustered",
+   "base": "Terserah, tapi aku belum mandi.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "lagi liburan",
+   "ko": "휴가 중이야 — 「lagi + 동사」로 지금 하는 일을 말할 때"
+  },
+  {
+   "id": "biar nggak bosan",
+   "ko": "심심하지 않게 — 「biar nggak + 형용사」로 '~하지 않게'"
+  },
+  {
+   "id": "Terserah",
+   "ko": "마음대로 해 — 결정을 상대에게 맡길 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  8
+ ],
+ "kick": "파란 바다 사진은 작년 것, 지금은 선풍기도 고장 난 방에서 씻지도 않았다"
+}

@@ -1,0 +1,101 @@
+{
+ "id": "l1_07",
+ "level": "L1",
+ "part": "근황",
+ "title": "아홉 시 회의",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pagi, Nadia! Tidurnya nyenyak semalam?",
+   "ko": "좋은 아침, Nadia! 어젯밤에 푹 잤어?",
+   "emotion": "cheerful",
+   "base": "Pagi, Nadia! Tidurnya nyenyak semalam?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pagi! Nyenyak banget, kayak bayi.",
+   "ko": "좋은 아침! 아기처럼 완전 푹 잤어.",
+   "emotion": "cheerful",
+   "base": "Pagi! Nyenyak banget, kayak bayi.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Hari ini ada acara apa?",
+   "ko": "오늘은 무슨 일정 있어?",
+   "emotion": "neutral",
+   "base": "Hari ini ada acara apa?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ada rapat besar jam sembilan.",
+   "ko": "아홉 시에 큰 회의가 있어.",
+   "emotion": "neutral",
+   "base": "Ada rapat besar jam sembilan.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, di sana kan sudah jam sembilan.",
+   "ko": "어, 거기 지금 벌써 아홉 시잖아.",
+   "emotion": "surprised",
+   "base": "Lho, di sana kan sudah jam sembilan.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Ya ampun, aku masih di kasur!",
+   "ko": "세상에, 나 아직 침대야!",
+   "emotion": "shout",
+   "base": "Ya ampun, aku masih di kasur!",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tuh kan, kamu selalu begini.",
+   "ko": "거봐, 넌 맨날 이래.",
+   "emotion": "tsukkomi",
+   "base": "Tuh kan, kamu selalu begini.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Udahlah, aku lari dulu ya!",
+   "ko": "됐고, 나 일단 뛴다!",
+   "emotion": "flustered",
+   "base": "Udahlah, aku lari dulu ya!",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Ya ampun",
+   "ko": "세상에, 맙소사 — 놀라거나 큰일 났을 때 터져 나오는 말"
+  },
+  {
+   "id": "Tuh kan",
+   "ko": "거봐, 내가 뭐랬어 — 예상대로 됐을 때 핀잔 주며"
+  },
+  {
+   "id": "kayak bayi",
+   "ko": "아기처럼 — 「kayak + 명사」로 '~처럼'"
+  }
+ ],
+ "dictation": [
+  2,
+  6,
+  7
+ ],
+ "kick": "푹 잤다고 자랑하던 Nadia, 회의 시간인 아홉 시에 아직 침대 위였다"
+}

@@ -15,7 +15,7 @@ toks = lambda s: [x for w in re.findall(r"[a-zA-Z'-]+", re.sub(r'\{\w+\}', ' ', 
 seen = {}   # 낱말 → 처음 나온 편
 for s in json.load(open(f'{R}/assets/data/sentences/id_l0_sentences.json', encoding='utf-8'))['sentences']:
     for t in toks(s['id']): seen.setdefault(t, 'L0문장')
-eps = sorted(glob.glob(f'{R}/data/dialogue_new/ep/*.json'))
+eps = sorted(glob.glob(f'{R}/data/dialogue_new/final/*.json'))
 for p in eps:
     d = json.load(open(p, encoding='utf-8'))
     for t in d['turns']:

@@ -1,0 +1,189 @@
+{
+ "id": "l3_26",
+ "level": "L3",
+ "part": "학교·일",
+ "title": "초록 대문 7번 집",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, Sabtu malam kamu ada acara nggak?",
+   "ko": "Ayu, 토요일 밤에 약속 있어?",
+   "emotion": "cheerful",
+   "base": "Ayu, Sabtu malam kamu ada acara nggak?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kosong sih, emangnya ada apa?",
+   "ko": "비어 있긴 한데, 왜?",
+   "emotion": "neutral",
+   "base": "Kosong sih, emangnya ada apa?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aku baru pindah, mau bikin syukuran kecil-kecilan.",
+   "ko": "나 이사했거든, 조촐하게 집들이하려고.",
+   "emotion": "cheerful",
+   "base": "Aku baru pindah, mau bikin syukuran kecil-kecilan.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Wah, selamat, ya! Aku bawa apa, nih?",
+   "ko": "와, 축하해! 나 뭐 가져갈까?",
+   "emotion": "excited",
+   "base": "Wah, selamat, ya! Aku bawa apa, nih?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Nggak usah repot-repot, bawa diri aja cukup.",
+   "ko": "번거롭게 뭘, 몸만 오면 돼.",
+   "emotion": "gentle",
+   "base": "Nggak usah repot-repot, bawa diri aja cukup.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Mana bisa, minimal aku bawa kembang buat ruang tamu.",
+   "ko": "그럴 순 없지, 거실에 둘 꽃이라도 가져갈게.",
+   "emotion": "cheerful",
+   "base": "Mana bisa, minimal aku bawa kembang buat ruang tamu.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Makanannya resep ciptaanku sendiri, jangan kaget, ya.",
+   "ko": "음식은 내가 직접 만든 레시피야, 놀라지 마.",
+   "emotion": "teasing",
+   "base": "Makanannya resep ciptaanku sendiri, jangan kaget, ya.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Aduh, kamu kan musuhan sama dapur.",
+   "ko": "아이고, 너 부엌이랑 원수지간이잖아.",
+   "emotion": "tsukkomi",
+   "base": "Aduh, kamu kan musuhan sama dapur.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Sekarang udah baikan kok, tenang aja.",
+   "ko": "이젠 화해했어, 걱정 마.",
+   "emotion": "amused",
+   "base": "Sekarang udah baikan kok, tenang aja.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Acaranya bubar jam berapa? Aku nggak bisa pulang malam.",
+   "ko": "몇 시에 끝나? 나 늦게는 못 들어가.",
+   "emotion": "worried",
+   "base": "Acaranya bubar jam berapa? Aku nggak bisa pulang malam.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Jam sembilan juga udah selesai kok.",
+   "ko": "아홉 시면 끝나.",
+   "emotion": "gentle",
+   "base": "Jam sembilan juga udah selesai kok.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Oke, terus alamatnya di mana?",
+   "ko": "좋아, 그럼 주소가 어디야?",
+   "emotion": "neutral",
+   "base": "Oke, terus alamatnya di mana?",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Dari minimarket lurus aja, rumah pagar hijau nomor tujuh.",
+   "ko": "편의점에서 쭉 직진, 초록 대문 7번 집.",
+   "emotion": "neutral",
+   "base": "Dari minimarket lurus aja, rumah pagar hijau nomor tujuh.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Pagar hijau nomor tujuh? Itu persis sebelah rumahku!",
+   "ko": "초록 대문 7번? 거기 딱 우리 옆집인데!",
+   "emotion": "surprised",
+   "base": "Pagar hijau nomor tujuh? Itu persis sebelah rumahku!",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Serius? Jadi kita tetanggaan sekarang?",
+   "ko": "진짜? 그럼 우리 이제 이웃이야?",
+   "emotion": "surprised",
+   "base": "Serius? Jadi kita tetanggaan sekarang?",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Iya, kembangnya tinggal kuoper lewat pagar.",
+   "ko": "응, 꽃은 담장 너머로 넘겨주면 되겠네.",
+   "emotion": "amused",
+   "base": "Iya, kembangnya tinggal kuoper lewat pagar.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "emangnya ada apa",
+   "ko": "왜, 무슨 일인데? — 이유를 가볍게 물을 때"
+  },
+  {
+   "id": "Nggak usah repot-repot",
+   "ko": "번거롭게 그럴 것 없어 — 상대의 수고를 사양할 때"
+  },
+  {
+   "id": "bawa diri aja cukup",
+   "ko": "몸만 오면 돼 — 빈손으로 오라고 할 때"
+  },
+  {
+   "id": "Mana bisa",
+   "ko": "그럴 순 없지 — 그건 안 된다고 받아칠 때"
+  },
+  {
+   "id": "jangan kaget, ya",
+   "ko": "놀라지 마 — 미리 마음의 준비를 시킬 때"
+  },
+  {
+   "id": "lurus aja",
+   "ko": "쭉 직진하면 돼 — 길을 알려 줄 때"
+  },
+  {
+   "id": "persis sebelah rumahku",
+   "ko": "딱 우리 옆집 — persis 로 '바로, 딱'을 강조할 때"
+  }
+ ],
+ "dictation": [
+  5,
+  10,
+  14
+ ],
+ "kick": "집들이에 초대하려고 주소를 불렀더니 아유네 바로 옆집"
+}

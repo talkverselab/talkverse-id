@@ -1,0 +1,145 @@
+{
+ "id": "l2_39",
+ "level": "L2",
+ "part": "가족",
+ "title": "호칭이 너무 많아",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Ini Abah, pamanku. Cium tangan dulu ya.",
+   "ko": "이분은 아바, 우리 삼촌이야. 손등에 인사부터 드려.",
+   "emotion": "gentle",
+   "base": "Ini Abah, pamanku. Cium tangan dulu ya.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Selamat sore, Abah. Terus yang itu Teteh atau Mbok?",
+   "ko": "안녕하세요, 아바. 그럼 저분은 테테야, 음복이야?",
+   "emotion": "flustered",
+   "base": "Selamat sore, Abah. Terus yang itu Teteh atau Mbok?",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Teteh Maria, kakak sepupuku. Mbok itu panggilan Jawa, bukan Sunda.",
+   "ko": "Maria 테테, 내 사촌 언니야. 음복은 자와 호칭이지 순다 말이 아니야.",
+   "emotion": "amused",
+   "base": "Teteh Maria, kakak sepupuku. Mbok itu panggilan Jawa, bukan Sunda.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aduh, salah lagi. Kalau suaminya, aku panggil Bung?",
+   "ko": "아이고, 또 틀렸네. 그 남편분은 붕이라고 불러?",
+   "emotion": "flustered",
+   "base": "Aduh, salah lagi. Kalau suaminya, aku panggil Bung?",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan Bung, itu zaman dulu! Panggil aja Kang Asep.",
+   "ko": "붕은 안 돼, 그건 옛날 말이야! 그냥 Asep 캉이라고 불러.",
+   "emotion": "tsukkomi",
+   "base": "Jangan Bung, itu zaman dulu! Panggil aja Kang Asep.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kang Asep. Terus mengapa adikmu dipanggil Neng?",
+   "ko": "Asep 캉. 그런데 어찌하여 네 동생은 넹이라고 불려?",
+   "emotion": "neutral",
+   "base": "Kang Asep. Terus mengapa adikmu dipanggil Neng?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mengapa? Kamu kayak buku pelajaran. Neng itu buat anak perempuan.",
+   "ko": "어찌하여? 너 교과서 같다. 넹은 여자아이한테 쓰는 말이야.",
+   "emotion": "teasing",
+   "base": "Mengapa? Kamu kayak buku pelajaran. Neng itu buat anak perempuan.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Oke. Yang pakai jas putih itu Nona siapa?",
+   "ko": "알았어. 흰 가운 입은 저분은 무슨 아가씨야?",
+   "emotion": "neutral",
+   "base": "Oke. Yang pakai jas putih itu Nona siapa?",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Itu bukan Nona, itu dokter. Panggil Dok aja.",
+   "ko": "아가씨가 아니라 의사 선생님이야. 그냥 독이라고 불러.",
+   "emotion": "amused",
+   "base": "Itu bukan Nona, itu dokter. Panggil Dok aja.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Susah banget, cing! Eh, cing itu boleh kan?",
+   "ko": "너무 어렵다, 칭! 어, 칭은 써도 되지?",
+   "emotion": "flustered",
+   "base": "Susah banget, cing! Eh, cing itu boleh kan?",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Boleh, tapi itu gaul banget. Belajar di dunia maya ya?",
+   "ko": "되긴 하는데 그건 완전 길거리 말이야. 인터넷에서 배웠구나?",
+   "emotion": "amused",
+   "base": "Boleh, tapi itu gaul banget. Belajar di dunia maya ya?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Iya. Biar keluargamu cepat suka sama aku.",
+   "ko": "응. 너희 가족이 나를 빨리 좋아해 줬으면 해서.",
+   "emotion": "shy",
+   "base": "Iya. Biar keluargamu cepat suka sama aku.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Cium tangan dulu",
+   "ko": "손등에 인사부터 드려 — 어른을 뵐 때 손등에 이마나 입을 대는 인사를 시킬 때"
+  },
+  {
+   "id": "salah lagi",
+   "ko": "또 틀렸네 — 같은 실수를 되풀이했을 때"
+  },
+  {
+   "id": "Panggil aja",
+   "ko": "그냥 ~라고 불러 — 부를 이름·호칭을 정해 줄 때"
+  },
+  {
+   "id": "Kamu kayak buku pelajaran",
+   "ko": "너 교과서 같다 — 말투가 너무 딱딱할 때 놀리는 말"
+  },
+  {
+   "id": "di dunia maya",
+   "ko": "인터넷에서·온라인에서 — 온라인 세상을 가리킬 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  9
+ ],
+ "kick": "호칭을 죄다 틀리면서도 인터넷으로 미리 공부해 온 까닭은, Ayu 네 가족 마음에 들고 싶어서."
+}

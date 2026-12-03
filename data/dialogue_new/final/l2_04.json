@@ -1,0 +1,145 @@
+{
+ "id": "l2_04",
+ "level": "L2",
+ "part": "설렘",
+ "title": "아침마다 오는 문자",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, aku boleh tanya sesuatu nggak?",
+   "ko": "Dimas, 나 뭐 하나 물어봐도 돼?",
+   "emotion": "neutral",
+   "base": "Dimas, aku boleh tanya sesuatu nggak?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Boleh dong. Asal jangan soal mantan ya.",
+   "ko": "되지. 전 애인 얘기만 아니면.",
+   "emotion": "teasing",
+   "base": "Boleh dong. Asal jangan soal mantan ya.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Bukan. Kenapa tiap pagi kamu kirim pesan ke aku?",
+   "ko": "아니야. 왜 아침마다 나한테 문자 보내?",
+   "emotion": "neutral",
+   "base": "Bukan. Kenapa tiap pagi kamu kirim pesan ke aku?",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Lho, kamu keganggu? Kalau gitu aku pamit deh.",
+   "ko": "어, 귀찮았어? 그럼 난 이만 물러갈게.",
+   "emotion": "worried",
+   "base": "Lho, kamu keganggu? Kalau gitu aku pamit deh.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Bukan gitu! Aku cuma penasaran niat kamu apa.",
+   "ko": "그게 아니라! 그냥 무슨 마음인지 궁금해서.",
+   "emotion": "flustered",
+   "base": "Bukan gitu! Aku cuma penasaran niat kamu apa.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Awalnya iseng. Biasanya aku malas balas pesan orang.",
+   "ko": "처음엔 그냥 심심해서. 원래 난 남들 문자 답장하는 거 귀찮아해.",
+   "emotion": "neutral",
+   "base": "Awalnya iseng. Biasanya aku malas balas pesan orang.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Terus kenapa pesanku dibalas dalam satu menit?",
+   "ko": "그럼 내 문자는 왜 일 분 만에 답장해?",
+   "emotion": "teasing",
+   "base": "Terus kenapa pesanku dibalas dalam satu menit?",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Sial, ketahuan. Aku emang nungguin pesan kamu.",
+   "ko": "아, 들켰네. 사실 네 문자 기다리고 있었어.",
+   "emotion": "flustered",
+   "base": "Sial, ketahuan. Aku emang nungguin pesan kamu.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Jadi tiap pagi kamu nunggu aku bangun?",
+   "ko": "그럼 아침마다 내가 일어나기를 기다린 거야?",
+   "emotion": "surprised",
+   "base": "Jadi tiap pagi kamu nunggu aku bangun?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Iya. Pagi tanpa kabar kamu rasanya kayak belum minum obat.",
+   "ko": "응. 네 소식 없는 아침은 약 안 먹은 것 같거든.",
+   "emotion": "shy",
+   "base": "Iya. Pagi tanpa kabar kamu rasanya kayak belum minum obat.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aduh... Sekarang aku yang nggak bisa balas apa-apa.",
+   "ko": "아... 이번엔 내가 뭐라고 답을 못 하겠네.",
+   "emotion": "shy",
+   "base": "Aduh... Sekarang aku yang nggak bisa balas apa-apa.",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Nggak usah dibalas. Besok pagi aku kirim lagi.",
+   "ko": "답 안 해도 돼. 내일 아침에 또 보낼게.",
+   "emotion": "gentle",
+   "base": "Nggak usah dibalas. Besok pagi aku kirim lagi.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Boleh dong",
+   "ko": "당연히 되지 — 부탁을 흔쾌히 받을 때"
+  },
+  {
+   "id": "Kalau gitu",
+   "ko": "그렇다면 — 상대 말을 받아 다음 행동을 말할 때"
+  },
+  {
+   "id": "Bukan gitu",
+   "ko": "그게 아니라 — 오해를 바로잡을 때"
+  },
+  {
+   "id": "Sial, ketahuan",
+   "ko": "아, 들켰네 — 숨기던 게 드러났을 때"
+  },
+  {
+   "id": "Nggak usah dibalas",
+   "ko": "답 안 해도 돼 — 부담 주지 않으려 할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  8,
+  10
+ ],
+ "kick": "답장 귀찮아한다던 Dimas 가 일 분 만에 답하던 이유 — 아침마다 기다리고 있었다."
+}

@@ -1,0 +1,189 @@
+{
+ "id": "l3_09",
+ "level": "L3",
+ "part": "친구",
+ "title": "외우는 번호는 하나뿐",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka! Akhirnya muncul juga. Ke mana aja kamu tiga minggu ini?",
+   "ko": "Raka! 드디어 나타났네. 삼 주 동안 어디 갔었어?",
+   "emotion": "annoyed",
+   "base": "Raka! Akhirnya muncul juga. Ke mana aja kamu tiga minggu ini?",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Eh, {name}. Sori, sori. Situasinya agak rumit kemarin.",
+   "ko": "어, {name}. 미안, 미안. 그동안 상황이 좀 복잡했어.",
+   "emotion": "flustered",
+   "base": "Eh, {name}. Sori, sori. Situasinya agak rumit kemarin.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Rumit apanya? Chat nggak dibalas, media sosial juga sepi.",
+   "ko": "복잡은 무슨. 답장도 없고, SNS도 조용하고.",
+   "emotion": "annoyed",
+   "base": "Rumit apanya? Chat nggak dibalas, media sosial juga sepi.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "HP-ku jatuh ke got, mati total.",
+   "ko": "휴대폰이 도랑에 빠져서 완전히 죽었어.",
+   "emotion": "sad",
+   "base": "HP-ku jatuh ke got, mati total.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Ya ampun. Terus kenapa nggak langsung diservis?",
+   "ko": "세상에. 그럼 왜 바로 안 고쳤어?",
+   "emotion": "surprised",
+   "base": "Ya ampun. Terus kenapa nggak langsung diservis?",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Biaya servisnya mahal banget, aku harus nabung dulu.",
+   "ko": "수리비가 너무 비싸서 돈부터 모아야 했어.",
+   "emotion": "sad",
+   "base": "Biaya servisnya mahal banget, aku harus nabung dulu.",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kan bisa pinjam HP orang, kasih kabar dikit.",
+   "ko": "남의 휴대폰 빌려서 소식 좀 전하면 되잖아.",
+   "emotion": "tsukkomi",
+   "base": "Kan bisa pinjam HP orang, kasih kabar dikit.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Masalahnya, nomor yang aku hafal cuma satu.",
+   "ko": "문제는, 내가 외우는 번호가 딱 하나뿐이라는 거야.",
+   "emotion": "neutral",
+   "base": "Masalahnya, nomor yang aku hafal cuma satu.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Nomor siapa? Nomor ibumu?",
+   "ko": "누구 번호? 너희 엄마 번호?",
+   "emotion": "neutral",
+   "base": "Nomor siapa? Nomor ibumu?",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Bukan. Cuma nomor kamu, {name}.",
+   "ko": "아니. 네 번호뿐이야, {name}.",
+   "emotion": "shy",
+   "base": "Bukan. Cuma nomor kamu, {name}.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, kalau hafal, kenapa nggak telepon aku?",
+   "ko": "뭐야, 외우면서 왜 전화 안 했어?",
+   "emotion": "surprised",
+   "base": "Lho, kalau hafal, kenapa nggak telepon aku?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Walaupun hafal, aku malu. Takut kamu marah.",
+   "ko": "외우긴 해도 창피했어. 네가 화낼까 봐 무섭기도 하고.",
+   "emotion": "shy",
+   "base": "Walaupun hafal, aku malu. Takut kamu marah.",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Ya jelas marah. Tapi lebih marah kalau kamu hilang begitu aja.",
+   "ko": "당연히 화나지. 근데 말없이 사라지면 더 화나.",
+   "emotion": "gentle",
+   "base": "Ya jelas marah. Tapi lebih marah kalau kamu hilang begitu aja.",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Iya, maaf. Lain kali aku lebih dewasa, deh.",
+   "ko": "응, 미안. 다음엔 좀 더 어른스럽게 굴게.",
+   "emotion": "gentle",
+   "base": "Iya, maaf. Lain kali aku lebih dewasa, deh.",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Janji? Kalau hilang lagi, aku lapor polisi.",
+   "ko": "약속해? 또 사라지면 경찰에 신고한다.",
+   "emotion": "teasing",
+   "base": "Janji? Kalau hilang lagi, aku lapor polisi.",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Lapor aja. Nomorku juga kamu nggak hafal, kan?",
+   "ko": "신고해. 근데 너도 내 번호 못 외우잖아?",
+   "emotion": "teasing",
+   "base": "Lapor aja. Nomorku juga kamu nggak hafal, kan?",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Akhirnya muncul juga",
+   "ko": "드디어 나타났네 — 오래 안 보이던 사람을 만났을 때"
+  },
+  {
+   "id": "Ke mana aja",
+   "ko": "어디 갔었어 — 연락 없던 친구에게 따질 때"
+  },
+  {
+   "id": "Rumit apanya",
+   "ko": "복잡은 무슨 — 변명을 받아칠 때"
+  },
+  {
+   "id": "mati total",
+   "ko": "완전히 죽었다, 먹통이다 — 기계가 아예 안 켜질 때"
+  },
+  {
+   "id": "kasih kabar",
+   "ko": "소식을 전하다 — 연락 좀 하라고 할 때"
+  },
+  {
+   "id": "Ya jelas marah",
+   "ko": "당연히 화나지 — 당연한 걸 묻는다고 받아칠 때(Ya jelas ~)"
+  },
+  {
+   "id": "Lain kali",
+   "ko": "다음엔 — 다음부터 달라지겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  7,
+  13
+ ],
+ "kick": "삼 주 잠수의 변명이 뜻밖의 고백 — 외우는 번호는 네 것 하나뿐."
+}

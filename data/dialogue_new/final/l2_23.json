@@ -1,0 +1,145 @@
+{
+ "id": "l2_23",
+ "level": "L2",
+ "part": "다툼",
+ "title": "일주일짜리 벌",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, maaf banget. Aku beneran lupa tadi.",
+   "ko": "Nadia, 정말 미안해. 나 진짜 깜빡했어.",
+   "emotion": "worried",
+   "base": "Nadia, maaf banget. Aku beneran lupa tadi.",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Aku nunggu sejam, sampai langit gelap.",
+   "ko": "한 시간을 기다렸어, 하늘이 어두워질 때까지.",
+   "emotion": "sad",
+   "base": "Aku nunggu sejam, sampai langit gelap.",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aku salah. Rencananya aku tulis, tapi lupa lihat.",
+   "ko": "내 잘못이야. 약속을 적어 놓고도 보는 걸 잊었어.",
+   "emotion": "sad",
+   "base": "Aku salah. Rencananya aku tulis, tapi lupa lihat.",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Aku bukan marah. Aku khawatir, kamu nggak bisa dihubungi.",
+   "ko": "화난 게 아니야. 연락이 안 되니까 걱정했단 말이야.",
+   "emotion": "worried",
+   "base": "Aku bukan marah. Aku khawatir, kamu nggak bisa dihubungi.",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Ponselku mati. Isi pesanmu baru kubaca barusan.",
+   "ko": "폰이 꺼져 있었어. 네 메시지도 방금에야 읽었어.",
+   "emotion": "flustered",
+   "base": "Ponselku mati. Isi pesanmu baru kubaca barusan.",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Terus sekarang gimana? Mau alasan apa lagi?",
+   "ko": "그래서 이제 어쩔 건데? 또 무슨 핑계 댈 거야?",
+   "emotion": "annoyed",
+   "base": "Terus sekarang gimana? Mau alasan apa lagi?",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Nggak ada alasan lagi. Kamu boleh pegang omonganku.",
+   "ko": "핑계는 더 없어. 내 말 믿어도 돼.",
+   "emotion": "stiff",
+   "base": "Nggak ada alasan lagi. Kamu boleh pegang omonganku.",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Kemarin juga gitu, dan sukses bikin aku nunggu.",
+   "ko": "저번에도 그러더니, 보기 좋게 날 기다리게 했잖아.",
+   "emotion": "annoyed",
+   "base": "Kemarin juga gitu, dan sukses bikin aku nunggu.",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Kali ini beda. Kamu itu yang utama buat aku.",
+   "ko": "이번엔 달라. 나한테는 네가 제일 먼저야.",
+   "emotion": "gentle",
+   "base": "Kali ini beda. Kamu itu yang utama buat aku.",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Hmm... Sementara ini aku belum maafin ya.",
+   "ko": "흠... 일단 아직은 용서 안 한 거야.",
+   "emotion": "teasing",
+   "base": "Hmm... Sementara ini aku belum maafin ya.",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Terus aku harus gimana biar dimaafin?",
+   "ko": "그럼 어떻게 해야 용서해 줄 건데?",
+   "emotion": "worried",
+   "base": "Terus aku harus gimana biar dimaafin?",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Telepon aku tiap malam. Seminggu, jangan lupa lagi.",
+   "ko": "매일 밤 나한테 전화해. 일주일 동안, 또 잊지 말고.",
+   "emotion": "shy",
+   "base": "Telepon aku tiap malam. Seminggu, jangan lupa lagi.",
+   "src": "base"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "maaf banget",
+   "ko": "정말 미안해 — 크게 잘못했을 때"
+  },
+  {
+   "id": "Aku bukan marah",
+   "ko": "화난 게 아니야 — 진짜 마음은 다르다고 말할 때"
+  },
+  {
+   "id": "pegang omonganku",
+   "ko": "내 말 믿어도 돼 — 약속을 꼭 지키겠다고 다짐할 때"
+  },
+  {
+   "id": "Kali ini beda",
+   "ko": "이번엔 달라 — 같은 실수를 안 하겠다고 할 때"
+  },
+  {
+   "id": "jangan lupa lagi",
+   "ko": "또 잊지 마 — 한 번 잊은 사람에게 하는 당부"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  12
+ ],
+ "kick": "용서의 조건이 일주일 동안 매일 밤 전화하기 — 벌인지 상인지 모르겠다."
+}
