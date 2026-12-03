@@ -1,0 +1,543 @@
+{
+ "id": "l3_02",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "사십 년째 사는 케이크",
+ "emoji": "🤝",
+ "scene": "동네 와룽 앞에서 이웃 Pak Darto 와 나누는 인사",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pak Darto"
+ },
+ "register": "casual",
+ "kick": "사십 년 케이크의 비결은 사랑이 아니라 공포였다.",
+ "expressions": [
+  "Iya, biasa",
+  "Omong-omong",
+  "Tumben",
+  "ada acara apa",
+  "nyawa saya hampir melayang",
+  "Tiap tahun"
+ ],
+ "expression_notes": [
+  {
+   "id": "Iya, biasa",
+   "ko": "응, 늘 하던 대로 — 평소 하던 일이라고 가볍게 답할 때"
+  },
+  {
+   "id": "Omong-omong",
+   "ko": "그건 그렇고 — 화제를 바꿀 때"
+  },
+  {
+   "id": "Tumben",
+   "ko": "웬일이야 — 평소 안 하던 행동을 봤을 때"
+  },
+  {
+   "id": "ada acara apa",
+   "ko": "무슨 날이에요, 무슨 일 있어요 — 특별한 준비를 한 사람에게"
+  },
+  {
+   "id": "nyawa saya hampir melayang",
+   "ko": "목숨이 날아갈 뻔했다 — 크게 혼날 뻔했다고 과장할 때"
+  },
+  {
+   "id": "Tiap tahun",
+   "ko": "해마다 — 매년 되풀이하는 일을 말할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pagi, Pak Darto. Lagi jalan pagi, ya, Pak?",
+   "rd": "빠기, 빡 다르또. 라기 잘란 빠기, 야, 빡?",
+   "ko": "안녕하세요, Darto 아저씨. 아침 산책 중이세요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "Lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pagi, {name}. Iya, biasa, sepuluh ribu langkah sehari.",
+   "rd": "빠기, {name}. 이야, 비아사, 스뿔루흐 리부 랑까흐 스하리.",
+   "ko": "좋은 아침, {name}. 응, 늘 하던 대로 하루 만 보지.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "biasa",
+     "biasa",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ],
+    [
+     "langkah",
+     "langkah",
+     ""
+    ],
+    [
+     "sehari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Pantas Bapak jalannya tegap, kayak jenderal.",
+   "rd": "빤따스 바빡 잘란냐 뜨갑, 까약 즌드랄.",
+   "ko": "어쩐지 걸음이 꼿꼿하시더라고요, 장군님 같으세요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "jalannya",
+     "jalan",
+     ""
+    ],
+    [
+     "tegap",
+     "tegap",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "jenderal",
+     "jenderal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ah, jenderal pensiun mungkin. Eh, semalam lampu depan rumah kamu nyala nggak?",
+   "rd": "아흐, 즌드랄 쁜시운 뭉낀. 에, 스말람 람뿌 드빤 루마흐 까무 냘라 응각?",
+   "ko": "허허, 퇴역 장군이겠지. 참, 어젯밤에 자네 집 앞 가로등 켜졌나?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "jenderal",
+     "jenderal",
+     ""
+    ],
+    [
+     "pensiun",
+     "pensiun",
+     ""
+    ],
+    [
+     "mungkin",
+     "mungkin",
+     ""
+    ],
+    [
+     "semalam",
+     "malam",
+     ""
+    ],
+    [
+     "lampu",
+     "lampu",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "nyala",
+     "nyala",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Nggak, Pak. Gelap banget, saya sampai pakai senter HP.",
+   "rd": "응각, 빡. 글랍 방읏, 사야 삼빠이 빠까이 슨뜨르 흐쁘.",
+   "ko": "아니요. 너무 깜깜해서 휴대폰 손전등까지 켰어요.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "senter",
+     "senter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sama. Nanti saya lapor Pak RT, biar cepat diperbaiki.",
+   "rd": "사마. 난띠 사야 라뽀르 빡 르뜨, 비아르 쯔빳 디쁘르바이끼.",
+   "ko": "우리 집도 그래. 내가 통장님한테 말해서 빨리 고치게 할게.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "lapor",
+     "lapor",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "diperbaiki",
+     "baik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Makasih, Pak. Omong-omong, Bapak beli kue? Tumben, Pak.",
+   "rd": "마까시흐, 빡. 오몽-오몽, 바빡 블리 꾸으? 뚬븐, 빡.",
+   "ko": "감사합니다. 그런데 케이크 사셨어요? 웬일이세요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "kue",
+     "kue",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Sst, pelan-pelan. Ini buat istri saya.",
+   "rd": "쉿, 쁠란-쁠란. 이니 부앗 이스뜨리 사야.",
+   "ko": "쉿, 조용조용. 이거 우리 집사람 줄 거야.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Sst",
+     "sst",
+     ""
+    ],
+    [
+     "pelan-pelan",
+     "pelan",
+     ""
+    ],
+    [
+     "istri",
+     "istri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Wah, ada acara apa, Pak?",
+   "rd": "와, 아다 아짜라 아빠, 빡?",
+   "ko": "와, 무슨 날이에요?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "acara",
+     "acara",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Hari ini ulang tahun pernikahan kami. Sudah empat puluh tahun.",
+   "rd": "하리 이니 울랑 따훈 쁘르니까한 까미. 수다흐 음빳 뿔루흐 따훈.",
+   "ko": "오늘이 우리 결혼기념일이야. 벌써 사십 년이지.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "ulang",
+     "ulang",
+     ""
+    ],
+    [
+     "tahun",
+     "tahun",
+     ""
+    ],
+    [
+     "pernikahan",
+     "nikah",
+     ""
+    ],
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "empat",
+     "empat",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Empat puluh tahun? Hebat. Tiap tahun Bapak beli kue?",
+   "rd": "음빳 뿔루흐 따훈? 헤밧. 띠압 따훈 바빡 블리 꾸으?",
+   "ko": "사십 년이요? 대단하세요. 해마다 케이크 사세요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Empat",
+     "empat",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "tahun",
+     "tahun",
+     ""
+    ],
+    [
+     "Tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "kue",
+     "kue",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Tiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang.",
+   "rd": "띠압 따훈. 둘루 쁘르나흐 루빠 스깔리, 냐와 사야 함삐르 믈라양.",
+   "ko": "해마다. 옛날에 딱 한 번 까먹었다가 목숨이 날아갈 뻔했거든.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "tahun",
+     "tahun",
+     ""
+    ],
+    [
+     "Dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "lupa",
+     "lupa",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ],
+    [
+     "nyawa",
+     "nyawa",
+     ""
+    ],
+    [
+     "hampir",
+     "hampir",
+     ""
+    ],
+    [
+     "melayang",
+     "layang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Wah, romantis juga ya, Bapak ini.",
+   "rd": "와, 로만띠스 주가 야, 바빡 이니.",
+   "ko": "와, 아저씨 은근히 로맨틱하시네요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "romantis",
+     "romantis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Bukan romantis, {name}. Takut.",
+   "rd": "부깐 로만띠스, {name}. 따꿋.",
+   "ko": "로맨틱한 게 아니야, {name}. 무서워서 그래.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "romantis",
+     "romantis",
+     ""
+    ],
+    [
+     "Takut",
+     "takut",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

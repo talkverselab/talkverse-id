@@ -1,0 +1,317 @@
+{
+ "id": "l1_44",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "과일 가게 부자 삼촌",
+ "emoji": "🏠",
+ "scene": "Nadia 가 과일 가게를 하는 부자 삼촌 얘기를 하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "부자 삼촌 비결을 듣다가, 과일 사러 가는 길을 데이트로 바꿔 버리는 A.",
+ "expressions": [
+  "Pokoknya",
+  "Aku nggak tahan",
+  "asal kamu temani"
+ ],
+ "expression_notes": [
+  {
+   "id": "Pokoknya",
+   "ko": "아무튼·요컨대 — 긴 설명을 줄이고 핵심만 말할 때"
+  },
+  {
+   "id": "Aku nggak tahan",
+   "ko": "난 못 견뎌 — 힘들어서 못 버틴다고 할 때"
+  },
+  {
+   "id": "asal kamu temani",
+   "ko": "네가 같이 가 준다면 — 조건을 달아 슬쩍 부탁할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "가족",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Omku jualan buah, sekarang dia kaya banget.",
+   "rd": "옴꾸 주알란 부아흐, 스까랑 디아 까야 방읏.",
+   "ko": "우리 삼촌 과일 파는데, 지금 엄청 부자야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "jualan",
+     "jual",
+     ""
+    ],
+    [
+     "buah",
+     "buah",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "kaya",
+     "kaya",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Serius? Hidupnya pasti bagai tuan besar ya.",
+   "rd": "스리우스? 히둡냐 빠스띠 바가이 뚜안 브사르 야.",
+   "ko": "진짜? 완전 대감님처럼 살겠네.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "tuan",
+     "tuan",
+     ""
+    ],
+    [
+     "besar",
+     "besar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya, pembelinya laki-laki, perempuan, semua antre panjang.",
+   "rd": "이야, 쁨블리냐 라끼-라끼, 쁘름뿌안, 스무아 안뜨르 빤장.",
+   "ko": "응, 손님이 남자 여자 할 것 없이 다 줄을 길게 서.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "pembelinya",
+     "bel",
+     ""
+    ],
+    [
+     "laki-laki",
+     "laki",
+     ""
+    ],
+    [
+     "perempuan",
+     "perempuan",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "antre",
+     "antre",
+     ""
+    ],
+    [
+     "panjang",
+     "panjang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Rahasianya apa sih? Buahnya manis banget?",
+   "rd": "라하시아냐 아빠 시흐? 부아흐냐 마니스 방읏?",
+   "ko": "비결이 뭔데? 과일이 엄청 달아?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Rahasianya",
+     "rahasia",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "manis",
+     "manis",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pokoknya dia tahan berdiri dari subuh.",
+   "rd": "뽀꼭냐 디아 따한 브르디리 다리 수부흐.",
+   "ko": "아무튼 새벽부터 서서 버티는 거야.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Pokoknya",
+     "pokok",
+     ""
+    ],
+    [
+     "tahan",
+     "tahan",
+     ""
+    ],
+    [
+     "berdiri",
+     "diri",
+     ""
+    ],
+    [
+     "subuh",
+     "subuh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Hebat. Aku nggak tahan bangun pagi.",
+   "rd": "헤밧. 아꾸 응각 따한 방운 빠기.",
+   "ko": "대단하다. 난 일찍 일어나는 거 못 견뎌.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Hebat",
+     "hebat",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "tahan",
+     "tahan",
+     ""
+    ],
+    [
+     "bangun",
+     "bangun",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mari, Kak, mari! Gitu teriaknya tiap hari.",
+   "rd": "마리, 깍, 마리! 기뚜 뜨리악냐 띠압 하리.",
+   "ko": "어서 오세요, 어서! 매일 그렇게 외치셔.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Mari",
+     "mari",
+     ""
+    ],
+    [
+     "Gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "teriaknya",
+     "teriak",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Besok aku beli, asal kamu temani.",
+   "rd": "베속 아꾸 블리, 아살 까무 뜨마니.",
+   "ko": "내일 사러 갈게, 네가 같이 가 준다면.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "asal",
+     "asal",
+     ""
+    ],
+    [
+     "temani",
+     "teman",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

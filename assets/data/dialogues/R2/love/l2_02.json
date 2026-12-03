@@ -1,0 +1,456 @@
+{
+ "id": "l2_02",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "미소가 닮은 바리스타",
+ "emoji": "💘",
+ "scene": "Raka 가 주말에 같이 커피 마시자고 하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "미소가 닮았다며 심쿵하게 해 놓고, 그 바리스타는 콧수염 난 아저씨였다.",
+ "expressions": [
+  "aku ganggu nggak",
+  "Ngopi yuk",
+  "Kok tiba-tiba",
+  "Bukan gitu",
+  "Ya udah"
+ ],
+ "expression_notes": [
+  {
+   "id": "aku ganggu nggak",
+   "ko": "나 방해하는 거 아니지 — 연락을 시작하며 조심스럽게 묻는 말"
+  },
+  {
+   "id": "Ngopi yuk",
+   "ko": "커피 마시러 가자 — 가볍게 만나자고 할 때"
+  },
+  {
+   "id": "Kok tiba-tiba",
+   "ko": "왜 갑자기 — 뜻밖의 말이나 행동에 되물을 때"
+  },
+  {
+   "id": "Bukan gitu",
+   "ko": "그게 아니라 — 오해를 급히 바로잡을 때"
+  },
+  {
+   "id": "Ya udah",
+   "ko": "그래 알았어 — 받아들이고 넘어갈 때"
+  }
+ ],
+ "region": "R2",
+ "part": "설렘",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, aku ganggu nggak? Lagi sibuk ya?",
+   "rd": "{name}, 아꾸 강구 응각? 라기 시북 야?",
+   "ko": "{name}, 나 방해하는 거 아니지? 지금 바빠?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "ganggu",
+     "ganggu",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "Lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "sibuk",
+     "sibuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Nggak ganggu kok. Ada apa, Raka?",
+   "rd": "응각 강구 꼭. 아다 아빠, 라까?",
+   "ko": "방해 아니야. 무슨 일이야, Raka?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ganggu",
+     "ganggu",
+     ""
+    ],
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Sabtu ini kamu bebas nggak? Ngopi yuk.",
+   "rd": "삽뚜 이니 까무 베바스 응각? 은고삐 육.",
+   "ko": "이번 토요일에 시간 돼? 커피 마시러 가자.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sabtu",
+     "sabtu",
+     ""
+    ],
+    [
+     "bebas",
+     "bebas",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bebas sih. Tapi kafenya jangan yang mahal ya.",
+   "rd": "베바스 시흐. 따삐 까프냐 장안 양 마할 야.",
+   "ko": "시간은 되지. 근데 비싼 카페는 말고.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bebas",
+     "bebas",
+     ""
+    ],
+    [
+     "kafenya",
+     "kafe",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "mahal",
+     "mahal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Tenang, aku tahu tempat rahasia, kopinya enak banget.",
+   "rd": "뜨낭, 아꾸 따후 뜸빳 라하시아, 꼬삐냐 에낙 방읏.",
+   "ko": "걱정 마, 내가 아는 비밀 장소가 있어. 커피 진짜 맛있어.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "tempat",
+     "tempat",
+     ""
+    ],
+    [
+     "rahasia",
+     "rahasia",
+     ""
+    ],
+    [
+     "kopinya",
+     "kopi",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tempat rahasia? Kok tiba-tiba ngajak aku sih?",
+   "rd": "뜸빳 라하시아? 꼭 띠바-띠바 은가작 아꾸 시흐?",
+   "ko": "비밀 장소? 근데 왜 갑자기 나한테 가자고 해?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Tempat",
+     "tempat",
+     ""
+    ],
+    [
+     "rahasia",
+     "rahasia",
+     ""
+    ],
+    [
+     "tiba-tiba",
+     "tiba",
+     ""
+    ],
+    [
+     "ngajak",
+     "ngajak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Soalnya senyum baristanya mirip kamu, aku jadi ingat terus.",
+   "rd": "소알냐 스늄 바리스따냐 미립 까무, 아꾸 자디 잉앗 뜨루스.",
+   "ko": "거기 바리스타 미소가 너랑 닮아서, 자꾸 네 생각이 나더라고.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Soalnya",
+     "soal",
+     ""
+    ],
+    [
+     "senyum",
+     "senyum",
+     ""
+    ],
+    [
+     "baristanya",
+     "baristanya",
+     ""
+    ],
+    [
+     "mirip",
+     "mirip",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "ingat",
+     "ingat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Hah? Jadi kamu sering ke sana demi barista itu?",
+   "rd": "하? 자디 까무 스링 끄 사나 드미 바리스따 이뚜?",
+   "ko": "뭐? 그럼 그 바리스타 보러 자주 간 거야?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "sering",
+     "sering",
+     ""
+    ],
+    [
+     "demi",
+     "demi",
+     ""
+    ],
+    [
+     "barista",
+     "barista",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Bukan gitu! Aku cuma pengin lihat senyum yang asli.",
+   "rd": "부깐 기뚜! 아꾸 쭈마 쁭인 리핫 스늄 양 아스리.",
+   "ko": "그게 아니라! 난 그냥 진짜 미소를 보고 싶은 거야.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "pengin",
+     "pengin",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "senyum",
+     "senyum",
+     ""
+    ],
+    [
+     "asli",
+     "asli",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Ya udah, aku ikut. Kirim alamatnya ke nomorku ya.",
+   "rd": "야 우다흐, 아꾸 이꿋. 끼림 알라맛냐 끄 노모르꾸 야.",
+   "ko": "알았어, 갈게. 주소는 내 번호로 보내 줘.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "ikut",
+     "ikut",
+     ""
+    ],
+    [
+     "Kirim",
+     "kirim",
+     ""
+    ],
+    [
+     "alamatnya",
+     "alamat",
+     ""
+    ],
+    [
+     "nomorku",
+     "nomor",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Siap! Oh iya, baristanya bapak-bapak berkumis, lho.",
+   "rd": "시압! 오 이야, 바리스따냐 바빡-바빡 브르꾸미스, 로.",
+   "ko": "좋아! 아 참, 그 바리스타 콧수염 난 아저씨야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "iya",
+     "iya",
+     ""
+    ],
+    [
+     "baristanya",
+     "baristanya",
+     ""
+    ],
+    [
+     "berkumis",
+     "kumis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Jadi senyumku mirip bapak-bapak berkumis?",
+   "rd": "자디 스늄꾸 미립 바빡-바빡 브르꾸미스?",
+   "ko": "그러니까 내 미소가 콧수염 아저씨랑 닮았다고?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "senyumku",
+     "senyum",
+     ""
+    ],
+    [
+     "mirip",
+     "mirip",
+     ""
+    ],
+    [
+     "berkumis",
+     "kumis",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

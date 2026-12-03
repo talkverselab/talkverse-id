@@ -1,0 +1,267 @@
+{
+ "id": "l1_29",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "거울은 못 속여",
+ "emoji": "🤝",
+ "scene": "Dimas 가 내 사진에 단 댓글에 답하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "짐을 카메라 뒤로 숨겼지만 거울에 옷 더미가 다 비쳤다",
+ "expressions": [
+  "aku iri",
+  "Maksudnya?",
+  "Pantas"
+ ],
+ "expression_notes": [
+  {
+   "id": "aku iri",
+   "ko": "부럽다 — 상대가 가진 게 부러울 때"
+  },
+  {
+   "id": "Maksudnya?",
+   "ko": "무슨 말이야? — 상대 말뜻을 되물을 때"
+  },
+  {
+   "id": "Pantas",
+   "ko": "어쩐지 — 이유를 알고 고개를 끄덕일 때"
+  }
+ ],
+ "region": "R1",
+ "part": "SNS",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, fotonya bagus. Kelihatan bahagia banget.",
+   "rd": "{name}, 포또냐 바구스. 끌리하딴 바하기아 방읏.",
+   "ko": "{name}, 사진 좋다. 엄청 행복해 보여.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fotonya",
+     "foto",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "bahagia",
+     "bahagia",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Makasih! Itu di kamar baruku.",
+   "rd": "마까시흐! 이뚜 디 까마르 바루꾸.",
+   "ko": "고마워! 거기 내 새 방이야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "kamar",
+     "kamar",
+     ""
+    ],
+    [
+     "baruku",
+     "baru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Kamarnya rapi ya, aku iri.",
+   "rd": "까마르냐 라삐 야, 아꾸 이리.",
+   "ko": "방이 깔끔하네, 부럽다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Kamarnya",
+     "kamar",
+     ""
+    ],
+    [
+     "rapi",
+     "rapi",
+     ""
+    ],
+    [
+     "iri",
+     "iri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Soalnya cuma rapi di foto.",
+   "rd": "소알냐 쭈마 라삐 디 포또.",
+   "ko": "사진에서만 깔끔한 거라서.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Soalnya",
+     "soal",
+     ""
+    ],
+    [
+     "rapi",
+     "rapi",
+     ""
+    ],
+    [
+     "foto",
+     "foto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Maksudnya? Aslinya berantakan?",
+   "rd": "막숫냐? 아스리냐 브란따깐?",
+   "ko": "무슨 말이야? 실제론 엉망이야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Maksudnya",
+     "maksud",
+     ""
+    ],
+    [
+     "berantakan",
+     "beranta",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Semua barang kudorong ke belakang kamera.",
+   "rd": "스무아 바랑 꾸도롱 끄 블라깡 까므라.",
+   "ko": "짐을 전부 카메라 뒤로 밀어 놨어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Semua",
+     "semua",
+     ""
+    ],
+    [
+     "barang",
+     "barang",
+     ""
+    ],
+    [
+     "kudorong",
+     "kudorong",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ],
+    [
+     "kamera",
+     "kamera",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Pantas, tumpukan bajunya kelihatan di cermin.",
+   "rd": "빤따스, 뚬뿌깐 바주냐 끌리하딴 디 쯔르민.",
+   "ko": "어쩐지, 거울에 옷 더미가 보이더라.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "tumpukan",
+     "tumpu",
+     ""
+    ],
+    [
+     "bajunya",
+     "baju",
+     ""
+    ],
+    [
+     "kelihatan",
+     "lihat",
+     ""
+    ],
+    [
+     "cermin",
+     "cermin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Aduh! Fotonya bakal kuhapus sekarang!",
+   "rd": "아두흐! 포또냐 바깔 꾸하뿌스 스까랑!",
+   "ko": "악! 그 사진 지금 지울 거야!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "bakal",
+     "bakal",
+     ""
+    ],
+    [
+     "kuhapus",
+     "kuhapus",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

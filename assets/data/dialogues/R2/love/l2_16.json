@@ -1,0 +1,411 @@
+{
+ "id": "l2_16",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "등 뒤에서 들리는 소리",
+ "emoji": "💘",
+ "scene": "Dimas 의 오토바이 뒤에 처음 타는 날의 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "춥다는 핑계로 꽉 잡으라던 Dimas 의 뛰는 심장이 등 뒤까지 전해진다.",
+ "expressions": [
+  "Udah siap",
+  "Gampang kok",
+  "biar aman",
+  "Jangan ngebut",
+  "Ketahuan ya"
+ ],
+ "expression_notes": [
+  {
+   "id": "Udah siap",
+   "ko": "준비됐어 — 출발하기 전에 묻는 말"
+  },
+  {
+   "id": "Gampang kok",
+   "ko": "쉬워 — 겁내는 사람을 안심시킬 때"
+  },
+  {
+   "id": "biar aman",
+   "ko": "안전하게 — biar 로 \"~하도록\"을 말할 때"
+  },
+  {
+   "id": "Jangan ngebut",
+   "ko": "과속하지 마 — 오토바이나 차에 탈 때 하는 당부"
+  },
+  {
+   "id": "Ketahuan ya",
+   "ko": "들켰어? — 속셈이 드러났을 때 웃으며"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Udah siap? Helmnya aku cek dulu ya.",
+   "rd": "우다흐 시압? 흘므냐 아꾸 쩩 둘루 야.",
+   "ko": "준비됐어? 헬멧 먼저 확인해 줄게.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "siap",
+     "siap",
+     ""
+    ],
+    [
+     "cek",
+     "cek",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Jujur, aku belum pernah naik motor. Takut jatuh.",
+   "rd": "주주르, 아꾸 블룸 쁘르나흐 나익 모또르. 따꿋 자뚜흐.",
+   "ko": "솔직히 나 오토바이 처음 타 봐. 떨어질까 봐 무서워.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Jujur",
+     "jujur",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "naik",
+     "naik",
+     ""
+    ],
+    [
+     "motor",
+     "motor",
+     ""
+    ],
+    [
+     "Takut",
+     "takut",
+     ""
+    ],
+    [
+     "jatuh",
+     "jatuh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Gampang kok. Duduk aja, terus pegangan.",
+   "rd": "감빵 꼭. 두둑 아자, 뜨루스 쁘강안.",
+   "ko": "쉬워. 그냥 앉아서 꽉 잡으면 돼.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gampang",
+     "gampang",
+     ""
+    ],
+    [
+     "Duduk",
+     "duduk",
+     ""
+    ],
+    [
+     "pegangan",
+     "pegang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Pegangan di mana? Di belakang sini?",
+   "rd": "쁘강안 디 마나? 디 블라깡 시니?",
+   "ko": "어딜 잡아? 여기 뒤쪽?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Pegangan",
+     "pegang",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Di pinggang aku aja, biar aman.",
+   "rd": "디 삥강 아꾸 아자, 비아르 아만.",
+   "ko": "그냥 내 허리 잡아, 그게 안전해.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "pinggang",
+     "pinggang",
+     ""
+    ],
+    [
+     "aman",
+     "aman",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aduh, malu... Jangan ngebut, jangan lawan arah ya.",
+   "rd": "아두흐, 말루... 장안 은그붓, 장안 라완 아라흐 야.",
+   "ko": "아, 쑥스러운데... 과속하지 말고 역주행도 하지 마.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "malu",
+     "malu",
+     ""
+    ],
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "ngebut",
+     "ngebut",
+     ""
+    ],
+    [
+     "lawan",
+     "lawan",
+     ""
+    ],
+    [
+     "arah",
+     "arah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Tenang, ini motor, bukan pesawat. Untung jalannya sepi.",
+   "rd": "뜨낭, 이니 모또르, 부깐 쁘사왓. 운뚱 잘란냐 스삐.",
+   "ko": "걱정 마, 이건 오토바이지 비행기가 아니야. 마침 길도 한산하고.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "motor",
+     "motor",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "pesawat",
+     "pesawat",
+     ""
+    ],
+    [
+     "Untung",
+     "untung",
+     ""
+    ],
+    [
+     "jalannya",
+     "jalan",
+     ""
+    ],
+    [
+     "sepi",
+     "sepi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Wah, anginnya dingin banget di belakang sini!",
+   "rd": "와, 앙인냐 딩인 방읏 디 블라깡 시니!",
+   "ko": "와, 뒤에 앉으니까 바람 엄청 차다!",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "anginnya",
+     "angin",
+     ""
+    ],
+    [
+     "dingin",
+     "dingin",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Makanya pegangan yang erat, biar hangat.",
+   "rd": "마까냐 쁘강안 양 으랏, 비아르 항앗.",
+   "ko": "그러니까 꽉 잡아, 따뜻하게.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "pegangan",
+     "pegang",
+     ""
+    ],
+    [
+     "erat",
+     "erat",
+     ""
+    ],
+    [
+     "hangat",
+     "hangat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Itu alasan kamu aja kan?",
+   "rd": "이뚜 알라산 까무 아자 깐?",
+   "ko": "그거 그냥 네 핑계지?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "alasan",
+     "alas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ketahuan ya? Tapi jantungku deg-degannya parah, lho.",
+   "rd": "끄따후안 야? 따삐 잔뚱꾸 덱-드간냐 빠라흐, 로.",
+   "ko": "들켰어? 근데 나 지금 심장 엄청 뛰어.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Ketahuan",
+     "tahu",
+     ""
+    ],
+    [
+     "jantungku",
+     "jantung",
+     ""
+    ],
+    [
+     "deg-degannya",
+     "deg",
+     ""
+    ],
+    [
+     "parah",
+     "parah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kerasa kok... dari belakang sini.",
+   "rd": "끄라사 꼭... 다리 블라깡 시니.",
+   "ko": "느껴져... 여기 뒤에서도.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Kerasa",
+     "rasa",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

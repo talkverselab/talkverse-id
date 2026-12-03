@@ -1,0 +1,640 @@
+{
+ "id": "l3_17",
+ "free": false,
+ "island": "culture",
+ "kind": "short",
+ "title": "산이냐 바다냐",
+ "emoji": "🎬",
+ "scene": "산이 좋은지 바다가 좋은지 Raka 와 다투는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "한참 싸웠는데 한 명은 고소공포증, 한 명은 맥주병. 결론은 집.",
+ "expressions": [
+  "Tanggal merah",
+  "Sejarah membuktikan",
+  "Jangan emosi",
+  "bicara fakta",
+  "Kok baru bilang sekarang",
+  "gara-gara",
+  "Di rumah aja, deh"
+ ],
+ "expression_notes": [
+  {
+   "id": "Tanggal merah",
+   "ko": "빨간 날, 공휴일 — 달력에 빨갛게 표시된 쉬는 날"
+  },
+  {
+   "id": "Sejarah membuktikan",
+   "ko": "역사가 증명한다 — 지난 일을 근거로 장난스럽게 따질 때"
+  },
+  {
+   "id": "Jangan emosi",
+   "ko": "흥분하지 마 — 열 올리는 상대를 말릴 때"
+  },
+  {
+   "id": "bicara fakta",
+   "ko": "사실을 말하다 — 감정이 아니라 사실이라고 맞설 때"
+  },
+  {
+   "id": "Kok baru bilang sekarang",
+   "ko": "그걸 왜 이제 말해 — 뒤늦은 고백을 들었을 때"
+  },
+  {
+   "id": "gara-gara",
+   "ko": "~ 때문에 — 탓을 돌릴 때 쓰는 구어"
+  },
+  {
+   "id": "Di rumah aja, deh",
+   "ko": "그냥 집에 있자 — 결국 포기하고 물러설 때"
+  }
+ ],
+ "region": "R3",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Tanggal merah minggu depan kita ke pantai aja, yuk.",
+   "rd": "땅갈 메라흐 밍구 드빤 끼따 끄 빤따이 아자, 육.",
+   "ko": "다음 주 빨간 날에 우리 바다 가자.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tanggal",
+     "tanggal",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ],
+    [
+     "minggu",
+     "minggu",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "pantai",
+     "pantai",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pantai lagi? Gunung, dong. Udaranya sejuk, pemandangannya keren.",
+   "rd": "빤따이 라기? 구눙, 동. 우다라냐 스죽, 쁘만당안냐 께렌.",
+   "ko": "또 바다? 산이지. 공기도 시원하고 경치도 끝내주잖아.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Pantai",
+     "pantai",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "sejuk",
+     "sejuk",
+     ""
+    ],
+    [
+     "pemandangannya",
+     "pandang",
+     ""
+    ],
+    [
+     "keren",
+     "keren",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Gunung capek, Raka. Di pantai tinggal duduk, minum kelapa muda.",
+   "rd": "구눙 짜쁙, 라까. 디 빤따이 띵갈 두둑, 미눔 끌라빠 무다.",
+   "ko": "산은 힘들어, Raka. 바다는 앉아서 코코넛만 마시면 돼.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gunung",
+     "gunung",
+     ""
+    ],
+    [
+     "capek",
+     "capek",
+     ""
+    ],
+    [
+     "pantai",
+     "pantai",
+     ""
+    ],
+    [
+     "tinggal",
+     "tinggal",
+     ""
+    ],
+    [
+     "duduk",
+     "duduk",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "kelapa",
+     "kelapa",
+     ""
+    ],
+    [
+     "muda",
+     "muda",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Di pantai panas, pasirnya masuk ke mana-mana.",
+   "rd": "디 빤따이 빠나스, 빠시르냐 마숙 끄 마나-마나.",
+   "ko": "바다는 덥고, 모래가 온 데 다 들어가.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "pantai",
+     "pantai",
+     ""
+    ],
+    [
+     "panas",
+     "panas",
+     ""
+    ],
+    [
+     "pasirnya",
+     "pasir",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "mana-mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sejarah membuktikan, terakhir naik gunung kamu panik lihat kabut.",
+   "rd": "스자라흐 믐북띠깐, 뜨르악히르 나익 구눙 까무 빠닉 리핫 까붓.",
+   "ko": "역사가 증명해. 지난번에 산 갔을 때 너 안개 보고 겁먹었잖아.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sejarah",
+     "sejarah",
+     ""
+    ],
+    [
+     "membuktikan",
+     "bukti",
+     ""
+    ],
+    [
+     "terakhir",
+     "akhir",
+     ""
+    ],
+    [
+     "naik",
+     "naik",
+     ""
+    ],
+    [
+     "gunung",
+     "gunung",
+     ""
+    ],
+    [
+     "panik",
+     "panik",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "kabut",
+     "kabut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Itu bukan panik, itu waspada. Jangan emosi, dong.",
+   "rd": "이뚜 부깐 빠닉, 이뚜 와스빠다. 장안 으모시, 동.",
+   "ko": "그건 겁먹은 게 아니라 조심한 거야. 흥분하지 마.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "panik",
+     "panik",
+     ""
+    ],
+    [
+     "waspada",
+     "waspada",
+     ""
+    ],
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "emosi",
+     "emosi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Siapa yang emosi? Aku cuma bicara fakta.",
+   "rd": "시아빠 양 으모시? 아꾸 쭈마 비짜라 팍따.",
+   "ko": "누가 흥분했대? 난 사실만 말한 거야.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "emosi",
+     "emosi",
+     ""
+    ],
+    [
+     "bicara",
+     "bicara",
+     ""
+    ],
+    [
+     "fakta",
+     "fakta",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Oke, jujur aja. Kenapa kamu segitunya nggak mau ke gunung?",
+   "rd": "오께, 주주르 아자. 끄나빠 까무 스기뚜냐 응각 마우 끄 구눙?",
+   "ko": "좋아, 솔직히 말해. 왜 그렇게까지 산이 싫어?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "jujur",
+     "jujur",
+     ""
+    ],
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "segitunya",
+     "segitunya",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "gunung",
+     "gunung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Sebenarnya, aku takut ketinggian.",
+   "rd": "스브나르냐, 아꾸 따꿋 끄띵기안.",
+   "ko": "사실 나 높은 데 무서워해.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sebenarnya",
+     "benar",
+     ""
+    ],
+    [
+     "takut",
+     "takut",
+     ""
+    ],
+    [
+     "ketinggian",
+     "tinggi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Lho, serius? Kok baru bilang sekarang?",
+   "rd": "로, 스리우스? 꼭 바루 빌랑 스까랑?",
+   "ko": "어, 진짜? 그걸 왜 이제 말해?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "serius",
+     "serius",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Malu. Sekarang giliran kamu, kenapa anti banget sama pantai?",
+   "rd": "말루. 스까랑 길리란 까무, 끄나빠 안띠 방읏 사마 빤따이?",
+   "ko": "창피해서. 이제 네 차례야, 넌 바다가 왜 그렇게 싫은데?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Malu",
+     "malu",
+     ""
+    ],
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "giliran",
+     "gilir",
+     ""
+    ],
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "anti",
+     "anti",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "pantai",
+     "pantai",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Aku nggak bisa berenang.",
+   "rd": "아꾸 응각 비사 브르낭.",
+   "ko": "나 수영 못 해.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "berenang",
+     "renang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Ya ampun. Jadi dari tadi kita ribut gara-gara sama-sama takut?",
+   "rd": "야 암뿐. 자디 다리 따디 끼따 리붓 가라-가라 사마-사마 따꿋?",
+   "ko": "세상에. 그럼 우리 둘 다 무서워서 여태 싸운 거야?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ampun",
+     "ampun",
+     ""
+    ],
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "ribut",
+     "ribut",
+     ""
+    ],
+    [
+     "gara-gara",
+     "gara",
+     ""
+    ],
+    [
+     "takut",
+     "takut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Kayaknya iya. Ya sudah, kita cari danau aja.",
+   "rd": "까약냐 이야. 야 수다흐, 끼따 짜리 다나우 아자.",
+   "ko": "그런 것 같네. 그럼 호수나 찾아보자.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Kayaknya",
+     "kayak",
+     ""
+    ],
+    [
+     "iya",
+     "iya",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "cari",
+     "cari",
+     ""
+    ],
+    [
+     "danau",
+     "danau",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Danau? Ada airnya, dan biasanya di gunung, Raka.",
+   "rd": "다나우? 아다 아이르냐, 단 비아사냐 디 구눙, 라까.",
+   "ko": "호수? 물도 있고 보통 산에 있잖아, Raka.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Danau",
+     "danau",
+     ""
+    ],
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "airnya",
+     "air",
+     ""
+    ],
+    [
+     "biasanya",
+     "biasa",
+     ""
+    ],
+    [
+     "gunung",
+     "gunung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Waduh. Di rumah aja, deh.",
+   "rd": "와두흐. 디 루마흐 아자, 데흐.",
+   "ko": "아이고. 그냥 집에 있자.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "rumah",
+     "rumah",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,650 @@
+{
+ "id": "l3_19",
+ "free": false,
+ "island": "culture",
+ "kind": "short",
+ "title": "그거 청혼이야?",
+ "emoji": "🎬",
+ "scene": "요리를 잘하는 Dimas 와 늘 사 먹는 내가 나누는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "날마다 밥해 달라는 말이 청혼으로 접수됐다.",
+ "expressions": [
+  "Nggak usah",
+  "Repot apanya",
+  "sepuluh menit jadi",
+  "wanginya enak banget",
+  "Gampang, kok",
+  "kasih contoh dulu",
+  "Aku pikir-pikir dulu"
+ ],
+ "expression_notes": [
+  {
+   "id": "Nggak usah",
+   "ko": "됐어, 안 해도 돼 — 호의를 사양할 때"
+  },
+  {
+   "id": "Repot apanya",
+   "ko": "귀찮긴 뭐가 — 폐 끼친다는 말을 물리칠 때"
+  },
+  {
+   "id": "sepuluh menit jadi",
+   "ko": "십 분이면 돼 — 금방 된다고 할 때(~ jadi)"
+  },
+  {
+   "id": "wanginya enak banget",
+   "ko": "냄새 진짜 좋다 — 음식 냄새에 감탄할 때"
+  },
+  {
+   "id": "Gampang, kok",
+   "ko": "쉬워 — 겁내는 사람을 안심시킬 때"
+  },
+  {
+   "id": "kasih contoh dulu",
+   "ko": "먼저 시범을 보여 줘 — 따라 하기 전에 보여 달라고 할 때"
+  },
+  {
+   "id": "Aku pikir-pikir dulu",
+   "ko": "생각 좀 해 볼게 — 바로 답하지 않고 뜸 들일 때"
+  }
+ ],
+ "region": "R3",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Aduh, pesananku batal lagi. Sudah tiga kali malam ini.",
+   "rd": "아두흐, 쁘사난꾸 바딸 라기. 수다흐 띠가 깔리 말람 이니.",
+   "ko": "아, 주문이 또 취소됐어. 오늘 밤만 벌써 세 번째야.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "pesananku",
+     "pesan",
+     ""
+    ],
+    [
+     "batal",
+     "batal",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Makanya jangan beli terus. Sini, aku masakin aja.",
+   "rd": "마까냐 장안 블리 뜨루스. 시니, 아꾸 마사낀 아자.",
+   "ko": "그러니까 맨날 사 먹지 마. 이리 와, 내가 해 줄게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "masakin",
+     "masakin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Nggak usah, entar kamu repot.",
+   "rd": "응각 우사흐, 은따르 까무 르뽓.",
+   "ko": "됐어, 그러다 너 귀찮아져.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "usah",
+     "usah",
+     ""
+    ],
+    [
+     "entar",
+     "entar",
+     ""
+    ],
+    [
+     "repot",
+     "repot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Repot apanya? Nasi goreng doang, sepuluh menit jadi.",
+   "rd": "르뽓 아빠냐? 나시 고렝 도앙, 스뿔루흐 므닛 자디.",
+   "ko": "귀찮긴 뭐가. 볶음밥 하나인데, 십 분이면 돼.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Repot",
+     "repot",
+     ""
+    ],
+    [
+     "apanya",
+     "apa",
+     ""
+    ],
+    [
+     "Nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ],
+    [
+     "doang",
+     "doang",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sepuluh menit? Aku masak mi instan aja lebih lama.",
+   "rd": "스뿔루흐 므닛? 아꾸 마삭 미 인스딴 아자 르비흐 라마.",
+   "ko": "십 분? 난 라면 끓이는 것도 그보다 오래 걸리는데.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "masak",
+     "masak",
+     ""
+    ],
+    [
+     "mi",
+     "mi",
+     ""
+    ],
+    [
+     "instan",
+     "instan",
+     ""
+    ],
+    [
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Itu karena kamu masaknya sambil main HP.",
+   "rd": "이뚜 까르나 까무 마삭냐 삼빌 마인 흐쁘.",
+   "ko": "그건 네가 휴대폰 보면서 끓여서 그래.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "masaknya",
+     "masak",
+     ""
+    ],
+    [
+     "sambil",
+     "sambil",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, wanginya enak banget. Ini resep dari mana?",
+   "rd": "와, 왕이냐 에낙 방읏. 이니 르습 다리 마나?",
+   "ko": "와, 냄새 진짜 좋다. 이거 어디서 배운 거야?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "wanginya",
+     "wangi",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "resep",
+     "resep",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Resep emakku. Dari kecil aku sering bantuin di dapur.",
+   "rd": "르습 으막꾸. 다리 끄찔 아꾸 스링 반뚜인 디 다뿌르.",
+   "ko": "우리 엄마 비법이야. 어릴 때부터 부엌에서 자주 도왔거든.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Resep",
+     "resep",
+     ""
+    ],
+    [
+     "emakku",
+     "emakku",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ],
+    [
+     "sering",
+     "sering",
+     ""
+    ],
+    [
+     "bantuin",
+     "bantuin",
+     ""
+    ],
+    [
+     "dapur",
+     "dapur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Hmm, enak banget! Aku puas, lebih enak dari yang biasa kubeli.",
+   "rd": "흐므므, 에낙 방읏! 아꾸 뿌아스, 르비흐 에낙 다리 양 비아사 꾸블리.",
+   "ko": "음, 진짜 맛있다! 대만족이야, 내가 사 먹던 것보다 맛있어.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "puas",
+     "puas",
+     ""
+    ],
+    [
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "biasa",
+     "biasa",
+     ""
+    ],
+    [
+     "kubeli",
+     "kubeli",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Nah, kan. Mau aku ajarin? Gampang, kok.",
+   "rd": "나흐, 깐. 마우 아꾸 아자린? 감빵, 꼭.",
+   "ko": "거봐. 가르쳐 줄까? 쉬워.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "ajarin",
+     "ajarin",
+     ""
+    ],
+    [
+     "Gampang",
+     "gampang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Mau. Tapi kasih contoh dulu, aku lihat dari jauh.",
+   "rd": "마우. 따삐 까시흐 쫀또흐 둘루, 아꾸 리핫 다리 자우흐.",
+   "ko": "좋아. 근데 먼저 시범 보여 줘, 난 멀리서 볼게.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
+     ""
+    ],
+    [
+     "contoh",
+     "contoh",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "jauh",
+     "jauh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Dari jauh gimana? Sini, potong bawangnya.",
+   "rd": "다리 자우흐 기마나? 시니, 뽀똥 바왕냐.",
+   "ko": "멀리서는 무슨. 이리 와서 양파 썰어.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "jauh",
+     "jauh",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "potong",
+     "potong",
+     ""
+    ],
+    [
+     "bawangnya",
+     "bawang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Aduh, mataku perih. Aku nangis beneran, nih.",
+   "rd": "아두흐, 마따꾸 쁘리흐. 아꾸 낭이스 브느란, 니흐.",
+   "ko": "아, 눈 따가워. 나 진짜로 울고 있어.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "mataku",
+     "mata",
+     ""
+    ],
+    [
+     "perih",
+     "perih",
+     ""
+    ],
+    [
+     "nangis",
+     "nangis",
+     ""
+    ],
+    [
+     "beneran",
+     "beneran",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Baru satu bawang, {name}. Masih ada sembilan lagi.",
+   "rd": "바루 사뚜 바왕, {name}. 마시흐 아다 슴빌란 라기.",
+   "ko": "이제 한 개야, {name}. 아직 아홉 개 남았어.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Baru",
+     "baru",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "bawang",
+     "bawang",
+     ""
+    ],
+    [
+     "Masih",
+     "masih",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "sembilan",
+     "sembilan",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Dimas, gimana kalau kamu aja yang masak tiap hari?",
+   "rd": "디마스, 기마나 깔라우 까무 아자 양 마삭 띠압 하리?",
+   "ko": "Dimas, 그냥 네가 날마다 해 주면 안 돼?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "masak",
+     "masak",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Itu lamaran, bukan? Aku pikir-pikir dulu, ya.",
+   "rd": "이뚜 라마란, 부깐? 아꾸 삐끼르-삐끼르 둘루, 야.",
+   "ko": "그거 청혼이야? 생각 좀 해 볼게.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "lamaran",
+     "lamar",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "pikir-pikir",
+     "pikir",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

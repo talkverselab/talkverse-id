@@ -1,0 +1,725 @@
+{
+ "id": "l3_42",
+ "free": false,
+ "island": "work",
+ "kind": "short",
+ "title": "마지막에 안 사람",
+ "emoji": "💼",
+ "scene": "회사에서 고객 자료와 회의 장소 때문에 동료와 급히 나누는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rekan kerja"
+ },
+ "register": "casual",
+ "kick": "급하게 챙기던 회의 명단에서, 부책임자 자리에 적힌 자기 이름을 발견한 A.",
+ "expressions": [
+  "Sedang dalam proses",
+  "saya segera tindak lanjuti",
+  "Siapa saja yang terlibat",
+  "Saya mengerti",
+  "Mohon tunggu",
+  "Coba saya lihat"
+ ],
+ "expression_notes": [
+  {
+   "id": "Sedang dalam proses",
+   "ko": "진행 중입니다 — 일이 아직 끝나지 않았다고 보고할 때"
+  },
+  {
+   "id": "saya segera tindak lanjuti",
+   "ko": "바로 처리하겠습니다 — 지시를 받고 후속 조치를 약속할 때"
+  },
+  {
+   "id": "Siapa saja yang terlibat",
+   "ko": "어느 분들이 관련돼 있나요 — 참석자·관계자를 물을 때"
+  },
+  {
+   "id": "Saya mengerti",
+   "ko": "알겠습니다 — 설명을 이해했다고 격식 있게 답할 때"
+  },
+  {
+   "id": "Mohon tunggu",
+   "ko": "잠시만 기다려 주세요 — 정중하게 시간을 달라고 할 때"
+  },
+  {
+   "id": "Coba saya lihat",
+   "ko": "제가 좀 볼게요 — 직접 확인하겠다고 할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "학교·일",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, data klien untuk rapat siang ini sudah siap?",
+   "rd": "{name}, 다따 끌리엔 운뚝 라빳 시앙 이니 수다흐 시압?",
+   "ko": "{name} 씨, 오늘 오후 회의에 쓸 고객 자료는 준비됐나요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "data",
+     "data",
+     ""
+    ],
+    [
+     "klien",
+     "klien",
+     ""
+    ],
+    [
+     "rapat",
+     "rapat",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "siap",
+     "siap",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Sedang dalam proses, Kak. Informasi dari pihak klien belum lengkap.",
+   "rd": "스당 달람 쁘로스스, 깍. 인포르마시 다리 삐학 끌리엔 블룸 릉깝.",
+   "ko": "진행 중이에요, 선배님. 고객 쪽에서 온 정보가 아직 다 안 왔어요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Sedang",
+     "sedang",
+     ""
+    ],
+    [
+     "proses",
+     "proses",
+     ""
+    ],
+    [
+     "pihak",
+     "pihak",
+     ""
+    ],
+    [
+     "klien",
+     "klien",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "lengkap",
+     "lengkap",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aduh. Ketua tim ingin semua data serta laporannya sebelum pukul dua.",
+   "rd": "아두흐. 끄뚜아 띰 잉인 스무아 다따 스르따 라뽀란냐 스블룸 뿌꿀 두아.",
+   "ko": "이런. 팀장님이 두 시 전까지 자료랑 보고서를 다 달라고 하셨어요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "tim",
+     "tim",
+     ""
+    ],
+    [
+     "ingin",
+     "ingin",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "data",
+     "data",
+     ""
+    ],
+    [
+     "serta",
+     "serta",
+     ""
+    ],
+    [
+     "laporannya",
+     "lapor",
+     ""
+    ],
+    [
+     "sebelum",
+     "belum",
+     ""
+    ],
+    [
+     "pukul",
+     "pukul",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Baik, saya segera tindak lanjuti. Siapa saja yang terlibat dalam rapat?",
+   "rd": "바익, 사야 스그라 띤닥 란주띠. 시아빠 사자 양 뜨르리밧 달람 라빳?",
+   "ko": "네, 바로 처리하겠습니다. 회의에는 어느 분들이 들어오시나요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Baik",
+     "baik",
+     ""
+    ],
+    [
+     "segera",
+     "segera",
+     ""
+    ],
+    [
+     "tindak",
+     "tindak",
+     ""
+    ],
+    [
+     "lanjuti",
+     "lanjut",
+     ""
+    ],
+    [
+     "Siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "terlibat",
+     "libat",
+     ""
+    ],
+    [
+     "rapat",
+     "rapat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pihak klien, wakil direktur, serta tim layanan pelanggan.",
+   "rd": "삐학 끌리엔, 와낄 디륵뚜르, 스르따 띰 라야난 쁠랑간.",
+   "ko": "고객 측, 부사장님, 그리고 고객 서비스 팀이에요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Pihak",
+     "pihak",
+     ""
+    ],
+    [
+     "klien",
+     "klien",
+     ""
+    ],
+    [
+     "wakil",
+     "wakil",
+     ""
+    ],
+    [
+     "direktur",
+     "direktur",
+     ""
+    ],
+    [
+     "serta",
+     "serta",
+     ""
+    ],
+    [
+     "tim",
+     "tim",
+     ""
+    ],
+    [
+     "layanan",
+     "layan",
+     ""
+    ],
+    [
+     "pelanggan",
+     "langgan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Wakil direktur juga hadir? Apakah ia sudah menerima informasinya?",
+   "rd": "와낄 디륵뚜르 주가 하디르? 아빠까흐 이아 수다흐 므느리마 인포르마시냐?",
+   "ko": "부사장님도 오세요? 그분은 정보를 이미 받으셨나요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wakil",
+     "wakil",
+     ""
+    ],
+    [
+     "direktur",
+     "direktur",
+     ""
+    ],
+    [
+     "hadir",
+     "hadir",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "menerima",
+     "terima",
+     ""
+    ],
+    [
+     "informasinya",
+     "informasi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sudah. Ia justru meminta lokasi rapat dipindahkan.",
+   "rd": "수다흐. 이아 주스뜨루 므민따 로까시 라빳 디삔다흐깐.",
+   "ko": "받으셨어요. 오히려 회의 장소를 옮겨 달라고 하셨어요.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "justru",
+     "justru",
+     ""
+    ],
+    [
+     "meminta",
+     "minta",
+     ""
+    ],
+    [
+     "lokasi",
+     "lokasi",
+     ""
+    ],
+    [
+     "rapat",
+     "rapat",
+     ""
+    ],
+    [
+     "dipindahkan",
+     "pindah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Dipindahkan? Lokasi barunya di mana, Kak?",
+   "rd": "디삔다흐깐? 로까시 바루냐 디 마나, 깍?",
+   "ko": "옮긴다고요? 새 장소가 어디예요, 선배님?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Dipindahkan",
+     "pindah",
+     ""
+    ],
+    [
+     "barunya",
+     "baru",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Di balai warga, karena proyek ini melibatkan masyarakat sekitar.",
+   "rd": "디 발라이 와르가, 까르나 쁘로윽 이니 믈리밧깐 마샤라깟 스끼따르.",
+   "ko": "주민 회관이에요, 이번 사업이 주변 지역 주민과 관련돼 있어서요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "balai",
+     "balai",
+     ""
+    ],
+    [
+     "warga",
+     "warga",
+     ""
+    ],
+    [
+     "proyek",
+     "proyek",
+     ""
+    ],
+    [
+     "melibatkan",
+     "libat",
+     ""
+    ],
+    [
+     "masyarakat",
+     "masyarakat",
+     ""
+    ],
+    [
+     "sekitar",
+     "sekitar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Saya mengerti. Mohon tunggu, datanya sedang saya periksa sekali lagi.",
+   "rd": "사야 믕으르띠. 모혼 뚱구, 다따냐 스당 사야 쁘릭사 스깔리 라기.",
+   "ko": "알겠습니다. 잠시만요, 자료를 한 번 더 확인하고 있어요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "mengerti",
+     "erti",
+     ""
+    ],
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "datanya",
+     "data",
+     ""
+    ],
+    [
+     "sedang",
+     "sedang",
+     ""
+    ],
+    [
+     "periksa",
+     "periksa",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Tolong cepat ya. Klien ini sangat memperhatikan kualitas layanan kita.",
+   "rd": "똘롱 쯔빳 야. 끌리엔 이니 상앗 믐쁘르하띠깐 꾸알리따스 라야난 끼따.",
+   "ko": "서둘러 주세요. 이 고객은 우리 서비스 품질을 아주 꼼꼼히 봐요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Tolong",
+     "tolong",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "Klien",
+     "klien",
+     ""
+    ],
+    [
+     "sangat",
+     "sangat",
+     ""
+    ],
+    [
+     "memperhatikan",
+     "perhati",
+     ""
+    ],
+    [
+     "kualitas",
+     "kualitas",
+     ""
+    ],
+    [
+     "layanan",
+     "layan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Selesai, Kak. Tetapi ada satu nama yang belum saya kenal di daftar ini.",
+   "rd": "슬르사이, 깍. 뜨따삐 아다 사뚜 나마 양 블룸 사야 끄날 디 다프따르 이니.",
+   "ko": "끝났어요, 선배님. 그런데 이 명단에 제가 모르는 이름이 하나 있어요.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Selesai",
+     "selesai",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "nama",
+     "nama",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "kenal",
+     "kenal",
+     ""
+    ],
+    [
+     "daftar",
+     "daftar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Nama siapa? Coba saya lihat daftarnya.",
+   "rd": "나마 시아빠? 쪼바 사야 리핫 다프따르냐.",
+   "ko": "누구 이름이요? 명단 좀 볼게요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nama",
+     "nama",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "Coba",
+     "coba",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "daftarnya",
+     "daftar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Di sini tertulis, wakil ketua proyek adalah saya sendiri.",
+   "rd": "디 시니 뜨르뚤리스, 와낄 끄뚜아 쁘로윽 아달라흐 사야 슨디리.",
+   "ko": "여기에 사업 부책임자가 바로 저라고 적혀 있어요.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "tertulis",
+     "tulis",
+     ""
+    ],
+    [
+     "wakil",
+     "wakil",
+     ""
+    ],
+    [
+     "ketua",
+     "ketua",
+     ""
+    ],
+    [
+     "proyek",
+     "proyek",
+     ""
+    ],
+    [
+     "adalah",
+     "adalah",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Betul. Ketua tim memilih kamu tadi pagi. Selamat!",
+   "rd": "브뚤. 끄뚜아 띰 므밀리흐 까무 따디 빠기. 슬라맛!",
+   "ko": "맞아요. 팀장님이 오늘 아침에 {name} 씨를 뽑으셨어요. 축하해요!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "tim",
+     "tim",
+     ""
+    ],
+    [
+     "memilih",
+     "pilih",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Kenapa saya orang terakhir yang tahu?",
+   "rd": "끄나빠 사야 오랑 뜨르악히르 양 따후?",
+   "ko": "왜 제가 제일 마지막에 아는 거죠?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "terakhir",
+     "akhir",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

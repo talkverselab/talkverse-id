@@ -1,0 +1,590 @@
+{
+ "id": "l3_39",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "약사님도 같은 증상",
+ "emoji": "🏠",
+ "scene": "약국에서 증상을 말하고 약을 사는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Apoteker"
+ },
+ "register": "casual",
+ "kick": "밤샘 드라마 때문에 목이 굳었는데, 약사님도 같은 드라마를 보느라 파스를 붙이고 있었다",
+ "expressions": [
+  "leher saya kaku",
+  "meski sudah tidur",
+  "itu dia penyebabnya",
+  "Boleh digabung sama",
+  "lagi seru-serunya",
+  "jatuh cinta",
+  "Jangan kasih bocoran"
+ ],
+ "expression_notes": [
+  {
+   "id": "leher saya kaku",
+   "ko": "목이 뻣뻣해요 — 증상을 말할 때"
+  },
+  {
+   "id": "meski sudah tidur",
+   "ko": "잠을 잤는데도 — meski 로 '~인데도'"
+  },
+  {
+   "id": "itu dia penyebabnya",
+   "ko": "바로 그게 원인이네요 — 원인을 짚어 낼 때"
+  },
+  {
+   "id": "Boleh digabung sama",
+   "ko": "~와 같이 먹어도 되나요 — 약을 함께 써도 되는지 물을 때"
+  },
+  {
+   "id": "lagi seru-serunya",
+   "ko": "한창 재밌을 때다 — lagi + 형용사 반복 + nya 로 '한창 ~할 때'"
+  },
+  {
+   "id": "jatuh cinta",
+   "ko": "사랑에 빠지다 — 통째로 외우는 굳은 말"
+  },
+  {
+   "id": "Jangan kasih bocoran",
+   "ko": "스포하지 마 — 내용을 미리 말하지 말라고 할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "생활",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Selamat sore, Bu, leher saya kaku dan kepala pusing.",
+   "rd": "슬라맛 소레, 부, 레헤르 사야 까꾸 단 끄빨라 뿌싱.",
+   "ko": "안녕하세요, 목이 뻣뻣하고 머리가 어지러워요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "sore",
+     "sore",
+     ""
+    ],
+    [
+     "leher",
+     "leher",
+     ""
+    ],
+    [
+     "kaku",
+     "kaku",
+     ""
+    ],
+    [
+     "kepala",
+     "kepala",
+     ""
+    ],
+    [
+     "pusing",
+     "pusing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Sudah berapa hari begitu, Kak?",
+   "rd": "수다흐 브라빠 하리 브기뚜, 깍?",
+   "ko": "그런 지 며칠 됐어요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Dua hari, Bu, meski sudah tidur tetap pegal.",
+   "rd": "두아 하리, 부, 므스끼 수다흐 띠두르 뜨땁 쁘갈.",
+   "ko": "이틀이요, 자고 일어나도 계속 뻐근해요.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Dua",
+     "dua",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "tetap",
+     "tetap",
+     ""
+    ],
+    [
+     "pegal",
+     "pegal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tidurnya jam berapa biasanya, Kak?",
+   "rd": "띠두르냐 잠 브라빠 비아사냐, 깍?",
+   "ko": "보통 몇 시에 주무세요?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Tidurnya",
+     "tidur",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "biasanya",
+     "biasa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Jam tiga pagi, Bu, saya nonton drama sambil tiduran.",
+   "rd": "잠 띠가 빠기, 부, 사야 논똔 드라마 삼빌 띠두란.",
+   "ko": "새벽 세 시요, 누워서 드라마를 봐서요.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "drama",
+     "drama",
+     ""
+    ],
+    [
+     "sambil",
+     "sambil",
+     ""
+    ],
+    [
+     "tiduran",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nah, itu dia penyebabnya, bukan penyakit.",
+   "rd": "나흐, 이뚜 디아 쁘느밥냐, 부깐 쁘냐낏.",
+   "ko": "아, 그게 원인이네요, 병이 아니라.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "penyebabnya",
+     "sebab",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "penyakit",
+     "sakit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tapi ada obatnya, kan, Bu?",
+   "rd": "따삐 아다 오밧냐, 깐, 부?",
+   "ko": "그래도 약은 있죠?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "obatnya",
+     "obat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ada koyo sama obat pegal, batasnya tiga hari saja.",
+   "rd": "아다 꼬요 사마 오밧 쁘갈, 바따스냐 띠가 하리 사자.",
+   "ko": "파스랑 근육통 약 있어요, 딱 사흘까지만 드세요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "koyo",
+     "koyo",
+     ""
+    ],
+    [
+     "obat",
+     "obat",
+     ""
+    ],
+    [
+     "pegal",
+     "pegal",
+     ""
+    ],
+    [
+     "batasnya",
+     "batas",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Boleh digabung sama vitamin, Bu?",
+   "rd": "볼레흐 디가붕 사마 피따민, 부?",
+   "ko": "비타민이랑 같이 먹어도 돼요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "digabung",
+     "gabung",
+     ""
+    ],
+    [
+     "vitamin",
+     "vitamin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Boleh, tapi obat utamanya tidur sebelum jam sebelas.",
+   "rd": "볼레흐, 따삐 오밧 우따마냐 띠두르 스블룸 잠 스블라스.",
+   "ko": "돼요, 그런데 제일 좋은 약은 열한 시 전에 자는 거예요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "obat",
+     "obat",
+     ""
+    ],
+    [
+     "utamanya",
+     "utama",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "sebelum",
+     "belum",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "sebelas",
+     "sebelas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aduh, susah, Bu, dramanya lagi seru-serunya.",
+   "rd": "아두흐, 수사흐, 부, 드라마냐 라기 스루-스루냐.",
+   "ko": "아, 어려워요, 드라마가 지금 한창 재밌거든요.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "susah",
+     "susah",
+     ""
+    ],
+    [
+     "dramanya",
+     "drama",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "seru-serunya",
+     "seru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Yang ceritanya dokter jatuh cinta sama tetangganya itu?",
+   "rd": "양 쯔리따냐 독뜨르 자뚜흐 찐따 사마 뜨땅가냐 이뚜?",
+   "ko": "의사가 이웃이랑 사랑에 빠지는 그 얘기요?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ceritanya",
+     "cerita",
+     ""
+    ],
+    [
+     "dokter",
+     "dokter",
+     ""
+    ],
+    [
+     "jatuh",
+     "jatuh",
+     ""
+    ],
+    [
+     "cinta",
+     "cinta",
+     ""
+    ],
+    [
+     "tetangganya",
+     "tetangga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Lho, Ibu nonton juga?",
+   "rd": "로, 이부 논똔 주가?",
+   "ko": "어, 약사님도 보세요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "nonton",
+     "nonton",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Makanya leher saya juga pakai koyo, nih.",
+   "rd": "마까냐 레헤르 사야 주가 빠까이 꼬요, 니흐.",
+   "ko": "그래서 내 목에도 파스 붙였잖아요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "leher",
+     "leher",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "koyo",
+     "koyo",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Kalau begitu koyonya dua bungkus, Bu, satu buat Ibu.",
+   "rd": "깔라우 브기뚜 꼬요냐 두아 붕꾸스, 부, 사뚜 부앗 이부.",
+   "ko": "그럼 파스 두 봉지요, 하나는 약사님 거요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "koyonya",
+     "koyonya",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "bungkus",
+     "bungkus",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Jangan kasih bocoran episode terakhir, ya.",
+   "rd": "장안 까시흐 보쪼란 으삐소드 뜨르악히르, 야.",
+   "ko": "마지막 회 내용은 미리 말하지 마세요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
+     ""
+    ],
+    [
+     "bocoran",
+     "bocor",
+     ""
+    ],
+    [
+     "episode",
+     "episode",
+     ""
+    ],
+    [
+     "terakhir",
+     "akhir",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

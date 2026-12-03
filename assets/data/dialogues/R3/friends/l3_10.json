@@ -1,0 +1,559 @@
+{
+ "id": "l3_10",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "삼 층 초록 하숙집",
+ "emoji": "🤝",
+ "scene": "Nadia 에게 어떤 사람이 이상형인지 캐묻는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "이상형 마지막 조건이 하필 내 주소, 내 대답은 바로 너.",
+ "expressions": [
+  "jujur deh",
+  "Kepo banget",
+  "Penasaran aja",
+  "Masih ada lagi",
+  "Masa, sih",
+  "Jantungku hampir copot",
+  "sekarang giliran kamu"
+ ],
+ "expression_notes": [
+  {
+   "id": "jujur deh",
+   "ko": "솔직히 말해 봐 — 속마음을 캐물을 때"
+  },
+  {
+   "id": "Kepo banget",
+   "ko": "별걸 다 궁금해하네 — 꼬치꼬치 묻는 친구를 놀릴 때"
+  },
+  {
+   "id": "Penasaran aja",
+   "ko": "그냥 궁금해서 — 묻는 이유를 가볍게 넘길 때"
+  },
+  {
+   "id": "Masih ada lagi",
+   "ko": "아직 더 있어? — 끝난 줄 알았는데 이어질 때"
+  },
+  {
+   "id": "Masa, sih",
+   "ko": "어머, 그래? 설마 — 모르는 척하거나 못 믿겠다는 반응"
+  },
+  {
+   "id": "Jantungku hampir copot",
+   "ko": "심장 떨어지는 줄 알았어 — 크게 놀라거나 설렜을 때"
+  },
+  {
+   "id": "sekarang giliran kamu",
+   "ko": "이제 네 차례야 — 질문을 되돌려 줄 때"
+  }
+ ],
+ "region": "R3",
+ "part": "친구",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, jujur deh. Tipe idaman kamu kayak gimana, sih?",
+   "rd": "나디아, 주주르 데흐. 띠쁘 이다만 까무 까약 기마나, 시흐?",
+   "ko": "Nadia, 솔직히 말해 봐. 네 이상형은 어떤 사람이야?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "jujur",
+     "jujur",
+     ""
+    ],
+    [
+     "idaman",
+     "idam",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kok tiba-tiba nanya begitu? Kepo banget kamu.",
+   "rd": "꼭 띠바-띠바 나냐 브기뚜? 께뽀 방읏 까무.",
+   "ko": "갑자기 그건 왜 물어? 별걸 다 궁금해하네.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tiba-tiba",
+     "tiba",
+     ""
+    ],
+    [
+     "nanya",
+     "nanya",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Penasaran aja. Ayo, sebutin satu-satu.",
+   "rd": "쁘나사란 아자. 아요, 스부띤 사뚜-사뚜.",
+   "ko": "그냥 궁금해서. 자, 하나씩 말해 봐.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Penasaran",
+     "penasaran",
+     ""
+    ],
+    [
+     "sebutin",
+     "sebutin",
+     ""
+    ],
+    [
+     "satu-satu",
+     "satu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Oke. Pertama, harus sayang kucing.",
+   "rd": "오께. 쁘르따마, 하루스 사양 꾸찡.",
+   "ko": "좋아. 첫째, 고양이를 아껴야 해.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "harus",
+     "harus",
+     ""
+    ],
+    [
+     "sayang",
+     "sayang",
+     ""
+    ],
+    [
+     "kucing",
+     "kucing",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Kucing? Gampang itu. Terus, yang kedua?",
+   "rd": "꾸찡? 감빵 이뚜. 뜨루스, 양 끄두아?",
+   "ko": "고양이? 그건 쉽네. 그럼 둘째는?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Kucing",
+     "kucing",
+     ""
+    ],
+    [
+     "Gampang",
+     "gampang",
+     ""
+    ],
+    [
+     "kedua",
+     "dua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sabar. Sabarnya kayak dokter ngadepin pasien yang rewel.",
+   "rd": "사바르. 사바르냐 까약 독뜨르 은가드삔 빠시은 양 르월.",
+   "ko": "참을성. 까다로운 환자 대하는 의사만큼 참을성 있어야 해.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sabar",
+     "sabar",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "dokter",
+     "dokter",
+     ""
+    ],
+    [
+     "ngadepin",
+     "ngadepin",
+     ""
+    ],
+    [
+     "pasien",
+     "pasien",
+     ""
+    ],
+    [
+     "rewel",
+     "rewel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Hmm, lumayan berat. Yang ketiga apa?",
+   "rd": "흐므므, 루마얀 브랏. 양 끄띠가 아빠?",
+   "ko": "음, 꽤 어렵네. 셋째는 뭐야?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     ""
+    ],
+    [
+     "lumayan",
+     "lumayan",
+     ""
+    ],
+    [
+     "berat",
+     "berat",
+     ""
+    ],
+    [
+     "ketiga",
+     "tiga",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Kalau ada proyek kelompok, dia nggak kabur pas susah.",
+   "rd": "깔라우 아다 쁘로윽 끌롬뽁, 디아 응각 까부르 빠스 수사흐.",
+   "ko": "조별 과제 할 때 힘들다고 도망 안 가는 사람.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "proyek",
+     "proyek",
+     ""
+    ],
+    [
+     "kelompok",
+     "kelompok",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "kabur",
+     "kabur",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "susah",
+     "susah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Waduh, syaratmu banyak juga, ya. Masih ada lagi?",
+   "rd": "와두흐, 샤랏무 바냑 주가, 야. 마시흐 아다 라기?",
+   "ko": "아이고, 조건 진짜 많다. 아직 더 있어?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "syaratmu",
+     "syarat",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "Masih",
+     "masih",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Satu lagi. Tinggalnya di lantai tiga, kos warna hijau.",
+   "rd": "사뚜 라기. 띵갈냐 디 란따이 띠가, 꼬스 와르나 히자우.",
+   "ko": "하나 더. 삼 층에 살아, 초록색 하숙집.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Satu",
+     "satu",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "lantai",
+     "lantai",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "kos",
+     "kos",
+     ""
+    ],
+    [
+     "warna",
+     "warna",
+     ""
+    ],
+    [
+     "hijau",
+     "hijau",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Tunggu. Lantai tiga, kos hijau, itu kan tempatku?",
+   "rd": "뚱구. 란따이 띠가, 꼬스 히자우, 이뚜 깐 뜸빳꾸?",
+   "ko": "잠깐. 삼 층에 초록 하숙집이면, 그거 우리 집 아니야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "kos",
+     "kos",
+     ""
+    ],
+    [
+     "hijau",
+     "hijau",
+     ""
+    ],
+    [
+     "tempatku",
+     "tempat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Masa, sih? Kebetulan banget, ya.",
+   "rd": "마사, 시흐? 끄브뚤란 방읏, 야.",
+   "ko": "어머, 그래? 엄청난 우연이네.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Masa",
+     "masa",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Nadia, jangan bercanda. Jantungku hampir copot, nih.",
+   "rd": "나디아, 장안 브르짠다. 잔뚱꾸 함삐르 쪼뽓, 니흐.",
+   "ko": "Nadia, 장난치지 마. 심장 떨어지는 줄 알았잖아.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "bercanda",
+     "canda",
+     ""
+    ],
+    [
+     "hampir",
+     "hampir",
+     ""
+    ],
+    [
+     "copot",
+     "copot",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Sudah, sekarang giliran kamu. Tipe kamu kayak gimana?",
+   "rd": "수다흐, 스까랑 길리란 까무. 띠쁘 까무 까약 기마나?",
+   "ko": "됐고, 이제 네 차례야. 네 이상형은 어떤데?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "giliran",
+     "gilir",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Yang suka bikin syarat aneh-aneh.",
+   "rd": "양 수까 비낀 샤랏 아느흐-아느흐.",
+   "ko": "이상한 조건 줄줄이 만드는 사람.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "bikin",
+     "bikin",
+     ""
+    ],
+    [
+     "syarat",
+     "syarat",
+     ""
+    ],
+    [
+     "aneh-aneh",
+     "aneh",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

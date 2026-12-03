@@ -1,0 +1,376 @@
+{
+ "id": "l2_13",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "친구라고 했더니",
+ "emoji": "💘",
+ "scene": "Ayu 가 자기 친구들에게 나를 소개하는 자리의 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "친구라고 대답했다는 말에 \"좀 서운하다\"는 Ayu — 그럼 뭐라고 하길 바랐던 걸까.",
+ "expressions": [
+  "Santai aja",
+  "Tuh buktinya",
+  "Biarin",
+  "Benar kan",
+  "aku agak kecewa"
+ ],
+ "expression_notes": [
+  {
+   "id": "Santai aja",
+   "ko": "편하게 있어 — 긴장한 사람을 풀어 줄 때"
+  },
+  {
+   "id": "Tuh buktinya",
+   "ko": "저 봐, 저게 증거야 — 눈앞의 일을 가리키며 내 말이 맞다고 할 때"
+  },
+  {
+   "id": "Biarin",
+   "ko": "내버려 둬 — 신경 쓰지 말라고 할 때"
+  },
+  {
+   "id": "Benar kan",
+   "ko": "맞잖아 — 내 말에 동의를 구할 때"
+  },
+  {
+   "id": "aku agak kecewa",
+   "ko": "나 좀 서운해 — 섭섭한 마음을 살짝 드러낼 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, sini! Teman-teman kampungku udah nunggu dari tadi.",
+   "rd": "{name}, 시니! 뜨만-뜨만 깜뿡꾸 우다흐 눙구 다리 따디.",
+   "ko": "{name}, 이리 와! 고향 친구들이 아까부터 기다리고 있어.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "kampungku",
+     "kampung",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "nunggu",
+     "nunggu",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aduh, aku gugup. Mereka banyak banget, lho.",
+   "rd": "아두흐, 아꾸 구굽. 므르까 바냑 방읏, 로.",
+   "ko": "아, 나 긴장돼. 사람이 엄청 많잖아.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "gugup",
+     "gugup",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Santai aja. Mereka cuma penasaran sama kamu.",
+   "rd": "산따이 아자. 므르까 쭈마 쁘나사란 사마 까무.",
+   "ko": "편하게 있어. 다들 네가 궁금해서 그래.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Santai",
+     "santai",
+     ""
+    ],
+    [
+     "penasaran",
+     "penasaran",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Emang kamu cerita apa aja ke mereka?",
+   "rd": "으망 까무 쯔리따 아빠 아자 끄 므르까?",
+   "ko": "걔네한테 내 얘기 뭐라고 했는데?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Emang",
+     "emang",
+     ""
+    ],
+    [
+     "cerita",
+     "cerita",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Cuma bilang kamu tinggi, baik, terus lucu.",
+   "rd": "쭈마 빌랑 까무 띵기, 바익, 뜨루스 루쭈.",
+   "ko": "키 크고, 착하고, 웃기다고만 했어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "tinggi",
+     "tinggi",
+     ""
+    ],
+    [
+     "baik",
+     "baik",
+     ""
+    ],
+    [
+     "lucu",
+     "lucu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tuh buktinya, pandangan mereka ke aku semua.",
+   "rd": "뚜흐 북띠냐, 빤당안 므르까 끄 아꾸 스무아.",
+   "ko": "저 봐, 다들 나만 쳐다보잖아.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "buktinya",
+     "bukti",
+     ""
+    ],
+    [
+     "pandangan",
+     "pandang",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Biarin. Kalau mereka usil, aku lindungi kamu.",
+   "rd": "비아린. 깔라우 므르까 우실, 아꾸 린둥이 까무.",
+   "ko": "내버려 둬. 장난치면 내가 지켜 줄게.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Biarin",
+     "biarin",
+     ""
+    ],
+    [
+     "usil",
+     "usil",
+     ""
+    ],
+    [
+     "lindungi",
+     "lindung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Tadi temanmu tanya, di antara kita ada apa.",
+   "rd": "따디 뜨만무 따냐, 디 안따라 끼따 아다 아빠.",
+   "ko": "아까 네 친구가 물어보더라, 우리 둘이 무슨 사이냐고.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "temanmu",
+     "teman",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Terus? Kamu jawab apa ke dia?",
+   "rd": "뜨루스? 까무 자왑 아빠 끄 디아?",
+   "ko": "그래서? 뭐라고 대답했어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "jawab",
+     "jawab",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aku bilang teman. Benar kan?",
+   "rd": "아꾸 빌랑 뜨만. 브나르 깐?",
+   "ko": "친구라고 했지. 맞잖아?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "teman",
+     "teman",
+     ""
+    ],
+    [
+     "Benar",
+     "benar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Itu hak kamu sih... tapi aku agak kecewa.",
+   "rd": "이뚜 학 까무 시흐... 따삐 아꾸 아각 끄쯔와.",
+   "ko": "그건 네 마음이긴 한데... 나 좀 서운하다.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "hak",
+     "hak",
+     ""
+    ],
+    [
+     "agak",
+     "agak",
+     ""
+    ],
+    [
+     "kecewa",
+     "kecewa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kecewa? Ayu, maksudnya apa, jelasin dong!",
+   "rd": "끄쯔와? 아유, 막숫냐 아빠, 즐라신 동!",
+   "ko": "서운해? Ayu, 그게 무슨 뜻이야, 말해 봐!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Kecewa",
+     "kecewa",
+     ""
+    ],
+    [
+     "maksudnya",
+     "maksud",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "jelasin",
+     "jelasin",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

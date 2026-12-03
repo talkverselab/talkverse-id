@@ -1,0 +1,252 @@
+{
+ "id": "l1_24",
+ "free": false,
+ "island": "culture",
+ "kind": "short",
+ "title": "내일의 외출",
+ "emoji": "🎬",
+ "scene": "Nadia 와 쉬는 날 보통 뭐 하는지 주고받는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "드디어 외출한다던 Nadia 의 목적지는 문 앞 택배",
+ "expressions": [
+  "biasanya ngapain",
+  "sama sekali",
+  "Wah, tumben!"
+ ],
+ "expression_notes": [
+  {
+   "id": "biasanya ngapain",
+   "ko": "보통 뭐 해 — 평소 습관을 물을 때"
+  },
+  {
+   "id": "sama sekali",
+   "ko": "전혀, 아예 — 부정을 강하게 할 때 뒤에 붙여"
+  },
+  {
+   "id": "Wah, tumben!",
+   "ko": "와, 웬일이야! — 평소와 다른 모습을 봤을 때"
+  }
+ ],
+ "region": "R1",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, kalau libur biasanya ngapain?",
+   "rd": "나디아, 깔라우 리부르 비아사냐 은가빠인?",
+   "ko": "Nadia, 쉬는 날엔 보통 뭐 해?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "libur",
+     "libur",
+     ""
+    ],
+    [
+     "biasanya",
+     "biasa",
+     ""
+    ],
+    [
+     "ngapain",
+     "ngapain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Rebahan aja, remote di tangan.",
+   "rd": "르바한 아자, 르모뜨 디 땅안.",
+   "ko": "그냥 누워 있어, 손에 리모컨 들고.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Rebahan",
+     "rebah",
+     ""
+    ],
+    [
+     "remote",
+     "remote",
+     ""
+    ],
+    [
+     "tangan",
+     "tangan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Nggak keluar rumah sama sekali?",
+   "rd": "응각 끌루아르 루마흐 사마 스깔리?",
+   "ko": "집 밖엔 아예 안 나가?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "keluar",
+     "keluar",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Jarang. Bulan ini baru sekali.",
+   "rd": "자랑. 불란 이니 바루 스깔리.",
+   "ko": "거의 안 나가. 이번 달엔 딱 한 번.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Jarang",
+     "jarang",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Udah dari tahun lalu begini?",
+   "rd": "우다흐 다리 따훈 랄루 브기니?",
+   "ko": "작년부터 쭉 이랬어?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "tahun",
+     "tahun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya. Tapi besok aku mau keluar.",
+   "rd": "이야. 따삐 베속 아꾸 마우 끌루아르.",
+   "ko": "응. 근데 내일은 나갈 거야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "besok",
+     "besok",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "keluar",
+     "keluar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, tumben! Mau ke mana?",
+   "rd": "와, 뚬븐! 마우 끄 마나?",
+   "ko": "와, 웬일이야! 어디 가는데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "tumben",
+     "tumben",
+     ""
+    ],
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ke depan, ambil paket.",
+   "rd": "끄 드빤, 암빌 빠끗.",
+   "ko": "문 앞에, 택배 가지러.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "paket",
+     "paket",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

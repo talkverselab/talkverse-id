@@ -1,0 +1,257 @@
+{
+ "id": "l1_30",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "연못에 빠진 사람",
+ "emoji": "🤝",
+ "scene": "Ayu 가 보낸 웃긴 영상을 보고 주고받는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "연못에 빠지는 웃긴 영상 속 주인공이 보낸 사람 본인이다",
+ "expressions": [
+  "Perutku sakit",
+  "Siapa sih",
+  "jaga rahasia"
+ ],
+ "expression_notes": [
+  {
+   "id": "Perutku sakit",
+   "ko": "배 아파 — 너무 웃어서 배가 아플 때도 쓴다"
+  },
+  {
+   "id": "Siapa sih",
+   "ko": "대체 누구야 — 「의문사 + sih」로 궁금함을 실어 물을 때"
+  },
+  {
+   "id": "jaga rahasia",
+   "ko": "비밀을 지키다 — 남에게 말하지 말라고 부탁할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "SNS",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, videonya lucu banget! Perutku sakit.",
+   "rd": "아유, 피드오냐 루쭈 방읏! 쁘룻꾸 사낏.",
+   "ko": "Ayu, 영상 너무 웃겨! 배 아파.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "videonya",
+     "video",
+     ""
+    ],
+    [
+     "lucu",
+     "lucu",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "sakit",
+     "sakit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kan! Yang jatuh di kolam itu.",
+   "rd": "깐! 양 자뚜흐 디 꼴람 이뚜.",
+   "ko": "그치! 연못에 빠지는 그 사람.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "jatuh",
+     "jatuh",
+     ""
+    ],
+    [
+     "kolam",
+     "kolam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Iya! Siapa sih orang itu?",
+   "rd": "이야! 시아빠 시흐 오랑 이뚜?",
+   "ko": "응! 그 사람 누구야?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "Siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Hmm, coba lihat bajunya baik-baik.",
+   "rd": "흐므므, 쪼바 리핫 바주냐 바익-바익.",
+   "ko": "음, 옷을 잘 한번 봐 봐.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     ""
+    ],
+    [
+     "coba",
+     "coba",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "bajunya",
+     "baju",
+     ""
+    ],
+    [
+     "baik-baik",
+     "baik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Tunggu. Itu kamu sendiri?",
+   "rd": "뚱구. 이뚜 까무 슨디리?",
+   "ko": "잠깐. 그거 너야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya. Sepatuku sampai sekarang belum kembali.",
+   "rd": "이야. 스빠뚜꾸 삼빠이 스까랑 블룸 끔발리.",
+   "ko": "응. 내 신발은 아직도 못 찾았어.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "kembali",
+     "kembali",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kamu berani banget kirim ke aku.",
+   "rd": "까무 브라니 방읏 끼림 끄 아꾸.",
+   "ko": "이걸 나한테 보내다니 용감하다.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "berani",
+     "berani",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Makanya, jaga rahasia ini ya.",
+   "rd": "마까냐, 자가 라하시아 이니 야.",
+   "ko": "그러니까 이건 비밀로 해 줘.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "jaga",
+     "jaga",
+     ""
+    ],
+    [
+     "rahasia",
+     "rahasia",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

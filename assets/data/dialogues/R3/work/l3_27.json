@@ -1,0 +1,630 @@
+{
+ "id": "l3_27",
+ "free": false,
+ "island": "work",
+ "kind": "short",
+ "title": "이미 끝난 결승전",
+ "emoji": "💼",
+ "scene": "축구 결승을 두고 Raka 와 내기하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "결승은 어젯밤에 끝났고, 결과를 다 아는 내가 재방송으로 내기를 걸었다",
+ "expressions": [
+  "pegang tim mana",
+  "jarang kalah",
+  "berani taruhan nggak",
+  "Jangan nyesel, lho",
+  "Nggak bakal",
+  "senyum-senyum sendiri",
+  "Curang kamu"
+ ],
+ "expression_notes": [
+  {
+   "id": "pegang tim mana",
+   "ko": "어느 팀 편이야? — 응원하는 팀을 물을 때"
+  },
+  {
+   "id": "jarang kalah",
+   "ko": "좀처럼 안 진다 — jarang 으로 '드물게'를 말할 때"
+  },
+  {
+   "id": "berani taruhan nggak",
+   "ko": "내기할 자신 있어? — 내기를 걸 때"
+  },
+  {
+   "id": "Jangan nyesel, lho",
+   "ko": "후회하지 마 — 미리 경고할 때"
+  },
+  {
+   "id": "Nggak bakal",
+   "ko": "절대 안 그래 — 그럴 일 없다고 잘라 말할 때"
+  },
+  {
+   "id": "senyum-senyum sendiri",
+   "ko": "혼자 실실 웃다 — 수상하게 웃는 사람을 가리킬 때"
+  },
+  {
+   "id": "Curang kamu",
+   "ko": "너 반칙이야 — 상대가 치사하게 굴 때"
+  }
+ ],
+ "region": "R3",
+ "part": "학교·일",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, final nanti malam kamu pegang tim mana?",
+   "rd": "{name}, 피날 난띠 말람 까무 쁘강 띰 마나?",
+   "ko": "{name}, 오늘 밤 결승 넌 어느 팀이야?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "final",
+     "final",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ],
+    [
+     "pegang",
+     "pegang",
+     ""
+    ],
+    [
+     "tim",
+     "tim",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Tim merah dong, mereka jarang kalah musim ini.",
+   "rd": "띰 메라흐 동, 므르까 자랑 깔라흐 무심 이니.",
+   "ko": "당연히 빨간 팀이지, 이번 시즌에 거의 안 졌잖아.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tim",
+     "tim",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ],
+    [
+     "jarang",
+     "jarang",
+     ""
+    ],
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "musim",
+     "musim",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Ah, tim biru lebih kuat, apalagi di sisi kiri.",
+   "rd": "아흐, 띰 비루 르비흐 꾸앗, 아빨라기 디 시시 끼리.",
+   "ko": "에이, 파란 팀이 더 세지, 특히 왼쪽 측면이.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "tim",
+     "tim",
+     ""
+    ],
+    [
+     "biru",
+     "biru",
+     ""
+    ],
+    [
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ],
+    [
+     "apalagi",
+     "apalagi",
+     ""
+    ],
+    [
+     "sisi",
+     "sisi",
+     ""
+    ],
+    [
+     "kiri",
+     "kiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Tapi striker merah selalu muncul di menit akhir.",
+   "rd": "따삐 스뜨리끄르 메라흐 슬랄루 문쭐 디 므닛 악히르.",
+   "ko": "근데 빨간 팀 공격수는 꼭 막판에 나타나거든.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "striker",
+     "striker",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ],
+    [
+     "selalu",
+     "selalu",
+     ""
+    ],
+    [
+     "muncul",
+     "muncul",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "akhir",
+     "akhir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Kalau biru kalah, pelatihnya pasti dipecat besok pagi.",
+   "rd": "깔라우 비루 깔라흐, 쁠라띠흐냐 빠스띠 디쁘짯 베속 빠기.",
+   "ko": "파란 팀이 지면 감독은 내일 아침에 바로 잘릴걸.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "biru",
+     "biru",
+     ""
+    ],
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "pelatihnya",
+     "latih",
+     ""
+    ],
+    [
+     "pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "dipecat",
+     "pecat",
+     ""
+    ],
+    [
+     "besok",
+     "besok",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Yakin banget kamu, berani taruhan nggak?",
+   "rd": "야낀 방읏 까무, 브라니 따루한 응각?",
+   "ko": "자신만만하네, 내기할 자신 있어?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Yakin",
+     "yakin",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "berani",
+     "berani",
+     ""
+    ],
+    [
+     "taruhan",
+     "taruh",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Berani! Yang kalah traktir bakso seminggu.",
+   "rd": "브라니! 양 깔라흐 뜨락띠르 박소 스밍구.",
+   "ko": "있지! 지는 사람이 일주일 동안 박소 사기.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Berani",
+     "berani",
+     ""
+    ],
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "traktir",
+     "traktir",
+     ""
+    ],
+    [
+     "bakso",
+     "bakso",
+     ""
+    ],
+    [
+     "seminggu",
+     "minggu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Seminggu penuh, ya? Jangan nyesel, lho.",
+   "rd": "스밍구 쁘누흐, 야? 장안 느슬, 로.",
+   "ko": "일주일 꼬박이다? 후회하지 마.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Seminggu",
+     "minggu",
+     ""
+    ],
+    [
+     "penuh",
+     "penuh",
+     ""
+    ],
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "nyesel",
+     "nyesel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Nggak bakal, aku pegang biru, kamu merah.",
+   "rd": "응각 바깔, 아꾸 쁘강 비루, 까무 메라흐.",
+   "ko": "절대 안 해, 난 파랑, 넌 빨강.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bakal",
+     "bakal",
+     ""
+    ],
+    [
+     "pegang",
+     "pegang",
+     ""
+    ],
+    [
+     "biru",
+     "biru",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Oke, sepakat, kita salaman dulu.",
+   "rd": "오께, 스빠깟, 끼따 살라만 둘루.",
+   "ko": "좋아, 합의, 악수부터 하자.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "sepakat",
+     "sepakat",
+     ""
+    ],
+    [
+     "salaman",
+     "salam",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Kok kamu senyum-senyum sendiri sih dari tadi?",
+   "rd": "꼭 까무 스늄-스늄 슨디리 시흐 다리 따디?",
+   "ko": "근데 넌 왜 아까부터 혼자 실실 웃어?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "senyum-senyum",
+     "senyum",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Soalnya finalnya udah main semalam, itu siaran ulang.",
+   "rd": "소알냐 피날냐 우다흐 마인 스말람, 이뚜 시아란 울랑.",
+   "ko": "왜냐면 결승은 어젯밤에 이미 했거든, 그건 재방송이야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Soalnya",
+     "soal",
+     ""
+    ],
+    [
+     "finalnya",
+     "final",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ],
+    [
+     "semalam",
+     "malam",
+     ""
+    ],
+    [
+     "siaran",
+     "siar",
+     ""
+    ],
+    [
+     "ulang",
+     "ulang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Hah? Terus siapa yang menang?",
+   "rd": "하? 뜨루스 시아빠 양 므낭?",
+   "ko": "뭐? 그럼 누가 이겼는데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "menang",
+     "menang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Merah, dua kosong, golnya di menit akhir.",
+   "rd": "메라흐, 두아 꼬송, 골냐 디 므닛 악히르.",
+   "ko": "빨강, 이 대 영, 골은 막판에 들어갔어.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Merah",
+     "merah",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "kosong",
+     "kosong",
+     ""
+    ],
+    [
+     "golnya",
+     "gol",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "akhir",
+     "akhir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Curang kamu! Ini namanya penipuan!",
+   "rd": "쭈랑 까무! 이니 나마냐 쁘니뿌안!",
+   "ko": "반칙이야! 이건 사기라고!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Curang",
+     "curang",
+     ""
+    ],
+    [
+     "namanya",
+     "nama",
+     ""
+    ],
+    [
+     "penipuan",
+     "tipu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Baksonya mulai besok siang, ya.",
+   "rd": "박소냐 물라이 베속 시앙, 야.",
+   "ko": "박소는 내일 점심부터다.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Baksonya",
+     "bakso",
+     ""
+    ],
+    [
+     "mulai",
+     "mulai",
+     ""
+    ],
+    [
+     "besok",
+     "besok",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

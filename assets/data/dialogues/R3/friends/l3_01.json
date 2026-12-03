@@ -1,0 +1,528 @@
+{
+ "id": "l3_01",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "만지면 안 되는 망고",
+ "emoji": "🤝",
+ "scene": "하숙집(kos) 주인 Bu Sri 와 아침에 마주쳐 나누는 인사",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bu Sri"
+ },
+ "register": "casual",
+ "kick": "손도 못 대게 하던 망고가 사실 내 몫이었는데, 따는 것도 내 몫이었다.",
+ "expressions": [
+  "bisa aja",
+  "Nah, itu",
+  "jadi nggak enak",
+  "Nggak apa-apa",
+  "ada maunya",
+  "Namanya juga"
+ ],
+ "expression_notes": [
+  {
+   "id": "bisa aja",
+   "ko": "말도 잘하네 — 칭찬이나 농담을 듣고 웃으며 받아칠 때"
+  },
+  {
+   "id": "Nah, itu",
+   "ko": "그래, 바로 그거 — 상대가 딱 그 얘기를 꺼냈을 때"
+  },
+  {
+   "id": "jadi nggak enak",
+   "ko": "미안해서 마음이 불편하다 — 과한 호의를 받았을 때"
+  },
+  {
+   "id": "Nggak apa-apa",
+   "ko": "괜찮아 — 사과나 사양을 받아 줄 때"
+  },
+  {
+   "id": "ada maunya",
+   "ko": "속셈이 있다 — 잘해 주는 데 이유가 있었을 때 장난스럽게"
+  },
+  {
+   "id": "Namanya juga",
+   "ko": "~가 원래 그렇지 뭐 — 당연한 일이라고 넘길 때"
+  }
+ ],
+ "region": "R3",
+ "part": "만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pagi, Bu Sri. Wah, rapi banget, mau ke mana, Bu?",
+   "rd": "빠기, 부 스리. 와, 라삐 방읏, 마우 끄 마나, 부?",
+   "ko": "안녕하세요, Sri 아주머니. 와, 쫙 빼입으셨네요. 어디 가세요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "rapi",
+     "rapi",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pagi, {name}. Mau ke pasar, Ibu kan sekarang dagang kue.",
+   "rd": "빠기, {name}. 마우 끄 빠사르, 이부 깐 스까랑 다강 꾸으.",
+   "ko": "좋은 아침, {name}. 시장 가지. 나 요즘 과자 장사하잖아.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "pasar",
+     "pasar",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "dagang",
+     "dagang",
+     ""
+    ],
+    [
+     "kue",
+     "kue",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Oh ya? Saya kira Ibu mau ketemu presiden.",
+   "rd": "오 야? 사야 끼라 이부 마우 끄뜨무 쁘르시든.",
+   "ko": "아, 그래요? 전 대통령이라도 만나러 가시는 줄 알았어요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kira",
+     "kira",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ],
+    [
+     "presiden",
+     "presiden",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ah, kamu bisa aja. Eh, kamu lihat mangga di kebun belakang?",
+   "rd": "아흐, 까무 비사 아자. 에, 까무 리핫 망가 디 끄분 블라깡?",
+   "ko": "아이고, 말도 잘해. 참, 뒤뜰에 망고 봤어?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "mangga",
+     "mangga",
+     ""
+    ],
+    [
+     "kebun",
+     "kebun",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lihat, Bu. Sudah kuning semua, kelihatannya manis banget.",
+   "rd": "리핫, 부. 수다흐 꾸닝 스무아, 끌리하딴냐 마니스 방읏.",
+   "ko": "봤어요. 다 노랗게 익었던데요, 엄청 달아 보여요.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "kuning",
+     "kuning",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "manis",
+     "manis",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nah, itu. Jangan disentuh dulu, ya. Ibu larang semua anak kos.",
+   "rd": "나흐, 이뚜. 장안 디슨뚜흐 둘루, 야. 이부 라랑 스무아 아낙 꼬스.",
+   "ko": "그래, 그거. 아직 손대지 마. 하숙생들한테 다 금지시켰어.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "disentuh",
+     "sentuh",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "larang",
+     "larang",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "anak",
+     "anak",
+     ""
+    ],
+    [
+     "kos",
+     "kos",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Siap, Bu. Saya nggak berani, kok. Mau dijual, ya?",
+   "rd": "시압, 부. 사야 응각 브라니, 꼭. 마우 디주알, 야?",
+   "ko": "네, 알겠습니다. 감히 못 건드리죠. 파시려고요?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "berani",
+     "berani",
+     ""
+    ],
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "dijual",
+     "jual",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Dijual? Di pasar mangga lagi murah, rugi dong.",
+   "rd": "디주알? 디 빠사르 망가 라기 무라흐, 루기 동.",
+   "ko": "팔아? 요새 시장에 망고가 얼마나 싼데, 손해지.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dijual",
+     "jual",
+     ""
+    ],
+    [
+     "pasar",
+     "pasar",
+     ""
+    ],
+    [
+     "mangga",
+     "mangga",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "murah",
+     "murah",
+     ""
+    ],
+    [
+     "rugi",
+     "rugi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Terus, mangganya buat apa, Bu?",
+   "rd": "뜨루스, 망가냐 부앗 아빠, 부?",
+   "ko": "그럼 그 망고는 어디에 쓰시게요?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "mangganya",
+     "mangga",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Buat kamu. Kamu kan belum pernah coba mangga dari kebun sini.",
+   "rd": "부앗 까무. 까무 깐 블룸 쁘르나흐 쪼바 망가 다리 끄분 시니.",
+   "ko": "너 주려고. 너 우리 집 망고 아직 한 번도 못 먹어 봤잖아.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "coba",
+     "coba",
+     ""
+    ],
+    [
+     "mangga",
+     "mangga",
+     ""
+    ],
+    [
+     "kebun",
+     "kebun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, buat saya? Aduh, saya jadi nggak enak, Bu.",
+   "rd": "로, 부앗 사야? 아두흐, 사야 자디 응각 에낙, 부.",
+   "ko": "네? 저 주신다고요? 아이고, 죄송해서 어떡해요.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Nggak apa-apa. Tapi nanti kamu yang panjat pohonnya, ya.",
+   "rd": "응각 아빠-아빠. 따삐 난띠 까무 양 빤잣 뽀혼냐, 야.",
+   "ko": "괜찮아. 대신 나무는 네가 올라가는 거다.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "panjat",
+     "panjat",
+     ""
+    ],
+    [
+     "pohonnya",
+     "pohon",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Waduh, ternyata ada maunya juga, Bu.",
+   "rd": "와두흐, 뜨르냐따 아다 마우냐 주가, 부.",
+   "ko": "어쩐지, 다 속셈이 있으셨네요.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ternyata",
+     "nyata",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "maunya",
+     "mau",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Namanya juga ibu kos.",
+   "rd": "나마냐 주가 이부 꼬스.",
+   "ko": "하숙집 주인이 다 그렇지 뭐.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Namanya",
+     "nama",
+     ""
+    ],
+    [
+     "kos",
+     "kos",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

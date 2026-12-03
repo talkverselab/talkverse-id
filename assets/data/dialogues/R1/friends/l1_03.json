@@ -1,0 +1,272 @@
+{
+ "id": "l1_03",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "지금 몇 시예요",
+ "emoji": "🤝",
+ "scene": "언어교류 앱에서 Nadia 와 서로 사는 곳·지금 시간을 묻는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "채팅에 빠져 있던 Nadia 가 내릴 정류장을 지나쳐 버린다",
+ "expressions": [
+  "lagi di jalan",
+  "Hati-hati ya",
+  "tunggu sebentar"
+ ],
+ "expression_notes": [
+  {
+   "id": "lagi di jalan",
+   "ko": "가는 길이에요, 이동 중이에요 — 지금 밖에서 움직이고 있다고 할 때"
+  },
+  {
+   "id": "Hati-hati ya",
+   "ko": "조심해서 가요 — 헤어지거나 길 가는 사람에게 하는 인사"
+  },
+  {
+   "id": "tunggu sebentar",
+   "ko": "잠깐만요 — 말을 끊고 잠시 기다려 달라고 할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "첫 인사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia sekarang tinggal di mana?",
+   "rd": "나디아 스까랑 띵갈 디 마나?",
+   "ko": "Nadia 님은 지금 어디 살아요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "tinggal",
+     "tinggal",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Di Jakarta. Lagi di jalan nih.",
+   "rd": "디 자까르따. 라기 디 잘란 니흐.",
+   "ko": "자카르타요. 지금 가는 길이에요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Sekarang di sana jam berapa?",
+   "rd": "스까랑 디 사나 잠 브라빠?",
+   "ko": "거기는 지금 몇 시예요?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Jam tujuh malam, ini baru balik kantor.",
+   "rd": "잠 뚜주흐 말람, 이니 바루 발릭 깐또르.",
+   "ko": "저녁 일곱 시요, 이제 막 회사에서 돌아가는 길이에요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "balik",
+     "balik",
+     ""
+    ],
+    [
+     "kantor",
+     "kantor",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Pulang sendirian? Hati-hati ya.",
+   "rd": "뿔랑 슨디리안? 하띠-하띠 야.",
+   "ko": "혼자 가는 거예요? 조심해서 가요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Pulang",
+     "pulang",
+     ""
+    ],
+    [
+     "sendirian",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya, makasih ya. Eh, tunggu sebentar!",
+   "rd": "이야, 마까시흐 야. 에, 뚱구 스븐따르!",
+   "ko": "네, 고마워요. 어, 잠깐만요!",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "sebentar",
+     "sebentar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Ya ampun, saya kelewatan halte!",
+   "rd": "야 암뿐, 사야 끌르와딴 할뜨!",
+   "ko": "어머, 내릴 정류장을 지나쳤어요!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ampun",
+     "ampun",
+     ""
+    ],
+    [
+     "kelewatan",
+     "lewat",
+     ""
+    ],
+    [
+     "halte",
+     "halte",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Yuk, turun dulu aja, baru nanti chat lagi.",
+   "rd": "육, 뚜룬 둘루 아자, 바루 난띠 쯔핫 라기.",
+   "ko": "자, 일단 내려요, 그러고 나서 다시 얘기해요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "turun",
+     "turun",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "chat",
+     "chat",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "cg"
+}

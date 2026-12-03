@@ -1,0 +1,441 @@
+{
+ "id": "l2_12",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "죽보다 빠른 약",
+ "emoji": "💘",
+ "scene": "Dimas 가 아프다는 말에 죽을 사 들고 찾아간 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "머리가 가벼워진 게 죽 덕분이라 하자, 아직 한 숟갈도 안 먹었다는 Dimas.",
+ "expressions": [
+  "Katanya kamu sakit",
+  "repot-repot",
+  "Jangan sok kuat",
+  "pantas sakit",
+  "aku temani"
+ ],
+ "expression_notes": [
+  {
+   "id": "Katanya kamu sakit",
+   "ko": "아프다며 — 전해 들은 소식을 꺼낼 때"
+  },
+  {
+   "id": "repot-repot",
+   "ko": "뭘 이런 걸 다 — 상대가 수고했을 때 미안해하며"
+  },
+  {
+   "id": "Jangan sok kuat",
+   "ko": "센 척하지 마 — 괜찮은 척하는 사람에게"
+  },
+  {
+   "id": "pantas sakit",
+   "ko": "그러니 아프지 — 까닭을 알겠다고 할 때"
+  },
+  {
+   "id": "aku temani",
+   "ko": "내가 같이 있어 줄게 — 곁을 지켜 주겠다고 할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Lho, {name}? Kok kamu bisa sampai kemari?",
+   "rd": "로, {name}? 꼭 까무 비사 삼빠이 끄마리?",
+   "ko": "어, {name}? 여기까지 어떻게 왔어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "kemari",
+     "kemari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Katanya kamu sakit. Ini aku bawain bubur ayam.",
+   "rd": "까따냐 까무 사낏. 이니 아꾸 바와인 부부르 아얌.",
+   "ko": "아프다며. 닭죽 사 왔어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Katanya",
+     "kata",
+     ""
+    ],
+    [
+     "sakit",
+     "sakit",
+     ""
+    ],
+    [
+     "bawain",
+     "bawain",
+     ""
+    ],
+    [
+     "bubur",
+     "bubur",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aduh, repot-repot. Padahal aku nggak apa-apa kok.",
+   "rd": "아두흐, 르뽓-르뽓. 빠다할 아꾸 응각 아빠-아빠 꼭.",
+   "ko": "아이고, 뭘 이런 걸. 나 괜찮은데.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "repot-repot",
+     "repot",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Jangan sok kuat. Demam dibiarin itu bahaya, lho.",
+   "rd": "장안 속 꾸앗. 드맘 디비아린 이뚜 바하야, 로.",
+   "ko": "센 척하지 마. 열을 그냥 두면 위험해.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "sok",
+     "sok",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ],
+    [
+     "dibiarin",
+     "dibiarin",
+     ""
+    ],
+    [
+     "bahaya",
+     "bahaya",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Cuma demam dikit. Masuk dulu, ruang tamunya berantakan.",
+   "rd": "쭈마 드맘 디낏. 마숙 둘루, 루앙 따무냐 브란따깐.",
+   "ko": "열 조금 나는 거야. 일단 들어와, 거실이 좀 엉망이지만.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "demam",
+     "demam",
+     ""
+    ],
+    [
+     "dikit",
+     "dikit",
+     ""
+    ],
+    [
+     "Masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "ruang",
+     "ruang",
+     ""
+    ],
+    [
+     "tamunya",
+     "tamu",
+     ""
+    ],
+    [
+     "berantakan",
+     "beranta",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Biarin. Kamu pakai baju tipis gitu, pantas sakit.",
+   "rd": "비아린. 까무 빠까이 바주 띠삐스 기뚜, 빤따스 사낏.",
+   "ko": "괜찮아. 옷을 그렇게 얇게 입으니까 아프지.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Biarin",
+     "biarin",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "baju",
+     "baju",
+     ""
+    ],
+    [
+     "tipis",
+     "tipis",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "sakit",
+     "sakit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kamu beli bubur di mana? Wangi banget.",
+   "rd": "까무 블리 부부르 디 마나? 왕이 방읏.",
+   "ko": "죽은 어디서 샀어? 냄새 진짜 좋다.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "bubur",
+     "bubur",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Di pasar dekat sini. Antrenya panjang, lho.",
+   "rd": "디 빠사르 드깟 시니. 안뜨르냐 빤장, 로.",
+   "ko": "이 근처 시장에서. 줄이 엄청 길었어.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "pasar",
+     "pasar",
+     ""
+    ],
+    [
+     "dekat",
+     "dekat",
+     ""
+    ],
+    [
+     "panjang",
+     "panjang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kamu antre demi aku? Kepalaku yang berat langsung enteng.",
+   "rd": "까무 안뜨르 드미 아꾸? 끄빨라꾸 양 브랏 랑숭 은뜽.",
+   "ko": "나 때문에 줄을 섰어? 무겁던 머리가 바로 가벼워지네.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "antre",
+     "antre",
+     ""
+    ],
+    [
+     "demi",
+     "demi",
+     ""
+    ],
+    [
+     "berat",
+     "berat",
+     ""
+    ],
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "enteng",
+     "enteng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Itu efek bubur, bukan efek aku.",
+   "rd": "이뚜 으픅 부부르, 부깐 으픅 아꾸.",
+   "ko": "그건 죽 덕분이지, 나 때문이 아니고.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "efek",
+     "efek",
+     ""
+    ],
+    [
+     "bubur",
+     "bubur",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Justru efek kamu. Buburnya aja belum aku makan.",
+   "rd": "주스뜨루 으픅 까무. 부부르냐 아자 블룸 아꾸 마깐.",
+   "ko": "오히려 네 덕분이야. 죽은 아직 먹지도 않았는걸.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Justru",
+     "justru",
+     ""
+    ],
+    [
+     "efek",
+     "efek",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ya udah, makan dulu... aku temani.",
+   "rd": "야 우다흐, 마깐 둘루... 아꾸 뜨마니.",
+   "ko": "그럼 일단 먹어... 내가 옆에 있을게.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "temani",
+     "teman",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,605 @@
+{
+ "id": "l3_15",
+ "free": false,
+ "island": "culture",
+ "kind": "short",
+ "title": "록인 줄 알았는데 당둣",
+ "emoji": "🎬",
+ "scene": "Dimas 와 어떤 음악을 듣는지 얘기하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "록만 들을 줄 알았던 친구의 이어폰에서 큰이모의 옛 노래가, 알고 보니 나도 같은 취향.",
+ "expressions": [
+  "Ada, deh",
+  "nggak bakal nyangka",
+  "Salah besar",
+  "Jadi kangen",
+  "harta karunku",
+  "Jangan ketawa",
+  "Nah, kan"
+ ],
+ "expression_notes": [
+  {
+   "id": "Ada, deh",
+   "ko": "비밀이야 — 바로 말해 주지 않고 약 올릴 때"
+  },
+  {
+   "id": "nggak bakal nyangka",
+   "ko": "상상도 못 할걸 — 뜻밖의 답을 예고할 때"
+  },
+  {
+   "id": "Salah besar",
+   "ko": "완전 틀렸어 — 상대 짐작이 빗나갔을 때"
+  },
+  {
+   "id": "Jadi kangen",
+   "ko": "그리워지다 — 옛 생각에 보고 싶어질 때"
+  },
+  {
+   "id": "harta karunku",
+   "ko": "내 보물 — 아끼는 물건을 말할 때"
+  },
+  {
+   "id": "Jangan ketawa",
+   "ko": "웃지 마 — 부끄러운 고백을 하기 전에"
+  },
+  {
+   "id": "Nah, kan",
+   "ko": "거봐 — 내 예상이 맞았을 때"
+  }
+ ],
+ "region": "R3",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, dari tadi pakai earphone. Lagi dengerin apa?",
+   "rd": "디마스, 다리 따디 빠까이 으아르쁘호느. 라기 등으린 아빠?",
+   "ko": "Dimas, 아까부터 이어폰 끼고 있네. 뭐 들어?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "earphone",
+     "earphone",
+     ""
+    ],
+    [
+     "Lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "dengerin",
+     "dengerin",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Ada, deh. Kamu pasti nggak bakal nyangka.",
+   "rd": "아다, 데흐. 까무 빠스띠 응각 바깔 냥까.",
+   "ko": "비밀이야. 너 절대 상상도 못 할걸.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bakal",
+     "bakal",
+     ""
+    ],
+    [
+     "nyangka",
+     "nyangka",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Pasti musik rock yang teriak-teriak itu, kan?",
+   "rd": "빠스띠 무식 로츠끄 양 뜨리악-뜨리악 이뚜, 깐?",
+   "ko": "분명 막 소리 지르는 록 음악이지?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "musik",
+     "musik",
+     ""
+    ],
+    [
+     "rock",
+     "rock",
+     ""
+    ],
+    [
+     "teriak-teriak",
+     "teriak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Salah besar. Nih, dengerin sendiri.",
+   "rd": "살라흐 브사르. 니흐, 등으린 슨디리.",
+   "ko": "완전 틀렸어. 자, 직접 들어 봐.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Salah",
+     "salah",
+     ""
+    ],
+    [
+     "besar",
+     "besar",
+     ""
+    ],
+    [
+     "dengerin",
+     "dengerin",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, ini kan dangdut lawas? Serius kamu?",
+   "rd": "로, 이니 깐 당둣 라와스? 스리우스 까무?",
+   "ko": "어, 이거 옛날 당둣이잖아? 진짜야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dangdut",
+     "dangdut",
+     ""
+    ],
+    [
+     "lawas",
+     "lawas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Serius. Ini lagu kesukaan budeku dulu.",
+   "rd": "스리우스. 이니 라구 끄수까안 부드꾸 둘루.",
+   "ko": "진짜야. 이거 우리 큰이모가 좋아하던 노래야.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "lagu",
+     "lagu",
+     ""
+    ],
+    [
+     "kesukaan",
+     "suka",
+     ""
+    ],
+    [
+     "budeku",
+     "bude",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Bude yang sering kamu ceritain itu?",
+   "rd": "부드 양 스링 까무 쯔리따인 이뚜?",
+   "ko": "네가 자주 얘기하던 그 큰이모?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bude",
+     "bude",
+     ""
+    ],
+    [
+     "sering",
+     "sering",
+     ""
+    ],
+    [
+     "ceritain",
+     "ceritain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Iya. Dulu tiap diajak belanja ke pasar, bude selalu nyanyi lagu ini.",
+   "rd": "이야. 둘루 띠압 디아작 블란자 끄 빠사르, 부드 슬랄루 냐니 라구 이니.",
+   "ko": "응. 옛날에 시장에 장 보러 따라갈 때마다 큰이모가 늘 이 노래를 불렀어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "Dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "diajak",
+     "ajak",
+     ""
+    ],
+    [
+     "belanja",
+     "belanja",
+     ""
+    ],
+    [
+     "pasar",
+     "pasar",
+     ""
+    ],
+    [
+     "bude",
+     "bude",
+     ""
+    ],
+    [
+     "selalu",
+     "selalu",
+     ""
+    ],
+    [
+     "nyanyi",
+     "nyanyi",
+     ""
+    ],
+    [
+     "lagu",
+     "lagu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Pantas kamu hafal banget. Jadi kangen, ya?",
+   "rd": "빤따스 까무 하팔 방읏. 자디 깡은, 야?",
+   "ko": "어쩐지 다 외우더라. 보고 싶겠다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "hafal",
+     "hafal",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "kangen",
+     "kangen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Banget. Kasetnya masih aku simpan, itu harta karunku.",
+   "rd": "방읏. 까슷냐 마시흐 아꾸 심빤, 이뚜 하르따 까룬꾸.",
+   "ko": "엄청. 그 카세트테이프 아직 갖고 있어, 내 보물이야.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Banget",
+     "banget",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "simpan",
+     "simpan",
+     ""
+    ],
+    [
+     "harta",
+     "harta",
+     ""
+    ],
+    [
+     "karunku",
+     "karun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Dimas, matamu merah. Kamu nangis, ya?",
+   "rd": "디마스, 마따무 메라흐. 까무 낭이스, 야?",
+   "ko": "Dimas, 눈 빨개졌어. 너 울어?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "matamu",
+     "mata",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ],
+    [
+     "nangis",
+     "nangis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Nggak, ini kelilipan. Sudah, giliran kamu, dengerin apa?",
+   "rd": "응각, 이니 끌릴리빤. 수다흐, 길리란 까무, 등으린 아빠?",
+   "ko": "아니야, 눈에 뭐 들어갔어. 됐고, 네 차례야. 넌 뭐 들어?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "kelilipan",
+     "kelilip",
+     ""
+    ],
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "giliran",
+     "gilir",
+     ""
+    ],
+    [
+     "dengerin",
+     "dengerin",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Jangan ketawa. Sebenarnya aku juga suka dangdut.",
+   "rd": "장안 끄따와. 스브나르냐 아꾸 주가 수까 당둣.",
+   "ko": "웃지 마. 사실 나도 당둣 좋아해.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "ketawa",
+     "ketawa",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "dangdut",
+     "dangdut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Nah, kan! Ayo, nyanyi bareng bagian ini.",
+   "rd": "나흐, 깐! 아요, 냐니 바릉 바기안 이니.",
+   "ko": "거봐! 자, 이 부분 같이 부르자.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "nyanyi",
+     "nyanyi",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ],
+    [
+     "bagian",
+     "bagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Oke, tapi jangan protes kalau suaraku pecah.",
+   "rd": "오께, 따삐 장안 쁘로뜨스 깔라우 수아라꾸 쁘짜흐.",
+   "ko": "좋아, 대신 내 목소리 갈라져도 뭐라 하지 마.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "protes",
+     "protes",
+     ""
+    ],
+    [
+     "suaraku",
+     "suara",
+     ""
+    ],
+    [
+     "pecah",
+     "pecah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Tenang, suaraku lebih parah.",
+   "rd": "뜨낭, 수아라꾸 르비흐 빠라흐.",
+   "ko": "걱정 마, 내 목소리가 더 심해.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "suaraku",
+     "suara",
+     ""
+    ],
+    [
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "parah",
+     "parah",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

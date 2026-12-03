@@ -1,0 +1,615 @@
+{
+ "id": "l3_29",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "오늘은 사지 마세요",
+ "emoji": "🏠",
+ "scene": "전자제품 매장에서 노트북을 추천받는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pelayan"
+ },
+ "register": "casual",
+ "kick": "싼 걸 권하던 점원이 이번엔 다음 주 할인을 기다리라며 손님을 돌려보낸다, 단 보너스는 챙기고",
+ "expressions": [
+  "yang kayak gimana",
+  "masing-masing punya kelebihan sendiri",
+  "toh sama-sama awet",
+  "Tumben",
+  "nggak tega",
+  "tunggu dulu",
+  "sampai ketemu Senin"
+ ],
+ "expression_notes": [
+  {
+   "id": "yang kayak gimana",
+   "ko": "어떤 것, 어떤 식의 — 원하는 종류를 물을 때"
+  },
+  {
+   "id": "masing-masing punya kelebihan sendiri",
+   "ko": "각각 장점이 따로 있다 — 둘을 견주어 설명할 때"
+  },
+  {
+   "id": "toh sama-sama awet",
+   "ko": "어차피 둘 다 오래 간다 — toh 로 '어차피'를 붙일 때"
+  },
+  {
+   "id": "Tumben",
+   "ko": "웬일로 — 평소와 다른 일에 놀랄 때"
+  },
+  {
+   "id": "nggak tega",
+   "ko": "차마 못 하겠다 — 마음이 약해져서 못 할 때"
+  },
+  {
+   "id": "tunggu dulu",
+   "ko": "잠깐만요 — 상대를 급히 멈춰 세울 때"
+  },
+  {
+   "id": "sampai ketemu Senin",
+   "ko": "월요일에 봬요 — 다음 만남을 기약하며 헤어질 때"
+  }
+ ],
+ "region": "R3",
+ "part": "쇼핑·맛집",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Selamat siang, Kak, lagi cari laptop yang kayak gimana?",
+   "rd": "슬라맛 시앙, 깍, 라기 짜리 랍똡 양 까약 기마나?",
+   "ko": "안녕하세요, 어떤 노트북 찾으세요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "cari",
+     "cari",
+     ""
+    ],
+    [
+     "laptop",
+     "laptop",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Buat kerja sama nonton aja, Mas, yang ringan.",
+   "rd": "부앗 끄르자 사마 논똔 아자, 마스, 양 링안.",
+   "ko": "일하고 영상 보는 용도요, 가벼운 걸로요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "ringan",
+     "ringan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Ada dua pilihan, masing-masing punya kelebihan sendiri.",
+   "rd": "아다 두아 삘리한, 마싱-마싱 뿌냐 끌르비한 슨디리.",
+   "ko": "두 가지가 있는데, 각각 장점이 달라요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "pilihan",
+     "pilih",
+     ""
+    ],
+    [
+     "masing-masing",
+     "masing",
+     ""
+    ],
+    [
+     "punya",
+     "punya",
+     ""
+    ],
+    [
+     "kelebihan",
+     "lebih",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bedanya apa, Mas? Harganya jauh banget.",
+   "rd": "브다냐 아빠, 마스? 하르가냐 자우흐 방읏.",
+   "ko": "뭐가 달라요? 가격 차이가 엄청 나는데.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bedanya",
+     "beda",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "jauh",
+     "jauh",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Yang mahal lebih kencang, cocok buat edit video.",
+   "rd": "양 마할 르비흐 끈짱, 쪼쪽 부앗 으딧 피드오.",
+   "ko": "비싼 건 더 빨라서 영상 편집에 좋아요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "mahal",
+     "mahal",
+     ""
+    ],
+    [
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "kencang",
+     "kencang",
+     ""
+    ],
+    [
+     "cocok",
+     "cocok",
+     ""
+    ],
+    [
+     "edit",
+     "edit",
+     ""
+    ],
+    [
+     "video",
+     "video",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Saya nggak edit video sih, cuma tugas yang menggunung.",
+   "rd": "사야 응각 으딧 피드오 시흐, 쭈마 뚜가스 양 믕구눙.",
+   "ko": "영상 편집은 안 해요, 산더미 같은 과제만 있죠.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "edit",
+     "edit",
+     ""
+    ],
+    [
+     "video",
+     "video",
+     ""
+    ],
+    [
+     "tugas",
+     "tugas",
+     ""
+    ],
+    [
+     "menggunung",
+     "gunung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kalau begitu yang murah aja, Kak, toh sama-sama awet.",
+   "rd": "깔라우 브기뚜 양 무라흐 아자, 깍, 또흐 사마-사마 아웟.",
+   "ko": "그럼 싼 걸로 하세요, 어차피 둘 다 오래 써요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "murah",
+     "murah",
+     ""
+    ],
+    [
+     "toh",
+     "toh",
+     ""
+    ],
+    [
+     "awet",
+     "awet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Tumben ada penjual nyaranin yang murah.",
+   "rd": "뚬븐 아다 쁜주알 냐라닌 양 무라흐.",
+   "ko": "웬일로 파는 분이 싼 걸 권하시네요.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tumben",
+     "tumben",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "penjual",
+     "jual",
+     ""
+    ],
+    [
+     "nyaranin",
+     "nyaranin",
+     ""
+    ],
+    [
+     "murah",
+     "murah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Saya dulu pernah ketipu, Kak, jadi nggak tega.",
+   "rd": "사야 둘루 쁘르나흐 끄띠뿌, 깍, 자디 응각 뜨가.",
+   "ko": "저도 예전에 속아서 사 본 적이 있어서, 차마 못 그러겠어요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "ketipu",
+     "tipu",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "tega",
+     "tega",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Wah, jujur banget. Ya udah, saya ambil yang murah.",
+   "rd": "와, 주주르 방읏. 야 우다흐, 사야 암빌 양 무라흐.",
+   "ko": "와, 진짜 솔직하시네요. 그럼 싼 걸로 할게요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "jujur",
+     "jujur",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "murah",
+     "murah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Eh, tunggu dulu, Kak, jangan beli hari ini.",
+   "rd": "에, 뚱구 둘루, 깍, 장안 블리 하리 이니.",
+   "ko": "어, 잠깐만요, 오늘은 사지 마세요.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Lho, kenapa? Saya malah diusir, nih?",
+   "rd": "로, 끄나빠? 사야 말라흐 디우시르, 니흐?",
+   "ko": "어, 왜요? 저 지금 쫓겨나는 거예요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "malah",
+     "malah",
+     ""
+    ],
+    [
+     "diusir",
+     "usir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Bukan, Senin depan harganya turun satu juta.",
+   "rd": "부깐, 스닌 드빤 하르가냐 뚜룬 사뚜 주따.",
+   "ko": "아니요, 다음 주 월요일에 백만 루피아 내려가요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "harganya",
+     "harga",
+     ""
+    ],
+    [
+     "turun",
+     "turun",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "juta",
+     "juta",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Serius? Mas nggak dimarahin bos?",
+   "rd": "스리우스? 마스 응각 디마라힌 보스?",
+   "ko": "진짜요? 사장님한테 안 혼나요?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "dimarahin",
+     "dimarahin",
+     ""
+    ],
+    [
+     "bos",
+     "bos",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Asal Senin Kakak carinya saya, bonusnya tetap masuk.",
+   "rd": "아살 스닌 까깍 짜리냐 사야, 보누스냐 뜨땁 마숙.",
+   "ko": "월요일에 저만 찾아 주시면 보너스는 그대로 들어와요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Asal",
+     "asal",
+     ""
+    ],
+    [
+     "carinya",
+     "cari",
+     ""
+    ],
+    [
+     "bonusnya",
+     "bonus",
+     ""
+    ],
+    [
+     "tetap",
+     "tetap",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Oke, sampai ketemu Senin, Mas Jujur.",
+   "rd": "오께, 삼빠이 끄뜨무 스닌, 마스 주주르.",
+   "ko": "좋아요, 월요일에 봬요, 정직한 직원님.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,660 @@
+{
+ "id": "l3_14",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "오후 다섯 시, 개인 일정",
+ "emoji": "🤝",
+ "scene": "Nadia 와 같이 갈 여행 계획을 짜는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "군대식 일정표 속 수상한 한 줄 '개인 일정'의 정체는 둘이서 노을 보기.",
+ "expressions": [
+  "Iya, dong",
+  "sebaik mungkin",
+  "Jangan protes",
+  "Siap, Komandan",
+  "Sedia payung sebelum hujan",
+  "Perhatian banget",
+  "nggak usah"
+ ],
+ "expression_notes": [
+  {
+   "id": "Iya, dong",
+   "ko": "당연하지 — 당연한 걸 묻는다는 투로 답할 때"
+  },
+  {
+   "id": "sebaik mungkin",
+   "ko": "최대한 잘, 알차게 — 최선을 다한다고 할 때"
+  },
+  {
+   "id": "Jangan protes",
+   "ko": "토 달지 마 — 불평을 막을 때"
+  },
+  {
+   "id": "Siap, Komandan",
+   "ko": "네, 대장님 — 지시를 장난스럽게 받을 때"
+  },
+  {
+   "id": "Sedia payung sebelum hujan",
+   "ko": "비 오기 전에 우산을 챙겨라, 유비무환 — 미리 대비하자는 속담"
+  },
+  {
+   "id": "Perhatian banget",
+   "ko": "엄청 챙겨 주네 — 세심한 배려에 감동하거나 놀릴 때"
+  },
+  {
+   "id": "nggak usah",
+   "ko": "~하지 않아도 돼 — 할 필요 없다고 말릴 때"
+  }
+ ],
+ "region": "R3",
+ "part": "친구",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, lihat, nih. Jadwal liburan kita sudah aku bikin.",
+   "rd": "{name}, 리핫, 니흐. 자돨 리부란 끼따 수다흐 아꾸 비낀.",
+   "ko": "{name}, 이것 좀 봐. 우리 여행 일정표 다 짰어.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "liburan",
+     "libur",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "bikin",
+     "bikin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, rapi banget. Tunggu, bangun jam lima pagi?",
+   "rd": "와, 라삐 방읏. 뚱구, 방운 잠 리마 빠기?",
+   "ko": "와, 엄청 깔끔하다. 잠깐, 새벽 다섯 시 기상?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "rapi",
+     "rapi",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "Tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "bangun",
+     "bangun",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya, dong. Kita harus manfaatin waktu sebaik mungkin.",
+   "rd": "이야, 동. 끼따 하루스 만파아띤 왁뚜 스바익 뭉낀.",
+   "ko": "당연하지. 시간을 최대한 알차게 써야지.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "harus",
+     "harus",
+     ""
+    ],
+    [
+     "manfaatin",
+     "manfaatin",
+     ""
+    ],
+    [
+     "waktu",
+     "waktu",
+     ""
+    ],
+    [
+     "sebaik",
+     "baik",
+     ""
+    ],
+    [
+     "mungkin",
+     "mungkin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Nadia, ini liburan, bukan latihan tentara.",
+   "rd": "나디아, 이니 리부란, 부깐 라띠한 뜬따라.",
+   "ko": "Nadia, 이건 휴가야, 군사 훈련이 아니라.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "liburan",
+     "libur",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "latihan",
+     "latih",
+     ""
+    ],
+    [
+     "tentara",
+     "tentara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan protes. Jam enam sarapan, jam tujuh sudah di pantai.",
+   "rd": "장안 쁘로뜨스. 잠 에남 사라빤, 잠 뚜주흐 수다흐 디 빤따이.",
+   "ko": "토 달지 마. 여섯 시 아침, 일곱 시엔 벌써 바닷가야.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "protes",
+     "protes",
+     ""
+    ],
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "enam",
+     "enam",
+     ""
+    ],
+    [
+     "sarapan",
+     "sarap",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "pantai",
+     "pantai",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Siap, Komandan. Terus, payung ini buat apa? Kan lagi musim kemarau.",
+   "rd": "시압, 꼬만단. 뜨루스, 빠융 이니 부앗 아빠? 깐 라기 무심 끄마라우.",
+   "ko": "네, 대장님. 근데 우산은 왜 챙겨? 지금 건기잖아.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "payung",
+     "payung",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "musim",
+     "musim",
+     ""
+    ],
+    [
+     "kemarau",
+     "kemarau",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sedia payung sebelum hujan. Kamu kan gampang sakit.",
+   "rd": "스디아 빠융 스블룸 후잔. 까무 깐 감빵 사낏.",
+   "ko": "비 오기 전에 우산 챙기랬어. 너 잘 아프잖아.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Sedia",
+     "sedia",
+     ""
+    ],
+    [
+     "payung",
+     "payung",
+     ""
+    ],
+    [
+     "sebelum",
+     "belum",
+     ""
+    ],
+    [
+     "hujan",
+     "hujan",
+     ""
+    ],
+    [
+     "gampang",
+     "gampang",
+     ""
+    ],
+    [
+     "sakit",
+     "sakit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Perhatian banget. Eh, ini apa? Jam lima sore, acara pribadi?",
+   "rd": "쁘르하띠안 방읏. 에, 이니 아빠? 잠 리마 소레, 아짜라 쁘리바디?",
+   "ko": "엄청 챙겨 주네. 어, 이건 뭐야? 오후 다섯 시, 개인 일정?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Perhatian",
+     "perhati",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "sore",
+     "sore",
+     ""
+    ],
+    [
+     "acara",
+     "acara",
+     ""
+    ],
+    [
+     "pribadi",
+     "pribadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Oh, itu. Itu nggak usah dibaca dulu.",
+   "rd": "오, 이뚜. 이뚜 응각 우사흐 디바짜 둘루.",
+   "ko": "아, 그거. 그건 아직 안 읽어도 돼.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "usah",
+     "usah",
+     ""
+    ],
+    [
+     "dibaca",
+     "baca",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Acara pribadi siapa? Kamu mau ketemu orang di sana?",
+   "rd": "아짜라 쁘리바디 시아빠? 까무 마우 끄뜨무 오랑 디 사나?",
+   "ko": "누구 개인 일정? 거기서 누구 만나?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Acara",
+     "acara",
+     ""
+    ],
+    [
+     "pribadi",
+     "pribadi",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Bukan. Itu acara kita berdua.",
+   "rd": "부깐. 이뚜 아짜라 끼따 브르두아.",
+   "ko": "아니. 그건 우리 둘의 일정이야.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "acara",
+     "acara",
+     ""
+    ],
+    [
+     "berdua",
+     "dua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kita berdua? Emang mau ngapain?",
+   "rd": "끼따 브르두아? 으망 마우 은가빠인?",
+   "ko": "우리 둘? 뭐 할 건데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "berdua",
+     "dua",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ngapain",
+     "ngapain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Lihat matahari terbenam. Nggak boleh ada yang main HP.",
+   "rd": "리핫 마따하리 뜨르브남. 응각 볼레흐 아다 양 마인 흐쁘.",
+   "ko": "노을 보기. 휴대폰 만지기 없기.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "matahari",
+     "matahari",
+     ""
+    ],
+    [
+     "terbenam",
+     "benam",
+     ""
+    ],
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Oh. Kalau yang itu, aku nggak akan protes.",
+   "rd": "오. 깔라우 양 이뚜, 아꾸 응각 아깐 쁘로뜨스.",
+   "ko": "아. 그거라면 나 토 안 달게.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "akan",
+     "akan",
+     ""
+    ],
+    [
+     "protes",
+     "protes",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Bagus. Tapi tetap bangun jam lima, ya.",
+   "rd": "바구스. 따삐 뜨땁 방운 잠 리마, 야.",
+   "ko": "좋아. 그래도 다섯 시 기상은 그대로야.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "tetap",
+     "tetap",
+     ""
+    ],
+    [
+     "bangun",
+     "bangun",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Demi yang jam lima sore, siap, Komandan.",
+   "rd": "드미 양 잠 리마 소레, 시압, 꼬만단.",
+   "ko": "오후 다섯 시를 위해서라면, 네, 대장님.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Demi",
+     "demi",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "sore",
+     "sore",
+     ""
+    ],
+    [
+     "siap",
+     "siap",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

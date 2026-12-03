@@ -1,0 +1,491 @@
+{
+ "id": "l2_36",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "줄다리기 주장",
+ "emoji": "💘",
+ "scene": "독립기념일 동네 행사에서 Dimas 와 나누는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "지면 진흙에 같이 넘어진다는 말에, 그것도 괜찮다고 받아치는 A.",
+ "expressions": [
+  "Siap, Kapten",
+  "Zaman dulu",
+  "Kini giliran kita",
+  "Udah jatuh, kotor pula",
+  "Boleh juga"
+ ],
+ "expression_notes": [
+  {
+   "id": "Siap, Kapten",
+   "ko": "알겠습니다, 주장님 — 시키는 대로 하겠다고 장난스럽게 답할 때"
+  },
+  {
+   "id": "Zaman dulu",
+   "ko": "옛날에 — 옛 시절 얘기를 꺼낼 때"
+  },
+  {
+   "id": "Kini giliran kita",
+   "ko": "이제 우리 차례야 — 차례가 왔을 때"
+  },
+  {
+   "id": "Udah jatuh, kotor pula",
+   "ko": "넘어진 데다 더러워지기까지 — 안 좋은 일이 겹칠 때 \"~한 데다 ~까지\""
+  },
+  {
+   "id": "Boleh juga",
+   "ko": "그것도 괜찮네 — 뜻밖의 제안이 마음에 들 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Merdeka! Ayo, lomba tarik tambang segera mulai.",
+   "rd": "므르드까! 아요, 롬바 따릭 땀방 스그라 물라이.",
+   "ko": "독립 만세! 가자, 줄다리기 시합 곧 시작해.",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Merdeka",
+     "merdeka",
+     ""
+    ],
+    [
+     "lomba",
+     "lomba",
+     ""
+    ],
+    [
+     "tarik",
+     "tarik",
+     ""
+    ],
+    [
+     "tambang",
+     "tambang",
+     ""
+    ],
+    [
+     "segera",
+     "segera",
+     ""
+    ],
+    [
+     "mulai",
+     "mulai",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, rakyat satu kampung turun semua ya?",
+   "rd": "와, 라꺗 사뚜 깜뿡 뚜룬 스무아 야?",
+   "ko": "와, 온 동네 백성이 다 나온 거야?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "rakyat",
+     "rakyat",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "kampung",
+     "kampung",
+     ""
+    ],
+    [
+     "turun",
+     "turun",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya. Para bapak main bola pakai sarung di sana.",
+   "rd": "이야. 빠라 바빡 마인 볼라 빠까이 사룽 디 사나.",
+   "ko": "응. 아저씨들은 저기서 사롱 입고 공을 차.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ],
+    [
+     "bola",
+     "bola",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "sarung",
+     "sarung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Lucu! Terus siapa yang pimpin tim tarik tambang kita?",
+   "rd": "루쭈! 뜨루스 시아빠 양 삠삔 띰 따릭 땀방 끼따?",
+   "ko": "웃기다! 그럼 우리 줄다리기 팀은 누가 이끌어?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Lucu",
+     "lucu",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "pimpin",
+     "pimpin",
+     ""
+    ],
+    [
+     "tim",
+     "tim",
+     ""
+    ],
+    [
+     "tarik",
+     "tarik",
+     ""
+    ],
+    [
+     "tambang",
+     "tambang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Aku kaptennya. Kamu berdiri di belakangku, tarik yang kuat.",
+   "rd": "아꾸 깝뜬냐. 까무 브르디리 디 블라깡꾸, 따릭 양 꾸앗.",
+   "ko": "내가 주장이야. 넌 내 뒤에 서서 세게 당겨.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "kaptennya",
+     "kapten",
+     ""
+    ],
+    [
+     "berdiri",
+     "diri",
+     ""
+    ],
+    [
+     "belakangku",
+     "belakang",
+     ""
+    ],
+    [
+     "tarik",
+     "tarik",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Siap, Kapten! Tapi aku hormat dulu ke bendera.",
+   "rd": "시압, 깝뜬! 따삐 아꾸 호르맛 둘루 끄 븐드라.",
+   "ko": "알겠습니다, 주장님! 그런데 국기에 경례부터 할게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "hormat",
+     "hormat",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "bendera",
+     "bendera",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bagus. Zaman dulu kakekku ikut membela negara ini.",
+   "rd": "바구스. 자만 둘루 까끅꾸 이꿋 믐블라 느가라 이니.",
+   "ko": "좋아. 옛날에 우리 할아버지가 이 나라를 지키는 데 함께하셨어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "kakekku",
+     "kakek",
+     ""
+    ],
+    [
+     "ikut",
+     "ikut",
+     ""
+    ],
+    [
+     "membela",
+     "bela",
+     ""
+    ],
+    [
+     "negara",
+     "negara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Pantas kamu bangga banget sama bangsa kamu.",
+   "rd": "빤따스 까무 방가 방읏 사마 방사 까무.",
+   "ko": "어쩐지 너는 너희 민족을 엄청 자랑스러워하더라.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "bangga",
+     "bangga",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "bangsa",
+     "bangsa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kini giliran kita. Kalau menang, hadiahnya kerupuk satu kaleng.",
+   "rd": "끼니 길리란 끼따. 깔라우 므낭, 하디아흐냐 끄루뿍 사뚜 깔릉.",
+   "ko": "이제 우리 차례야. 이기면 상품이 크루푹 한 통이야.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Kini",
+     "kini",
+     ""
+    ],
+    [
+     "giliran",
+     "gilir",
+     ""
+    ],
+    [
+     "menang",
+     "menang",
+     ""
+    ],
+    [
+     "hadiahnya",
+     "hadiah",
+     ""
+    ],
+    [
+     "kerupuk",
+     "kerupuk",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "kaleng",
+     "kaleng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kalau kalah? Aku nggak mau jatuh di lumpur.",
+   "rd": "깔라우 깔라흐? 아꾸 응각 마우 자뚜흐 디 룸뿌르.",
+   "ko": "지면? 난 진흙에 넘어지기 싫은데.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "jatuh",
+     "jatuh",
+     ""
+    ],
+    [
+     "lumpur",
+     "lumpur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Kalau kalah, kita jatuh bareng. Udah jatuh, kotor pula.",
+   "rd": "깔라우 깔라흐, 끼따 자뚜흐 바릉. 우다흐 자뚜흐, 꼬또르 뿔라.",
+   "ko": "지면 같이 넘어지는 거지. 넘어지는 데다 더러워지기까지 하고.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "jatuh",
+     "jatuh",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ],
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "kotor",
+     "kotor",
+     ""
+    ],
+    [
+     "pula",
+     "pula",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Jatuh bareng kamu? Boleh juga, Kapten.",
+   "rd": "자뚜흐 바릉 까무? 볼레흐 주가, 깝뜬.",
+   "ko": "너랑 같이 넘어진다고? 그것도 괜찮네, 주장님.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Jatuh",
+     "jatuh",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ],
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

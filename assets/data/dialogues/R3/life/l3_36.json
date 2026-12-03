@@ -1,0 +1,624 @@
+{
+ "id": "l3_36",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "텅 빈 챔피언 벽",
+ "emoji": "🏠",
+ "scene": "와룽에서 주문하는데 맵기를 정하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pelayan"
+ },
+ "register": "casual",
+ "kick": "5단계를 외치다 1단계로 내려왔는데, 그것만 다 먹어도 아무도 못 오른 챔피언 벽에 걸린다",
+ "expressions": [
+  "mau pesan apa",
+  "yang paling pedas",
+  "jago makan pedas",
+  "kalau begitu",
+  "gaya-gayaan",
+  "buat jaga-jaga",
+  "sampai sekarang"
+ ],
+ "expression_notes": [
+  {
+   "id": "mau pesan apa",
+   "ko": "뭐 주문하시겠어요? — 가게에서 주문받을 때"
+  },
+  {
+   "id": "yang paling pedas",
+   "ko": "제일 매운 것 — yang paling 으로 '가장 ~한 것'"
+  },
+  {
+   "id": "jago makan pedas",
+   "ko": "매운 걸 잘 먹는다 — jago 로 '~을 잘한다'"
+  },
+  {
+   "id": "kalau begitu",
+   "ko": "그렇다면 — 상대 말을 듣고 마음을 바꿀 때"
+  },
+  {
+   "id": "gaya-gayaan",
+   "ko": "허세 부리기, 폼 잡기 — 괜히 센 척할 때"
+  },
+  {
+   "id": "buat jaga-jaga",
+   "ko": "혹시 모르니까 — 만일에 대비할 때"
+  },
+  {
+   "id": "sampai sekarang",
+   "ko": "지금까지 — 여태 이어지는 상태를 말할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "쇼핑·맛집",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Selamat malam, Kak, mau pesan apa?",
+   "rd": "슬라맛 말람, 깍, 마우 쁘산 아빠?",
+   "ko": "어서 오세요, 뭐 주문하시겠어요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Nasi goreng satu, Mbak, yang paling pedas, ya.",
+   "rd": "나시 고렝 사뚜, 음박, 양 빨링 뻬다스, 야.",
+   "ko": "나시고렝 하나요, 제일 매운 걸로요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "paling",
+     "paling",
+     ""
+    ],
+    [
+     "pedas",
+     "pedas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Yakin, Kak? Pedasnya ada level satu sampai lima.",
+   "rd": "야낀, 깍? 쁘다스냐 아다 르플 사뚜 삼빠이 리마.",
+   "ko": "정말요? 맵기가 1단계부터 5단계까지 있어요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Yakin",
+     "yakin",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "level",
+     "level",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Level lima dong, saya kan jago makan pedas.",
+   "rd": "르플 리마 동, 사야 깐 자고 마깐 뻬다스.",
+   "ko": "당연히 5단계죠, 저 매운 거 잘 먹거든요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Level",
+     "level",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "jago",
+     "jago",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "pedas",
+     "pedas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Level satu di sini aja pakai sepuluh cabai rawit, Kak.",
+   "rd": "르플 사뚜 디 시니 아자 빠까이 스뿔루흐 짜바이 라윗, 깍.",
+   "ko": "여기는 1단계만 해도 매운 고추가 열 개 들어가요.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Level",
+     "level",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "cabai",
+     "cabai",
+     ""
+    ],
+    [
+     "rawit",
+     "rawit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Sepuluh? Terus level lima berapa cabainya?",
+   "rd": "스뿔루흐? 뜨루스 르플 리마 브라빠 짜바이냐?",
+   "ko": "열 개요? 그럼 5단계는 몇 개예요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "level",
+     "level",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "cabainya",
+     "cabai",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Lima puluh, Kak, itu masakan andalan warung ini.",
+   "rd": "리마 뿔루흐, 깍, 이뚜 마사깐 안달란 와룽 이니.",
+   "ko": "오십 개요, 그게 이 가게 간판 요리예요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "masakan",
+     "masakan",
+     ""
+    ],
+    [
+     "andalan",
+     "andal",
+     ""
+    ],
+    [
+     "warung",
+     "warung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh… kalau begitu level tiga aja deh.",
+   "rd": "에… 깔라우 브기뚜 르플 띠가 아자 데흐.",
+   "ko": "어… 그럼 그냥 3단계로 할게요.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "level",
+     "level",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kemarin ada yang pesan level tiga, perutnya ribut sampai pagi.",
+   "rd": "끄마린 아다 양 쁘산 르플 띠가, 쁘룻냐 리붓 삼빠이 빠기.",
+   "ko": "어제 3단계 시킨 분은 아침까지 배 속이 난리였대요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "level",
+     "level",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "perutnya",
+     "perut",
+     ""
+    ],
+    [
+     "ribut",
+     "ribut",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Level satu, Mbak, saya nggak mau gaya-gayaan lagi.",
+   "rd": "르플 사뚜, 음박, 사야 응각 마우 가야-가야안 라기.",
+   "ko": "1단계요, 이제 허세 안 부릴게요.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Level",
+     "level",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "gaya-gayaan",
+     "gaya",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Sip, Kak. Minumnya es teh pakai es batu banyak?",
+   "rd": "십, 깍. 미눔냐 에스 떼흐 빠까이 에스 바뚜 바냑?",
+   "ko": "네. 음료는 얼음 많이 넣은 아이스티로 드릴까요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sip",
+     "sip",
+     ""
+    ],
+    [
+     "es",
+     "es",
+     ""
+    ],
+    [
+     "teh",
+     "teh",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "batu",
+     "batu",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Iya, es batunya yang banyak, buat jaga-jaga.",
+   "rd": "이야, 에스 바뚜냐 양 바냑, 부앗 자가-자가.",
+   "ko": "네, 얼음 많이요, 혹시 모르니까.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "es",
+     "es",
+     ""
+    ],
+    [
+     "batunya",
+     "batu",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "jaga-jaga",
+     "jaga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Kalau habis, foto Kakak layak dipajang di dinding juara.",
+   "rd": "깔라우 하비스, 포또 까깍 라약 디빠장 디 딘딩 주아라.",
+   "ko": "다 드시면 손님 사진이 챔피언 벽에 걸릴 자격이 생겨요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "habis",
+     "habis",
+     ""
+    ],
+    [
+     "foto",
+     "foto",
+     ""
+    ],
+    [
+     "layak",
+     "layak",
+     ""
+    ],
+    [
+     "dipajang",
+     "pajang",
+     ""
+    ],
+    [
+     "dinding",
+     "dinding",
+     ""
+    ],
+    [
+     "juara",
+     "juara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Level satu aja bisa masuk dinding juara?",
+   "rd": "르플 사뚜 아자 비사 마숙 딘딩 주아라?",
+   "ko": "1단계만 먹어도 챔피언 벽에 올라가요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Level",
+     "level",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "dinding",
+     "dinding",
+     ""
+    ],
+    [
+     "juara",
+     "juara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Bisa, Kak, sampai sekarang dindingnya masih kosong.",
+   "rd": "비사, 깍, 삼빠이 스까랑 딘딩냐 마시흐 꼬송.",
+   "ko": "네, 지금까지 그 벽이 텅 비어 있거든요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "dindingnya",
+     "dinding",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "kosong",
+     "kosong",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

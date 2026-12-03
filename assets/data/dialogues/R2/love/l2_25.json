@@ -1,0 +1,446 @@
+{
+ "id": "l2_25",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "아이스크림 두 그릇",
+ "emoji": "💘",
+ "scene": "사소한 말에 토라진 Ayu 를 달래는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "웃을 때까지 따라가겠다는 말은 \"느끼해\"로 튕기고, 아이스크림 두 그릇에는 흔들리는 Ayu.",
+ "expressions": [
+  "Kamu sendiri yang bilang",
+  "Itu bercanda",
+  "Aku salah",
+  "Aku bisa sendiri",
+  "aku pikir-pikir lagi"
+ ],
+ "expression_notes": [
+  {
+   "id": "Kamu sendiri yang bilang",
+   "ko": "네가 그렇게 말했잖아 — 상대가 한 말을 되짚을 때"
+  },
+  {
+   "id": "Itu bercanda",
+   "ko": "그건 농담이었어 — 말실수를 수습할 때"
+  },
+  {
+   "id": "Aku salah",
+   "ko": "내가 잘못했어 — 깔끔하게 사과할 때"
+  },
+  {
+   "id": "Aku bisa sendiri",
+   "ko": "나 혼자 할 수 있어 — 토라져서 도움을 밀어낼 때"
+  },
+  {
+   "id": "aku pikir-pikir lagi",
+   "ko": "다시 생각해 볼게 — 바로 답하지 않고 여지를 줄 때"
+  }
+ ],
+ "region": "R2",
+ "part": "다툼",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, tunggu! Jangan jalan cepat-cepat dong.",
+   "rd": "아유, 뚱구! 장안 잘란 쯔빳-쯔빳 동.",
+   "ko": "Ayu, 기다려! 그렇게 빨리 걷지 마.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "cepat-cepat",
+     "cepat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kamu sendiri yang bilang aku lambat tadi.",
+   "rd": "까무 슨디리 양 빌랑 아꾸 람밧 따디.",
+   "ko": "아까 나보고 느리다고 한 건 너잖아.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "lambat",
+     "lambat",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Itu bercanda! Otakku emang suka telat mikir.",
+   "rd": "이뚜 브르짠다! 오딱꾸 으망 수까 뜰랏 미끼르.",
+   "ko": "그건 농담이었어! 내 머리가 원래 생각이 한 박자 늦어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "bercanda",
+     "canda",
+     ""
+    ],
+    [
+     "emang",
+     "emang",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "telat",
+     "telat",
+     ""
+    ],
+    [
+     "mikir",
+     "mikir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Bercandanya buruk. Aku lagi lelah, tahu.",
+   "rd": "브르짠다냐 부룩. 아꾸 라기 를라흐, 따후.",
+   "ko": "농담이 별로야. 나 지금 피곤하단 말이야.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Bercandanya",
+     "canda",
+     ""
+    ],
+    [
+     "buruk",
+     "buruk",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "lelah",
+     "lelah",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Maaf. Kamu habis rapat delapan jam ya tadi?",
+   "rd": "마아프. 까무 하비스 라빳 들라빤 잠 야 따디?",
+   "ko": "미안. 오늘 여덟 시간이나 회의했지?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "habis",
+     "habis",
+     ""
+    ],
+    [
+     "rapat",
+     "rapat",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya. Terus pacarku bilang aku lambat. Lengkap deh.",
+   "rd": "이야. 뜨루스 빠짜르꾸 빌랑 아꾸 람밧. 릉깝 데흐.",
+   "ko": "응. 거기다 애인은 나보고 느리대. 아주 완벽한 하루네.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "pacarku",
+     "pacar",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "lambat",
+     "lambat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aku salah. Sini, tasnya aku yang bawa.",
+   "rd": "아꾸 살라흐. 시니, 따스냐 아꾸 양 바와.",
+   "ko": "내가 잘못했어. 이리 줘, 가방은 내가 들게.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "tasnya",
+     "tas",
+     ""
+    ],
+    [
+     "bawa",
+     "bawa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Nggak usah kejar-kejar aku. Aku bisa sendiri.",
+   "rd": "응각 우사흐 끄자르-끄자르 아꾸. 아꾸 비사 슨디리.",
+   "ko": "따라오지 마. 나 혼자 할 수 있어.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "usah",
+     "usah",
+     ""
+    ],
+    [
+     "kejar-kejar",
+     "kejar",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Aku bakal kejar terus, sampai kamu senyum.",
+   "rd": "아꾸 바깔 끄자르 뜨루스, 삼빠이 까무 스늄.",
+   "ko": "계속 따라갈 거야, 네가 웃을 때까지.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "bakal",
+     "bakal",
+     ""
+    ],
+    [
+     "kejar",
+     "kejar",
+     ""
+    ],
+    [
+     "senyum",
+     "senyum",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Gombal. Usahamu gagal, aku masih kesal.",
+   "rd": "곰발. 우사하무 가갈, 아꾸 마시흐 끄살.",
+   "ko": "느끼해. 작전 실패야, 나 아직 화 안 풀렸어.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Gombal",
+     "gombal",
+     ""
+    ],
+    [
+     "gagal",
+     "gagal",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "kesal",
+     "kesal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kalau es krim cokelat, masih gagal juga?",
+   "rd": "깔라우 에스 끄림 쪼끌랏, 마시흐 가갈 주가?",
+   "ko": "초코 아이스크림이면, 그래도 실패야?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "es",
+     "es",
+     ""
+    ],
+    [
+     "krim",
+     "krim",
+     ""
+    ],
+    [
+     "cokelat",
+     "cokelat",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "gagal",
+     "gagal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Dua mangkuk ya. Baru aku pikir-pikir lagi.",
+   "rd": "두아 망꾹 야. 바루 아꾸 삐끼르-삐끼르 라기.",
+   "ko": "두 그릇. 그러면 다시 생각해 볼게.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dua",
+     "dua",
+     ""
+    ],
+    [
+     "mangkuk",
+     "mangkuk",
+     ""
+    ],
+    [
+     "Baru",
+     "baru",
+     ""
+    ],
+    [
+     "pikir-pikir",
+     "pikir",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

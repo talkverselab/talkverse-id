@@ -1,0 +1,640 @@
+{
+ "id": "l3_08",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "오 대 영으로 지는 중",
+ "emoji": "🤝",
+ "scene": "심심해서 Ayu 에게 전화해 뭐 하냐고 묻는 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "심심해서 건 전화 한 통에 골키퍼가 되고 아이스크림 서른두 개를 사게 됐다.",
+ "expressions": [
+  "Lagi ngapain",
+  "Tumben banget",
+  "Sejak kapan",
+  "aku baru tahu",
+  "Jangan tanya",
+  "nggak ada kerjaan",
+  "Mau banget"
+ ],
+ "expression_notes": [
+  {
+   "id": "Lagi ngapain",
+   "ko": "뭐 해 — 친구에게 전화·문자로 근황을 물을 때"
+  },
+  {
+   "id": "Tumben banget",
+   "ko": "진짜 웬일이야 — 평소와 다른 모습에 놀랄 때"
+  },
+  {
+   "id": "Sejak kapan",
+   "ko": "언제부터 — 몰랐던 사실에 되물을 때"
+  },
+  {
+   "id": "aku baru tahu",
+   "ko": "나 처음 알았어 — 새 소식을 들었을 때"
+  },
+  {
+   "id": "Jangan tanya",
+   "ko": "묻지 마 — 말하기 싫을 만큼 상황이 안 좋을 때"
+  },
+  {
+   "id": "nggak ada kerjaan",
+   "ko": "할 일이 없다 — 한가하다고 말할 때"
+  },
+  {
+   "id": "Mau banget",
+   "ko": "완전 좋지 — 제안을 반갑게 받을 때"
+  }
+ ],
+ "region": "R3",
+ "part": "친구",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Halo, Ayu. Lagi ngapain? Aku bosan banget, nih.",
+   "rd": "할로, 아유. 라기 은가빠인? 아꾸 보산 방읏, 니흐.",
+   "ko": "여보세요, Ayu. 뭐 해? 나 심심해 죽겠어.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "ngapain",
+     "ngapain",
+     ""
+    ],
+    [
+     "bosan",
+     "bosan",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Halo, {name}. Bentar, aku lagi ngos-ngosan.",
+   "rd": "할로, {name}. 븐따르, 아꾸 라기 은고스-은고산.",
+   "ko": "어, {name}. 잠깐만, 나 지금 숨차.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "ngos-ngosan",
+     "ngos",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Ngos-ngosan? Kamu lagi olahraga? Tumben banget.",
+   "rd": "은고스-은고산? 까무 라기 올라흐라가? 뚬븐 방읏.",
+   "ko": "숨차다고? 너 운동해? 웬일이야.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ngos-ngosan",
+     "ngos",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "olahraga",
+     "olahraga",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Aku lagi tanding futsal ama anak-anak panti.",
+   "rd": "아꾸 라기 딴딩 풋살 아마 아낙-아낙 빤띠.",
+   "ko": "나 지금 보육원 애들이랑 풋살 시합 중이야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "tanding",
+     "tanding",
+     ""
+    ],
+    [
+     "futsal",
+     "futsal",
+     ""
+    ],
+    [
+     "ama",
+     "ama",
+     ""
+    ],
+    [
+     "anak-anak",
+     "anak",
+     ""
+    ],
+    [
+     "panti",
+     "panti",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Panti? Sejak kapan kamu main ke panti asuhan?",
+   "rd": "빤띠? 스작 까빤 까무 마인 끄 빤띠 아수한?",
+   "ko": "보육원? 너 언제부터 보육원에 다녔어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Panti",
+     "panti",
+     ""
+    ],
+    [
+     "kapan",
+     "kapan",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ],
+    [
+     "asuhan",
+     "asuh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Tiap Sabtu aku ngajar di sini. Murid-muridku lucu banget.",
+   "rd": "띠압 삽뚜 아꾸 은가자르 디 시니. 무릿-무릿꾸 루쭈 방읏.",
+   "ko": "토요일마다 여기서 가르쳐. 우리 학생들 진짜 귀여워.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "ngajar",
+     "ngajar",
+     ""
+    ],
+    [
+     "lucu",
+     "lucu",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, aku baru tahu. Terus, siapa yang menang?",
+   "rd": "와, 아꾸 바루 따후. 뜨루스, 시아빠 양 므낭?",
+   "ko": "와, 처음 알았네. 그래서 누가 이기고 있어?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "menang",
+     "menang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Jangan tanya. Lima kosong, sisa waktu tinggal tiga menit.",
+   "rd": "장안 따냐. 리마 꼬송, 시사 왁뚜 띵갈 띠가 므닛.",
+   "ko": "묻지 마. 오 대 영이고, 남은 시간은 삼 분이야.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "kosong",
+     "kosong",
+     ""
+    ],
+    [
+     "sisa",
+     "sisa",
+     ""
+    ],
+    [
+     "waktu",
+     "waktu",
+     ""
+    ],
+    [
+     "tinggal",
+     "tinggal",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Lima kosong? Kamu kalah ama anak SD?",
+   "rd": "리마 꼬송? 까무 깔라흐 아마 아낙 스드?",
+   "ko": "오 대 영? 초등학생한테 지고 있어?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "kosong",
+     "kosong",
+     ""
+    ],
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "ama",
+     "ama",
+     ""
+    ],
+    [
+     "anak",
+     "anak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Mereka larinya cepat banget, aku ditabrak terus dari tadi.",
+   "rd": "므르까 라리냐 쯔빳 방읏, 아꾸 디땁락 뜨루스 다리 따디.",
+   "ko": "애들이 엄청 빨라. 나 아까부터 계속 부딪히고 있다고.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "larinya",
+     "lari",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "ditabrak",
+     "tabrak",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kasihan. Mau aku bantu? Aku lagi nggak ada kerjaan.",
+   "rd": "까시한. 마우 아꾸 반뚜? 아꾸 라기 응각 아다 끄르자안.",
+   "ko": "불쌍해라. 도와줄까? 나 지금 할 일도 없는데.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Kasihan",
+     "kasihan",
+     ""
+    ],
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "bantu",
+     "bantu",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "kerjaan",
+     "kerja",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Mau banget. Sini, kami butuh kiper satu lagi.",
+   "rd": "마우 방읏. 시니, 까미 부뚜흐 끼쁘르 사뚜 라기.",
+   "ko": "완전 좋지. 와, 우리 골키퍼 한 명 더 필요해.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "butuh",
+     "butuh",
+     ""
+    ],
+    [
+     "kiper",
+     "kiper",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Oke, aku jalan sekarang. Dua puluh menit sampai.",
+   "rd": "오께, 아꾸 잘란 스까랑. 두아 뿔루흐 므닛 삼빠이.",
+   "ko": "알았어, 지금 출발할게. 이십 분이면 가.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "Dua",
+     "dua",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Sekalian beli es krim, ya. Aku kalah taruhan.",
+   "rd": "스깔리안 블리 에스 끄림, 야. 아꾸 깔라흐 따루한.",
+   "ko": "오는 김에 아이스크림 좀 사 와. 나 내기에서 졌거든.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sekalian",
+     "sekali",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "es",
+     "es",
+     ""
+    ],
+    [
+     "krim",
+     "krim",
+     ""
+    ],
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "taruhan",
+     "taruh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Es krimnya berapa bungkus, Bu Guru?",
+   "rd": "에스 끄림냐 브라빠 붕꾸스, 부 구루?",
+   "ko": "아이스크림 몇 개요, 선생님?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Es",
+     "es",
+     ""
+    ],
+    [
+     "krimnya",
+     "krim",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "bungkus",
+     "bungkus",
+     ""
+    ],
+    [
+     "Guru",
+     "guru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Cuma tiga puluh dua bungkus, kok.",
+   "rd": "쭈마 띠가 뿔루흐 두아 붕꾸스, 꼭.",
+   "ko": "겨우 서른두 개야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "bungkus",
+     "bungkus",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

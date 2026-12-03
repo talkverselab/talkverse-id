@@ -1,0 +1,272 @@
+{
+ "id": "l1_06",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "사흘 만의 답장",
+ "emoji": "🤝",
+ "scene": "Raka 에게 답장이 늦어서 미안하다고 다시 말을 거는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "「조금 기대했다」던 Raka 의 조금은 오 분마다 채팅을 확인하는 것이었다",
+ "expressions": [
+  "baru balas sekarang",
+  "Aku kira",
+  "Nggak juga sih"
+ ],
+ "expression_notes": [
+  {
+   "id": "baru balas sekarang",
+   "ko": "이제야 답장해 — 답이 늦었을 때 사과하며 붙이는 말"
+  },
+  {
+   "id": "Aku kira",
+   "ko": "난 ~인 줄 알았어 — 내 짐작이 틀렸을 때"
+  },
+  {
+   "id": "Nggak juga sih",
+   "ko": "꼭 그런 건 아닌데 — 살짝 부정하며 얼버무릴 때"
+  }
+ ],
+ "region": "R1",
+ "part": "첫 인사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, maaf ya, baru balas sekarang.",
+   "rd": "라까, 마아프 야, 바루 발라스 스까랑.",
+   "ko": "Raka, 미안, 이제야 답장하네.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "balas",
+     "balas",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Wah, akhirnya! Tiga hari kamu diam.",
+   "rd": "와, 악히르냐! 띠가 하리 까무 디암.",
+   "ko": "와, 드디어! 너 사흘 동안 조용했잖아.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "akhirnya",
+     "akhir",
+     ""
+    ],
+    [
+     "Tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "diam",
+     "diam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Maaf, kemarin-kemarin aku nggak ada waktu.",
+   "rd": "마아프, 끄마린-끄마린 아꾸 응각 아다 왁뚜.",
+   "ko": "미안, 요 며칠 시간이 없었어.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "kemarin-kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "waktu",
+     "waktu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Serius? Aku kira kamu marah.",
+   "rd": "스리우스? 아꾸 끼라 까무 마라흐.",
+   "ko": "진짜? 난 네가 화난 줄 알았어.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "kira",
+     "kira",
+     ""
+    ],
+    [
+     "marah",
+     "marah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Nggak kok! Kamu nungguin aku?",
+   "rd": "응각 꼭! 까무 눙구인 아꾸?",
+   "ko": "아니야! 너 나 기다렸어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "nungguin",
+     "nungguin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nggak juga sih, cuma berharap sedikit.",
+   "rd": "응각 주가 시흐, 쭈마 브르하랍 스디낏.",
+   "ko": "꼭 그런 건 아닌데, 조금 기대는 했지.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "berharap",
+     "harap",
+     ""
+    ],
+    [
+     "sedikit",
+     "sedikit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Sedikit itu seberapa banyak?",
+   "rd": "스디낏 이뚜 스브라빠 바냑?",
+   "ko": "조금이 어느 정도인데?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sedikit",
+     "sedikit",
+     ""
+    ],
+    [
+     "seberapa",
+     "berapa",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Cek chat tiap lima menit.",
+   "rd": "쩩 쯔핫 띠압 리마 므닛.",
+   "ko": "오 분마다 채팅 확인하는 정도.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Cek",
+     "cek",
+     ""
+    ],
+    [
+     "chat",
+     "chat",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

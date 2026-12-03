@@ -1,0 +1,625 @@
+{
+ "id": "l3_43",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "아비와 움미",
+ "emoji": "🤝",
+ "scene": "Dimas 의 이슬람 가정 집에 초대받아 가족을 만나는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "처음 인사 온 날, Dimas 의 동생은 벌써 A 를 한 식구로 부르며 손을 흔든다.",
+ "expressions": [
+  "Santai aja",
+  "Aku deg-degan",
+  "Itu kalau sama teman",
+  "katanya habis operasi",
+  "Ummi doang yang bilang",
+  "minum dulu"
+ ],
+ "expression_notes": [
+  {
+   "id": "Santai aja",
+   "ko": "편하게 있어 — 긴장한 사람을 풀어 줄 때"
+  },
+  {
+   "id": "Aku deg-degan",
+   "ko": "나 떨려 — 긴장되거나 설렐 때"
+  },
+  {
+   "id": "Itu kalau sama teman",
+   "ko": "그건 친구들이랑 있을 때지 — 상황에 따라 말이 달라진다고 할 때"
+  },
+  {
+   "id": "katanya habis operasi",
+   "ko": "수술하셨다며 — 들은 소식을 조심스레 확인할 때"
+  },
+  {
+   "id": "Ummi doang yang bilang",
+   "ko": "움미만 하시는 말이야 — 칭찬을 쑥스럽게 넘길 때"
+  },
+  {
+   "id": "minum dulu",
+   "ko": "우선 마셔 — 손님에게 마실 것을 권할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Santai aja. Keluargaku keluarga Islam biasa, semua ramah kok.",
+   "rd": "산따이 아자. 끌루아르가꾸 끌루아르가 이스람 비아사, 스무아 라마흐 꼭.",
+   "ko": "편하게 있어. 우리 집은 평범한 이슬람 가정이고 다들 친절해.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Santai",
+     "santai",
+     ""
+    ],
+    [
+     "keluarga",
+     "keluarga",
+     ""
+    ],
+    [
+     "biasa",
+     "biasa",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "ramah",
+     "ramah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku deg-degan. Aku panggil orang tuamu apa?",
+   "rd": "아꾸 덱-드간. 아꾸 빵길 오랑 뚜아무 아빠?",
+   "ko": "나 떨려. 너희 부모님을 뭐라고 불러야 해?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "deg-degan",
+     "deg",
+     ""
+    ],
+    [
+     "panggil",
+     "panggil",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "tuamu",
+     "tua",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Panggil Abi sama Ummi aja, kayak aku.",
+   "rd": "빵길 아비 사마 움미 아자, 까약 아꾸.",
+   "ko": "나처럼 그냥 아비, 움미라고 불러.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Panggil",
+     "panggil",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Abi dan Ummi. Kukira kamu bilang bokap sama nyokap.",
+   "rd": "아비 단 움미. 꾸끼라 까무 빌랑 보깝 사마 뇨깝.",
+   "ko": "아비랑 움미. 난 네가 보캅, 뇨캅이라고 하는 줄 알았어.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Abi",
+     "abi",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "bokap",
+     "bokap",
+     ""
+    ],
+    [
+     "nyokap",
+     "nyokap",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Itu kalau sama teman. Di rumah, bokap gue jadi Abi.",
+   "rd": "이뚜 깔라우 사마 뜨만. 디 루마흐, 보깝 구에 자디 아비.",
+   "ko": "그건 친구들이랑 있을 때지. 집에서는 우리 아빠가 아비가 돼.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "teman",
+     "teman",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "bokap",
+     "bokap",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Rumahnya adem ya. Halamannya lapang banget.",
+   "rd": "루마흐냐 아듬 야. 할라만냐 라빵 방읏.",
+   "ko": "집이 시원하고 좋다. 마당이 엄청 넓네.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Rumahnya",
+     "rumah",
+     ""
+    ],
+    [
+     "adem",
+     "adem",
+     ""
+    ],
+    [
+     "lapang",
+     "lapang",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Abi suka tanaman. Dulu beliau kerja di kapal, jadi kangen tanah.",
+   "rd": "아비 수까 따나만. 둘루 블리아우 끄르자 디 까빨, 자디 깡은 따나흐.",
+   "ko": "아비가 식물을 좋아하셔. 옛날에 배에서 일하셔서 땅이 그리우셨대.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Abi",
+     "abi",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "tanaman",
+     "tanam",
+     ""
+    ],
+    [
+     "Dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "beliau",
+     "beliau",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "kapal",
+     "kapal",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "kangen",
+     "kangen",
+     ""
+    ],
+    [
+     "tanah",
+     "tanah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Kerja di kapal? Jadi kapten?",
+   "rd": "끄르자 디 까빨? 자디 깝뜬?",
+   "ko": "배에서 일하셨어? 선장이셨어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "kapal",
+     "kapal",
+     ""
+    ],
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "kapten",
+     "kapten",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak.",
+   "rd": "부깐, 자가 바르 주스 디 까빨 쁘시아르. 마까냐 주스냐 에낙.",
+   "ko": "아니, 유람선에서 주스 바를 맡으셨어. 그래서 주스가 맛있어.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "jaga",
+     "jaga",
+     ""
+    ],
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "jus",
+     "jus",
+     ""
+    ],
+    [
+     "kapal",
+     "kapal",
+     ""
+    ],
+    [
+     "pesiar",
+     "pesiar",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Keren. Terus Ummi gimana, katanya habis operasi?",
+   "rd": "께렌. 뜨루스 움미 기마나, 까따냐 하비스 오쁘라시?",
+   "ko": "멋지다. 그런데 움미는 어떠셔, 수술하셨다며?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Keren",
+     "keren",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "katanya",
+     "kata",
+     ""
+    ],
+    [
+     "habis",
+     "habis",
+     ""
+    ],
+    [
+     "operasi",
+     "operasi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Udah sehat. Sebulan ini aku yang rawat Ummi di rumah.",
+   "rd": "우다흐 스핫. 스불란 이니 아꾸 양 라왓 움미 디 루마흐.",
+   "ko": "이제 건강하셔. 이번 한 달은 내가 집에서 움미를 돌봤어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "sehat",
+     "sehat",
+     ""
+    ],
+    [
+     "rawat",
+     "rawat",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Pantas di telepon Ummi bilang, putranya baik dan tampan.",
+   "rd": "빤따스 디 뗄레뽄 움미 빌랑, 뿟라냐 바익 단 땀빤.",
+   "ko": "어쩐지 전화로 움미가 아드님이 착하고 잘생겼다고 하시더라.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "telepon",
+     "telepon",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "putranya",
+     "putra",
+     ""
+    ],
+    [
+     "baik",
+     "baik",
+     ""
+    ],
+    [
+     "tampan",
+     "tampan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Itu Ummi doang yang bilang. Ni, minum dulu jusnya.",
+   "rd": "이뚜 움미 도앙 양 빌랑. 니, 미눔 둘루 주스냐.",
+   "ko": "그건 움미만 하시는 말이야. 자, 주스부터 마셔.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "doang",
+     "doang",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "jusnya",
+     "jus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Makasih. Eh, bapak yang pakai peci itu siapa?",
+   "rd": "마까시흐. 에, 바빡 양 빠까이 쁘찌 이뚜 시아빠?",
+   "ko": "고마워. 어, 모자 쓰신 저 아저씨는 누구셔?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "peci",
+     "peci",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Itu Ustaz Hasan, guru ngaji adikku. Tuh, adikku berangkat sambil dadah ke kamu.",
+   "rd": "이뚜 우스따즈 하산, 구루 은가지 아딕꾸. 뚜흐, 아딕꾸 브랑깟 삼빌 다다흐 끄 까무.",
+   "ko": "Hasan 선생님이야, 내 동생 쿠란 선생님. 저 봐, 동생이 나가면서 너한테 손 흔든다.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "guru",
+     "guru",
+     ""
+    ],
+    [
+     "ngaji",
+     "ngaji",
+     ""
+    ],
+    [
+     "adikku",
+     "adik",
+     ""
+    ],
+    [
+     "berangkat",
+     "berangkat",
+     ""
+    ],
+    [
+     "sambil",
+     "sambil",
+     ""
+    ],
+    [
+     "dadah",
+     "dadah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Dadah, Dik! Lho, kok dia panggil aku kakak ipar?",
+   "rd": "다다흐, 딕! 로, 꼭 디아 빵길 아꾸 까깍 이빠르?",
+   "ko": "잘 가, 얘! 어라, 근데 쟤는 왜 나를 벌써 한 식구처럼 불러?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Dadah",
+     "dadah",
+     ""
+    ],
+    [
+     "panggil",
+     "panggil",
+     ""
+    ],
+    [
+     "kakak",
+     "kakak",
+     ""
+    ],
+    [
+     "ipar",
+     "ipar",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,610 @@
+{
+ "id": "l3_35",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "결국 탕비실 라면",
+ "emoji": "🏠",
+ "scene": "Ayu 와 점심에 뭘 먹을지 못 정하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "고르고 퇴짜 놓다 점심시간이 십 분 남아, 그것만은 싫다던 탕비실 라면으로 끝난다",
+ "expressions": [
+  "Terserah kamu aja",
+  "Jam segini",
+  "Belum gajian",
+  "dompetku lagi tipis",
+  "masa nasi padang lagi",
+  "Habisnya",
+  "ayo cepat"
+ ],
+ "expression_notes": [
+  {
+   "id": "Terserah kamu aja",
+   "ko": "네가 정해, 아무거나 — 결정을 상대에게 넘길 때"
+  },
+  {
+   "id": "Jam segini",
+   "ko": "이 시간엔 — 지금 시간대를 가리킬 때"
+  },
+  {
+   "id": "Belum gajian",
+   "ko": "아직 월급 전이다 — 돈이 없다는 핑계로 자주 쓰는 말"
+  },
+  {
+   "id": "dompetku lagi tipis",
+   "ko": "지갑이 얇다 — 주머니 사정이 안 좋을 때"
+  },
+  {
+   "id": "masa nasi padang lagi",
+   "ko": "또 나시 파당이라고? — masa 로 '설마, 또?' 하고 따질 때"
+  },
+  {
+   "id": "Habisnya",
+   "ko": "그야 ~니까 — 변명하듯 이유를 댈 때"
+  },
+  {
+   "id": "ayo cepat",
+   "ko": "빨리 가자 — 재촉할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "쇼핑·맛집",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, makan siang di mana kita hari ini?",
+   "rd": "{name}, 마깐 시앙 디 마나 끼따 하리 이니?",
+   "ko": "{name}, 오늘 점심 어디서 먹을까?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Terserah kamu aja, aku ikut.",
+   "rd": "뜨르스라흐 까무 아자, 아꾸 이꿋.",
+   "ko": "네가 정해, 난 따라갈게.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Terserah",
+     "serah",
+     ""
+    ],
+    [
+     "ikut",
+     "ikut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Jangan terserah dong, kemarin juga kamu bilang gitu.",
+   "rd": "장안 뜨르스라흐 동, 끄마린 주가 까무 빌랑 기뚜.",
+   "ko": "아무 데나라고 하지 마, 어제도 그랬잖아.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "terserah",
+     "serah",
+     ""
+    ],
+    [
+     "kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Ya udah, bakso di ujung jalan gimana?",
+   "rd": "야 우다흐, 박소 디 우중 잘란 기마나?",
+   "ko": "그럼 길 끝에 있는 박소 어때?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "bakso",
+     "bakso",
+     ""
+    ],
+    [
+     "ujung",
+     "ujung",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jam segini pasti ramai banget, antrenya panjang.",
+   "rd": "잠 스기니 빠스띠 라마이 방읏, 안뜨르냐 빤장.",
+   "ko": "이 시간엔 분명 엄청 붐벼, 줄이 길어.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "segini",
+     "gin",
+     ""
+    ],
+    [
+     "pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "ramai",
+     "ramai",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "antrenya",
+     "antre",
+     ""
+    ],
+    [
+     "panjang",
+     "panjang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kalau restoran sushi yang baru buka?",
+   "rd": "깔라우 르스또란 수스히 양 바루 부까?",
+   "ko": "새로 생긴 초밥집은?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "restoran",
+     "restoran",
+     ""
+    ],
+    [
+     "sushi",
+     "sushi",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "buka",
+     "buka",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Belum gajian, dompetku lagi tipis.",
+   "rd": "블룸 가지안, 돔쁫꾸 라기 띠삐스.",
+   "ko": "아직 월급 전이야, 지갑이 얇아.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "gajian",
+     "gaji",
+     ""
+    ],
+    [
+     "dompetku",
+     "dompet",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "tipis",
+     "tipis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nasi padang? Murah, cepat, kenyang.",
+   "rd": "나시 빠당? 무라흐, 쯔빳, 끄냥.",
+   "ko": "나시 파당은? 싸고 빠르고 든든하잖아.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "padang",
+     "padang",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "kenyang",
+     "kenyang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kemarin udah, masa nasi padang lagi?",
+   "rd": "끄마린 우다흐, 마사 나시 빠당 라기?",
+   "ko": "어제 먹었잖아, 또 나시 파당이야?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "masa",
+     "masa",
+     ""
+    ],
+    [
+     "nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "padang",
+     "padang",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aku sampai bikin daftar, lho, semuanya kamu tolak.",
+   "rd": "아꾸 삼빠이 비낀 다프따르, 로, 스무아냐 까무 똘락.",
+   "ko": "내가 목록까지 만들었는데, 네가 다 퇴짜 놨어.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "bikin",
+     "bikin",
+     ""
+    ],
+    [
+     "daftar",
+     "daftar",
+     ""
+    ],
+    [
+     "semuanya",
+     "semua",
+     ""
+    ],
+    [
+     "tolak",
+     "tolak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Habisnya aku bingung, semuanya pengin.",
+   "rd": "하비스냐 아꾸 빙웅, 스무아냐 쁭인.",
+   "ko": "그야 나도 모르겠는걸, 다 먹고 싶단 말이야.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Habisnya",
+     "habis",
+     ""
+    ],
+    [
+     "bingung",
+     "bingung",
+     ""
+    ],
+    [
+     "semuanya",
+     "semua",
+     ""
+    ],
+    [
+     "pengin",
+     "pengin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Oke, sekarang aku culik kamu ke tempat pilihanku.",
+   "rd": "오께, 스까랑 아꾸 쭐릭 까무 끄 뜸빳 삘리한꾸.",
+   "ko": "좋아, 이제 내가 고른 데로 널 납치할 거야.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "culik",
+     "culik",
+     ""
+    ],
+    [
+     "tempat",
+     "tempat",
+     ""
+    ],
+    [
+     "pilihanku",
+     "pilih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Boleh, asal bukan mi instan di pantry.",
+   "rd": "볼레흐, 아살 부깐 미 인스딴 디 빤뜨르으.",
+   "ko": "좋아, 탕비실 라면만 아니면.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "asal",
+     "asal",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "mi",
+     "mi",
+     ""
+    ],
+    [
+     "instan",
+     "instan",
+     ""
+    ],
+    [
+     "pantry",
+     "pantry",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Eh, lihat jam deh, istirahatnya tinggal sepuluh menit.",
+   "rd": "에, 리핫 잠 데흐, 이스띠라핫냐 띵갈 스뿔루흐 므닛.",
+   "ko": "어, 시계 좀 봐, 점심시간 십 분 남았어.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "istirahatnya",
+     "istirahat",
+     ""
+    ],
+    [
+     "tinggal",
+     "tinggal",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Ya ampun, jadi kita makan apa?",
+   "rd": "야 암뿐, 자디 끼따 마깐 아빠?",
+   "ko": "세상에, 그럼 우리 뭐 먹어?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ampun",
+     "ampun",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Mi instan di pantry, ayo cepat.",
+   "rd": "미 인스딴 디 빤뜨르으, 아요 쯔빳.",
+   "ko": "탕비실 라면이지, 빨리 가자.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Mi",
+     "mi",
+     ""
+    ],
+    [
+     "instan",
+     "instan",
+     ""
+    ],
+    [
+     "pantry",
+     "pantry",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

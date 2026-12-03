@@ -1,0 +1,519 @@
+{
+ "id": "l3_23",
+ "free": false,
+ "island": "work",
+ "kind": "short",
+ "title": "뒷장이 있었다고?",
+ "emoji": "💼",
+ "scene": "시험이 끝나고 Dimas 와 답을 맞춰 보는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "답이 척척 맞아 얼싸안았는데 디마스는 배점 삼십 퍼센트짜리 뒷장을 통째로 못 봤다",
+ "expressions": [
+  "kompak banget",
+  "jangan senang dulu",
+  "aman lah kita",
+  "Memangnya ada",
+  "Ya ampun",
+  "pantas aku selesai paling cepat"
+ ],
+ "expression_notes": [
+  {
+   "id": "kompak banget",
+   "ko": "완전 잘 맞는다, 손발이 척척 — 생각이나 행동이 딱 맞을 때"
+  },
+  {
+   "id": "jangan senang dulu",
+   "ko": "좋아하긴 아직 일러 — 섣불리 기뻐하는 상대를 말릴 때"
+  },
+  {
+   "id": "aman lah kita",
+   "ko": "우린 안전하지 — 걱정할 것 없다고 장담할 때"
+  },
+  {
+   "id": "Memangnya ada",
+   "ko": "~가 있기는 했어? — 몰랐던 사실에 놀라 되물을 때"
+  },
+  {
+   "id": "Ya ampun",
+   "ko": "세상에, 맙소사 — 놀라거나 기가 막힐 때"
+  },
+  {
+   "id": "pantas aku selesai paling cepat",
+   "ko": "어쩐지 내가 제일 먼저 끝났더라 — pantas 로 '어쩐지' 하고 뒤늦게 깨달을 때"
+  }
+ ],
+ "region": "R3",
+ "part": "학교·일",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, nomor satu kamu jawab apa?",
+   "rd": "{name}, 노모르 사뚜 까무 자왑 아빠?",
+   "ko": "{name}, 1번 뭐라고 했어?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "nomor",
+     "nomor",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "jawab",
+     "jawab",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Bumi mengelilingi matahari, jawabannya B, kan?",
+   "rd": "부미 믕을릴링이 마따하리, 자와반냐 브, 깐?",
+   "ko": "지구가 태양 주위를 돈다, 답 B 맞지?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bumi",
+     "bumi",
+     ""
+    ],
+    [
+     "mengelilingi",
+     "keliling",
+     ""
+    ],
+    [
+     "matahari",
+     "matahari",
+     ""
+    ],
+    [
+     "jawabannya",
+     "jawab",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Sama! Kalau nomor lima, yang soal tekanan udara?",
+   "rd": "사마! 깔라우 노모르 리마, 양 소알 뜨까난 우다라?",
+   "ko": "나도! 5번은, 기압 문제?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "nomor",
+     "nomor",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "soal",
+     "soal",
+     ""
+    ],
+    [
+     "tekanan",
+     "tekan",
+     ""
+    ],
+    [
+     "udara",
+     "udara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aku pilih C, kamu juga?",
+   "rd": "아꾸 삘리흐 쯔, 까무 주가?",
+   "ko": "난 C 골랐어, 너도?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pilih",
+     "pilih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "C juga! Wah, kita kompak banget hari ini.",
+   "rd": "쯔 주가! 와, 끼따 꼼빡 방읏 하리 이니.",
+   "ko": "나도 C! 와, 우리 오늘 완전 잘 맞네.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "kompak",
+     "kompak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Berarti misi lulus bareng kita berhasil, dong.",
+   "rd": "브라르띠 미시 룰루스 바릉 끼따 브르하실, 동.",
+   "ko": "그럼 우리 같이 통과하기 미션은 성공이네.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Berarti",
+     "arti",
+     ""
+    ],
+    [
+     "misi",
+     "misi",
+     ""
+    ],
+    [
+     "lulus",
+     "lulus",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ],
+    [
+     "berhasil",
+     "hasil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sini, aku peluk dulu, teman seperjuanganku!",
+   "rd": "시니, 아꾸 쁠룩 둘루, 뜨만 스쁘르주앙안꾸!",
+   "ko": "이리 와, 한번 안아 보자, 내 전우여!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "peluk",
+     "peluk",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "teman",
+     "teman",
+     ""
+    ],
+    [
+     "seperjuanganku",
+     "juang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh, jangan senang dulu, syarat lulusnya berapa sih?",
+   "rd": "에, 장안 스낭 둘루, 샤랏 룰루스냐 브라빠 시흐?",
+   "ko": "야, 좋아하긴 아직 일러, 합격 기준이 몇 점이야?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "senang",
+     "senang",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "syarat",
+     "syarat",
+     ""
+    ],
+    [
+     "lulusnya",
+     "lulus",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Minimal tujuh puluh, aman lah kita.",
+   "rd": "미니말 뚜주흐 뿔루흐, 아만 라흐 끼따.",
+   "ko": "최소 칠십 점, 우린 안전하지.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Minimal",
+     "minimal",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "aman",
+     "aman",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Terus esai di halaman belakang kamu tulis apa?",
+   "rd": "뜨루스 으사이 디 할라만 블라깡 까무 뚤리스 아빠?",
+   "ko": "그럼 뒷장 서술형은 뭐라고 썼어?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "esai",
+     "esai",
+     ""
+    ],
+    [
+     "halaman",
+     "halaman",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ],
+    [
+     "tulis",
+     "tulis",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Halaman belakang? Memangnya ada halaman belakang?",
+   "rd": "할라만 블라깡? 므망냐 아다 할라만 블라깡?",
+   "ko": "뒷장? 뒷장이 있었다고?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Halaman",
+     "halaman",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ada, nilainya tiga puluh persen, Dimas.",
+   "rd": "아다, 닐라이냐 띠가 뿔루흐 쁘르슨, 디마스.",
+   "ko": "있었지, 배점이 삼십 퍼센트야, Dimas.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "nilainya",
+     "nilai",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "persen",
+     "persen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Ya ampun, pantas aku selesai paling cepat.",
+   "rd": "야 암뿐, 빤따스 아꾸 슬르사이 빨링 쯔빳.",
+   "ko": "세상에, 어쩐지 내가 제일 먼저 끝났더라.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "ampun",
+     "ampun",
+     ""
+    ],
+    [
+     "pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "selesai",
+     "selesai",
+     ""
+    ],
+    [
+     "paling",
+     "paling",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Pelukannya aku kembalikan, ya, buat menghibur.",
+   "rd": "쁠루깐냐 아꾸 끔발리깐, 야, 부앗 믕히부르.",
+   "ko": "아까 그 포옹 돌려줄게, 위로하는 셈 치고.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Pelukannya",
+     "peluk",
+     ""
+    ],
+    [
+     "kembalikan",
+     "kembali",
+     ""
+    ],
+    [
+     "menghibur",
+     "hibur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Peluk yang lama, aku butuh.",
+   "rd": "쁠룩 양 라마, 아꾸 부뚜흐.",
+   "ko": "오래 안아 줘, 나 지금 필요해.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Peluk",
+     "peluk",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
+     ""
+    ],
+    [
+     "butuh",
+     "butuh",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

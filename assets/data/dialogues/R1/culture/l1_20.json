@@ -1,0 +1,277 @@
+{
+ "id": "l1_20",
+ "free": true,
+ "island": "culture",
+ "kind": "short",
+ "title": "슬픈 노래 취향",
+ "emoji": "🎬",
+ "scene": "Nadia 와 좋아하는 음악을 서로 묻는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "슬픈 노래만 듣길래 실연했나 했더니 애인도 없이 그냥 취향이다",
+ "expressions": [
+  "yang kayak apa",
+  "habis putus",
+  "Aku jadi mau coba juga"
+ ],
+ "expression_notes": [
+  {
+   "id": "yang kayak apa",
+   "ko": "어떤 (종류의) — 취향을 물을 때"
+  },
+  {
+   "id": "habis putus",
+   "ko": "막 헤어진 — 「habis + 동사」로 '막 ~하고 나서'"
+  },
+  {
+   "id": "Aku jadi mau coba juga",
+   "ko": "나도 해 보고 싶어졌어 — 상대 말에 끌릴 때"
+  }
+ ],
+ "region": "R1",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia suka lagu yang kayak apa?",
+   "rd": "나디아 수까 라구 양 까약 아빠?",
+   "ko": "Nadia 는 어떤 노래 좋아해?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "lagu",
+     "lagu",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Aku suka lagu galau, yang sedih-sedih.",
+   "rd": "아꾸 수까 라구 갈라우, 양 스디흐-스디흐.",
+   "ko": "난 우울한 노래, 슬픈 게 좋아.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "lagu",
+     "lagu",
+     ""
+    ],
+    [
+     "galau",
+     "galau",
+     ""
+    ],
+    [
+     "sedih-sedih",
+     "sedih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Lho, kamu habis putus sama pacar?",
+   "rd": "로, 까무 하비스 뿌뚜스 사마 빠짜르?",
+   "ko": "어, 너 애인이랑 헤어졌어?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "habis",
+     "habis",
+     ""
+    ],
+    [
+     "putus",
+     "putus",
+     ""
+    ],
+    [
+     "pacar",
+     "pacar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Pacar aja nggak punya, kok.",
+   "rd": "빠짜르 아자 응각 뿌냐, 꼭.",
+   "ko": "애인 자체가 없는데 뭐.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Pacar",
+     "pacar",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "punya",
+     "punya",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Terus kenapa dengar lagu sedih?",
+   "rd": "뜨루스 끄나빠 등아르 라구 스디흐?",
+   "ko": "그럼 왜 슬픈 노래를 들어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "dengar",
+     "dengar",
+     ""
+    ],
+    [
+     "lagu",
+     "lagu",
+     ""
+    ],
+    [
+     "sedih",
+     "sedih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Enak didengar sambil minum teh hangat.",
+   "rd": "에낙 디등아르 삼빌 미눔 떼흐 항앗.",
+   "ko": "따뜻한 차 마시면서 들으면 좋거든.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Enak",
+     "enak",
+     ""
+    ],
+    [
+     "didengar",
+     "dengar",
+     ""
+    ],
+    [
+     "sambil",
+     "sambil",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "teh",
+     "teh",
+     ""
+    ],
+    [
+     "hangat",
+     "hangat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aku jadi mau coba juga.",
+   "rd": "아꾸 자디 마우 쪼바 주가.",
+   "ko": "나도 한번 들어 보고 싶네.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "coba",
+     "coba",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Siapin tisu dulu ya.",
+   "rd": "시아삔 띠수 둘루 야.",
+   "ko": "휴지부터 준비해.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Siapin",
+     "siapin",
+     ""
+    ],
+    [
+     "tisu",
+     "tisu",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,272 @@
+{
+ "id": "l1_15",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "중요한 건 따로 있어",
+ "emoji": "🤝",
+ "scene": "Ayu 와 어디서 만날지 장소를 정하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "가 보지도 않은 카페를 자랑하다 걱정하는 Ayu 에게 「네가 있는 게 중요하지」",
+ "expressions": [
+  "ketemu di mana",
+  "Belum sih",
+  "Yang penting"
+ ],
+ "expression_notes": [
+  {
+   "id": "ketemu di mana",
+   "ko": "어디서 볼까 — 만날 곳을 정할 때"
+  },
+  {
+   "id": "Belum sih",
+   "ko": "아직은 아닌데 — 안 해 봤다고 멋쩍게 털어놓을 때"
+  },
+  {
+   "id": "Yang penting",
+   "ko": "중요한 건 — 정말 중요한 게 뭔지 짚을 때"
+  }
+ ],
+ "region": "R1",
+ "part": "약속",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, besok malam ketemu di mana?",
+   "rd": "아유, 베속 말람 끄뜨무 디 마나?",
+   "ko": "Ayu, 내일 저녁에 어디서 볼까?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "besok",
+     "besok",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Di kafe dekat stasiun, lantai tiga.",
+   "rd": "디 까페 드깟 스따시운, 란따이 띠가.",
+   "ko": "역 근처 카페, 삼 층에서.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kafe",
+     "kafe",
+     ""
+    ],
+    [
+     "dekat",
+     "dekat",
+     ""
+    ],
+    [
+     "stasiun",
+     "stasiun",
+     ""
+    ],
+    [
+     "lantai",
+     "lantai",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Yang di atas toko buku itu?",
+   "rd": "양 디 아따스 또꼬 부꾸 이뚜?",
+   "ko": "그 서점 위에 있는 데?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "atas",
+     "atas",
+     ""
+    ],
+    [
+     "toko",
+     "toko",
+     ""
+    ],
+    [
+     "buku",
+     "buku",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Iya. Kopinya paling enak sedunia.",
+   "rd": "이야. 꼬삐냐 빨링 에낙 스두니아.",
+   "ko": "응. 거기 커피가 세상에서 제일 맛있어.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "paling",
+     "paling",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "sedunia",
+     "dunia",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Jangan bohong, kamu pernah ke sana?",
+   "rd": "장안 보홍, 까무 쁘르나흐 끄 사나?",
+   "ko": "거짓말하지 마, 가 본 적 있어?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "bohong",
+     "bohong",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Belum sih, cuma lihat fotonya.",
+   "rd": "블룸 시흐, 쭈마 리핫 포또냐.",
+   "ko": "아직은 아니고, 사진만 봤어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "fotonya",
+     "foto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kalau kopinya nggak enak, gimana?",
+   "rd": "깔라우 꼬삐냐 응각 에낙, 기마나?",
+   "ko": "커피가 맛없으면 어떡하지?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "kopinya",
+     "kopi",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nggak penting. Yang penting ada kamu.",
+   "rd": "응각 쁜띵. 양 쁜띵 아다 까무.",
+   "ko": "상관없어. 네가 있는 게 중요하지.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "penting",
+     "penting",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

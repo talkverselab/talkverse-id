@@ -1,0 +1,436 @@
+{
+ "id": "l2_17",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "내 친구 생일 선물",
+ "emoji": "💘",
+ "scene": "Ayu 생일 선물을 고르려고 슬쩍 떠보는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "\"친구 생일\"이 자기 생일과 똑같은 걸 다 알면서, 선물은 너면 된다고 답하는 Ayu.",
+ "expressions": [
+  "Kok tiba-tiba",
+  "Cuma penasaran aja",
+  "Serius dong",
+  "Buat siapa sih",
+  "Kebetulan aja"
+ ],
+ "expression_notes": [
+  {
+   "id": "Kok tiba-tiba",
+   "ko": "왜 갑자기 — 뜬금없는 질문을 받았을 때"
+  },
+  {
+   "id": "Cuma penasaran aja",
+   "ko": "그냥 궁금해서 — 속셈을 감추며 둘러댈 때"
+  },
+  {
+   "id": "Serius dong",
+   "ko": "진지하게 좀 해 — 장난으로 받는 상대에게"
+  },
+  {
+   "id": "Buat siapa sih",
+   "ko": "누구 줄 건데 — 받는 사람을 캐물을 때"
+  },
+  {
+   "id": "Kebetulan aja",
+   "ko": "그냥 우연이야 — 들킬 것 같을 때 하는 변명"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, kalau dikasih hadiah, kamu sukanya apa?",
+   "rd": "아유, 깔라우 디까시흐 하디아흐, 까무 수까냐 아빠?",
+   "ko": "Ayu, 넌 선물 받는다면 뭐가 좋아?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "dikasih",
+     "kasih",
+     ""
+    ],
+    [
+     "hadiah",
+     "hadiah",
+     ""
+    ],
+    [
+     "sukanya",
+     "suka",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kok tiba-tiba? Ada apa nih?",
+   "rd": "꼭 띠바-띠바? 아다 아빠 니흐?",
+   "ko": "왜 갑자기? 무슨 일인데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "tiba-tiba",
+     "tiba",
+     ""
+    ],
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Nggak ada apa-apa. Cuma penasaran aja.",
+   "rd": "응각 아다 아빠-아빠. 쭈마 쁘나사란 아자.",
+   "ko": "아무 일도 아니야. 그냥 궁금해서.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "penasaran",
+     "penasaran",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Hmm, ayam goreng sih nggak pernah aku tolak.",
+   "rd": "흐므므, 아얌 고렝 시흐 응각 쁘르나흐 아꾸 똘락.",
+   "ko": "음, 프라이드치킨은 내가 거절한 적이 없지.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "tolak",
+     "tolak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Serius dong! Masa hadiahnya ayam goreng?",
+   "rd": "스리우스 동! 마사 하디아흐냐 아얌 고렝?",
+   "ko": "진지하게 좀! 선물이 치킨이 뭐야?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "hadiahnya",
+     "hadiah",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Kadang hadiah kecil pun aku udah senang.",
+   "rd": "까당 하디아흐 끄찔 뿐 아꾸 우다흐 스낭.",
+   "ko": "가끔은 작은 선물만 받아도 난 좋아.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Kadang",
+     "kadang",
+     ""
+    ],
+    [
+     "hadiah",
+     "hadiah",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "senang",
+     "senang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kalau gelang gimana? Atau tas? Atau bunga?",
+   "rd": "깔라우 글랑 기마나? 아따우 따스? 아따우 붕아?",
+   "ko": "팔찌는 어때? 아니면 가방? 아니면 꽃?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "gelang",
+     "gelang",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "tas",
+     "tas",
+     ""
+    ],
+    [
+     "bunga",
+     "bunga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Wah, idenya banyak banget. Buat siapa sih?",
+   "rd": "와, 이드냐 바냑 방읏. 부앗 시아빠 시흐?",
+   "ko": "와, 아이디어 엄청 많네. 누구 줄 건데?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "idenya",
+     "ide",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Buat... temanku. Ulang tahunnya dua puluh Mei.",
+   "rd": "부앗... 뜨만꾸. 울랑 따훈냐 두아 뿔루흐 므이.",
+   "ko": "그게... 내 친구. 생일이 오월 이십 일이야.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "temanku",
+     "teman",
+     ""
+    ],
+    [
+     "tahunnya",
+     "tahun",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Lho, kok sama kayak ulang tahunku?",
+   "rd": "로, 꼭 사마 까약 울랑 따훈꾸?",
+   "ko": "어, 왜 내 생일이랑 똑같아?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "ulang",
+     "ulang",
+     ""
+    ],
+    [
+     "tahunku",
+     "tahun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kebetulan aja! Demi teman, aku harus serius.",
+   "rd": "끄브뚤란 아자! 드미 뜨만, 아꾸 하루스 스리우스.",
+   "ko": "우연이야! 친구를 위해서 진지하게 골라야 해.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Kebetulan",
+     "betul",
+     ""
+    ],
+    [
+     "teman",
+     "teman",
+     ""
+    ],
+    [
+     "harus",
+     "harus",
+     ""
+    ],
+    [
+     "serius",
+     "serius",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Bilang temanmu, hadiahnya kamu aja. Tambah ayam goreng.",
+   "rd": "빌랑 뜨만무, 하디아흐냐 까무 아자. 땀바흐 아얌 고렝.",
+   "ko": "네 친구한테 전해, 선물은 너면 된대. 치킨도 추가하고.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "temanmu",
+     "teman",
+     ""
+    ],
+    [
+     "hadiahnya",
+     "hadiah",
+     ""
+    ],
+    [
+     "Tambah",
+     "tambah",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

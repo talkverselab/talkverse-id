@@ -1,0 +1,421 @@
+{
+ "id": "l2_28",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "시계가 두 개인 사람",
+ "emoji": "💘",
+ "scene": "시차 때문에 엇갈리는 Dimas 와의 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "엇갈리는 시차 속에서 Dimas 의 폰에는 A 의 시간을 가리키는 시계가 하나 더 있다.",
+ "expressions": [
+  "tengah malam",
+  "Sumpah",
+  "Iya sih",
+  "Coba bayangin",
+  "Terus kita ngapain"
+ ],
+ "expression_notes": [
+  {
+   "id": "tengah malam",
+   "ko": "한밤중 — 밤 열두 시 무렵을 말할 때"
+  },
+  {
+   "id": "Sumpah",
+   "ko": "진짜야? — 믿기지 않아 되물을 때"
+  },
+  {
+   "id": "Iya sih",
+   "ko": "그렇긴 해 — 상대 말을 수긍할 때"
+  },
+  {
+   "id": "Coba bayangin",
+   "ko": "상상해 봐 — 가정해 보자고 할 때"
+  },
+  {
+   "id": "Terus kita ngapain",
+   "ko": "그럼 우리 뭐 해 — 다음 얘기를 재촉할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "멀리서",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, kamu belum tidur? Di sana kan tengah malam.",
+   "rd": "디마스, 까무 블룸 띠두르? 디 사나 깐 뜽아흐 말람.",
+   "ko": "Dimas, 아직 안 잤어? 거긴 한밤중이잖아.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Belum. Aku sengaja nungguin kamu bangun.",
+   "rd": "블룸. 아꾸 승아자 눙구인 까무 방운.",
+   "ko": "아직. 네가 일어날 때까지 일부러 기다렸어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "sengaja",
+     "sengaja",
+     ""
+    ],
+    [
+     "nungguin",
+     "nungguin",
+     ""
+    ],
+    [
+     "bangun",
+     "bangun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Sumpah? Besok kamu kerja pagi, lho.",
+   "rd": "숨빠흐? 베속 까무 끄르자 빠기, 로.",
+   "ko": "진짜? 너 내일 아침에 출근이잖아.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Sumpah",
+     "sumpah",
+     ""
+    ],
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nggak apa-apa. Kalau nggak gini, kita selisih terus.",
+   "rd": "응각 아빠-아빠. 깔라우 응각 기니, 끼따 슬리시흐 뜨루스.",
+   "ko": "괜찮아. 이렇게 안 하면 우리 계속 엇갈리잖아.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "gini",
+     "gini",
+     ""
+    ],
+    [
+     "selisih",
+     "selisih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Iya sih. Kemarin aku balas, kamu udah tidur.",
+   "rd": "이야 시흐. 끄마린 아꾸 발라스, 까무 우다흐 띠두르.",
+   "ko": "그렇긴 해. 어제도 내가 답했을 땐 넌 벌써 자고 있었지.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "Kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "balas",
+     "balas",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aku kecewa sama jam, bukan sama kamu.",
+   "rd": "아꾸 끄쯔와 사마 잠, 부깐 사마 까무.",
+   "ko": "내가 속상한 건 시계지, 네가 아니야.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "kecewa",
+     "kecewa",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aku juga sedih. Rasanya kita dipisah laut dan waktu.",
+   "rd": "아꾸 주가 스디흐. 라사냐 끼따 디삐사흐 라웃 단 왁뚜.",
+   "ko": "나도 속상해. 바다랑 시간이 우릴 갈라놓은 것 같아.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "sedih",
+     "sedih",
+     ""
+    ],
+    [
+     "dipisah",
+     "pisah",
+     ""
+    ],
+    [
+     "laut",
+     "laut",
+     ""
+    ],
+    [
+     "waktu",
+     "waktu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Coba bayangin, misalnya sekarang aku di sebelah kamu.",
+   "rd": "쪼바 바양인, 미살냐 스까랑 아꾸 디 스블라흐 까무.",
+   "ko": "상상해 봐, 이를테면 지금 내가 네 옆에 있다고.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Coba",
+     "coba",
+     ""
+    ],
+    [
+     "bayangin",
+     "bayangin",
+     ""
+    ],
+    [
+     "misalnya",
+     "misal",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "sebelah",
+     "belah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Terus kita ngapain kalau gitu?",
+   "rd": "뜨루스 끼따 은가빠인 깔라우 기뚜?",
+   "ko": "그러면 우리 뭐 하는데?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ngapain",
+     "ngapain",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Sarapan bareng. Eh, buat aku sih makan tengah malam.",
+   "rd": "사라빤 바릉. 에, 부앗 아꾸 시흐 마깐 뜽아흐 말람.",
+   "ko": "같이 아침 먹지. 아, 나한테는 야식이겠네.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Sarapan",
+     "sarap",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "tengah",
+     "tengah",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aneh ya, pagiku itu malam kamu.",
+   "rd": "아느흐 야, 빠기꾸 이뚜 말람 까무.",
+   "ko": "신기해, 내 아침이 네 밤이라니.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Aneh",
+     "aneh",
+     ""
+    ],
+    [
+     "pagiku",
+     "pagi",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Makanya di ponselku ada dua jam. Satunya jam kamu.",
+   "rd": "마까냐 디 뽄슬꾸 아다 두아 잠. 사뚜냐 잠 까무.",
+   "ko": "그래서 내 폰에는 시계가 두 개야. 하나는 네 시간.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "ponselku",
+     "ponselku",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

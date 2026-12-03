@@ -1,0 +1,232 @@
+{
+ "id": "l1_17",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "뒤를 봐",
+ "emoji": "🤝",
+ "scene": "약속 장소에 도착했는데 Dimas 가 안 보여서 보내는 문자",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "안 보인다고 찾던 Dimas 가 바로 뒤에서 지켜보고 있었다",
+ "expressions": [
+  "aku udah sampai",
+  "Kok kamu tahu?",
+  "Coba lihat"
+ ],
+ "expression_notes": [
+  {
+   "id": "aku udah sampai",
+   "ko": "나 도착했어 — 약속 장소에 닿았다고 알릴 때"
+  },
+  {
+   "id": "Kok kamu tahu?",
+   "ko": "어떻게 알았어? — 상대가 뜻밖에 알고 있을 때"
+  },
+  {
+   "id": "Coba lihat",
+   "ko": "한번 봐 봐 — 「coba + 동사」로 부드럽게 시킬 때"
+  }
+ ],
+ "region": "R1",
+ "part": "약속",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, aku udah sampai. Kamu di mana?",
+   "rd": "디마스, 아꾸 우다흐 삼빠이. 까무 디 마나?",
+   "ko": "Dimas, 나 도착했어. 넌 어디야?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Tenang, aku juga udah di sini.",
+   "rd": "뜨낭, 아꾸 주가 우다흐 디 시니.",
+   "ko": "걱정 마, 나도 벌써 와 있어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Di mana? Aku di dekat air mancur.",
+   "rd": "디 마나? 아꾸 디 드깟 아이르 만쭈르.",
+   "ko": "어디? 난 분수대 근처야.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "dekat",
+     "dekat",
+     ""
+    ],
+    [
+     "air",
+     "air",
+     ""
+    ],
+    [
+     "mancur",
+     "mancur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kamu pakai jaket biru, kan?",
+   "rd": "까무 빠까이 자끗 비루, 깐?",
+   "ko": "너 파란 재킷 입었지?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "jaket",
+     "jaket",
+     ""
+    ],
+    [
+     "biru",
+     "biru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Iya. Kok kamu tahu?",
+   "rd": "이야. 꼭 까무 따후?",
+   "ko": "응. 어떻게 알았어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Kamu kayak orang hilang, lho.",
+   "rd": "까무 까약 오랑 힐랑, 로.",
+   "ko": "너 꼭 길 잃은 사람 같아.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "hilang",
+     "hilang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kamu ngapain sih? Cepat ke sini!",
+   "rd": "까무 은가빠인 시흐? 쯔빳 끄 시니!",
+   "ko": "너 뭐 하는 거야? 빨리 이리 와!",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "ngapain",
+     "ngapain",
+     ""
+    ],
+    [
+     "Cepat",
+     "cepat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Coba lihat ke belakang.",
+   "rd": "쪼바 리핫 끄 블라깡.",
+   "ko": "뒤를 한번 봐 봐.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Coba",
+     "coba",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

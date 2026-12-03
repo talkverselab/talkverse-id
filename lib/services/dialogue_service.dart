@@ -248,7 +248,12 @@ class DialogueService {
           emoji: m['emoji'] as String? ?? '💬',
           scene: m['scene'] as String? ?? '',
           speakers: sp,
-          genders: {for (final e in sp.entries) if (_voice.containsKey(e.value)) e.key: _voice[e.value]!},
+          genders: {
+            for (final e in sp.entries)
+              if (_voice.containsKey(e.value)) e.key: _voice[e.value]!,
+            // 편 파일이 정한 성별(점원·기사처럼 고정 인물이 아닌 상대)
+            for (final e in ((m['genders'] as Map?) ?? const {}).entries) e.key.toString(): e.value.toString(),
+          },
           expressions: (m['expressions'] as List?)?.cast<String>() ?? const [],
           turns: turns,
         ));

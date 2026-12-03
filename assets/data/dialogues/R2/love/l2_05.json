@@ -1,0 +1,456 @@
+{
+ "id": "l2_05",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "일곱 번 썼다 지운 답장",
+ "emoji": "💘",
+ "scene": "Ayu 가 보낸 셀카에 뭐라고 답할지 망설이다 보낸 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "읽씹이 아니라 \"예쁘다\"를 일곱 번 썼다 지운 거였고, Ayu 는 그 말을 저장해 버린다.",
+ "expressions": [
+  "cuma dibaca doang",
+  "bingung mau balas apa",
+  "Entah ya",
+  "Jangan banyak alasan",
+  "Nah, gitu dong"
+ ],
+ "expression_notes": [
+  {
+   "id": "cuma dibaca doang",
+   "ko": "읽기만 하고 말다 — 답장이 없을 때 서운해하며 하는 말"
+  },
+  {
+   "id": "bingung mau balas apa",
+   "ko": "뭐라고 답할지 모르겠다 — 답이 늦은 까닭을 말할 때"
+  },
+  {
+   "id": "Entah ya",
+   "ko": "글쎄 — 딱 잘라 말하기 어려울 때"
+  },
+  {
+   "id": "Jangan banyak alasan",
+   "ko": "핑계 대지 마 — 둘러대는 사람을 몰아붙일 때"
+  },
+  {
+   "id": "Nah, gitu dong",
+   "ko": "그래, 그래야지 — 바라던 말이나 행동이 나왔을 때"
+  }
+ ],
+ "region": "R2",
+ "part": "설렘",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, kok fotoku cuma dibaca doang?",
+   "rd": "{name}, 꼭 포또꾸 쭈마 디바짜 도앙?",
+   "ko": "{name}, 왜 내 사진 읽기만 하고 말아?",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "fotoku",
+     "foto",
+     ""
+    ],
+    [
+     "dibaca",
+     "baca",
+     ""
+    ],
+    [
+     "doang",
+     "doang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Maaf, aku bingung mau balas apa.",
+   "rd": "마아프, 아꾸 빙웅 마우 발라스 아빠.",
+   "ko": "미안, 뭐라고 답할지 몰라서.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "bingung",
+     "bingung",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "balas",
+     "balas",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Bingung kenapa? Fotonya jelek ya?",
+   "rd": "빙웅 끄나빠? 포또냐 즐륵 야?",
+   "ko": "뭘 몰라? 사진이 별로야?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Bingung",
+     "bingung",
+     ""
+    ],
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "jelek",
+     "jelek",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bukan! Aku udah ngetik tujuh kali, terus kuhapus lagi.",
+   "rd": "부깐! 아꾸 우다흐 은그띡 뚜주흐 깔리, 뜨루스 꾸하뿌스 라기.",
+   "ko": "아니야! 일곱 번이나 썼다가 다 지웠어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "ngetik",
+     "ngetik",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "kuhapus",
+     "kuhapus",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Tujuh kali? Emang pesannya panjang banget ya?",
+   "rd": "뚜주흐 깔리? 으망 쁘산냐 빤장 방읏 야?",
+   "ko": "일곱 번? 그렇게 긴 말을 쓰려던 거야?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "pesannya",
+     "pesan",
+     ""
+    ],
+    [
+     "panjang",
+     "panjang",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Entah ya... Awalnya cuma mau bilang lucu.",
+   "rd": "은따흐 야... 아왈냐 쭈마 마우 빌랑 루쭈.",
+   "ko": "글쎄... 처음엔 그냥 귀엽다고 하려고 했어.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Entah",
+     "entah",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "lucu",
+     "lucu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Lucu doang? Padahal rambutku udah kuatur lama, lho.",
+   "rd": "루쭈 도앙? 빠다할 람붓꾸 우다흐 꾸아뚜르 라마, 로.",
+   "ko": "귀엽다가 끝? 머리 만지는 데 한참 걸렸는데.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Lucu",
+     "lucu",
+     ""
+    ],
+    [
+     "doang",
+     "doang",
+     ""
+    ],
+    [
+     "rambutku",
+     "rambut",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "kuatur",
+     "kuatur",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Terus aku ngetik cantik, tapi takut kamu kaget.",
+   "rd": "뜨루스 아꾸 은그띡 짠띡, 따삐 따꿋 까무 까긋.",
+   "ko": "그다음엔 예쁘다고 썼는데, 네가 놀랄까 봐.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ngetik",
+     "ngetik",
+     ""
+    ],
+    [
+     "cantik",
+     "cantik",
+     ""
+    ],
+    [
+     "takut",
+     "takut",
+     ""
+    ],
+    [
+     "kaget",
+     "kaget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jangan banyak alasan. Lapor yang jujur, sekarang!",
+   "rd": "장안 바냑 알라산. 라뽀르 양 주주르, 스까랑!",
+   "ko": "핑계 대지 말고 솔직하게 보고해, 지금 당장!",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "alasan",
+     "alas",
+     ""
+    ],
+    [
+     "Lapor",
+     "lapor",
+     ""
+    ],
+    [
+     "jujur",
+     "jujur",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Celaka... Oke. Kamu cantik banget, kayak bintang.",
+   "rd": "쯜라까... 오께. 까무 짠띡 방읏, 까약 빈땅.",
+   "ko": "큰일 났네... 알았어. 너 진짜 예뻐, 별 같아.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Celaka",
+     "celaka",
+     ""
+    ],
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "cantik",
+     "cantik",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "bintang",
+     "bintang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Nah, gitu dong. Pesan ini aku simpan ya.",
+   "rd": "나흐, 기뚜 동. 쁘산 이니 아꾸 심빤 야.",
+   "ko": "그래, 그렇게 말해야지. 이 메시지 저장해 둔다.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "Pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "simpan",
+     "simpan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Aduh, jangan disimpan dong, aku malu!",
+   "rd": "아두흐, 장안 디심빤 동, 아꾸 말루!",
+   "ko": "아, 저장하지 마, 창피하단 말이야!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "disimpan",
+     "simpan",
+     ""
+    ],
+    [
+     "malu",
+     "malu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

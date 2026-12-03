@@ -1,0 +1,252 @@
+{
+ "id": "l1_32",
+ "free": false,
+ "island": "study",
+ "kind": "short",
+ "title": "잘못 보낸 보고 싶어",
+ "emoji": "🎓",
+ "scene": "Nadia 에게 낱말 뜻을 물어보는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "뜻을 물어본 「kangen」은 어제 Nadia 가 보낸 말, 잘못 보냈다며 허둥댄다",
+ "expressions": [
+  "artinya apa",
+  "salah kirim",
+  "Emang harusnya buat siapa?"
+ ],
+ "expression_notes": [
+  {
+   "id": "artinya apa",
+   "ko": "무슨 뜻이야 — 낱말 뜻을 물을 때"
+  },
+  {
+   "id": "salah kirim",
+   "ko": "잘못 보냈어 — 메시지를 엉뚱한 사람에게 보냈을 때"
+  },
+  {
+   "id": "Emang harusnya buat siapa?",
+   "ko": "원래 누구한테 보내려던 건데? — 상대의 변명을 캐물을 때"
+  }
+ ],
+ "region": "R1",
+ "part": "부탁",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, kangen itu artinya apa?",
+   "rd": "나디아, 깡은 이뚜 아르띠냐 아빠?",
+   "ko": "Nadia, 「kangen」이 무슨 뜻이야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kangen",
+     "kangen",
+     ""
+    ],
+    [
+     "artinya",
+     "arti",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Artinya rindu. Dapat kata itu dari mana?",
+   "rd": "아르띠냐 린두. 다빳 까따 이뚜 다리 마나?",
+   "ko": "보고 싶다는 뜻이야. 그 말 어디서 봤어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Artinya",
+     "arti",
+     ""
+    ],
+    [
+     "rindu",
+     "rindu",
+     ""
+    ],
+    [
+     "Dapat",
+     "dapat",
+     ""
+    ],
+    [
+     "kata",
+     "kata",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Dari chat kamu yang kemarin.",
+   "rd": "다리 쯔핫 까무 양 끄마린.",
+   "ko": "어제 네가 보낸 채팅에서.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "chat",
+     "chat",
+     ""
+    ],
+    [
+     "kemarin",
+     "kemarin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ya Allah, itu salah kirim!",
+   "rd": "야 알라흐, 이뚜 살라흐 끼림!",
+   "ko": "어머나, 그거 잘못 보낸 거야!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Emang harusnya buat siapa?",
+   "rd": "으망 하루스냐 부앗 시아빠?",
+   "ko": "원래 누구한테 보내려던 건데?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Emang",
+     "emang",
+     ""
+    ],
+    [
+     "harusnya",
+     "harus",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Buat kucingku. Eh, maksudku temanku!",
+   "rd": "부앗 꾸찡꾸. 에, 막숫꾸 뜨만꾸!",
+   "ko": "우리 고양이한테. 아니, 친구한테!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "kucingku",
+     "kucing",
+     ""
+    ],
+    [
+     "maksudku",
+     "maksud",
+     ""
+    ],
+    [
+     "temanku",
+     "teman",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aman, chatnya udah kusimpan, kok.",
+   "rd": "아만, 쯔핫냐 우다흐 꾸심빤, 꼭.",
+   "ko": "걱정 마, 그 채팅 잘 저장해 놨어.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Aman",
+     "aman",
+     ""
+    ],
+    [
+     "chatnya",
+     "chatnya",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "kusimpan",
+     "kusimpan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Jangan disimpan! Hapus sekarang!",
+   "rd": "장안 디심빤! 하뿌스 스까랑!",
+   "ko": "저장하지 마! 지금 지워!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "disimpan",
+     "simpan",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

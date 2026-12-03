@@ -1,0 +1,416 @@
+{
+ "id": "l2_18",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "빙빙 돌던 한마디",
+ "emoji": "💘",
+ "scene": "Raka 가 할 말이 있다며 뜸을 들이는 통화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "생선과 밥 얘기로 빙빙 돌다 터진 고백, 그런데 A 는 이미 혼자 내기를 걸어 두고 있었다.",
+ "expressions": [
+  "Ngomong aja",
+  "Iya sih",
+  "Jadi gini",
+  "aku cabut ya",
+  "Aku suka sama kamu"
+ ],
+ "expression_notes": [
+  {
+   "id": "Ngomong aja",
+   "ko": "그냥 말해 — 머뭇거리는 사람을 편하게 해 줄 때"
+  },
+  {
+   "id": "Iya sih",
+   "ko": "그렇긴 해 — 상대 말을 마지못해 인정할 때"
+  },
+  {
+   "id": "Jadi gini",
+   "ko": "그러니까 말이야 — 어려운 말을 꺼내기 직전에"
+  },
+  {
+   "id": "aku cabut ya",
+   "ko": "나 간다 — 자리를 뜨겠다는 구어"
+  },
+  {
+   "id": "Aku suka sama kamu",
+   "ko": "나 너 좋아해 — 마음을 고백할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "고백",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, aku mau ngomong sesuatu, tapi sulit.",
+   "rd": "{name}, 아꾸 마우 은고몽 스수아뚜, 따삐 술릿.",
+   "ko": "{name}, 나 할 말이 있는데, 꺼내기가 어렵네.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ngomong",
+     "ngomong",
+     ""
+    ],
+    [
+     "sesuatu",
+     "sesuatu",
+     ""
+    ],
+    [
+     "sulit",
+     "sulit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Ngomong aja. Aku dengerin kok.",
+   "rd": "은고몽 아자. 아꾸 등으린 꼭.",
+   "ko": "말해. 듣고 있어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Ngomong",
+     "ngomong",
+     ""
+    ],
+    [
+     "dengerin",
+     "dengerin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Eh, kamu udah makan? Tadi aku masak ikan.",
+   "rd": "에, 까무 우다흐 마깐? 따디 아꾸 마삭 이깐.",
+   "ko": "저기, 밥은 먹었어? 나 아까 생선 요리했는데.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "Tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "masak",
+     "masak",
+     ""
+    ],
+    [
+     "ikan",
+     "ikan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Raka, itu bukan hal yang mau kamu omongin kan?",
+   "rd": "라까, 이뚜 부깐 할 양 마우 까무 오몽인 깐?",
+   "ko": "Raka, 하려던 말이 그건 아니잖아?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "hal",
+     "hal",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "omongin",
+     "omongin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Iya sih. Bentar, aku ambil napas dulu.",
+   "rd": "이야 시흐. 븐따르, 아꾸 암빌 나빠스 둘루.",
+   "ko": "그렇긴 해. 잠깐, 숨 좀 고르고.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "napas",
+     "napas",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Semangat! Aku nggak akan paksa kamu kok.",
+   "rd": "스망앗! 아꾸 응각 아깐 빡사 까무 꼭.",
+   "ko": "힘내! 억지로 말하라고는 안 할게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Semangat",
+     "semangat",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "akan",
+     "akan",
+     ""
+    ],
+    [
+     "paksa",
+     "paksa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Oke. Jadi gini... eh, nasinya tadi juga enak, lho.",
+   "rd": "오께. 자디 기니... 에, 나시냐 따디 주가 에낙, 로.",
+   "ko": "좋아. 그러니까... 아, 아까 밥도 맛있게 됐어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "gini",
+     "gini",
+     ""
+    ],
+    [
+     "nasinya",
+     "nasi",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Raka! Kalau gitu aku cabut ya, ngantuk nih.",
+   "rd": "라까! 깔라우 기뚜 아꾸 짜붓 야, 은간뚝 니흐.",
+   "ko": "Raka! 그럼 나 그만 끊는다, 졸려.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "cabut",
+     "cabut",
+     ""
+    ],
+    [
+     "ngantuk",
+     "ngantuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jangan! Oke, oke. Aku kangen kamu, tiap hari.",
+   "rd": "장안! 오께, 오께. 아꾸 깡은 까무, 띠압 하리.",
+   "ko": "안 돼! 알았어, 알았어. 나 너 보고 싶어, 매일.",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "kangen",
+     "kangen",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Cuma itu? Dari tadi muter-muter cuma buat itu?",
+   "rd": "쭈마 이뚜? 다리 따디 무뜨르-무뜨르 쭈마 부앗 이뚜?",
+   "ko": "그게 다야? 아까부터 그 말 하려고 빙빙 돈 거야?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "muter-muter",
+     "muter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Belum selesai. Aku suka sama kamu, {name}.",
+   "rd": "블룸 슬르사이. 아꾸 수까 사마 까무, {name}.",
+   "ko": "아직 안 끝났어. 나 너 좋아해, {name}.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "selesai",
+     "selesai",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Akhirnya... Aku menang taruhan sama diriku sendiri.",
+   "rd": "악히르냐... 아꾸 므낭 따루한 사마 디리꾸 슨디리.",
+   "ko": "드디어... 나 혼자 한 내기에서 이겼네.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Akhirnya",
+     "akhir",
+     ""
+    ],
+    [
+     "menang",
+     "menang",
+     ""
+    ],
+    [
+     "taruhan",
+     "taruh",
+     ""
+    ],
+    [
+     "diriku",
+     "diri",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

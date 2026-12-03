@@ -1,0 +1,282 @@
+{
+ "id": "l1_33",
+ "free": false,
+ "island": "study",
+ "kind": "short",
+ "title": "인사가 배고파요로",
+ "emoji": "🎓",
+ "scene": "Dimas 가 내 나라 말로 인사를 가르쳐 달라는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "자신만만하게 따라 한 인사가 「나 배고파」로 들렸는데, 정말 배가 고팠다",
+ "expressions": [
+  "Ajarin",
+  "Berapa kali",
+  "Nggak salah juga"
+ ],
+ "expression_notes": [
+  {
+   "id": "Ajarin",
+   "ko": "가르쳐 줘 — 「동사 + in」 구어형으로 부탁할 때"
+  },
+  {
+   "id": "Berapa kali",
+   "ko": "몇 번 — 횟수를 물을 때"
+  },
+  {
+   "id": "Nggak salah juga",
+   "ko": "틀린 말은 아니네 — 뜻밖에 맞아떨어졌을 때"
+  }
+ ],
+ "region": "R1",
+ "part": "부탁",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Permisi, guru! Ajarin salam bahasamu, dong.",
+   "rd": "쁘르미시, 구루! 아자린 살람 바하사무, 동.",
+   "ko": "실례합니다, 선생님! 너희 말 인사 좀 가르쳐 줘.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Permisi",
+     "permisi",
+     ""
+    ],
+    [
+     "guru",
+     "guru",
+     ""
+    ],
+    [
+     "salam",
+     "salam",
+     ""
+    ],
+    [
+     "bahasamu",
+     "bahasa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Boleh. Dengar pesan suaraku ya.",
+   "rd": "볼레흐. 등아르 쁘산 수아라꾸 야.",
+   "ko": "좋아. 내 음성 메시지 들어 봐.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "Dengar",
+     "dengar",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "suaraku",
+     "suara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Udah. Susah! Berapa kali harus latihan?",
+   "rd": "우다흐. 수사흐! 브라빠 깔리 하루스 라띠한?",
+   "ko": "들었어. 어렵다! 몇 번 연습해야 돼?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "Berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "harus",
+     "harus",
+     ""
+    ],
+    [
+     "latihan",
+     "latih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Sepuluh kali. Coba bicara pelan-pelan.",
+   "rd": "스뿔루흐 깔리. 쪼바 비짜라 쁠란-쁠란.",
+   "ko": "열 번. 천천히 말해 봐.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "Coba",
+     "coba",
+     ""
+    ],
+    [
+     "bicara",
+     "bicara",
+     ""
+    ],
+    [
+     "pelan-pelan",
+     "pelan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Nih, aku yakin ini udah benar.",
+   "rd": "니흐, 아꾸 야낀 이니 우다흐 브나르.",
+   "ko": "자, 이번엔 확실히 맞을 거야.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "yakin",
+     "yakin",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "benar",
+     "benar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Hmm, itu artinya aku lapar.",
+   "rd": "흐므므, 이뚜 아르띠냐 아꾸 라빠르.",
+   "ko": "음, 그건 「나 배고파」라는 뜻이야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     ""
+    ],
+    [
+     "artinya",
+     "arti",
+     ""
+    ],
+    [
+     "lapar",
+     "lapar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nggak salah juga, aku emang lapar.",
+   "rd": "응각 살라흐 주가, 아꾸 으망 라빠르.",
+   "ko": "틀린 말은 아니네, 나 진짜 배고프거든.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "emang",
+     "emang",
+     ""
+    ],
+    [
+     "lapar",
+     "lapar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Ya udah, makan dulu sana.",
+   "rd": "야 우다흐, 마깐 둘루 사나.",
+   "ko": "그럼 가서 밥부터 먹어.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

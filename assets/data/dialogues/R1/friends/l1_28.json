@@ -1,0 +1,267 @@
+{
+ "id": "l1_28",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "초가 쉰 살",
+ "emoji": "🤝",
+ "scene": "Nadia 의 생일 게시물에 축하를 보내는 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "케이크를 골라 준 착한 동생인 줄 알았는데 초가 숫자 오십",
+ "expressions": [
+  "Selamat ulang tahun",
+  "makin tua",
+  "Jahat banget!"
+ ],
+ "expression_notes": [
+  {
+   "id": "Selamat ulang tahun",
+   "ko": "생일 축하해 — 생일 인사"
+  },
+  {
+   "id": "makin tua",
+   "ko": "점점 나이 들어 — 「makin + 형용사」로 '점점 더'"
+  },
+  {
+   "id": "Jahat banget!",
+   "ko": "너무하네! — 짓궂은 말이나 장난에 대꾸할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "SNS",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Selamat ulang tahun, Nadia!",
+   "rd": "슬라맛 울랑 따훈, 나디아!",
+   "ko": "생일 축하해, Nadia!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "ulang",
+     "ulang",
+     ""
+    ],
+    [
+     "tahun",
+     "tahun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Makasih! Tapi aku takut makin tua.",
+   "rd": "마까시흐! 따삐 아꾸 따꿋 마낀 뚜아.",
+   "ko": "고마워! 근데 나이 드는 게 무서워.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "takut",
+     "takut",
+     ""
+    ],
+    [
+     "makin",
+     "makin",
+     ""
+    ],
+    [
+     "tua",
+     "tua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tenang, kamu masih kelihatan muda.",
+   "rd": "뜨낭, 까무 마시흐 끌리하딴 무다.",
+   "ko": "걱정 마, 아직 어려 보여.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "kelihatan",
+     "lihat",
+     ""
+    ],
+    [
+     "muda",
+     "muda",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Adikku bilang aku kayak tante-tante.",
+   "rd": "아딕꾸 빌랑 아꾸 까약 딴뜨-딴뜨.",
+   "ko": "동생은 나더러 아줌마 같대.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Adikku",
+     "adik",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Jahat banget! Udah tiup lilin?",
+   "rd": "자핫 방읏! 우다흐 띠웁 릴린?",
+   "ko": "너무하네! 촛불은 불었어?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Jahat",
+     "jahat",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "tiup",
+     "tiup",
+     ""
+    ],
+    [
+     "lilin",
+     "lilin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Udah. Kuenya adikku yang pilih.",
+   "rd": "우다흐. 꾸으냐 아딕꾸 양 삘리흐.",
+   "ko": "불었어. 케이크는 동생이 골랐어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "adikku",
+     "adik",
+     ""
+    ],
+    [
+     "pilih",
+     "pilih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tuh, adikmu baik juga, kan.",
+   "rd": "뚜흐, 아딕무 바익 주가, 깐.",
+   "ko": "봐, 동생도 착하네.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "adikmu",
+     "adik",
+     ""
+    ],
+    [
+     "baik",
+     "baik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Lilinnya angka lima puluh, lho.",
+   "rd": "릴린냐 앙까 리마 뿔루흐, 로.",
+   "ko": "초가 숫자 오십이었다니까.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Lilinnya",
+     "lilin",
+     ""
+    ],
+    [
+     "angka",
+     "angka",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

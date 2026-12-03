@@ -1,0 +1,501 @@
+{
+ "id": "l2_04",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "아침마다 오는 문자",
+ "emoji": "💘",
+ "scene": "Dimas 가 아침마다 안부 문자를 보내는 이유를 묻는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "답장 귀찮아한다던 Dimas 가 일 분 만에 답하던 이유 — 아침마다 기다리고 있었다.",
+ "expressions": [
+  "Boleh dong",
+  "Kalau gitu",
+  "Bukan gitu",
+  "Sial, ketahuan",
+  "Nggak usah dibalas"
+ ],
+ "expression_notes": [
+  {
+   "id": "Boleh dong",
+   "ko": "당연히 되지 — 부탁을 흔쾌히 받을 때"
+  },
+  {
+   "id": "Kalau gitu",
+   "ko": "그렇다면 — 상대 말을 받아 다음 행동을 말할 때"
+  },
+  {
+   "id": "Bukan gitu",
+   "ko": "그게 아니라 — 오해를 바로잡을 때"
+  },
+  {
+   "id": "Sial, ketahuan",
+   "ko": "아, 들켰네 — 숨기던 게 드러났을 때"
+  },
+  {
+   "id": "Nggak usah dibalas",
+   "ko": "답 안 해도 돼 — 부담 주지 않으려 할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "설렘",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, aku boleh tanya sesuatu nggak?",
+   "rd": "디마스, 아꾸 볼레흐 따냐 스수아뚜 응각?",
+   "ko": "Dimas, 나 뭐 하나 물어봐도 돼?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "sesuatu",
+     "sesuatu",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Boleh dong. Asal jangan soal mantan ya.",
+   "rd": "볼레흐 동. 아살 장안 소알 만딴 야.",
+   "ko": "되지. 전 애인 얘기만 아니면.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "soal",
+     "soal",
+     ""
+    ],
+    [
+     "mantan",
+     "mantan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Bukan. Kenapa tiap pagi kamu kirim pesan ke aku?",
+   "rd": "부깐. 끄나빠 띠압 빠기 까무 끼림 쁘산 끄 아꾸?",
+   "ko": "아니야. 왜 아침마다 나한테 문자 보내?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Lho, kamu keganggu? Kalau gitu aku pamit deh.",
+   "rd": "로, 까무 끄강구? 깔라우 기뚜 아꾸 빠밋 데흐.",
+   "ko": "어, 귀찮았어? 그럼 난 이만 물러갈게.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "keganggu",
+     "ganggu",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "pamit",
+     "pamit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Bukan gitu! Aku cuma penasaran niat kamu apa.",
+   "rd": "부깐 기뚜! 아꾸 쭈마 쁘나사란 니앗 까무 아빠.",
+   "ko": "그게 아니라! 그냥 무슨 마음인지 궁금해서.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "penasaran",
+     "penasaran",
+     ""
+    ],
+    [
+     "niat",
+     "niat",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Awalnya iseng. Biasanya aku malas balas pesan orang.",
+   "rd": "아왈냐 이승. 비아사냐 아꾸 말라스 발라스 쁘산 오랑.",
+   "ko": "처음엔 그냥 심심해서. 원래 난 남들 문자 답장하는 거 귀찮아해.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Awalnya",
+     "awal",
+     ""
+    ],
+    [
+     "iseng",
+     "iseng",
+     ""
+    ],
+    [
+     "malas",
+     "malas",
+     ""
+    ],
+    [
+     "balas",
+     "balas",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Terus kenapa pesanku dibalas dalam satu menit?",
+   "rd": "뜨루스 끄나빠 쁘산꾸 디발라스 달람 사뚜 므닛?",
+   "ko": "그럼 내 문자는 왜 일 분 만에 답장해?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "pesanku",
+     "pesan",
+     ""
+    ],
+    [
+     "dibalas",
+     "balas",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Sial, ketahuan. Aku emang nungguin pesan kamu.",
+   "rd": "시알, 끄따후안. 아꾸 으망 눙구인 쁘산 까무.",
+   "ko": "아, 들켰네. 사실 네 문자 기다리고 있었어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Sial",
+     "sial",
+     ""
+    ],
+    [
+     "ketahuan",
+     "tahu",
+     ""
+    ],
+    [
+     "emang",
+     "emang",
+     ""
+    ],
+    [
+     "nungguin",
+     "nungguin",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Jadi tiap pagi kamu nunggu aku bangun?",
+   "rd": "자디 띠압 빠기 까무 눙구 아꾸 방운?",
+   "ko": "그럼 아침마다 내가 일어나기를 기다린 거야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "nunggu",
+     "nunggu",
+     ""
+    ],
+    [
+     "bangun",
+     "bangun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Iya. Pagi tanpa kabar kamu rasanya kayak belum minum obat.",
+   "rd": "이야. 빠기 딴빠 까바르 까무 라사냐 까약 블룸 미눔 오밧.",
+   "ko": "응. 네 소식 없는 아침은 약 안 먹은 것 같거든.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "tanpa",
+     "tanpa",
+     ""
+    ],
+    [
+     "kabar",
+     "kabar",
+     ""
+    ],
+    [
+     "rasanya",
+     "rasa",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "obat",
+     "obat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aduh... Sekarang aku yang nggak bisa balas apa-apa.",
+   "rd": "아두흐... 스까랑 아꾸 양 응각 비사 발라스 아빠-아빠.",
+   "ko": "아... 이번엔 내가 뭐라고 답을 못 하겠네.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "balas",
+     "balas",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Nggak usah dibalas. Besok pagi aku kirim lagi.",
+   "rd": "응각 우사흐 디발라스. 베속 빠기 아꾸 끼림 라기.",
+   "ko": "답 안 해도 돼. 내일 아침에 또 보낼게.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "usah",
+     "usah",
+     ""
+    ],
+    [
+     "dibalas",
+     "balas",
+     ""
+    ],
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

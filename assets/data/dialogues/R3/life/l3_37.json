@@ -1,0 +1,564 @@
+{
+ "id": "l3_37",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "샛길 끝에 같은 신호등",
+ "emoji": "🏠",
+ "scene": "오젝(오토바이 택시) 기사와 길이 막혀 나누는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sopir"
+ },
+ "register": "casual",
+ "kick": "목숨 걸고 샛길을 돌아 나왔더니 아까 그 신호등, 다만 맨 앞줄이다",
+ "expressions": [
+  "nggak gerak sama sekali",
+  "Macet total",
+  "jalan tikus",
+  "pegangan yang kuat",
+  "jantung saya hampir copot",
+  "langsung gas"
+ ],
+ "expression_notes": [
+  {
+   "id": "nggak gerak sama sekali",
+   "ko": "전혀 안 움직인다 — sama sekali 로 '전혀'를 강조할 때"
+  },
+  {
+   "id": "Macet total",
+   "ko": "완전히 꽉 막혔다 — 길이 아예 서 있을 때"
+  },
+  {
+   "id": "jalan tikus",
+   "ko": "샛길, 뒷골목 지름길 — 막힐 때 빠져나가는 좁은 길"
+  },
+  {
+   "id": "pegangan yang kuat",
+   "ko": "꽉 잡으세요 — 오토바이 뒤에 탄 사람에게"
+  },
+  {
+   "id": "jantung saya hampir copot",
+   "ko": "심장이 떨어지는 줄 알았다 — 크게 놀랐을 때"
+  },
+  {
+   "id": "langsung gas",
+   "ko": "바로 출발, 바로 밟아 — 지체 없이 가자고 할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "생활",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pak, kok dari tadi nggak gerak sama sekali?",
+   "rd": "빡, 꼭 다리 따디 응각 그락 사마 스깔리?",
+   "ko": "기사님, 왜 아까부터 전혀 안 움직여요?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "gerak",
+     "gerak",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Macet total, Kak, lampu merah di depan lama banget.",
+   "rd": "마쯧 또딸, 깍, 람뿌 메라흐 디 드빤 라마 방읏.",
+   "ko": "완전 막혔어요, 앞에 빨간불이 엄청 길어요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Macet",
+     "macet",
+     ""
+    ],
+    [
+     "total",
+     "total",
+     ""
+    ],
+    [
+     "lampu",
+     "lampu",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aduh, saya ada wawancara kerja setengah jam lagi.",
+   "rd": "아두흐, 사야 아다 와완짜라 끄르자 스뜽아흐 잠 라기.",
+   "ko": "아이고, 저 삼십 분 뒤에 면접 있는데요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "wawancara",
+     "wawancara",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "setengah",
+     "tengah",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tenang, Kak, saya tahu jalan tikus di ujung sana.",
+   "rd": "뜨낭, 깍, 사야 따후 잘란 띠꾸스 디 우중 사나.",
+   "ko": "걱정 마세요, 저 끝에 샛길을 알아요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "tikus",
+     "tikus",
+     ""
+    ],
+    [
+     "ujung",
+     "ujung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Aman nggak, Pak? Gangnya kelihatan sempit banget.",
+   "rd": "아만 응각, 빡? 강냐 끌리하딴 슴삣 방읏.",
+   "ko": "안전한가요? 골목이 엄청 좁아 보이는데.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Aman",
+     "aman",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "kelihatan",
+     "lihat",
+     ""
+    ],
+    [
+     "sempit",
+     "sempit",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aman, pegangan yang kuat aja, ya.",
+   "rd": "아만, 쁘강안 양 꾸앗 아자, 야.",
+   "ko": "안전해요, 꽉만 잡으세요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Aman",
+     "aman",
+     ""
+    ],
+    [
+     "pegangan",
+     "pegang",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Pak, pelan-pelan! Itu ada gerobak bakso!",
+   "rd": "빡, 쁠란-쁠란! 이뚜 아다 그로박 박소!",
+   "ko": "기사님, 천천히요! 저기 박소 수레 있어요!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "pelan-pelan",
+     "pelan",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "gerobak",
+     "gerobak",
+     ""
+    ],
+    [
+     "bakso",
+     "bakso",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Jangan teriak di kuping saya, Kak, kaget saya.",
+   "rd": "장안 뜨리악 디 꾸삥 사야, 깍, 까긋 사야.",
+   "ko": "귀에 대고 소리 지르지 마세요, 놀랐잖아요.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "teriak",
+     "teriak",
+     ""
+    ],
+    [
+     "kuping",
+     "kuping",
+     ""
+    ],
+    [
+     "kaget",
+     "kaget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Maaf, Pak, jantung saya hampir copot tadi.",
+   "rd": "마아프, 빡, 잔뚱 사야 함삐르 쪼뽓 따디.",
+   "ko": "죄송해요, 방금 심장이 떨어지는 줄 알았어요.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "jantung",
+     "jantung",
+     ""
+    ],
+    [
+     "hampir",
+     "hampir",
+     ""
+    ],
+    [
+     "copot",
+     "copot",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Nah, sudah keluar gang. Cepat, kan?",
+   "rd": "나흐, 수다흐 끌루아르 강. 쯔빳, 깐?",
+   "ko": "자, 골목 나왔어요. 빠르죠?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "keluar",
+     "keluar",
+     ""
+    ],
+    [
+     "gang",
+     "gang",
+     ""
+    ],
+    [
+     "Cepat",
+     "cepat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, Pak, ini kan lampu merah yang tadi?",
+   "rd": "로, 빡, 이니 깐 람뿌 메라흐 양 따디?",
+   "ko": "어, 기사님, 여기 아까 그 신호등 아니에요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "lampu",
+     "lampu",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Betul, tapi sekarang kita di barisan paling depan.",
+   "rd": "브뚤, 따삐 스까랑 끼따 디 바리산 빨링 드빤.",
+   "ko": "맞아요, 근데 이제 우리가 맨 앞줄이에요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "barisan",
+     "baris",
+     ""
+    ],
+    [
+     "paling",
+     "paling",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Jadi kita muter-muter cuma buat maju lima meter?",
+   "rd": "자디 끼따 무뜨르-무뜨르 쭈마 부앗 마주 리마 므뜨르?",
+   "ko": "그럼 고작 오 미터 가려고 빙빙 돈 거예요?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "muter-muter",
+     "muter",
+     ""
+    ],
+    [
+     "maju",
+     "maju",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "meter",
+     "meter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Lima meter itu berharga, Kak, kalau jam segini.",
+   "rd": "리마 므뜨르 이뚜 브르하르가, 깍, 깔라우 잠 스기니.",
+   "ko": "이 시간엔 그 오 미터가 귀한 거예요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "meter",
+     "meter",
+     ""
+    ],
+    [
+     "berharga",
+     "harga",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "segini",
+     "gin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Ya sudah, begitu hijau langsung gas, Pak!",
+   "rd": "야 수다흐, 브기뚜 히자우 랑숭 가스, 빡!",
+   "ko": "알겠어요, 파란불 되자마자 바로 밟아 주세요!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "hijau",
+     "hijau",
+     ""
+    ],
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "gas",
+     "gas",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

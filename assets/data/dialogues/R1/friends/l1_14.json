@@ -1,0 +1,272 @@
+{
+ "id": "l1_14",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "열 시는 열 시인데",
+ "emoji": "🤝",
+ "scene": "Raka 와 이번 주말에 만날 시간을 정하는 문자",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "열 시에 보자는 말을 한 사람은 아침, 한 사람은 밤으로 알아듣는다",
+ "expressions": [
+  "Paling enak jam berapa?",
+  "Maksudku",
+  "Nah, gitu dong!"
+ ],
+ "expression_notes": [
+  {
+   "id": "Paling enak jam berapa?",
+   "ko": "몇 시가 제일 좋아? — 약속 시간을 맞출 때"
+  },
+  {
+   "id": "Maksudku",
+   "ko": "내 말은 — 상대가 잘못 알아들었을 때 바로잡으며"
+  },
+  {
+   "id": "Nah, gitu dong!",
+   "ko": "그래, 그래야지! — 마음에 드는 답이 나왔을 때"
+  }
+ ],
+ "region": "R1",
+ "part": "약속",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, Sabtu aku mau ajak kamu nonton film.",
+   "rd": "{name}, 삽뚜 아꾸 마우 아작 까무 논똔 필므.",
+   "ko": "{name}, 토요일에 너랑 영화 보러 가고 싶은데.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sabtu",
+     "sabtu",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ajak",
+     "ajak",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Boleh! Paling enak jam berapa?",
+   "rd": "볼레흐! 빨링 에낙 잠 브라빠?",
+   "ko": "좋아! 몇 시가 제일 좋아?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Jam sepuluh aja, gimana?",
+   "rd": "잠 스뿔루흐 아자, 기마나?",
+   "ko": "열 시 어때?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Oke, jam sepuluh pagi ya.",
+   "rd": "오께, 잠 스뿔루흐 빠기 야.",
+   "ko": "좋아, 아침 열 시지?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pagi? Maksudku jam sepuluh malam.",
+   "rd": "빠기? 막숫꾸 잠 스뿔루흐 말람.",
+   "ko": "아침? 난 밤 열 시 말한 건데.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Malam banget! Aku udah ngantuk.",
+   "rd": "말람 방읏! 아꾸 우다흐 은간뚝.",
+   "ko": "너무 늦잖아! 난 그때 졸려.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Malam",
+     "malam",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "ngantuk",
+     "ngantuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Ya udah, jam tujuh. Gitu aja?",
+   "rd": "야 우다흐, 잠 뚜주흐. 기뚜 아자?",
+   "ko": "그럼 일곱 시. 그렇게 할까?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "Gitu",
+     "gitu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nah, gitu dong!",
+   "rd": "나흐, 기뚜 동!",
+   "ko": "그래, 그래야지!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gitu",
+     "gitu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

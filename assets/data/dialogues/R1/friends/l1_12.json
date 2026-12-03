@@ -1,0 +1,282 @@
+{
+ "id": "l1_12",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "지갑을 두고 온 점심",
+ "emoji": "🤝",
+ "scene": "지금 뭐 먹는지 서로 묻는 점심시간 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "지갑이 없어 커피만 마시다가 친구에게 얻어먹게 되자 「내일도 두고 가라」는 놀림을 받는다",
+ "expressions": [
+  "kok bisa",
+  "Tadi pagi buru-buru",
+  "Rasanya enak banget"
+ ],
+ "expression_notes": [
+  {
+   "id": "kok bisa",
+   "ko": "어쩌다가, 어떻게 그럴 수가 — 뜻밖의 일의 까닭을 물을 때"
+  },
+  {
+   "id": "Tadi pagi buru-buru",
+   "ko": "아침에 급하게 나왔어 — 깜빡한 까닭을 댈 때"
+  },
+  {
+   "id": "Rasanya enak banget",
+   "ko": "진짜 맛있어 — 맛을 칭찬할 때 통째로"
+  }
+ ],
+ "region": "R1",
+ "part": "근황",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, lagi makan siang apa?",
+   "rd": "아유, 라기 마깐 시앙 아빠?",
+   "ko": "Ayu, 점심 뭐 먹고 있어?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Cuma kopi. Dompetku ketinggalan di rumah.",
+   "rd": "쭈마 꼬삐. 돔쁫꾸 끄띵갈란 디 루마흐.",
+   "ko": "커피만. 지갑을 집에 두고 왔어.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "kopi",
+     "kopi",
+     ""
+    ],
+    [
+     "ketinggalan",
+     "tinggal",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Lho, kok bisa lupa dompet?",
+   "rd": "로, 꼭 비사 루빠 돔쁫?",
+   "ko": "어, 어쩌다 지갑을 잊어버렸어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "lupa",
+     "lupa",
+     ""
+    ],
+    [
+     "dompet",
+     "dompet",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tadi pagi buru-buru. Kamu makan apa?",
+   "rd": "따디 빠기 부루-부루. 까무 마깐 아빠?",
+   "ko": "아침에 급하게 나왔거든. 넌 뭐 먹어?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "buru-buru",
+     "buru",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Mi goreng. Rasanya enak banget.",
+   "rd": "미 고렝. 라사냐 에낙 방읏.",
+   "ko": "볶음면. 진짜 맛있어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Mi",
+     "mi",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Jangan cerita, aku makin lapar.",
+   "rd": "장안 쯔리따, 아꾸 마낀 라빠르.",
+   "ko": "말하지 마, 더 배고파지잖아.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "cerita",
+     "cerita",
+     ""
+    ],
+    [
+     "makin",
+     "makin",
+     ""
+    ],
+    [
+     "lapar",
+     "lapar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Eh, akhirnya temanku traktir bakso!",
+   "rd": "에, 악히르냐 뜨만꾸 뜨락띠르 박소!",
+   "ko": "어, 결국 친구가 박소 사 준대!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "akhirnya",
+     "akhir",
+     ""
+    ],
+    [
+     "temanku",
+     "teman",
+     ""
+    ],
+    [
+     "traktir",
+     "traktir",
+     ""
+    ],
+    [
+     "bakso",
+     "bakso",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Besok lupa dompet lagi aja.",
+   "rd": "베속 루빠 돔쁫 라기 아자.",
+   "ko": "내일도 지갑 두고 가라.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "lupa",
+     "lupa",
+     ""
+    ],
+    [
+     "dompet",
+     "dompet",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

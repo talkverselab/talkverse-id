@@ -1,0 +1,307 @@
+{
+ "id": "l1_42",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "빨간 신발의 주인",
+ "emoji": "🏠",
+ "scene": "하숙집 주인 Bu Sri 가 단체방에 올린 공지에 답하는 정중한 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bu Sri"
+ },
+ "register": "polite",
+ "kick": "치우라던 빨간 신발의 주인이 바로 공지를 올린 Bu Sri 본인.",
+ "expressions": [
+  "Saya paham",
+  "bukan milik saya",
+  "agar tidak salah"
+ ],
+ "expression_notes": [
+  {
+   "id": "Saya paham",
+   "ko": "알겠습니다 — 공지나 설명을 이해했다고 정중히 답할 때"
+  },
+  {
+   "id": "bukan milik saya",
+   "ko": "제 것이 아니에요 — 물건 주인이 내가 아니라고 밝힐 때"
+  },
+  {
+   "id": "agar tidak salah",
+   "ko": "틀리지 않도록 — 확인을 부탁하는 까닭을 댈 때"
+  }
+ ],
+ "region": "R1",
+ "part": "격식",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Anak-anak, mohon sepatu disimpan supaya teras rapi.",
+   "rd": "아낙-아낙, 모혼 스빠뚜 디심빤 수빠야 뜨라스 라삐.",
+   "ko": "얘들아, 현관이 깔끔하도록 신발은 넣어 두렴.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Anak-anak",
+     "anak",
+     ""
+    ],
+    [
+     "mohon",
+     "mohon",
+     ""
+    ],
+    [
+     "sepatu",
+     "sepatu",
+     ""
+    ],
+    [
+     "disimpan",
+     "simpan",
+     ""
+    ],
+    [
+     "teras",
+     "teras",
+     ""
+    ],
+    [
+     "rapi",
+     "rapi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Baik, Bu. Saya paham dan mohon maaf.",
+   "rd": "바익, 부. 사야 빠함 단 모혼 마아프.",
+   "ko": "네, 아주머니. 알겠습니다, 죄송해요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Baik",
+     "baik",
+     ""
+    ],
+    [
+     "paham",
+     "paham",
+     ""
+    ],
+    [
+     "mohon",
+     "mohon",
+     ""
+    ],
+    [
+     "maaf",
+     "maaf",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Ibu tahu bahwa kalian semua sangat sibuk.",
+   "rd": "이부 따후 바화 깔리안 스무아 상앗 시북.",
+   "ko": "너희 모두 아주 바쁘다는 건 아줌마도 안단다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "sangat",
+     "sangat",
+     ""
+    ],
+    [
+     "sibuk",
+     "sibuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Tetapi sepatu merah itu bukan milik saya, Bu.",
+   "rd": "뜨따삐 스빠뚜 메라흐 이뚜 부깐 밀릭 사야, 부.",
+   "ko": "그런데 그 빨간 신발은 제 것이 아니에요, 아주머니.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "sepatu",
+     "sepatu",
+     ""
+    ],
+    [
+     "merah",
+     "merah",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "milik",
+     "milik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Namun sepatu itu selalu ada di depan kamarmu.",
+   "rd": "나문 스빠뚜 이뚜 슬랄루 아다 디 드빤 까마르무.",
+   "ko": "하지만 그 신발은 늘 네 방 앞에 있던걸.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Namun",
+     "namun",
+     ""
+    ],
+    [
+     "sepatu",
+     "sepatu",
+     ""
+    ],
+    [
+     "selalu",
+     "selalu",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "kamarmu",
+     "kamar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Mohon diperiksa dahulu agar tidak salah, Bu.",
+   "rd": "모혼 디쁘릭사 다훌루 아가르 띠닥 살라흐, 부.",
+   "ko": "틀리지 않게 먼저 확인해 주세요, 아주머니.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Mohon",
+     "mohon",
+     ""
+    ],
+    [
+     "diperiksa",
+     "periksa",
+     ""
+    ],
+    [
+     "dahulu",
+     "dahulu",
+     ""
+    ],
+    [
+     "tidak",
+     "tidak",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Aduh, maaf! Ternyata itu milik Ibu sendiri.",
+   "rd": "아두흐, 마아프! 뜨르냐따 이뚜 밀릭 이부 슨디리.",
+   "ko": "아이고, 미안! 알고 보니 아줌마 거였네.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "milik",
+     "milik",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Pantas sepatunya cantik sekali, Bu!",
+   "rd": "빤따스 스빠뚜냐 짠띡 스깔리, 부!",
+   "ko": "어쩐지 신발이 참 예쁘더라고요!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "sepatunya",
+     "sepatu",
+     ""
+    ],
+    [
+     "cantik",
+     "cantik",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

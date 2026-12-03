@@ -1,0 +1,599 @@
+{
+ "id": "l3_22",
+ "free": false,
+ "island": "work",
+ "kind": "short",
+ "title": "밤새 공부한 과목이",
+ "emoji": "💼",
+ "scene": "시험 전날 Nadia 와 벼락치기를 하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "밤새 생물을 팠는데 시간표를 보니 내일 시험은 역사",
+ "expressions": [
+  "rela begadang",
+  "pura-pura baca",
+  "Jangan asal menuduh",
+  "Ya udah",
+  "Itu sih",
+  "dari tadi",
+  "Anggap aja"
+ ],
+ "expression_notes": [
+  {
+   "id": "rela begadang",
+   "ko": "기꺼이 밤을 새우다 — 힘들어도 하겠다는 각오를 말할 때"
+  },
+  {
+   "id": "pura-pura baca",
+   "ko": "읽는 척하다 — pura-pura + 동사로 '~하는 척'"
+  },
+  {
+   "id": "Jangan asal menuduh",
+   "ko": "함부로 몰아가지 마 — 억울하게 의심받을 때"
+  },
+  {
+   "id": "Ya udah",
+   "ko": "그래 그럼, 알았어 — 한발 물러서거나 다음으로 넘어갈 때"
+  },
+  {
+   "id": "Itu sih",
+   "ko": "그건 말이지 — 상대 말을 받아서 꼬집을 때"
+  },
+  {
+   "id": "dari tadi",
+   "ko": "아까부터, 여태 — 한참 이어진 일을 말할 때"
+  },
+  {
+   "id": "Anggap aja",
+   "ko": "~한 셈 치자 — 실수를 좋게 넘기자고 할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "학교·일",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, kamu udah sampai bab berapa?",
+   "rd": "나디아, 까무 우다흐 삼빠이 밥 브라빠?",
+   "ko": "Nadia, 너 몇 단원까지 했어?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "bab",
+     "bab",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Baru bab dua, soal ciri-ciri makhluk hidup.",
+   "rd": "바루 밥 두아, 소알 찌리-찌리 막흐룩 히둡.",
+   "ko": "이제 2단원, 생물의 특징 부분.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Baru",
+     "baru",
+     ""
+    ],
+    [
+     "bab",
+     "bab",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "soal",
+     "soal",
+     ""
+    ],
+    [
+     "ciri-ciri",
+     "ciri",
+     ""
+    ],
+    [
+     "makhluk",
+     "makhluk",
+     ""
+    ],
+    [
+     "hidup",
+     "hidup",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aduh, masih ada enam bab lagi, lho.",
+   "rd": "아두흐, 마시흐 아다 에남 밥 라기, 로.",
+   "ko": "아이고, 아직 여섯 단원이나 남았는데.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "enam",
+     "enam",
+     ""
+    ],
+    [
+     "bab",
+     "bab",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tenang, aku rela begadang sampai pagi kok.",
+   "rd": "뜨낭, 아꾸 를라 브가당 삼빠이 빠기 꼭.",
+   "ko": "괜찮아, 난 아침까지 기꺼이 밤새울 거야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "rela",
+     "rela",
+     ""
+    ],
+    [
+     "begadang",
+     "begadang",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lima menit lalu kamu pura-pura baca sambil merem.",
+   "rd": "리마 므닛 랄루 까무 뿌라-뿌라 바짜 삼빌 므름.",
+   "ko": "너 오 분 전에 눈 감고 읽는 척했잖아.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "pura-pura",
+     "pura",
+     ""
+    ],
+    [
+     "baca",
+     "baca",
+     ""
+    ],
+    [
+     "sambil",
+     "sambil",
+     ""
+    ],
+    [
+     "merem",
+     "merem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Jangan asal menuduh, itu namanya menghafal dalam hati.",
+   "rd": "장안 아살 므누두흐, 이뚜 나마냐 믕하팔 달람 하띠.",
+   "ko": "함부로 몰아가지 마, 그건 속으로 외우는 거야.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "asal",
+     "asal",
+     ""
+    ],
+    [
+     "menuduh",
+     "tuduh",
+     ""
+    ],
+    [
+     "namanya",
+     "nama",
+     ""
+    ],
+    [
+     "menghafal",
+     "hafal",
+     ""
+    ],
+    [
+     "hati",
+     "hati",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Ya udah, coba sebutin ciri makhluk hidup.",
+   "rd": "야 우다흐, 쪼바 스부띤 찌리 막흐룩 히둡.",
+   "ko": "그래 그럼, 생물의 특징 말해 봐.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "coba",
+     "coba",
+     ""
+    ],
+    [
+     "sebutin",
+     "sebutin",
+     ""
+    ],
+    [
+     "ciri",
+     "ciri",
+     ""
+    ],
+    [
+     "makhluk",
+     "makhluk",
+     ""
+    ],
+    [
+     "hidup",
+     "hidup",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Bernapas, makan, terus… butuh kopi.",
+   "rd": "브르나빠스, 마깐, 뜨루스… 부뚜흐 꼬삐.",
+   "ko": "숨 쉬고, 먹고, 그리고… 커피가 필요해.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Bernapas",
+     "napas",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "butuh",
+     "butuh",
+     ""
+    ],
+    [
+     "kopi",
+     "kopi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Itu sih ciri-ciri kamu, bukan makhluk hidup.",
+   "rd": "이뚜 시흐 찌리-찌리 까무, 부깐 막흐룩 히둡.",
+   "ko": "그건 생물이 아니라 네 특징이지.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ciri-ciri",
+     "ciri",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "makhluk",
+     "makhluk",
+     ""
+    ],
+    [
+     "hidup",
+     "hidup",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Eh, tunggu, aku cek jadwal ujian dulu.",
+   "rd": "에, 뚱구, 아꾸 쩩 자돨 우지안 둘루.",
+   "ko": "어, 잠깐, 시험 시간표 좀 볼게.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "cek",
+     "cek",
+     ""
+    ],
+    [
+     "jadwal",
+     "jadwal",
+     ""
+    ],
+    [
+     "ujian",
+     "uji",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kenapa? Ruangannya pindah ke gedung baru?",
+   "rd": "끄나빠? 루앙안냐 삔다흐 끄 그둥 바루?",
+   "ko": "왜? 시험장이 새 건물로 바뀌었어?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "pindah",
+     "pindah",
+     ""
+    ],
+    [
+     "gedung",
+     "gedung",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Bukan, besok ternyata ujian sejarah, bukan biologi.",
+   "rd": "부깐, 베속 뜨르냐따 우지안 스자라흐, 부깐 비올로기.",
+   "ko": "아니, 내일 알고 보니 생물이 아니라 역사 시험이야.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "besok",
+     "besok",
+     ""
+    ],
+    [
+     "ternyata",
+     "nyata",
+     ""
+    ],
+    [
+     "ujian",
+     "uji",
+     ""
+    ],
+    [
+     "sejarah",
+     "sejarah",
+     ""
+    ],
+    [
+     "biologi",
+     "biologi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Serius? Jadi dari tadi kita belajar apa?",
+   "rd": "스리우스? 자디 다리 따디 끼따 블라자르 아빠?",
+   "ko": "진짜? 그럼 우리 여태 뭘 공부한 거야?",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "belajar",
+     "ajar",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Anggap aja pemanasan, sekarang buka buku sejarah.",
+   "rd": "앙갑 아자 쁘마나산, 스까랑 부까 부꾸 스자라흐.",
+   "ko": "준비운동 했다 치고, 이제 역사책 펴.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Anggap",
+     "anggap",
+     ""
+    ],
+    [
+     "pemanasan",
+     "panas",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "buka",
+     "buka",
+     ""
+    ],
+    [
+     "buku",
+     "buku",
+     ""
+    ],
+    [
+     "sejarah",
+     "sejarah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Kopinya dua gelas, ya, sekarang juga.",
+   "rd": "꼬삐냐 두아 글라스, 야, 스까랑 주가.",
+   "ko": "커피 두 잔이다, 지금 당장.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Kopinya",
+     "kopi",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "gelas",
+     "gelas",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

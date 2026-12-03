@@ -1,0 +1,565 @@
+{
+ "id": "l3_05",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "이틀이 이 주가 된 사람",
+ "emoji": "🤝",
+ "scene": "족자카르타 게스트하우스에서 다른 여행자와 말을 트는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Turis"
+ },
+ "register": "casual",
+ "kick": "다시 만나고 싶은 사람 수첩에 오늘의 일 번으로 올라갔다. 내일 버스도 같다.",
+ "expressions": [
+  "silakan duduk",
+  "kok bisa",
+  "Hati-hati, ya",
+  "Berarti kita satu bus",
+  "Kayaknya iya",
+  "dari tadi"
+ ],
+ "expression_notes": [
+  {
+   "id": "silakan duduk",
+   "ko": "앉으세요 — 자리를 권할 때"
+  },
+  {
+   "id": "kok bisa",
+   "ko": "어쩌다 그렇게 됐어요 — 뜻밖의 얘기에 이유를 물을 때"
+  },
+  {
+   "id": "Hati-hati, ya",
+   "ko": "조심하세요 — 걱정이나 장난 섞인 당부"
+  },
+  {
+   "id": "Berarti kita satu bus",
+   "ko": "그럼 우리 같은 버스네요 — 앞말에서 결론을 끌어낼 때(Berarti ~)"
+  },
+  {
+   "id": "Kayaknya iya",
+   "ko": "그런 것 같아요 — 확실하진 않지만 맞다고 할 때"
+  },
+  {
+   "id": "dari tadi",
+   "ko": "아까부터 — 계속 이어지던 일을 가리킬 때"
+  }
+ ],
+ "region": "R3",
+ "part": "만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Permisi, Kak. Kursi ini kosong?",
+   "rd": "쁘르미시, 깍. 꾸르시 이니 꼬송?",
+   "ko": "실례합니다. 여기 자리 비었나요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Permisi",
+     "permisi",
+     ""
+    ],
+    [
+     "Kursi",
+     "kursi",
+     ""
+    ],
+    [
+     "kosong",
+     "kosong",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kosong, silakan duduk. Baru sampai di Jogja, ya?",
+   "rd": "꼬송, 실라깐 두둑. 바루 삼빠이 디 족자, 야?",
+   "ko": "네, 앉으세요. 족자에 막 오셨나 봐요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Kosong",
+     "kosong",
+     ""
+    ],
+    [
+     "silakan",
+     "sila",
+     ""
+    ],
+    [
+     "duduk",
+     "duduk",
+     ""
+    ],
+    [
+     "Baru",
+     "baru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Iya, baru tadi pagi. Kakak sudah lama di sini?",
+   "rd": "이야, 바루 따디 빠기. 까깍 수다흐 라마 디 시니?",
+   "ko": "네, 오늘 아침에요. 여기 오래 계셨어요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Rencananya dua hari, eh, sekarang sudah dua minggu.",
+   "rd": "른짜나냐 두아 하리, 에, 스까랑 수다흐 두아 밍구.",
+   "ko": "원래 이틀 있으려고 했는데, 어쩌다 보니 벌써 이 주째예요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Rencananya",
+     "rencana",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "minggu",
+     "minggu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, kok bisa selama itu, Kak?",
+   "rd": "로, 꼭 비사 슬라마 이뚜, 깍?",
+   "ko": "네? 어쩌다 그렇게 오래요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "selama",
+     "lama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah.",
+   "rd": "사야 뜨르즈박. 구득 디 시니 주아라, 오랑냐 주가 라마흐-라마흐.",
+   "ko": "발이 묶였어요. 여기 구득이 최고거든요, 사람들도 다 친절하고요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "terjebak",
+     "jebak",
+     ""
+    ],
+    [
+     "juara",
+     "juara",
+     ""
+    ],
+    [
+     "orangnya",
+     "orang",
+     ""
+    ],
+    [
+     "ramah-ramah",
+     "ramah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, saya jadi takut ikut terjebak juga.",
+   "rd": "와, 사야 자디 따꿋 이꿋 뜨르즈박 주가.",
+   "ko": "와, 저도 같이 묶일까 봐 겁나는데요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "takut",
+     "takut",
+     ""
+    ],
+    [
+     "ikut",
+     "ikut",
+     ""
+    ],
+    [
+     "terjebak",
+     "jebak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Hati-hati, ya. Besok saya baru lanjut jalan ke timur.",
+   "rd": "하띠-하띠, 야. 베속 사야 바루 란줏 잘란 끄 띠무르.",
+   "ko": "조심하세요. 저는 내일에야 동쪽으로 다시 떠나요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Hati-hati",
+     "hati",
+     ""
+    ],
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "lanjut",
+     "lanjut",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "timur",
+     "timur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Ke timur? Sampai mana, Kak?",
+   "rd": "끄 띠무르? 삼빠이 마나, 깍?",
+   "ko": "동쪽이요? 어디까지 가세요?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "timur",
+     "timur",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Naik bus pagi ke Malang, lanjut terus hingga Banyuwangi.",
+   "rd": "나익 부스 빠기 끄 말랑, 란줏 뜨루스 힝가 바뉴왕이.",
+   "ko": "아침 버스로 말랑에 갔다가 바뉴왕이까지 쭉 가려고요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Naik",
+     "naik",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "lanjut",
+     "lanjut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, saya juga naik bus pagi ke Malang besok.",
+   "rd": "로, 사야 주가 나익 부스 빠기 끄 말랑 베속.",
+   "ko": "어, 저도 내일 아침 버스로 말랑 가는데요.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "naik",
+     "naik",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "besok",
+     "besok",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Serius? Berarti kita satu bus, dong.",
+   "rd": "스리우스? 브라르띠 끼따 사뚜 부스, 동.",
+   "ko": "진짜요? 그럼 우리 같은 버스네요.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Kayaknya iya. Eh, Kakak lagi mencatat apa dari tadi?",
+   "rd": "까약냐 이야. 에, 까깍 라기 믄짜땃 아빠 다리 따디?",
+   "ko": "그런 것 같아요. 그런데 아까부터 뭘 적고 계세요?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kayaknya",
+     "kayak",
+     ""
+    ],
+    [
+     "iya",
+     "iya",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "mencatat",
+     "catat",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Nama orang yang ingin saya temui lagi. Namamu siapa?",
+   "rd": "나마 오랑 양 잉인 사야 뜨무이 라기. 나마무 시아빠?",
+   "ko": "다시 만나고 싶은 사람들 이름이요. 이름이 뭐예요?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nama",
+     "nama",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "ingin",
+     "ingin",
+     ""
+    ],
+    [
+     "temui",
+     "temu",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Saya {name}. Wah, saya langsung masuk catatan, nih?",
+   "rd": "사야 {name}. 와, 사야 랑숭 마숙 짜따딴, 니흐?",
+   "ko": "{name}예요. 와, 저 바로 수첩에 올라가는 거예요?",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "catatan",
+     "catat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Masuk, dong. Nomor satu hari ini.",
+   "rd": "마숙, 동. 노모르 사뚜 하리 이니.",
+   "ko": "올라가죠. 오늘의 일 번이에요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "Nomor",
+     "nomor",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

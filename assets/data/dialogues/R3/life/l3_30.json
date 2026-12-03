@@ -1,0 +1,605 @@
+{
+ "id": "l3_30",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "인연이 아니라더니",
+ "emoji": "🏠",
+ "scene": "옷 가게에서 Nadia 와 바지를 살지 말지 고민하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "인연이 아니라며 내려놓은 바지, 계산대 직원이 나디아의 친언니라 반값이 되자 확신이 넘친다",
+ "expressions": [
+  "bagus nggak di aku",
+  "bikin stres",
+  "Mahal sih, tapi",
+  "beli nggak, ya",
+  "bukan jodohku",
+  "kenapa baru bilang sekarang",
+  "Tadi katanya"
+ ],
+ "expression_notes": [
+  {
+   "id": "bagus nggak di aku",
+   "ko": "나한테 어울려? — 옷이 어울리는지 물을 때"
+  },
+  {
+   "id": "bikin stres",
+   "ko": "스트레스 받게 한다 — bikin + 상태로 '~하게 만든다'"
+  },
+  {
+   "id": "Mahal sih, tapi",
+   "ko": "비싸긴 한데 — 인정하면서 토를 달 때"
+  },
+  {
+   "id": "beli nggak, ya",
+   "ko": "살까 말까 — 혼잣말로 망설일 때"
+  },
+  {
+   "id": "bukan jodohku",
+   "ko": "내 인연이 아니다 — 물건이나 일을 포기할 때도 쓰는 말"
+  },
+  {
+   "id": "kenapa baru bilang sekarang",
+   "ko": "왜 이제야 말해? — 늦게 알려 준 걸 타박할 때"
+  },
+  {
+   "id": "Tadi katanya",
+   "ko": "아까는 ~라며 — 상대가 한 말을 되돌려 줄 때"
+  }
+ ],
+ "region": "R3",
+ "part": "쇼핑·맛집",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, celana ini bagus nggak di aku?",
+   "rd": "나디아, 쯜라나 이니 바구스 응각 디 아꾸?",
+   "ko": "Nadia, 이 바지 나한테 괜찮아?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "celana",
+     "celana",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Bagus banget, kakimu jadi kelihatan panjang.",
+   "rd": "바구스 방읏, 까끼무 자디 끌리하딴 빤장.",
+   "ko": "완전 예뻐, 다리가 길어 보여.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "kakimu",
+     "kaki",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "kelihatan",
+     "lihat",
+     ""
+    ],
+    [
+     "panjang",
+     "panjang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tapi harganya bikin stres, empat ratus ribu.",
+   "rd": "따삐 하르가냐 비낀 스뜨르스, 음빳 라뚜스 리부.",
+   "ko": "근데 가격이 스트레스야, 사십만 루피아.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "harganya",
+     "harga",
+     ""
+    ],
+    [
+     "bikin",
+     "bikin",
+     ""
+    ],
+    [
+     "stres",
+     "stres",
+     ""
+    ],
+    [
+     "empat",
+     "empat",
+     ""
+    ],
+    [
+     "ratus",
+     "ratus",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Mahal sih, tapi kamu udah tiga kali balik ke sini.",
+   "rd": "마할 시흐, 따삐 까무 우다흐 띠가 깔리 발릭 끄 시니.",
+   "ko": "비싸긴 한데, 너 여기 벌써 세 번째 돌아왔어.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Mahal",
+     "mahal",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "balik",
+     "balik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Kalau robek-robek begini, cocok nggak buat kuliah?",
+   "rd": "깔라우 로븍-로븍 브기니, 쪼쪽 응각 부앗 꿀리아흐?",
+   "ko": "이렇게 찢어진 건데, 학교 갈 때 괜찮을까?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "robek-robek",
+     "robek",
+     ""
+    ],
+    [
+     "cocok",
+     "cocok",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "kuliah",
+     "kuliah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Cocok aja, cuma jangan dipakai ke rumahku.",
+   "rd": "쪼쪽 아자, 쭈마 장안 디빠까이 끄 루마흐꾸.",
+   "ko": "괜찮지, 다만 우리 집엔 입고 오지 마.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Cocok",
+     "cocok",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "dipakai",
+     "pakai",
+     ""
+    ],
+    [
+     "rumahku",
+     "rumah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Lho, kenapa nggak boleh?",
+   "rd": "로, 끄나빠 응각 볼레흐?",
+   "ko": "어, 왜 안 되는데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Umiku galak banget soal celana robek, bisa dijahit paksa.",
+   "rd": "우미꾸 갈락 방읏 소알 쯜라나 로븍, 비사 디자힛 빡사.",
+   "ko": "우리 엄마가 찢어진 바지엔 엄청 엄하셔, 억지로 꿰매 버릴걸.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Umiku",
+     "umi",
+     ""
+    ],
+    [
+     "galak",
+     "galak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "soal",
+     "soal",
+     ""
+    ],
+    [
+     "celana",
+     "celana",
+     ""
+    ],
+    [
+     "robek",
+     "robek",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "dijahit",
+     "jahit",
+     ""
+    ],
+    [
+     "paksa",
+     "paksa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Aduh, beli nggak, ya? Aku bingung banget.",
+   "rd": "아두흐, 블리 응각, 야? 아꾸 빙웅 방읏.",
+   "ko": "아, 살까 말까? 진짜 모르겠다.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bingung",
+     "bingung",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Ya udah, taruh dulu, kita makan aja.",
+   "rd": "야 우다흐, 따루흐 둘루, 끼따 마깐 아자.",
+   "ko": "그럼 일단 내려놔, 밥이나 먹자.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "taruh",
+     "taruh",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Iya deh, mungkin memang bukan jodohku.",
+   "rd": "이야 데흐, 뭉낀 므망 부깐 조도흐꾸.",
+   "ko": "그래, 내 인연이 아닌가 보다.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "mungkin",
+     "mungkin",
+     ""
+    ],
+    [
+     "memang",
+     "memang",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "jodohku",
+     "jodoh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Eh, tunggu, mbak kasirnya itu kakak kandungku, lho.",
+   "rd": "에, 뚱구, 음박 까시르냐 이뚜 까깍 깐둥꾸, 로.",
+   "ko": "아, 잠깐, 저 계산대 직원이 우리 친언니야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "kasirnya",
+     "kasir",
+     ""
+    ],
+    [
+     "kakak",
+     "kakak",
+     ""
+    ],
+    [
+     "kandungku",
+     "kandung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Hah? Terus kenapa baru bilang sekarang?",
+   "rd": "하? 뜨루스 끄나빠 바루 빌랑 스까랑?",
+   "ko": "뭐? 근데 왜 이제 말해?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Diskon karyawan lima puluh persen, tapi cuma buat yang yakin.",
+   "rd": "디스꼰 까랴완 리마 뿔루흐 쁘르슨, 따삐 쭈마 부앗 양 야낀.",
+   "ko": "직원 할인 오십 퍼센트, 근데 확신 있는 사람만 줘.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Diskon",
+     "diskon",
+     ""
+    ],
+    [
+     "karyawan",
+     "karyawan",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "persen",
+     "persen",
+     ""
+    ],
+    [
+     "yakin",
+     "yakin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Aku yakin! Dari tadi aku yakin banget!",
+   "rd": "아꾸 야낀! 다리 따디 아꾸 야낀 방읏!",
+   "ko": "나 확신해! 아까부터 완전 확신했어!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "yakin",
+     "yakin",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Tadi katanya bukan jodoh.",
+   "rd": "따디 까따냐 부깐 조도흐.",
+   "ko": "아까는 인연 아니라며.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "katanya",
+     "kata",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "jodoh",
+     "jodoh",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

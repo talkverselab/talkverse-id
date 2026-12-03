@@ -1,0 +1,257 @@
+{
+ "id": "l1_37",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "정장은 잠옷뿐",
+ "emoji": "🤝",
+ "scene": "좋은 소식을 들은 Ayu 를 축하하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "취직은 했는데 단정한 옷이 잠옷뿐이라 발을 동동 구른다",
+ "expressions": [
+  "selamat ya",
+  "sampai nggak bisa tidur",
+  "main ke mal"
+ ],
+ "expression_notes": [
+  {
+   "id": "selamat ya",
+   "ko": "축하해 — 좋은 소식에 바로 건네는 말"
+  },
+  {
+   "id": "sampai nggak bisa tidur",
+   "ko": "잠도 못 잘 정도로 — 「sampai + 결과」로 정도를 말할 때"
+  },
+  {
+   "id": "main ke mal",
+   "ko": "쇼핑몰에 놀러 가다 — 「main ke + 장소」로 '~에 놀러 가다'"
+  }
+ ],
+ "region": "R1",
+ "part": "마음",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, aku diterima kerja! Nggak percaya!",
+   "rd": "{name}, 아꾸 디뜨리마 끄르자! 응각 쁘르짜야!",
+   "ko": "{name}, 나 취직했어! 안 믿겨!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "diterima",
+     "terima",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "percaya",
+     "percaya",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, selamat ya! Hebat banget!",
+   "rd": "와, 슬라맛 야! 헤밧 방읏!",
+   "ko": "와, 축하해! 진짜 대단하다!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Semalam aku sampai nggak bisa tidur.",
+   "rd": "스말람 아꾸 삼빠이 응각 비사 띠두르.",
+   "ko": "어젯밤엔 잠도 못 잤어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Semalam",
+     "malam",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Terus, mulai kerjanya kapan?",
+   "rd": "뜨루스, 물라이 끄르자냐 까빤?",
+   "ko": "그래서 출근은 언제부터야?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "mulai",
+     "mulai",
+     ""
+    ],
+    [
+     "kerjanya",
+     "kerja",
+     ""
+    ],
+    [
+     "kapan",
+     "kapan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Senin depan. Tapi aku panik, nih.",
+   "rd": "스닌 드빤. 따삐 아꾸 빠닉, 니흐.",
+   "ko": "다음 주 월요일. 근데 나 지금 큰일 났어.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Senin",
+     "senin",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "panik",
+     "panik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Panik kenapa? Ini kan kabar bagus.",
+   "rd": "빠닉 끄나빠? 이니 깐 까바르 바구스.",
+   "ko": "왜? 좋은 소식이잖아.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Panik",
+     "panik",
+     ""
+    ],
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "kabar",
+     "kabar",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bajuku yang rapi cuma piyama.",
+   "rd": "바주꾸 양 라삐 쭈마 삐야마.",
+   "ko": "내 옷 중에 단정한 건 잠옷뿐이야.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bajuku",
+     "baju",
+     ""
+    ],
+    [
+     "rapi",
+     "rapi",
+     ""
+    ],
+    [
+     "piyama",
+     "piyama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Yuk ketemu, kita main ke mal.",
+   "rd": "육 끄뜨무, 끼따 마인 끄 말.",
+   "ko": "만나자, 같이 쇼핑몰 가자.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

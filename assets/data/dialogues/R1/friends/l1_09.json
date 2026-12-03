@@ -1,0 +1,282 @@
+{
+ "id": "l1_09",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "마르타박 두 개",
+ "emoji": "🤝",
+ "scene": "퇴근길 Dimas 와 오늘 하루가 어땠는지 주고받는 문자",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "누구 주려고 두 개 샀나 했더니 둘 다 자기 거다",
+ "expressions": [
+  "udah pulang kerja belum",
+  "nggak sempat",
+  "Sebentar lagi"
+ ],
+ "expression_notes": [
+  {
+   "id": "udah pulang kerja belum",
+   "ko": "퇴근했어? — 「udah … belum」으로 했는지 안 했는지 물을 때"
+  },
+  {
+   "id": "nggak sempat",
+   "ko": "~할 틈이 없었어 — 바빠서 못 했다고 할 때"
+  },
+  {
+   "id": "Sebentar lagi",
+   "ko": "조금 있으면, 곧 — 금방 일어날 일을 말할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "근황",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, udah pulang kerja belum?",
+   "rd": "디마스, 우다흐 뿔랑 끄르자 블룸?",
+   "ko": "Dimas, 퇴근했어?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "pulang",
+     "pulang",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Baru di kereta. Capek banget hari ini.",
+   "rd": "바루 디 끄르따. 짜쁙 방읏 하리 이니.",
+   "ko": "이제 전철 탔어. 오늘 진짜 피곤하다.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Baru",
+     "baru",
+     ""
+    ],
+    [
+     "kereta",
+     "kereta",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kenapa? Tadi siang sibuk ya?",
+   "rd": "끄나빠? 따디 시앙 시북 야?",
+   "ko": "왜? 낮에 바빴어?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "Tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ],
+    [
+     "sibuk",
+     "sibuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Iya, makan siang aja nggak sempat.",
+   "rd": "이야, 마깐 시앙 아자 응각 슴빳.",
+   "ko": "응, 점심 먹을 틈도 없었어.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "sempat",
+     "sempat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Kamu butuh makan enak, tuh.",
+   "rd": "까무 부뚜흐 마깐 에낙, 뚜흐.",
+   "ko": "너 맛있는 거 좀 먹어야겠다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "butuh",
+     "butuh",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Makanya tadi aku beli martabak dua.",
+   "rd": "마까냐 따디 아꾸 블리 마르따박 두아.",
+   "ko": "그래서 아까 마르타박 두 개 샀지.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "martabak",
+     "martabak",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Loh, dua? Buat siapa satunya?",
+   "rd": "로, 두아? 부앗 시아빠 사뚜냐?",
+   "ko": "어, 두 개? 하나는 누구 건데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "satunya",
+     "satu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Buat aku juga. Sebentar lagi habis.",
+   "rd": "부앗 아꾸 주가. 스븐따르 라기 하비스.",
+   "ko": "그것도 내 거야. 좀 있으면 다 먹어.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Sebentar",
+     "sebentar",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "habis",
+     "habis",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

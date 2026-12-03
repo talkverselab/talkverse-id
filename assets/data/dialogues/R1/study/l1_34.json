@@ -1,0 +1,292 @@
+{
+ "id": "l1_34",
+ "free": false,
+ "island": "study",
+ "kind": "short",
+ "title": "말하다 보니 배고파",
+ "emoji": "🎓",
+ "scene": "Ayu 에게 자카르타에서 먹을 만한 것을 추천해 달라는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "사진을 보내 달랬더니 얘기하다 배고파져서 지금 사러 간다",
+ "expressions": [
+  "enaknya makan apa",
+  "Nggak bosan?",
+  "lapar mata"
+ ],
+ "expression_notes": [
+  {
+   "id": "enaknya makan apa",
+   "ko": "뭘 먹으면 좋아 — 「enaknya + 동사」로 추천을 구할 때"
+  },
+  {
+   "id": "Nggak bosan?",
+   "ko": "안 질려? — 같은 걸 계속하는 사람에게"
+  },
+  {
+   "id": "lapar mata",
+   "ko": "눈으로 보고 먹고 싶어지는 것 — 배는 안 고픈데 보면 당길 때"
+  }
+ ],
+ "region": "R1",
+ "part": "부탁",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, di Jakarta enaknya makan apa?",
+   "rd": "아유, 디 자까르따 으낙냐 마깐 아빠?",
+   "ko": "Ayu, 자카르타에서는 뭘 먹으면 좋아?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "enaknya",
+     "enak",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Banyak! Nasi uduk, ketoprak, soto Betawi.",
+   "rd": "바냑! 나시 우둑, 끄똡락, 소또 브따위.",
+   "ko": "많지! 나시 우둑, 크토프락, 소토 브타위.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "Nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "uduk",
+     "uduk",
+     ""
+    ],
+    [
+     "ketoprak",
+     "ketoprak",
+     ""
+    ],
+    [
+     "soto",
+     "soto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Maksudnya, yang paling kamu suka?",
+   "rd": "막숫냐, 양 빨링 까무 수까?",
+   "ko": "그러니까, 네가 제일 좋아하는 건?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Maksudnya",
+     "maksud",
+     ""
+    ],
+    [
+     "paling",
+     "paling",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nasi uduk. Aku makan tiap pagi.",
+   "rd": "나시 우둑. 아꾸 마깐 띠압 빠기.",
+   "ko": "나시 우둑. 난 아침마다 먹어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "uduk",
+     "uduk",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Tiap pagi? Nggak bosan?",
+   "rd": "띠압 빠기? 응각 보산?",
+   "ko": "아침마다? 안 질려?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bosan",
+     "bosan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Nggak. Lihat fotonya aja udah lapar mata.",
+   "rd": "응각. 리핫 포또냐 아자 우다흐 라빠르 마따.",
+   "ko": "안 질려. 사진만 봐도 먹고 싶어져.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "Lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "fotonya",
+     "foto",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "lapar",
+     "lapar",
+     ""
+    ],
+    [
+     "mata",
+     "mata",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Coba kirim fotonya ke aku.",
+   "rd": "쪼바 끼림 포또냐 끄 아꾸.",
+   "ko": "그 사진 나한테도 보내 봐.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Coba",
+     "coba",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ],
+    [
+     "fotonya",
+     "foto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Lima menit ya, aku beli dulu.",
+   "rd": "리마 므닛 야, 아꾸 블리 둘루.",
+   "ko": "오 분만, 일단 사 올게.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

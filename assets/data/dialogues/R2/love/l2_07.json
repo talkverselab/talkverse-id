@@ -1,0 +1,476 @@
+{
+ "id": "l2_07",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "한 시간 먼저 온 사람",
+ "emoji": "💘",
+ "scene": "채팅만 하던 Nadia 를 카페에서 처음 만난 날의 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "늦어서 미안한 A 앞에, 떨려서 한 시간 먼저 와 커피 두 잔을 비운 Nadia.",
+ "expressions": [
+  "akhirnya kita ketemu juga",
+  "Aku kira",
+  "Mana mungkin",
+  "Di chat doang",
+  "Syukurlah kamu suka"
+ ],
+ "expression_notes": [
+  {
+   "id": "akhirnya kita ketemu juga",
+   "ko": "드디어 만났네 — 오래 기다린 만남에서 하는 첫마디"
+  },
+  {
+   "id": "Aku kira",
+   "ko": "~인 줄 알았어 — 짐작이 틀렸을 때"
+  },
+  {
+   "id": "Mana mungkin",
+   "ko": "그럴 리가 — 상대의 걱정을 세게 부정할 때"
+  },
+  {
+   "id": "Di chat doang",
+   "ko": "채팅에서만 — doang 으로 \"~뿐\"을 가볍게 말할 때"
+  },
+  {
+   "id": "Syukurlah kamu suka",
+   "ko": "마음에 든다니 다행이다 — 선물을 건넨 뒤에"
+  }
+ ],
+ "region": "R2",
+ "part": "첫 만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}? Wah, akhirnya kita ketemu juga ya!",
+   "rd": "{name}? 와, 악히르냐 끼따 끄뜨무 주가 야!",
+   "ko": "{name}? 와, 드디어 우리 만났네!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "akhirnya",
+     "akhir",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Nadia! Maaf telat, tadi hujan deras banget.",
+   "rd": "나디아! 마아프 뜰랏, 따디 후잔 드라스 방읏.",
+   "ko": "Nadia! 늦어서 미안, 아까 비가 엄청 왔어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "telat",
+     "telat",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "hujan",
+     "hujan",
+     ""
+    ],
+    [
+     "deras",
+     "deras",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Nggak apa-apa. Aku kira kamu nggak jadi datang.",
+   "rd": "응각 아빠-아빠. 아꾸 끼라 까무 응각 자디 다땅.",
+   "ko": "괜찮아. 난 네가 안 오는 줄 알았어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "kira",
+     "kira",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "datang",
+     "datang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Mana mungkin! Aku udah latihan ngomong empat hari.",
+   "rd": "마나 뭉낀! 아꾸 우다흐 라띠한 은고몽 음빳 하리.",
+   "ko": "그럴 리가! 말하는 연습만 나흘을 했는데.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Mana",
+     "mana",
+     ""
+    ],
+    [
+     "mungkin",
+     "mungkin",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "latihan",
+     "latih",
+     ""
+    ],
+    [
+     "ngomong",
+     "ngomong",
+     ""
+    ],
+    [
+     "empat",
+     "empat",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Latihan? Padahal di chat kamu lancar banget.",
+   "rd": "라띠한? 빠다할 디 쯔핫 까무 란짜르 방읏.",
+   "ko": "연습? 채팅에서는 엄청 잘하던데.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Latihan",
+     "latih",
+     ""
+    ],
+    [
+     "chat",
+     "chat",
+     ""
+    ],
+    [
+     "lancar",
+     "lancar",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Di chat doang. Sekarang mulutku kaku banget.",
+   "rd": "디 쯔핫 도앙. 스까랑 물룻꾸 까꾸 방읏.",
+   "ko": "채팅에서만 그래. 지금은 입이 완전 굳었어.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "chat",
+     "chat",
+     ""
+    ],
+    [
+     "doang",
+     "doang",
+     ""
+    ],
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "mulutku",
+     "mulut",
+     ""
+    ],
+    [
+     "kaku",
+     "kaku",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bahasa kamu bagus kok. Pintar, cepat belajarnya.",
+   "rd": "바하사 까무 바구스 꼭. 삔따르, 쯔빳 블라자르냐.",
+   "ko": "너 말 잘해. 똑똑하네, 금방 배우고.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Bahasa",
+     "bahasa",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "Pintar",
+     "pintar",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "belajarnya",
+     "ajar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Makasih. Oh iya, ini ada hadiah kecil buat kamu.",
+   "rd": "마까시흐. 오 이야, 이니 아다 하디아흐 끄찔 부앗 까무.",
+   "ko": "고마워. 아 참, 이거 작은 선물이야.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "iya",
+     "iya",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "hadiah",
+     "hadiah",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Wah, gantungan kunci! Aku simpan baik-baik ya.",
+   "rd": "와, 간뚱안 꾼찌! 아꾸 심빤 바익-바익 야.",
+   "ko": "와, 열쇠고리네! 잘 간직할게.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "gantungan",
+     "gantung",
+     ""
+    ],
+    [
+     "kunci",
+     "kunci",
+     ""
+    ],
+    [
+     "simpan",
+     "simpan",
+     ""
+    ],
+    [
+     "baik-baik",
+     "baik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Syukurlah kamu suka. Aku deg-degan dari tadi.",
+   "rd": "슈꾸르라흐 까무 수까. 아꾸 덱-드간 다리 따디.",
+   "ko": "마음에 든다니 다행이다. 아까부터 떨렸거든.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Syukurlah",
+     "syukur",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "deg-degan",
+     "deg",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Sama. Aku malah datang sejam lebih awal.",
+   "rd": "사마. 아꾸 말라흐 다땅 스잠 르비흐 아왈.",
+   "ko": "나도. 난 오히려 한 시간이나 일찍 왔어.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "malah",
+     "malah",
+     ""
+    ],
+    [
+     "datang",
+     "datang",
+     ""
+    ],
+    [
+     "sejam",
+     "jam",
+     ""
+    ],
+    [
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "awal",
+     "awal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Pantas, kopimu udah habis dua gelas!",
+   "rd": "빤따스, 꼬삐무 우다흐 하비스 두아 글라스!",
+   "ko": "어쩐지, 네 커피가 벌써 두 잔이나 비었더라!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "kopimu",
+     "kopi",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "habis",
+     "habis",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "gelas",
+     "gelas",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

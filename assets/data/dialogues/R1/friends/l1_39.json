@@ -1,0 +1,287 @@
+{
+ "id": "l1_39",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "첫 선생님",
+ "emoji": "🤝",
+ "scene": "오랜만에 연락한 Raka 와 다시 안부를 나누는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "선생님이 누구냐고 떠보던 Raka, 「첫 선생님은 너잖아」에 한턱내고 싶어진다",
+ "expressions": [
+  "apa kabar?",
+  "Udah lama banget",
+  "Masih dong"
+ ],
+ "expression_notes": [
+  {
+   "id": "apa kabar?",
+   "ko": "잘 지내? — 안부를 묻는 기본 인사"
+  },
+  {
+   "id": "Udah lama banget",
+   "ko": "진짜 오랜만이다 — 오랜만에 연락할 때"
+  },
+  {
+   "id": "Masih dong",
+   "ko": "당연히 아직 하지 — 「masih」로 여전히 한다고 답할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "마음",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, apa kabar? Udah lama banget!",
+   "rd": "라까, 아빠 까바르? 우다흐 라마 방읏!",
+   "ko": "Raka, 잘 지내? 진짜 오랜만이다!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "kabar",
+     "kabar",
+     ""
+    ],
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Baik! Kemarin aku baru mau tanya kabarmu.",
+   "rd": "바익! 끄마린 아꾸 바루 마우 따냐 까바르무.",
+   "ko": "잘 지내! 어제 마침 네 안부 물어보려던 참이었어.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Baik",
+     "baik",
+     ""
+    ],
+    [
+     "Kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "kabarmu",
+     "kabar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Serius? Di situ lagi sibuk?",
+   "rd": "스리우스? 디 시뚜 라기 시북?",
+   "ko": "진짜? 거긴 요즘 바빠?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "sibuk",
+     "sibuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Lumayan. Kamu masih belajar bahasa Indonesia?",
+   "rd": "루마얀. 까무 마시흐 블라자르 바하사 인도느시아?",
+   "ko": "좀 바빠. 인도네시아어는 아직 공부해?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Lumayan",
+     "lumayan",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "belajar",
+     "ajar",
+     ""
+    ],
+    [
+     "bahasa",
+     "bahasa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Masih dong, tiap hari malah.",
+   "rd": "마시흐 동, 띠압 하리 말라흐.",
+   "ko": "당연하지, 오히려 매일 해.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Masih",
+     "masih",
+     ""
+    ],
+    [
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "malah",
+     "malah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Pantas makin lancar. Gurunya siapa?",
+   "rd": "빤따스 마낀 란짜르. 구루냐 시아빠?",
+   "ko": "어쩐지 더 잘하더라. 선생님이 누구야?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Pantas",
+     "pantas",
+     ""
+    ],
+    [
+     "makin",
+     "makin",
+     ""
+    ],
+    [
+     "lancar",
+     "lancar",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Banyak. Tapi yang pertama kan kamu.",
+   "rd": "바냑. 따삐 양 쁘르따마 깐 까무.",
+   "ko": "많아. 근데 첫 선생님은 너잖아.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "pertama",
+     "pertama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Aduh, aku jadi mau traktir minum.",
+   "rd": "아두흐, 아꾸 자디 마우 뜨락띠르 미눔.",
+   "ko": "아, 마실 거 한 잔 사 주고 싶어지네.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "traktir",
+     "traktir",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,267 @@
+{
+ "id": "l1_22",
+ "free": true,
+ "island": "culture",
+ "kind": "short",
+ "title": "매운 건 못 먹어요",
+ "emoji": "🎬",
+ "scene": "Ayu 가 좋아하는 음식과 못 먹는 음식을 묻는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "매운 걸 연습하자는 말에 「넌 우유나 준비해」",
+ "expressions": [
+  "Aku nggak kuat",
+  "Masa?",
+  "dari sekarang"
+ ],
+ "expression_notes": [
+  {
+   "id": "Aku nggak kuat",
+   "ko": "난 못 버텨 — 맵거나 힘든 걸 감당 못 할 때"
+  },
+  {
+   "id": "Masa?",
+   "ko": "설마? — 믿기 어려운 말을 들었을 때"
+  },
+  {
+   "id": "dari sekarang",
+   "ko": "지금부터 — 바로 시작하자고 할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name} paling suka makanan apa?",
+   "rd": "{name} 빨링 수까 마까난 아빠?",
+   "ko": "{name} 는 무슨 음식이 제일 좋아?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "paling",
+     "paling",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "makanan",
+     "makan",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Sate ayam. Aku cinta banget!",
+   "rd": "사떼 아얌. 아꾸 찐따 방읏!",
+   "ko": "닭꼬치. 진짜 사랑해!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Sate",
+     "sate",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ],
+    [
+     "cinta",
+     "cinta",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Kalau yang nggak bisa dimakan?",
+   "rd": "깔라우 양 응각 비사 디마깐?",
+   "ko": "그럼 못 먹는 건?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "dimakan",
+     "makan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Yang pedas. Aku nggak kuat.",
+   "rd": "양 뻬다스. 아꾸 응각 꾸앗.",
+   "ko": "매운 거. 난 못 버텨.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "pedas",
+     "pedas",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Masa? Sambal biasa aja nggak bisa?",
+   "rd": "마사? 삼발 비아사 아자 응각 비사?",
+   "ko": "설마? 보통 삼발도 안 돼?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Masa",
+     "masa",
+     ""
+    ],
+    [
+     "biasa",
+     "biasa",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Nggak bisa. Mulutku langsung kebakaran.",
+   "rd": "응각 비사. 물룻꾸 랑숭 끄바까란.",
+   "ko": "안 돼. 입에 바로 불이 나.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "kebakaran",
+     "bakar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mulai latihan dari sekarang, yuk.",
+   "rd": "물라이 라띠한 다리 스까랑, 육.",
+   "ko": "지금부터 연습 시작하자.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Mulai",
+     "mulai",
+     ""
+    ],
+    [
+     "latihan",
+     "latih",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Boleh, tapi kamu siapin susu ya.",
+   "rd": "볼레흐, 따삐 까무 시아삔 수수 야.",
+   "ko": "좋아, 대신 넌 우유 준비해.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "siapin",
+     "siapin",
+     ""
+    ],
+    [
+     "susu",
+     "susu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

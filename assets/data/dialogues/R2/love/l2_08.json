@@ -1,0 +1,421 @@
+{
+ "id": "l2_08",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "놓치지 않게",
+ "emoji": "💘",
+ "scene": "Dimas 와 처음 만나 야시장을 같이 걷는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "\"떨어질까 봐 겁난다\"는 말을 핑계 삼아 손을 잡은 Dimas, 그리고 놓지 말라는 A.",
+ "expressions": [
+  "Gimana",
+  "hampir kena",
+  "salah tingkah",
+  "Padahal aku pengin coba",
+  "jangan dilepas ya"
+ ],
+ "expression_notes": [
+  {
+   "id": "Gimana",
+   "ko": "어때 — 상대의 느낌을 물으며 말을 걸 때"
+  },
+  {
+   "id": "hampir kena",
+   "ko": "맞을 뻔했다 — 아슬아슬하게 피했을 때"
+  },
+  {
+   "id": "salah tingkah",
+   "ko": "어쩔 줄 모르다 — 설레거나 쑥스러워 허둥댈 때"
+  },
+  {
+   "id": "Padahal aku pengin coba",
+   "ko": "먹어 보고 싶었는데 — 기대가 어긋나 아쉬울 때"
+  },
+  {
+   "id": "jangan dilepas ya",
+   "ko": "놓지 마 — 잡은 손이나 물건을 그대로 두라고 할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "첫 만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Gimana, pasar malamnya keren kan?",
+   "rd": "기마나, 빠사르 말람냐 께렌 깐?",
+   "ko": "어때, 야시장 멋지지?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "pasar",
+     "pasar",
+     ""
+    ],
+    [
+     "malamnya",
+     "malam",
+     ""
+    ],
+    [
+     "keren",
+     "keren",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Keren banget! Tapi ramai, aku takut kita kepisah.",
+   "rd": "께렌 방읏! 따삐 라마이, 아꾸 따꿋 끼따 끄삐사흐.",
+   "ko": "진짜 멋지다! 근데 사람이 많아서 우리 떨어질까 봐 겁나.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Keren",
+     "keren",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "ramai",
+     "ramai",
+     ""
+    ],
+    [
+     "takut",
+     "takut",
+     ""
+    ],
+    [
+     "kepisah",
+     "pisah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Makanya jalan dekat aku. Eh, bentar, awas motor!",
+   "rd": "마까냐 잘란 드깟 아꾸. 에, 븐따르, 아와스 모또르!",
+   "ko": "그러니까 내 옆에 붙어서 걸어. 어, 잠깐, 오토바이 조심!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "dekat",
+     "dekat",
+     ""
+    ],
+    [
+     "bentar",
+     "bentar",
+     ""
+    ],
+    [
+     "awas",
+     "awas",
+     ""
+    ],
+    [
+     "motor",
+     "motor",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aduh, hampir kena. Makasih ya, Dimas.",
+   "rd": "아두흐, 함삐르 끄나. 마까시흐 야, 디마스.",
+   "ko": "아이고, 부딪힐 뻔했네. 고마워, Dimas.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "hampir",
+     "hampir",
+     ""
+    ],
+    [
+     "kena",
+     "kena",
+     ""
+    ],
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Sama-sama. Kamu capek nggak? Mau duduk dulu?",
+   "rd": "사마-사마. 까무 짜쁙 응각? 마우 두둑 둘루?",
+   "ko": "뭘. 안 피곤해? 좀 앉았다 갈까?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "capek",
+     "capek",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "duduk",
+     "duduk",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Belum capek kok. Jalan sama kamu nyaman.",
+   "rd": "블룸 짜쁙 꼭. 잘란 사마 까무 냐만.",
+   "ko": "아직 괜찮아. 너랑 걸으니까 편해.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "capek",
+     "capek",
+     ""
+    ],
+    [
+     "Jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "nyaman",
+     "nyaman",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nyaman? Wah, aku jadi salah tingkah nih.",
+   "rd": "냐만? 와, 아꾸 자디 살라흐 띵까흐 니흐.",
+   "ko": "편하다고? 와, 나 어쩔 줄 모르겠네.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Nyaman",
+     "nyaman",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "tingkah",
+     "tingkah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh, satenya abis ya? Padahal aku pengin coba.",
+   "rd": "에, 사뜨냐 아비스 야? 빠다할 아꾸 쁭인 쪼바.",
+   "ko": "어, 사테 다 팔렸어? 먹어 보고 싶었는데.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "satenya",
+     "sate",
+     ""
+    ],
+    [
+     "abis",
+     "abis",
+     ""
+    ],
+    [
+     "pengin",
+     "pengin",
+     ""
+    ],
+    [
+     "coba",
+     "coba",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Di arah sana masih ada, yuk ke sana.",
+   "rd": "디 아라흐 사나 마시흐 아다, 육 끄 사나.",
+   "ko": "저쪽에 아직 있어. 저기로 가자.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "arah",
+     "arah",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Dimas, yang kamu pegang itu tanganku, lho.",
+   "rd": "디마스, 양 까무 쁘강 이뚜 땅안꾸, 로.",
+   "ko": "Dimas, 지금 네가 잡은 거 내 손이야.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pegang",
+     "pegang",
+     ""
+    ],
+    [
+     "tanganku",
+     "tangan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Katanya takut kepisah. Ya udah, aku pegang aja.",
+   "rd": "까따냐 따꿋 끄삐사흐. 야 우다흐, 아꾸 쁘강 아자.",
+   "ko": "떨어질까 봐 겁난다며. 그래서 그냥 잡았지.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Katanya",
+     "kata",
+     ""
+    ],
+    [
+     "takut",
+     "takut",
+     ""
+    ],
+    [
+     "kepisah",
+     "pisah",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "pegang",
+     "pegang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ya udah... jangan dilepas ya.",
+   "rd": "야 우다흐... 장안 딜르빠스 야.",
+   "ko": "그럼... 놓지 마.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "dilepas",
+     "lepas",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

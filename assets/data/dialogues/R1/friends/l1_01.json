@@ -1,0 +1,282 @@
+{
+ "id": "l1_01",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "이름 뜻이 예쁘다",
+ "emoji": "🤝",
+ "scene": "언어교류 앱에서 처음 연결된 Ayu 와 첫 인사를 주고받는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "이름 뜻을 사전에서 찾아 온 학습자의 「사전이 거짓말은 안 했네요」 한마디에 Ayu 가 부끄러워한다",
+ "expressions": [
+  "salam kenal",
+  "Nggak apa-apa",
+  "pelan-pelan aja"
+ ],
+ "expression_notes": [
+  {
+   "id": "salam kenal",
+   "ko": "처음 뵙겠습니다, 반가워요 — 처음 인사할 때 쓰는 굳은 말"
+  },
+  {
+   "id": "Nggak apa-apa",
+   "ko": "괜찮아요 — 상대가 미안해하거나 걱정할 때"
+  },
+  {
+   "id": "pelan-pelan aja",
+   "ko": "천천히 해요 — 서두르지 말라고 다독일 때"
+  }
+ ],
+ "region": "R1",
+ "part": "첫 인사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Hai {name}, salam kenal ya!",
+   "rd": "하이 {name}, 살람 끄날 야!",
+   "ko": "안녕하세요 {name} 님, 반가워요!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "salam",
+     "salam",
+     ""
+    ],
+    [
+     "kenal",
+     "kenal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Halo Ayu, senang kenalan sama Ayu juga.",
+   "rd": "할로 아유, 스낭 끄날란 사마 아유 주가.",
+   "ko": "안녕하세요 Ayu 님, 저도 알게 돼서 반가워요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "senang",
+     "senang",
+     ""
+    ],
+    [
+     "kenalan",
+     "kenal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Bahasa Indonesianya sudah oke banget, ya!",
+   "rd": "바하사 인도느시아냐 수다흐 오께 방읏, 야!",
+   "ko": "인도네시아어 벌써 엄청 잘하시네요!",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Bahasa",
+     "bahasa",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "oke",
+     "oke",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Makasih, cuma saya masih kurang ngerti banyak hal.",
+   "rd": "마까시흐, 쭈마 사야 마시흐 꾸랑 은그르띠 바냑 할.",
+   "ko": "고마워요, 근데 아직 모르는 게 많아요.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "kurang",
+     "kurang",
+     ""
+    ],
+    [
+     "ngerti",
+     "ngerti",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "hal",
+     "hal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Nggak apa-apa, belajarnya pelan-pelan aja ya.",
+   "rd": "응각 아빠-아빠, 블라자르냐 쁠란-쁠란 아자 야.",
+   "ko": "괜찮아요, 천천히 배우면 돼요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "belajarnya",
+     "ajar",
+     ""
+    ],
+    [
+     "pelan-pelan",
+     "pelan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Eh iya, Ayu itu maksudnya cantik, ya?",
+   "rd": "에 이야, 아유 이뚜 막숫냐 짠띡, 야?",
+   "ko": "아 맞다, Ayu 는 예쁘다는 뜻이죠?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "iya",
+     "iya",
+     ""
+    ],
+    [
+     "maksudnya",
+     "maksud",
+     ""
+    ],
+    [
+     "cantik",
+     "cantik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kok bisa langsung tahu? Saya jadi makin malu.",
+   "rd": "꼭 비사 랑숭 따후? 사야 자디 마낀 말루.",
+   "ko": "어떻게 바로 알았어요? 더 부끄러워지네요.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "makin",
+     "makin",
+     ""
+    ],
+    [
+     "malu",
+     "malu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Ternyata isi kamusnya benar ya.",
+   "rd": "뜨르냐따 이시 까무스냐 브나르 야.",
+   "ko": "사전에 나온 게 맞았네요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Ternyata",
+     "nyata",
+     ""
+    ],
+    [
+     "isi",
+     "isi",
+     ""
+    ],
+    [
+     "kamusnya",
+     "kamus",
+     ""
+    ],
+    [
+     "benar",
+     "benar",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "cg"
+}

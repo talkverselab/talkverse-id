@@ -1,0 +1,569 @@
+{
+ "id": "l3_03",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "청혼인 줄 알고 철렁",
+ "emoji": "🤝",
+ "scene": "쇼핑몰에서 우연히 Nadia 를 만나 나누는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "lamaran(청혼·입사 지원) 한마디에 청혼인 줄 알고 혼자 철렁, 들켜서 더 철렁.",
+ "expressions": [
+  "Kesal banget",
+  "Sabar, sabar",
+  "Kok nggak cerita-cerita",
+  "deg-degan",
+  "untung ketemu kamu",
+  "kamu aku traktir"
+ ],
+ "expression_notes": [
+  {
+   "id": "Kesal banget",
+   "ko": "진짜 짜증 나 — 일이 꼬여 속상할 때"
+  },
+  {
+   "id": "Sabar, sabar",
+   "ko": "진정해, 참아 — 화난 사람을 달랠 때"
+  },
+  {
+   "id": "Kok nggak cerita-cerita",
+   "ko": "왜 말도 안 했어 — 큰 소식을 뒤늦게 들었을 때"
+  },
+  {
+   "id": "deg-degan",
+   "ko": "가슴이 두근두근하다 — 긴장하거나 놀랐을 때"
+  },
+  {
+   "id": "untung ketemu kamu",
+   "ko": "너 만나서 다행이야 — 힘든 날 반가운 사람을 만났을 때"
+  },
+  {
+   "id": "kamu aku traktir",
+   "ko": "내가 너한테 한턱낼게 — 좋은 일이 생기면 사겠다고 약속할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Lho, Nadia? Kok kamu ada di sini?",
+   "rd": "로, 나디아? 꼭 까무 아다 디 시니?",
+   "ko": "어, Nadia? 네가 왜 여기 있어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ada",
+     "ada",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Eh, {name}! Aduh, jangan lihat kakiku dulu.",
+   "rd": "에, {name}! 아두흐, 장안 리핫 까끼꾸 둘루.",
+   "ko": "어, {name}! 아, 내 발 좀 보지 마.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "kakiku",
+     "kaki",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kenapa? Lho, hak sepatumu patah?",
+   "rd": "끄나빠? 로, 학 스빠뚜무 빠따흐?",
+   "ko": "왜? 어, 구두 굽 부러졌어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "hak",
+     "hak",
+     ""
+    ],
+    [
+     "sepatumu",
+     "sepatu",
+     ""
+    ],
+    [
+     "patah",
+     "patah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Iya, baru sampai mal langsung patah. Kesal banget aku.",
+   "rd": "이야, 바루 삼빠이 말 랑숭 빠따흐. 끄살 방읏 아꾸.",
+   "ko": "응, 몰에 오자마자 부러졌어. 진짜 짜증 나.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     ""
+    ],
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "patah",
+     "patah",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sabar, sabar. Emang kamu mau ke mana, rapi banget?",
+   "rd": "사바르, 사바르. 으망 까무 마우 끄 마나, 라삐 방읏?",
+   "ko": "진정해, 진정해. 근데 어디 가길래 그렇게 차려입었어?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Sabar",
+     "sabar",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "rapi",
+     "rapi",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Hari ini aku ada lamaran, satu jam lagi.",
+   "rd": "하리 이니 아꾸 아다 라마란, 사뚜 잠 라기.",
+   "ko": "나 오늘 '라마란'이 있어, 한 시간 뒤에.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "lamaran",
+     "lamar",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Hah, lamaran? Kamu mau nikah? Kok nggak cerita-cerita?",
+   "rd": "하, 라마란? 까무 마우 니까흐? 꼭 응각 쯔리따-쯔리따?",
+   "ko": "뭐, 청혼받는다고? 너 결혼해? 왜 말도 안 했어?",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "lamaran",
+     "lamar",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "nikah",
+     "nikah",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "cerita-cerita",
+     "cerita",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Bukan dilamar orang, {name}. Aku melamar kerja di lantai tiga.",
+   "rd": "부깐 딜라마르 오랑, {name}. 아꾸 믈라마르 끄르자 디 란따이 띠가.",
+   "ko": "청혼받는 게 아니라, {name}. 삼 층에 일자리 지원하러 가는 거야.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "dilamar",
+     "lamar",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "lantai",
+     "lantai",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Oh, kerja. Aku sudah deg-degan duluan tadi.",
+   "rd": "오, 끄르자. 아꾸 수다흐 덱-드간 둘루안 따디.",
+   "ko": "아, 일자리. 나 혼자 벌써 가슴이 철렁했잖아.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "deg-degan",
+     "deg",
+     ""
+    ],
+    [
+     "duluan",
+     "duluan",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Kok kamu yang deg-degan? Hayo, kenapa?",
+   "rd": "꼭 까무 양 덱-드간? 하요, 끄나빠?",
+   "ko": "네가 왜 철렁해? 어머, 왜 그럴까?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "deg-degan",
+     "deg",
+     ""
+    ],
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Nggak, nggak apa-apa. Yuk, kita cari sepatu dulu.",
+   "rd": "응각, 응각 아빠-아빠. 육, 끼따 짜리 스빠뚜 둘루.",
+   "ko": "아니, 아무것도 아니야. 가자, 구두부터 사자.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "cari",
+     "cari",
+     ""
+    ],
+    [
+     "sepatu",
+     "sepatu",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Makasih, ya. Hari ini kacau banget, untung ketemu kamu.",
+   "rd": "마까시흐, 야. 하리 이니 까짜우 방읏, 운뚱 끄뜨무 까무.",
+   "ko": "고마워. 오늘 완전 엉망이었는데 너 만나서 다행이다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "kacau",
+     "kacau",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "untung",
+     "untung",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Tenang, pakai sepatu baru pasti langsung mantap.",
+   "rd": "뜨낭, 빠까이 스빠뚜 바루 빠스띠 랑숭 만땁.",
+   "ko": "걱정 마, 새 구두 신으면 바로 끝내줄 거야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "sepatu",
+     "sepatu",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "mantap",
+     "mantap",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Kalau aku diterima, kamu aku traktir, ya.",
+   "rd": "깔라우 아꾸 디뜨리마, 까무 아꾸 뜨락띠르, 야.",
+   "ko": "나 붙으면 내가 한턱낼게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "diterima",
+     "terima",
+     ""
+    ],
+    [
+     "traktir",
+     "traktir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Oke, asal sepatunya jangan patah lagi.",
+   "rd": "오께, 아살 스빠뚜냐 장안 빠따흐 라기.",
+   "ko": "좋아, 구두만 또 부러지지 마라.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "asal",
+     "asal",
+     ""
+    ],
+    [
+     "sepatunya",
+     "sepatu",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "patah",
+     "patah",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

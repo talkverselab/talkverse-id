@@ -1,0 +1,426 @@
+{
+ "id": "l2_39",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "호칭이 너무 많아",
+ "emoji": "💘",
+ "scene": "반둥에 사는 Ayu 의 친척 집에서 호칭 때문에 헷갈리는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "호칭을 죄다 틀리면서도 인터넷으로 미리 공부해 온 까닭은, Ayu 네 가족 마음에 들고 싶어서.",
+ "expressions": [
+  "Cium tangan dulu",
+  "salah lagi",
+  "Panggil aja",
+  "Kamu kayak buku pelajaran",
+  "di dunia maya"
+ ],
+ "expression_notes": [
+  {
+   "id": "Cium tangan dulu",
+   "ko": "손등에 인사부터 드려 — 어른을 뵐 때 손등에 이마나 입을 대는 인사를 시킬 때"
+  },
+  {
+   "id": "salah lagi",
+   "ko": "또 틀렸네 — 같은 실수를 되풀이했을 때"
+  },
+  {
+   "id": "Panggil aja",
+   "ko": "그냥 ~라고 불러 — 부를 이름·호칭을 정해 줄 때"
+  },
+  {
+   "id": "Kamu kayak buku pelajaran",
+   "ko": "너 교과서 같다 — 말투가 너무 딱딱할 때 놀리는 말"
+  },
+  {
+   "id": "di dunia maya",
+   "ko": "인터넷에서·온라인에서 — 온라인 세상을 가리킬 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가족",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Ini Abah, pamanku. Cium tangan dulu ya.",
+   "rd": "이니 아바흐, 빠만꾸. 찌움 땅안 둘루 야.",
+   "ko": "이분은 아바, 우리 삼촌이야. 손등에 인사부터 드려.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "pamanku",
+     "paman",
+     ""
+    ],
+    [
+     "tangan",
+     "tangan",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Selamat sore, Abah. Terus yang itu Teteh atau Mbok?",
+   "rd": "슬라맛 소레, 아바흐. 뜨루스 양 이뚜 뜨뜨흐 아따우 음복?",
+   "ko": "안녕하세요, 아바. 그럼 저분은 테테야, 음복이야?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "sore",
+     "sore",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Teteh Maria, kakak sepupuku. Mbok itu panggilan Jawa, bukan Sunda.",
+   "rd": "뜨뜨흐 마리아, 까깍 스뿌뿌꾸. 음복 이뚜 빵길란 자와, 부깐 순다.",
+   "ko": "Maria 테테, 내 사촌 언니야. 음복은 자와 호칭이지 순다 말이 아니야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Teteh",
+     "teteh",
+     ""
+    ],
+    [
+     "kakak",
+     "kakak",
+     ""
+    ],
+    [
+     "sepupuku",
+     "sepupu",
+     ""
+    ],
+    [
+     "panggilan",
+     "panggil",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aduh, salah lagi. Kalau suaminya, aku panggil Bung?",
+   "rd": "아두흐, 살라흐 라기. 깔라우 수아미냐, 아꾸 빵길 붕?",
+   "ko": "아이고, 또 틀렸네. 그 남편분은 붕이라고 불러?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "suaminya",
+     "suami",
+     ""
+    ],
+    [
+     "panggil",
+     "panggil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan Bung, itu zaman dulu! Panggil aja Kang Asep.",
+   "rd": "장안 붕, 이뚜 자만 둘루! 빵길 아자 깡 아습.",
+   "ko": "붕은 안 돼, 그건 옛날 말이야! 그냥 Asep 캉이라고 불러.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "zaman",
+     "zaman",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "Panggil",
+     "panggil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kang Asep. Terus mengapa adikmu dipanggil Neng?",
+   "rd": "깡 아습. 뜨루스 믕아빠 아딕무 디빵길 능?",
+   "ko": "Asep 캉. 그런데 어찌하여 네 동생은 넹이라고 불려?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kang",
+     "kang",
+     ""
+    ],
+    [
+     "mengapa",
+     "mengapa",
+     ""
+    ],
+    [
+     "adikmu",
+     "adik",
+     ""
+    ],
+    [
+     "dipanggil",
+     "panggil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mengapa? Kamu kayak buku pelajaran. Neng itu buat anak perempuan.",
+   "rd": "믕아빠? 까무 까약 부꾸 쁠라자란. 능 이뚜 부앗 아낙 쁘름뿌안.",
+   "ko": "어찌하여? 너 교과서 같다. 넹은 여자아이한테 쓰는 말이야.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Mengapa",
+     "mengapa",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "buku",
+     "buku",
+     ""
+    ],
+    [
+     "pelajaran",
+     "pelajaran",
+     ""
+    ],
+    [
+     "anak",
+     "anak",
+     ""
+    ],
+    [
+     "perempuan",
+     "perempuan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Oke. Yang pakai jas putih itu Nona siapa?",
+   "rd": "오께. 양 빠까이 자스 뿌띠흐 이뚜 노나 시아빠?",
+   "ko": "알았어. 흰 가운 입은 저분은 무슨 아가씨야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "jas",
+     "jas",
+     ""
+    ],
+    [
+     "putih",
+     "putih",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Itu bukan Nona, itu dokter. Panggil Dok aja.",
+   "rd": "이뚜 부깐 노나, 이뚜 독뜨르. 빵길 독 아자.",
+   "ko": "아가씨가 아니라 의사 선생님이야. 그냥 독이라고 불러.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "dokter",
+     "dokter",
+     ""
+    ],
+    [
+     "Panggil",
+     "panggil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Susah banget, cing! Eh, cing itu boleh kan?",
+   "rd": "수사흐 방읏, 찡! 에, 찡 이뚜 볼레흐 깐?",
+   "ko": "너무 어렵다, 칭! 어, 칭은 써도 되지?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Susah",
+     "susah",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "cing",
+     "cing",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Boleh, tapi itu gaul banget. Belajar di dunia maya ya?",
+   "rd": "볼레흐, 따삐 이뚜 가울 방읏. 블라자르 디 두니아 마야 야?",
+   "ko": "되긴 하는데 그건 완전 길거리 말이야. 인터넷에서 배웠구나?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "gaul",
+     "gaul",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "dunia",
+     "dunia",
+     ""
+    ],
+    [
+     "maya",
+     "maya",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Iya. Biar keluargamu cepat suka sama aku.",
+   "rd": "이야. 비아르 끌루아르가무 쯔빳 수까 사마 아꾸.",
+   "ko": "응. 너희 가족이 나를 빨리 좋아해 줬으면 해서.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "keluargamu",
+     "keluarga",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

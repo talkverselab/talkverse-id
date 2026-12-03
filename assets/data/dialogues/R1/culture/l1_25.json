@@ -1,0 +1,267 @@
+{
+ "id": "l1_25",
+ "free": false,
+ "island": "culture",
+ "kind": "short",
+ "title": "바다에 가려면",
+ "emoji": "🎬",
+ "scene": "Dimas 와 가 보고 싶은 곳을 얘기하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "같이 바다에 가자던 Dimas 의 저금은 코코넛 주스 한 잔 값",
+ "expressions": [
+  "bikin hati tenang",
+  "Kalau gitu",
+  "pergi bareng"
+ ],
+ "expression_notes": [
+  {
+   "id": "bikin hati tenang",
+   "ko": "마음이 편해져 — 「bikin + 형용사」로 '~하게 만든다'"
+  },
+  {
+   "id": "Kalau gitu",
+   "ko": "그럼, 그렇다면 — 상대 말을 받아 제안할 때"
+  },
+  {
+   "id": "pergi bareng",
+   "ko": "같이 가다 — 함께 가자고 할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas paling mau jalan-jalan ke mana?",
+   "rd": "디마스 빨링 마우 잘란-잘란 끄 마나?",
+   "ko": "Dimas 는 어디로 제일 놀러 가고 싶어?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "paling",
+     "paling",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "jalan-jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Ke pantai yang sepi, bikin hati tenang.",
+   "rd": "끄 빤따이 양 스삐, 비낀 하띠 뜨낭.",
+   "ko": "한적한 바닷가, 마음이 편해지거든.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "pantai",
+     "pantai",
+     ""
+    ],
+    [
+     "sepi",
+     "sepi",
+     ""
+    ],
+    [
+     "bikin",
+     "bikin",
+     ""
+    ],
+    [
+     "hati",
+     "hati",
+     ""
+    ],
+    [
+     "tenang",
+     "tenang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kamu sering ke pantai, ya?",
+   "rd": "까무 스링 끄 빤따이, 야?",
+   "ko": "바다에 자주 가?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "sering",
+     "sering",
+     ""
+    ],
+    [
+     "pantai",
+     "pantai",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Jarang. Perlu cuti, perlu uang juga.",
+   "rd": "자랑. 쁘르루 쭈띠, 쁘르루 우앙 주가.",
+   "ko": "거의 못 가. 휴가도 필요하고 돈도 필요해서.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Jarang",
+     "jarang",
+     ""
+    ],
+    [
+     "Perlu",
+     "perlu",
+     ""
+    ],
+    [
+     "cuti",
+     "cuti",
+     ""
+    ],
+    [
+     "uang",
+     "uang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sama. Aku juga pengin lihat laut.",
+   "rd": "사마. 아꾸 주가 쁭인 리핫 라웃.",
+   "ko": "나도. 나도 바다 보고 싶다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "pengin",
+     "pengin",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "laut",
+     "laut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Kalau gitu, kita pergi bareng aja.",
+   "rd": "깔라우 기뚜, 끼따 쁘르기 바릉 아자.",
+   "ko": "그럼 우리 같이 가자.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "pergi",
+     "pergi",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Boleh! Tabunganmu udah cukup?",
+   "rd": "볼레흐! 따붕안무 우다흐 쭈꿉?",
+   "ko": "좋아! 모아 둔 돈은 충분해?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "cukup",
+     "cukup",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Cukup buat beli es kelapa.",
+   "rd": "쭈꿉 부앗 블리 에스 끌라빠.",
+   "ko": "코코넛 주스 살 만큼은 돼.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Cukup",
+     "cukup",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "es",
+     "es",
+     ""
+    ],
+    [
+     "kelapa",
+     "kelapa",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

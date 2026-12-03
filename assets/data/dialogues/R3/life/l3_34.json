@@ -1,0 +1,599 @@
+{
+ "id": "l3_34",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "간판 없는 삼십 년 맛집",
+ "emoji": "🏠",
+ "scene": "Bu Sri 에게 동네 맛집을 추천받는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bu Sri"
+ },
+ "register": "casual",
+ "kick": "삼십 년 된 간판 없는 공짜 맛집은 스리 아주머니네 부엌이었다",
+ "expressions": [
+  "di sekitar sini",
+  "nasib anak kos",
+  "nggak ada lawan",
+  "saya jadi penasaran",
+  "jalan kaki satu menit juga sampai",
+  "sekarang juga"
+ ],
+ "expression_notes": [
+  {
+   "id": "di sekitar sini",
+   "ko": "이 근처에 — 가까운 곳을 물을 때"
+  },
+  {
+   "id": "nasib anak kos",
+   "ko": "하숙생 팔자 — 자취생의 고단함을 농담처럼 말할 때"
+  },
+  {
+   "id": "nggak ada lawan",
+   "ko": "따라올 데가 없다, 최고다 — 맛이나 실력을 치켜세울 때"
+  },
+  {
+   "id": "saya jadi penasaran",
+   "ko": "궁금해지네요 — 호기심이 생겼을 때"
+  },
+  {
+   "id": "jalan kaki satu menit juga sampai",
+   "ko": "걸어서 일 분이면 닿는다 — 아주 가깝다고 할 때"
+  },
+  {
+   "id": "sekarang juga",
+   "ko": "지금 당장 — 바로 하겠다고 할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "쇼핑·맛집",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Bu Sri, di sekitar sini ada tempat makan enak nggak?",
+   "rd": "부 스리, 디 스끼따르 시니 아다 뜸빳 마깐 에낙 응각?",
+   "ko": "Sri 아주머니, 이 근처에 맛있는 밥집 있어요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "sekitar",
+     "sekitar",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "tempat",
+     "tempat",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Ada, {name}. Kamu sukanya makanan yang kayak gimana?",
+   "rd": "아다, {name}. 까무 수까냐 마까난 양 까약 기마나?",
+   "ko": "있지, {name}. 어떤 음식 좋아하는데?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "sukanya",
+     "suka",
+     ""
+    ],
+    [
+     "makanan",
+     "makan",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Yang berkuah, Bu, saya bosan makan mi instan terus.",
+   "rd": "양 브르꾸아흐, 부, 사야 보산 마깐 미 인스딴 뜨루스.",
+   "ko": "국물 있는 거요, 맨날 라면만 먹어서 질렸어요.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "berkuah",
+     "kuah",
+     ""
+    ],
+    [
+     "bosan",
+     "bosan",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "mi",
+     "mi",
+     ""
+    ],
+    [
+     "instan",
+     "instan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kasihan, nasib anak kos memang begitu, ya.",
+   "rd": "까시한, 나십 아낙 꼬스 므망 브기뚜, 야.",
+   "ko": "딱해라, 하숙생 팔자가 원래 그렇지.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Kasihan",
+     "kasihan",
+     ""
+    ],
+    [
+     "nasib",
+     "nasib",
+     ""
+    ],
+    [
+     "anak",
+     "anak",
+     ""
+    ],
+    [
+     "kos",
+     "kos",
+     ""
+    ],
+    [
+     "memang",
+     "memang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Makanya, Bu, saya butuh rekomendasi.",
+   "rd": "마까냐, 부, 사야 부뚜흐 르꼬믄다시.",
+   "ko": "그러니까요, 추천이 필요해요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "butuh",
+     "butuh",
+     ""
+    ],
+    [
+     "rekomendasi",
+     "rekomendasi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Ada soto ayam, cita rasanya nggak ada lawan.",
+   "rd": "아다 소또 아얌, 찌따 라사냐 응각 아다 라완.",
+   "ko": "닭고기 소토가 있는데, 그 맛은 따라올 데가 없어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "soto",
+     "soto",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ],
+    [
+     "cita",
+     "cita",
+     ""
+    ],
+    [
+     "rasanya",
+     "rasa",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "lawan",
+     "lawan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, saya jadi penasaran. Tempatnya jauh, Bu?",
+   "rd": "와, 사야 자디 쁘나사란. 뜸빳냐 자우흐, 부?",
+   "ko": "와, 궁금해지네요. 거기 멀어요?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "penasaran",
+     "penasaran",
+     ""
+    ],
+    [
+     "jauh",
+     "jauh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Dekat banget, jalan kaki satu menit juga sampai.",
+   "rd": "드깟 방읏, 잘란 까끼 사뚜 므닛 주가 삼빠이.",
+   "ko": "엄청 가까워, 걸어서 일 분이면 가.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dekat",
+     "dekat",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "kaki",
+     "kaki",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Kok saya nggak pernah lihat warungnya, ya?",
+   "rd": "꼭 사야 응각 쁘르나흐 리핫 와룽냐, 야?",
+   "ko": "근데 저는 왜 그 가게를 한 번도 못 봤죠?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "warungnya",
+     "warung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Memang nggak ada papan namanya, tapi usianya sudah tiga puluh tahun.",
+   "rd": "므망 응각 아다 빠빤 나마냐, 따삐 우시아냐 수다흐 띠가 뿔루흐 따훈.",
+   "ko": "간판이 없거든, 그래도 삼십 년이나 됐어.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Memang",
+     "memang",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "papan",
+     "papan",
+     ""
+    ],
+    [
+     "namanya",
+     "nama",
+     ""
+    ],
+    [
+     "usianya",
+     "usia",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "tahun",
+     "tahun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Harganya mahal nggak, Bu?",
+   "rd": "하르가냐 마할 응각, 부?",
+   "ko": "비싸진 않아요?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Harganya",
+     "harga",
+     ""
+    ],
+    [
+     "mahal",
+     "mahal",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Gratis, asal habis makan piringnya dicuci sendiri.",
+   "rd": "그라띠스, 아살 하비스 마깐 삐링냐 디쭈찌 슨디리.",
+   "ko": "공짜야, 먹고 나서 그릇만 직접 씻으면.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gratis",
+     "gratis",
+     ""
+    ],
+    [
+     "asal",
+     "asal",
+     ""
+    ],
+    [
+     "habis",
+     "habis",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "piringnya",
+     "piring",
+     ""
+    ],
+    [
+     "dicuci",
+     "cuci",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Gratis? Tunggu, itu warung siapa, Bu?",
+   "rd": "그라띠스? 뚱구, 이뚜 와룽 시아빠, 부?",
+   "ko": "공짜요? 잠깐, 거기 누구네 가게예요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Gratis",
+     "gratis",
+     ""
+    ],
+    [
+     "Tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "warung",
+     "warung",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Dapur Ibu sendiri, sotonya baru matang.",
+   "rd": "다뿌르 이부 슨디리, 소또냐 바루 마땅.",
+   "ko": "내 부엌이지, 소토 방금 다 끓었어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Dapur",
+     "dapur",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "sotonya",
+     "soto",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "matang",
+     "matang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Bu Sri, saya ambil piring sekarang juga!",
+   "rd": "부 스리, 사야 암빌 삐링 스까랑 주가!",
+   "ko": "아주머니, 저 지금 당장 그릇 챙겨 올게요!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "piring",
+     "piring",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

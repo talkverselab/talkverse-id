@@ -1,0 +1,436 @@
+{
+ "id": "l2_26",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "문 앞의 마르타박",
+ "emoji": "💘",
+ "scene": "다툰 뒤 Raka 가 먼저 화해하자고 보내는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "얼굴 보기 싫다는 답장을 문 앞에서 읽은 Raka — 손에는 마르타박과 A 의 열쇠가 들려 있다.",
+ "expressions": [
+  "kamu masih marah sama aku",
+  "Aku tahu aku salah",
+  "tega banget",
+  "Jangan bercanda",
+  "Bukain dong"
+ ],
+ "expression_notes": [
+  {
+   "id": "kamu masih marah sama aku",
+   "ko": "아직 나한테 화났어 — 다툰 뒤 조심스럽게 말을 걸 때"
+  },
+  {
+   "id": "Aku tahu aku salah",
+   "ko": "내가 잘못한 거 알아 — 잘못을 인정하며 화해를 청할 때"
+  },
+  {
+   "id": "tega banget",
+   "ko": "어떻게 그럴 수가 있어 — 모진 말이나 행동에 서운할 때"
+  },
+  {
+   "id": "Jangan bercanda",
+   "ko": "장난치지 마 — 믿기지 않는 말을 들었을 때"
+  },
+  {
+   "id": "Bukain dong",
+   "ko": "좀 열어 줘 — 문이나 뚜껑을 열어 달라고 조를 때"
+  }
+ ],
+ "region": "R2",
+ "part": "다툼",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, kamu masih marah sama aku?",
+   "rd": "{name}, 까무 마시흐 마라흐 사마 아꾸?",
+   "ko": "{name}, 아직 나한테 화났어?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "marah",
+     "marah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Menurut kamu sendiri gimana, Raka?",
+   "rd": "므누룻 까무 슨디리 기마나, 라까?",
+   "ko": "네가 보기엔 어떨 것 같아, Raka?",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Menurut",
+     "turut",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aku tahu aku salah. Aku emang nggak sempurna.",
+   "rd": "아꾸 따후 아꾸 살라흐. 아꾸 으망 응각 슴뿌르나.",
+   "ko": "내가 잘못한 거 알아. 난 원래 부족한 사람이야.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "emang",
+     "emang",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "sempurna",
+     "sempurna",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Kemarin kamu tega banget ngomong gitu.",
+   "rd": "끄마린 까무 뜨가 방읏 은고몽 기뚜.",
+   "ko": "어제 어떻게 그런 말을 할 수가 있어.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "tega",
+     "tega",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "ngomong",
+     "ngomong",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Maaf. Semalam aku kayak hantu, mondar-mandir nggak tidur.",
+   "rd": "마아프. 스말람 아꾸 까약 한뚜, 몬다르-만디르 응각 띠두르.",
+   "ko": "미안해. 어젯밤엔 귀신처럼 서성이면서 한숨도 못 잤어.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "hantu",
+     "hantu",
+     ""
+    ],
+    [
+     "mondar-mandir",
+     "mondar",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aku juga. Tapi aku malas lihat muka kamu dulu.",
+   "rd": "아꾸 주가. 따삐 아꾸 말라스 리핫 무까 까무 둘루.",
+   "ko": "나도. 근데 당분간 네 얼굴 보기 싫어.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "malas",
+     "malas",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "muka",
+     "muka",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Yah, berarti aku harus pindah dari depan pintumu?",
+   "rd": "야흐, 브라르띠 아꾸 하루스 삔다흐 다리 드빤 삔뚜무?",
+   "ko": "아, 그럼 나 네 문 앞에서 비켜야 해?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "berarti",
+     "arti",
+     ""
+    ],
+    [
+     "harus",
+     "harus",
+     ""
+    ],
+    [
+     "pindah",
+     "pindah",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "pintumu",
+     "pintu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Hah? Jangan bercanda! Coba aku periksa dulu.",
+   "rd": "하? 장안 브르짠다! 쪼바 아꾸 쁘릭사 둘루.",
+   "ko": "뭐? 장난치지 마! 내가 확인해 볼게.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "bercanda",
+     "canda",
+     ""
+    ],
+    [
+     "Coba",
+     "coba",
+     ""
+    ],
+    [
+     "periksa",
+     "periksa",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Aku bawa martabak. Sama kunci kamu yang ketinggalan.",
+   "rd": "아꾸 바와 마르따박. 사마 꾼찌 까무 양 끄띵갈란.",
+   "ko": "마르타박 사 왔어. 네가 두고 간 열쇠도.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "bawa",
+     "bawa",
+     ""
+    ],
+    [
+     "martabak",
+     "martabak",
+     ""
+    ],
+    [
+     "kunci",
+     "kunci",
+     ""
+    ],
+    [
+     "ketinggalan",
+     "tinggal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kunciku? Pantas dari tadi aku cari-cari!",
+   "rd": "꾼찌꾸? 빤따스 다리 따디 아꾸 짜리-짜리!",
+   "ko": "내 열쇠? 어쩐지 아까부터 찾아도 없더라!",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Kunciku",
+     "kunci",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "cari-cari",
+     "cari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Bukain dong. Di luar ada anjing galak, nih.",
+   "rd": "부까인 동. 디 루아르 아다 안징 갈락, 니흐.",
+   "ko": "문 좀 열어 줘. 밖에 사나운 개가 있어.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Bukain",
+     "bukain",
+     ""
+    ],
+    [
+     "luar",
+     "luar",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "anjing",
+     "anjing",
+     ""
+    ],
+    [
+     "galak",
+     "galak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Masuk cepat! Tapi martabaknya masuk duluan ya.",
+   "rd": "마숙 쯔빳! 따삐 마르따박냐 마숙 둘루안 야.",
+   "ko": "빨리 들어와! 근데 마르타박이 먼저 들어오는 거야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "martabaknya",
+     "martabak",
+     ""
+    ],
+    [
+     "duluan",
+     "duluan",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

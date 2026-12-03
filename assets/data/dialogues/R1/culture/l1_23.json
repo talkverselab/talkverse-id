@@ -1,0 +1,247 @@
+{
+ "id": "l1_23",
+ "free": false,
+ "island": "culture",
+ "kind": "short",
+ "title": "다섯 번 달리는 이유",
+ "emoji": "🎬",
+ "scene": "Raka 와 운동을 하는지, 얼마나 자주 하는지 묻는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "일주일에 다섯 번 달린다더니 앞 가게에서 멈춰 튀김을 산다",
+ "expressions": [
+  "lima kali seminggu",
+  "Sebenarnya",
+  "Oh gitu"
+ ],
+ "expression_notes": [
+  {
+   "id": "lima kali seminggu",
+   "ko": "일주일에 다섯 번 — 「횟수 + kali + 기간」으로 얼마나 자주인지"
+  },
+  {
+   "id": "Sebenarnya",
+   "ko": "사실은 — 속사정을 털어놓을 때"
+  },
+  {
+   "id": "Oh gitu",
+   "ko": "아 그렇구나 — 가볍게 받는 맞장구"
+  }
+ ],
+ "region": "R1",
+ "part": "취미",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka suka olahraga nggak?",
+   "rd": "라까 수까 올라흐라가 응각?",
+   "ko": "Raka 는 운동 좋아해?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "olahraga",
+     "olahraga",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Suka. Aku lari lima kali seminggu.",
+   "rd": "수까. 아꾸 라리 리마 깔리 스밍구.",
+   "ko": "좋아해. 일주일에 다섯 번 달려.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Suka",
+     "suka",
+     ""
+    ],
+    [
+     "lari",
+     "lari",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "seminggu",
+     "minggu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Betul? Rajin banget kamu!",
+   "rd": "브뚤? 라진 방읏 까무!",
+   "ko": "진짜? 너 엄청 부지런하다!",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Sebenarnya disuruh dokter, sih.",
+   "rd": "스브나르냐 디수루흐 독뜨르, 시흐.",
+   "ko": "사실은 의사가 시켜서 하는 거야.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sebenarnya",
+     "benar",
+     ""
+    ],
+    [
+     "disuruh",
+     "suruh",
+     ""
+    ],
+    [
+     "dokter",
+     "dokter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Oh gitu. Larinya jauh?",
+   "rd": "오 기뚜. 라리냐 자우흐?",
+   "ko": "아 그래. 멀리 달려?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "jauh",
+     "jauh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sampai warung depan, terus berhenti.",
+   "rd": "삼빠이 와룽 드빤, 뜨루스 브르흔띠.",
+   "ko": "앞 가게까지 가서 멈춰.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "warung",
+     "warung",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "berhenti",
+     "henti",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Lho, berhenti buat apa?",
+   "rd": "로, 브르흔띠 부앗 아빠?",
+   "ko": "어, 뭐 하려고 멈춰?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "berhenti",
+     "henti",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Beli gorengan. Kakiku butuh hadiah.",
+   "rd": "블리 고릉안. 까끼꾸 부뚜흐 하디아흐.",
+   "ko": "튀김 사려고. 내 다리도 상은 받아야지.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Beli",
+     "beli",
+     ""
+    ],
+    [
+     "gorengan",
+     "goreng",
+     ""
+    ],
+    [
+     "butuh",
+     "butuh",
+     ""
+    ],
+    [
+     "hadiah",
+     "hadiah",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

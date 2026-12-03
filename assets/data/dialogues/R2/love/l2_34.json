@@ -1,0 +1,496 @@
+{
+ "id": "l2_34",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "지갑 도둑은 누구",
+ "emoji": "💘",
+ "scene": "Raka 와 같이 뉴스를 보며 티격태격하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "도둑맞았다던 지갑은 Raka 가 직접 A 가방에 맡겨 둔 것이었다.",
+ "expressions": [
+  "baik-baik aja",
+  "Syukurlah",
+  "Jangan sembarangan",
+  "Maka dari itu",
+  "Kamu sendiri yang titip"
+ ],
+ "expression_notes": [
+  {
+   "id": "baik-baik aja",
+   "ko": "괜찮다·무사하다 — 누군가의 안부나 상태를 물을 때"
+  },
+  {
+   "id": "Syukurlah",
+   "ko": "다행이다 — 나쁜 일이 아니어서 마음이 놓일 때"
+  },
+  {
+   "id": "Jangan sembarangan",
+   "ko": "함부로 ~하지 마 — 멋대로 하는 걸 막을 때"
+  },
+  {
+   "id": "Maka dari itu",
+   "ko": "그래서·그런 까닭에 — 앞에 말한 이유를 받아 결론을 말할 때"
+  },
+  {
+   "id": "Kamu sendiri yang titip",
+   "ko": "네가 직접 맡겼잖아 — 상대가 자기가 한 일을 잊었을 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Lihat berita ini, ada pencuri motor yang ditangkap warga.",
+   "rd": "리핫 브리따 이니, 아다 쁜쭈리 모또르 양 디땅깝 와르가.",
+   "ko": "이 뉴스 봐, 오토바이 도둑이 주민들한테 잡혔대.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "berita",
+     "berita",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "pencuri",
+     "curi",
+     ""
+    ],
+    [
+     "motor",
+     "motor",
+     ""
+    ],
+    [
+     "ditangkap",
+     "tangkap",
+     ""
+    ],
+    [
+     "warga",
+     "warga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Korbannya gimana? Kondisinya baik-baik aja?",
+   "rd": "꼬르반냐 기마나? 꼰디시냐 바익-바익 아자?",
+   "ko": "피해자는 어때? 상태는 괜찮대?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Korbannya",
+     "korban",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "baik-baik",
+     "baik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aman. Pencurinya nggak bawa senjata, cuma kunci palsu.",
+   "rd": "아만. 쁜쭈리냐 응각 바와 슨자따, 쭈마 꾼찌 빨수.",
+   "ko": "괜찮대. 도둑이 무기는 없었고 가짜 열쇠만 갖고 있었어.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Aman",
+     "aman",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bawa",
+     "bawa",
+     ""
+    ],
+    [
+     "senjata",
+     "senjata",
+     ""
+    ],
+    [
+     "kunci",
+     "kunci",
+     ""
+    ],
+    [
+     "palsu",
+     "palsu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Syukurlah. Dia pasti dihukum, masuk penjara.",
+   "rd": "슈꾸르라흐. 디아 빠스띠 디후꿈, 마숙 쁜자라.",
+   "ko": "다행이다. 분명 벌받고 감옥에 가겠네.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Syukurlah",
+     "syukur",
+     ""
+    ],
+    [
+     "pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "dihukum",
+     "hukum",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "penjara",
+     "penjara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Ada saksinya juga, tukang bakso yang lagi lewat.",
+   "rd": "아다 삭시냐 주가, 뚜깡 박소 양 라기 르왓.",
+   "ko": "목격자도 있어, 지나가던 박소 장수.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "saksinya",
+     "saksi",
+     ""
+    ],
+    [
+     "tukang",
+     "tukang",
+     ""
+    ],
+    [
+     "bakso",
+     "bakso",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "lewat",
+     "lewat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Habis ini jangan berita perang lagi ya, aku capek.",
+   "rd": "하비스 이니 장안 브리따 쁘랑 라기 야, 아꾸 짜쁙.",
+   "ko": "이거 끝나면 전쟁 뉴스는 그만 보자, 나 지쳤어.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "berita",
+     "berita",
+     ""
+    ],
+    [
+     "perang",
+     "perang",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "capek",
+     "capek",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Jangan sembarangan ganti saluran, aku lagi serius nonton!",
+   "rd": "장안 슴바랑안 간띠 살루란, 아꾸 라기 스리우스 논똔!",
+   "ko": "채널 함부로 돌리지 마, 나 지금 진지하게 보는 중이야!",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "sembarangan",
+     "sembarang",
+     ""
+    ],
+    [
+     "ganti",
+     "ganti",
+     ""
+    ],
+    [
+     "saluran",
+     "salur",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "serius",
+     "serius",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Kamu serius banget, kayak mau diserang pencuri.",
+   "rd": "까무 스리우스 방읏, 까약 마우 디스랑 쁜쭈리.",
+   "ko": "너 너무 진지해, 도둑한테 습격당할 사람처럼.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "serius",
+     "serius",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "diserang",
+     "serang",
+     ""
+    ],
+    [
+     "pencuri",
+     "curi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kemarin dompetku hilang, kayaknya dicuri. Maka dari itu aku waspada.",
+   "rd": "끄마린 돔쁫꾸 힐랑, 까약냐 디쭈리. 마까 다리 이뚜 아꾸 와스빠다.",
+   "ko": "어제 내 지갑이 없어졌어, 도둑맞은 것 같아. 그래서 조심하는 거야.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Kemarin",
+     "kemarin",
+     ""
+    ],
+    [
+     "dompetku",
+     "dompet",
+     ""
+    ],
+    [
+     "hilang",
+     "hilang",
+     ""
+    ],
+    [
+     "kayaknya",
+     "kayak",
+     ""
+    ],
+    [
+     "dicuri",
+     "curi",
+     ""
+    ],
+    [
+     "waspada",
+     "waspada",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Dompet hitam? Itu ada di tasku dari kemarin.",
+   "rd": "돔쁫 히땀? 이뚜 아다 디 따스꾸 다리 끄마린.",
+   "ko": "검은 지갑? 그거 어제부터 내 가방에 있는데.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Dompet",
+     "dompet",
+     ""
+    ],
+    [
+     "hitam",
+     "hitam",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "tasku",
+     "tas",
+     ""
+    ],
+    [
+     "kemarin",
+     "kemarin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Hah? Jadi pencurinya kamu? Aku terkejut, sumpah!",
+   "rd": "하? 자디 쁜쭈리냐 까무? 아꾸 뜨르끄줏, 숨빠흐!",
+   "ko": "뭐? 그럼 도둑이 너야? 나 진짜 깜짝 놀랐어!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "pencurinya",
+     "cur",
+     ""
+    ],
+    [
+     "terkejut",
+     "kejut",
+     ""
+    ],
+    [
+     "sumpah",
+     "sumpah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kamu sendiri yang titip, Pak Saksi!",
+   "rd": "까무 슨디리 양 띠띱, 빡 삭시!",
+   "ko": "네가 직접 맡겼잖아, 목격자 양반!",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "titip",
+     "titip",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,481 @@
+{
+ "id": "l2_35",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "천으로 덮인 그림",
+ "emoji": "💘",
+ "scene": "Ayu 의 그림 전시와 밴드 공연에 초대받은 날의 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "천으로 덮어 둔 마지막 그림은 A 의 얼굴, 말 못 한 고백을 그림이 대신했다.",
+ "expressions": [
+  "Makasih udah hadir",
+  "Jangan gitu, aku malu",
+  "Aku bangga banget sama kamu",
+  "Nikmati aja",
+  "Nggak usah diucapkan"
+ ],
+ "expression_notes": [
+  {
+   "id": "Makasih udah hadir",
+   "ko": "와 줘서 고마워 — 행사에 와 준 사람에게"
+  },
+  {
+   "id": "Jangan gitu, aku malu",
+   "ko": "그러지 마, 부끄러워 — 칭찬이 쑥스러울 때"
+  },
+  {
+   "id": "Aku bangga banget sama kamu",
+   "ko": "네가 정말 자랑스러워 — 상대의 성과를 기뻐해 줄 때"
+  },
+  {
+   "id": "Nikmati aja",
+   "ko": "그냥 즐겨 — 편하게 즐기라고 권할 때"
+  },
+  {
+   "id": "Nggak usah diucapkan",
+   "ko": "말 안 해도 돼 — 말하지 않아도 안다고 할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Makasih udah hadir di pameran lukisanku ya.",
+   "rd": "마까시흐 우다흐 하디르 디 빠므란 루끼산꾸 야.",
+   "ko": "내 그림 전시에 와 줘서 고마워.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "hadir",
+     "hadir",
+     ""
+    ],
+    [
+     "pameran",
+     "pamer",
+     ""
+    ],
+    [
+     "lukisanku",
+     "lukis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku pasti dukung kamu. Gambar yang ini bentuknya unik.",
+   "rd": "아꾸 빠스띠 두꿍 까무. 감바르 양 이니 븐뚝냐 우닉.",
+   "ko": "난 당연히 널 응원하지. 이 그림은 모양이 독특하다.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pasti",
+     "pasti",
+     ""
+    ],
+    [
+     "dukung",
+     "dukung",
+     ""
+    ],
+    [
+     "bentuknya",
+     "bentuk",
+     ""
+    ],
+    [
+     "unik",
+     "unik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Itu tarian dari kampungku, aku lukis pakai warna hitam aja.",
+   "rd": "이뚜 따리안 다리 깜뿡꾸, 아꾸 루끼스 빠까이 와르나 히땀 아자.",
+   "ko": "그건 우리 고향 춤이야, 검은색만 써서 그렸어.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tarian",
+     "tari",
+     ""
+    ],
+    [
+     "kampungku",
+     "kampung",
+     ""
+    ],
+    [
+     "lukis",
+     "lukis",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "warna",
+     "warna",
+     ""
+    ],
+    [
+     "hitam",
+     "hitam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Hebat. Rupanya kamu mampu bikin hitam jadi hidup.",
+   "rd": "헤밧. 루빠냐 까무 맘뿌 비낀 히땀 자디 히둡.",
+   "ko": "대단해. 넌 검은색도 살아 있게 만들 줄 아는구나.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Hebat",
+     "hebat",
+     ""
+    ],
+    [
+     "mampu",
+     "mampu",
+     ""
+    ],
+    [
+     "bikin",
+     "bikin",
+     ""
+    ],
+    [
+     "hitam",
+     "hitam",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "hidup",
+     "hidup",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan gitu, aku malu. Habis ini band aku main.",
+   "rd": "장안 기뚜, 아꾸 말루. 하비스 이니 반드 아꾸 마인.",
+   "ko": "그러지 마, 부끄러워. 이따가 우리 밴드 공연해.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "malu",
+     "malu",
+     ""
+    ],
+    [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
+     "band",
+     "band",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kamu main band juga? Aku bangga banget sama kamu.",
+   "rd": "까무 마인 반드 주가? 아꾸 방가 방읏 사마 까무.",
+   "ko": "너 밴드도 해? 네가 정말 자랑스럽다.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "main",
+     "main",
+     ""
+    ],
+    [
+     "band",
+     "band",
+     ""
+    ],
+    [
+     "bangga",
+     "bangga",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nikmati aja musiknya, jangan lihat aku terus.",
+   "rd": "닉마띠 아자 무식냐, 장안 리핫 아꾸 뜨루스.",
+   "ko": "음악이나 즐겨, 나만 계속 보지 말고.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Nikmati",
+     "nikmat",
+     ""
+    ],
+    [
+     "musiknya",
+     "musik",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Susah. Eh, lukisan di pojok itu kok ditutup kain?",
+   "rd": "수사흐. 에, 루끼산 디 뽀족 이뚜 꼭 디뚜뚭 까인?",
+   "ko": "그건 어렵겠는데. 어, 구석에 있는 그림은 왜 천으로 덮여 있어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Susah",
+     "susah",
+     ""
+    ],
+    [
+     "lukisan",
+     "lukis",
+     ""
+    ],
+    [
+     "pojok",
+     "pojok",
+     ""
+    ],
+    [
+     "ditutup",
+     "tutup",
+     ""
+    ],
+    [
+     "kain",
+     "kain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jangan ditunjuk! Itu belum boleh dilihat siapa pun.",
+   "rd": "장안 디뚠죽! 이뚜 블룸 볼레흐 딜리핫 시아빠 뿐.",
+   "ko": "가리키지 마! 그건 아직 아무도 보면 안 돼.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "ditunjuk",
+     "tunjuk",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "dilihat",
+     "lihat",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kenapa? Rupa orangnya mirip seseorang ya?",
+   "rd": "끄나빠? 루빠 오랑냐 미립 스스오랑 야?",
+   "ko": "왜? 그림 속 사람 모습이 누굴 닮았구나?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "Rupa",
+     "rupa",
+     ""
+    ],
+    [
+     "orangnya",
+     "orang",
+     ""
+    ],
+    [
+     "mirip",
+     "mirip",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Itu wajah kamu. Aku belum berani mengucapkan perasaanku.",
+   "rd": "이뚜 와자흐 까무. 아꾸 블룸 브라니 믕우짭깐 쁘라사안꾸.",
+   "ko": "그건 네 얼굴이야. 난 아직 내 마음을 말할 용기가 없어.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "wajah",
+     "wajah",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "berani",
+     "berani",
+     ""
+    ],
+    [
+     "mengucapkan",
+     "ucap",
+     ""
+    ],
+    [
+     "perasaanku",
+     "asa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Nggak usah diucapkan. Lukisannya udah bicara.",
+   "rd": "응각 우사흐 디우짭깐. 루끼산냐 우다흐 비짜라.",
+   "ko": "말 안 해도 돼. 그림이 벌써 말했어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "usah",
+     "usah",
+     ""
+    ],
+    [
+     "diucapkan",
+     "ucap",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "bicara",
+     "bicara",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,609 @@
+{
+ "id": "l3_06",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "자리 잘못 앉은 인연",
+ "emoji": "🤝",
+ "scene": "길을 묻는 사람에게 역 가는 길을 알려 주는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bapak"
+ },
+ "register": "casual",
+ "kick": "로맨틱한 첫 만남의 진실은 남의 자리에 앉았다가 혼난 일.",
+ "expressions": [
+  "Numpang tanya",
+  "Kira-kira jauh nggak",
+  "sebentar lagi sampai",
+  "Romantis apanya",
+  "Ya begitulah jodoh",
+  "jalan pintas",
+  "Sama-sama"
+ ],
+ "expression_notes": [
+  {
+   "id": "Numpang tanya",
+   "ko": "말씀 좀 물을게요 — 모르는 사람에게 길을 물을 때 첫마디"
+  },
+  {
+   "id": "Kira-kira jauh nggak",
+   "ko": "많이 먼가요 — 거리나 시간을 어림잡아 물을 때"
+  },
+  {
+   "id": "sebentar lagi sampai",
+   "ko": "곧 도착해요 — 금방 온다고 할 때"
+  },
+  {
+   "id": "Romantis apanya",
+   "ko": "로맨틱은 무슨 — 상대 말을 웃으며 부정할 때(~ apanya)"
+  },
+  {
+   "id": "Ya begitulah jodoh",
+   "ko": "인연이 다 그런 거죠 — 뜻밖의 만남을 두고 하는 굳은 말"
+  },
+  {
+   "id": "jalan pintas",
+   "ko": "지름길 — 빠른 길을 안다고 할 때"
+  },
+  {
+   "id": "Sama-sama",
+   "ko": "별말씀을요 — 고맙다는 말에 답할 때"
+  }
+ ],
+ "region": "R3",
+ "part": "만남",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Permisi, Kak. Numpang tanya, stasiun ke arah mana, ya?",
+   "rd": "쁘르미시, 깍. 눔빵 따냐, 스따시운 끄 아라흐 마나, 야?",
+   "ko": "실례합니다. 말씀 좀 물을게요, 역이 어느 쪽이죠?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Permisi",
+     "permisi",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "stasiun",
+     "stasiun",
+     ""
+    ],
+    [
+     "arah",
+     "arah",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Oh, stasiun. Bapak lurus aja, nanti lewat kampus, terus belok kiri.",
+   "rd": "오, 스따시운. 바빡 루루스 아자, 난띠 르왓 깜뿌스, 뜨루스 블록 끼리.",
+   "ko": "아, 역이요. 쭉 가시다가 대학교 지나서 왼쪽으로 도세요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "stasiun",
+     "stasiun",
+     ""
+    ],
+    [
+     "lurus",
+     "lurus",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "lewat",
+     "lewat",
+     ""
+    ],
+    [
+     "kampus",
+     "kampus",
+     ""
+    ],
+    [
+     "belok",
+     "belok",
+     ""
+    ],
+    [
+     "kiri",
+     "kiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Kira-kira jauh nggak, Kak? Saya agak buru-buru.",
+   "rd": "끼라-끼라 자우흐 응각, 깍? 사야 아각 부루-부루.",
+   "ko": "많이 먼가요? 제가 좀 급해서요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Kira-kira",
+     "kira",
+     ""
+    ],
+    [
+     "jauh",
+     "jauh",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "agak",
+     "agak",
+     ""
+    ],
+    [
+     "buru-buru",
+     "buru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Jalan kaki sekitar lima belas menit, Pak.",
+   "rd": "잘란 까끼 스끼따르 리마 블라스 므닛, 빡.",
+   "ko": "걸어서 십오 분쯤 걸려요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "kaki",
+     "kaki",
+     ""
+    ],
+    [
+     "sekitar",
+     "sekitar",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Waduh, lima belas menit. Kereta istri saya sebentar lagi sampai.",
+   "rd": "와두흐, 리마 블라스 므닛. 끄르따 이스뜨리 사야 스븐따르 라기 삼빠이.",
+   "ko": "아이고, 십오 분. 집사람 기차가 곧 도착하는데.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "Kereta",
+     "kereta",
+     ""
+    ],
+    [
+     "istri",
+     "istri",
+     ""
+    ],
+    [
+     "sebentar",
+     "sebentar",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Oh, mau jemput istri. Pantas Bapak bawa bunga.",
+   "rd": "오, 마우 즘뿟 이스뜨리. 빤따스 바빡 바와 붕아.",
+   "ko": "아, 사모님 마중 가시는군요. 어쩐지 꽃을 드셨더라고요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "jemput",
+     "jemput",
+     ""
+    ],
+    [
+     "istri",
+     "istri",
+     ""
+    ],
+    [
+     "bawa",
+     "bawa",
+     ""
+    ],
+    [
+     "bunga",
+     "bunga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Iya, hari ini hari khusus. Dulu kami kenalan di stasiun itu.",
+   "rd": "이야, 하리 이니 하리 후수스. 둘루 까미 끄날란 디 스따시운 이뚜.",
+   "ko": "네, 오늘이 특별한 날이라서요. 옛날에 그 역에서 처음 만났거든요.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "khusus",
+     "khusus",
+     ""
+    ],
+    [
+     "Dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "kenalan",
+     "kenal",
+     ""
+    ],
+    [
+     "stasiun",
+     "stasiun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Wah, kisahnya romantis banget, Pak.",
+   "rd": "와, 끼사흐냐 로만띠스 방읏, 빡.",
+   "ko": "와, 사연이 정말 로맨틱하네요.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "kisahnya",
+     "kisah",
+     ""
+    ],
+    [
+     "romantis",
+     "romantis",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Romantis apanya. Dulu saya salah duduk di kursi dia, terus dimarahi.",
+   "rd": "로만띠스 아빠냐. 둘루 사야 살라흐 두둑 디 꾸르시 디아, 뜨루스 디마라히.",
+   "ko": "로맨틱은 무슨. 내가 그 사람 자리에 잘못 앉았다가 혼났어요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Romantis",
+     "romantis",
+     ""
+    ],
+    [
+     "apanya",
+     "apa",
+     ""
+    ],
+    [
+     "Dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "duduk",
+     "duduk",
+     ""
+    ],
+    [
+     "kursi",
+     "kursi",
+     ""
+    ],
+    [
+     "dimarahi",
+     "marah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Lho, dimarahi kok malah jadi suami istri, Pak?",
+   "rd": "로, 디마라히 꼭 말라흐 자디 수아미 이스뜨리, 빡?",
+   "ko": "네? 혼나셨는데 어떻게 부부가 되셨어요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dimarahi",
+     "marah",
+     ""
+    ],
+    [
+     "malah",
+     "malah",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "suami",
+     "suami",
+     ""
+    ],
+    [
+     "istri",
+     "istri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ya begitulah jodoh, Kak. Aduh, saya harus cepat.",
+   "rd": "야 브기뚤라흐 조도흐, 깍. 아두흐, 사야 하루스 쯔빳.",
+   "ko": "인연이 다 그런 거죠. 아이고, 서둘러야겠네.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "jodoh",
+     "jodoh",
+     ""
+    ],
+    [
+     "harus",
+     "harus",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ayo, Pak, saya anter aja. Saya tahu jalan pintas.",
+   "rd": "아요, 빡, 사야 안뜨르 아자. 사야 따후 잘란 삔따스.",
+   "ko": "가시죠, 제가 모셔다드릴게요. 지름길을 알아요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "anter",
+     "anter",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "pintas",
+     "pintas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Wah, terima kasih banyak. Kakak baik sekali.",
+   "rd": "와, 뜨리마 까시흐 바냑. 까깍 바익 스깔리.",
+   "ko": "아이고, 정말 고맙습니다. 참 친절하시네요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "terima",
+     "terima",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "baik",
+     "baik",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Sama-sama, Pak. Yang penting Bapak jangan salah kursi lagi.",
+   "rd": "사마-사마, 빡. 양 쁜띵 바빡 장안 살라흐 꾸르시 라기.",
+   "ko": "별말씀을요. 이번엔 자리만 잘못 앉지 마세요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "penting",
+     "penting",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "kursi",
+     "kursi",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Kali ini saya salah jalan saja cukup.",
+   "rd": "깔리 이니 사야 살라흐 잘란 사자 쭈꿉.",
+   "ko": "이번엔 길 잘못 든 걸로 충분합니다.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Kali",
+     "kali",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ],
+    [
+     "cukup",
+     "cukup",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

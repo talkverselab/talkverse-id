@@ -1,0 +1,282 @@
+{
+ "id": "l1_40",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "끝나지 않는 잘 자",
+ "emoji": "🤝",
+ "scene": "자기 전에 Ayu 와 내일 또 얘기하자고 인사하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "잘 자라고 인사한 뒤에도 Ayu 의 「하나만 더」가 끝나지 않는다",
+ "expressions": [
+  "Selamat tidur, mimpi indah",
+  "ngomong-ngomong",
+  "katanya mau tidur"
+ ],
+ "expression_notes": [
+  {
+   "id": "Selamat tidur, mimpi indah",
+   "ko": "잘 자, 좋은 꿈 꿔 — 자기 전 인사 통째로"
+  },
+  {
+   "id": "ngomong-ngomong",
+   "ko": "그건 그렇고 — 화제를 바꿀 때"
+  },
+  {
+   "id": "katanya mau tidur",
+   "ko": "잔다며 — 「katanya + 문장」으로 상대가 한 말을 되짚을 때"
+  }
+ ],
+ "region": "R1",
+ "part": "마음",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, aku udah ngantuk, nih.",
+   "rd": "아유, 아꾸 우다흐 은간뚝, 니흐.",
+   "ko": "Ayu, 나 이제 졸려.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "ngantuk",
+     "ngantuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Sama. Besok pagi kita lanjut ya.",
+   "rd": "사마. 베속 빠기 끼따 란줏 야.",
+   "ko": "나도. 내일 아침에 이어서 얘기하자.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "lanjut",
+     "lanjut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Oke. Selamat tidur, mimpi indah.",
+   "rd": "오께. 슬라맛 띠두르, 밈삐 인다흐.",
+   "ko": "그래. 잘 자, 좋은 꿈 꿔.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "mimpi",
+     "mimpi",
+     ""
+    ],
+    [
+     "indah",
+     "indah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Eh, ngomong-ngomong, tadi kamu makan apa?",
+   "rd": "에, 은고몽-은고몽, 따디 까무 마깐 아빠?",
+   "ko": "아, 그건 그렇고, 아까 뭐 먹었어?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ngomong-ngomong",
+     "ngomong",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, katanya mau tidur?",
+   "rd": "로, 까따냐 마우 띠두르?",
+   "ko": "어, 잔다며?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "katanya",
+     "kata",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Belum sempat tanya tadi.",
+   "rd": "블룸 슴빳 따냐 따디.",
+   "ko": "아까 물어볼 틈이 없었거든.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "sempat",
+     "sempat",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Nasi goreng. Udah, jangan baca chat lagi!",
+   "rd": "나시 고렝. 우다흐, 장안 바짜 쯔핫 라기!",
+   "ko": "볶음밥. 됐지, 이제 채팅 그만 봐!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ],
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "baca",
+     "baca",
+     ""
+    ],
+    [
+     "chat",
+     "chat",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Iya, iya. Eh, satu lagi!",
+   "rd": "이야, 이야. 에, 사뚜 라기!",
+   "ko": "알았어, 알았어. 아, 하나만 더!",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

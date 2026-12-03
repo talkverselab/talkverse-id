@@ -1,0 +1,456 @@
+{
+ "id": "l2_30",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "공책에 적어 둔 일 번",
+ "emoji": "💘",
+ "scene": "다시 만날 날짜를 정하는 Raka 와의 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "다시 만나면 할 일을 공책에 적어 둔 Raka, 일 번은 공항에서 천천히 안아 주기.",
+ "expressions": [
+  "Kamu cocok nggak",
+  "Hampir aja",
+  "juga nggak apa-apa",
+  "Coba bacain",
+  "Foto bareng"
+ ],
+ "expression_notes": [
+  {
+   "id": "Kamu cocok nggak",
+   "ko": "너는 괜찮아? — 날짜나 조건이 맞는지 물을 때"
+  },
+  {
+   "id": "Hampir aja",
+   "ko": "하마터면 — 아슬아슬하게 비껴간 일을 말할 때"
+  },
+  {
+   "id": "juga nggak apa-apa",
+   "ko": "~해도 괜찮아 — 상대 부담을 덜어 줄 때"
+  },
+  {
+   "id": "Coba bacain",
+   "ko": "좀 읽어 줘 봐 — 가볍게 부탁할 때"
+  },
+  {
+   "id": "Foto bareng",
+   "ko": "같이 사진 찍기 — bareng 으로 \"함께\"를 말할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "멀리서",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, jadi kita ketemu tanggal berapa?",
+   "rd": "{name}, 자디 끼따 끄뜨무 땅갈 브라빠?",
+   "ko": "{name}, 그래서 우리 며칠에 만나?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ],
+    [
+     "tanggal",
+     "tanggal",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku bisa akhir bulan depan. Kamu cocok nggak?",
+   "rd": "아꾸 비사 악히르 불란 드빤. 까무 쪼쪽 응각?",
+   "ko": "난 다음 달 말에 돼. 넌 괜찮아?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "akhir",
+     "akhir",
+     ""
+    ],
+    [
+     "bulan",
+     "bulan",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "cocok",
+     "cocok",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Cocok! Hampir aja aku ada tugas ke luar kota.",
+   "rd": "쪼쪽! 함삐르 아자 아꾸 아다 뚜가스 끄 루아르 꼬따.",
+   "ko": "딱 좋아! 하마터면 출장이 잡힐 뻔했어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Cocok",
+     "cocok",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "tugas",
+     "tugas",
+     ""
+    ],
+    [
+     "luar",
+     "luar",
+     ""
+    ],
+    [
+     "kota",
+     "kota",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Kalau repot, diundur juga nggak apa-apa.",
+   "rd": "깔라우 르뽓, 디운두르 주가 응각 아빠-아빠.",
+   "ko": "힘들면 미뤄도 괜찮아.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "repot",
+     "repot",
+     ""
+    ],
+    [
+     "diundur",
+     "undur",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan! Aku sengaja kerja keras biar dapat cuti seminggu.",
+   "rd": "장안! 아꾸 승아자 끄르자 끄라스 비아르 다빳 쭈띠 스밍구.",
+   "ko": "안 돼! 일주일 휴가 받으려고 일부러 열심히 일했단 말이야.",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "sengaja",
+     "sengaja",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "keras",
+     "keras",
+     ""
+    ],
+    [
+     "dapat",
+     "dapat",
+     ""
+    ],
+    [
+     "cuti",
+     "cuti",
+     ""
+    ],
+    [
+     "seminggu",
+     "minggu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Seminggu? Emang kita mau ngapain aja?",
+   "rd": "스밍구? 으망 끼따 마우 은가빠인 아자?",
+   "ko": "일주일? 우리 뭘 그렇게 할 건데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Seminggu",
+     "minggu",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ngapain",
+     "ngapain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Banyak. Aku udah tulis di buku catatan.",
+   "rd": "바냑. 아꾸 우다흐 뚤리스 디 부꾸 짜따딴.",
+   "ko": "많아. 벌써 공책에 다 적어 놨어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "tulis",
+     "tulis",
+     ""
+    ],
+    [
+     "buku",
+     "buku",
+     ""
+    ],
+    [
+     "catatan",
+     "catat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Sampai ditulis? Coba bacain satu aja.",
+   "rd": "삼빠이 디뚤리스? 쪼바 바짜인 사뚜 아자.",
+   "ko": "적기까지 했어? 하나만 읽어 줘 봐.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ditulis",
+     "tulis",
+     ""
+    ],
+    [
+     "Coba",
+     "coba",
+     ""
+    ],
+    [
+     "bacain",
+     "bacain",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Nomor satu, peluk kamu pelan-pelan di bandara.",
+   "rd": "노모르 사뚜, 쁠룩 까무 쁠란-쁠란 디 반다라.",
+   "ko": "일 번, 공항에서 너를 천천히 안아 주기.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Nomor",
+     "nomor",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "peluk",
+     "peluk",
+     ""
+    ],
+    [
+     "pelan-pelan",
+     "pelan",
+     ""
+    ],
+    [
+     "bandara",
+     "bandara",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aduh... Terus nomor dua apa?",
+   "rd": "아두흐... 뜨루스 노모르 두아 아빠?",
+   "ko": "아... 그럼 이 번은 뭐야?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "nomor",
+     "nomor",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Foto bareng. Kameranya udah aku beli kemarin.",
+   "rd": "포또 바릉. 까므라냐 우다흐 아꾸 블리 끄마린.",
+   "ko": "같이 사진 찍기. 카메라는 어제 사 놨어.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Foto",
+     "foto",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "beli",
+     "beli",
+     ""
+    ],
+    [
+     "kemarin",
+     "kemarin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Sisanya rahasia aja, biar aku kaget nanti.",
+   "rd": "시사냐 라하시아 아자, 비아르 아꾸 까긋 난띠.",
+   "ko": "나머지는 비밀로 해 줘, 그날 놀라게.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sisanya",
+     "sisa",
+     ""
+    ],
+    [
+     "rahasia",
+     "rahasia",
+     ""
+    ],
+    [
+     "kaget",
+     "kaget",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

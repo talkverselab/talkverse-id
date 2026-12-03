@@ -1,0 +1,630 @@
+{
+ "id": "l3_25",
+ "free": false,
+ "island": "work",
+ "kind": "short",
+ "title": "한잔의 정체",
+ "emoji": "💼",
+ "scene": "퇴근 뒤 한잔하자는 Dimas 와의 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "한잔은 술이 아니라 첸돌이었고, 디마스는 내 입사 한 달째 날을 혼자 기억하고 있었다",
+ "expressions": [
+  "nggak kuat minum",
+  "Bilang dong dari tadi",
+  "kamu duluan aja",
+  "aku susul",
+  "pas banget buat",
+  "aku yang traktir",
+  "Kalau gitu"
+ ],
+ "expression_notes": [
+  {
+   "id": "nggak kuat minum",
+   "ko": "술을 못 마신다, 술이 약하다 — 술자리를 사양할 때"
+  },
+  {
+   "id": "Bilang dong dari tadi",
+   "ko": "진작 말하지 — 뒤늦게 알고 가볍게 타박할 때"
+  },
+  {
+   "id": "kamu duluan aja",
+   "ko": "너 먼저 가 — 먼저 가라고 할 때"
+  },
+  {
+   "id": "aku susul",
+   "ko": "내가 뒤따라갈게 — 나중에 합류하겠다고 할 때"
+  },
+  {
+   "id": "pas banget buat",
+   "ko": "~에 딱이다 — 안성맞춤이라고 할 때"
+  },
+  {
+   "id": "aku yang traktir",
+   "ko": "내가 쏠게 — 한턱내겠다고 할 때"
+  },
+  {
+   "id": "Kalau gitu",
+   "ko": "그렇다면 — 상대 말을 받아 결론을 낼 때"
+  }
+ ],
+ "region": "R3",
+ "part": "학교·일",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, pulang kerja minum dulu, yuk!",
+   "rd": "{name}, 뿔랑 끄르자 미눔 둘루, 육!",
+   "ko": "{name}, 퇴근하고 한잔하자!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pulang",
+     "pulang",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aduh, aku nggak kuat minum, segelas aja udah mabuk.",
+   "rd": "아두흐, 아꾸 응각 꾸앗 미눔, 스글라스 아자 우다흐 마북.",
+   "ko": "아이고, 나 술 못 해, 한 잔만 마셔도 취해.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "segelas",
+     "gelas",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "mabuk",
+     "mabuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Mabuk apaan, kita minum es cendol di depan kantor.",
+   "rd": "마북 아빠안, 끼따 미눔 에스 쯘돌 디 드빤 깐또르.",
+   "ko": "취하긴 뭘 취해, 회사 앞에서 첸돌 마시자는 거야.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Mabuk",
+     "mabuk",
+     ""
+    ],
+    [
+     "apaan",
+     "apa",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "es",
+     "es",
+     ""
+    ],
+    [
+     "cendol",
+     "cendol",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "kantor",
+     "kantor",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Oh, es cendol! Bilang dong dari tadi.",
+   "rd": "오, 에스 쯘돌! 빌랑 동 다리 따디.",
+   "ko": "아, 첸돌! 진작 그렇게 말하지.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "es",
+     "es",
+     ""
+    ],
+    [
+     "cendol",
+     "cendol",
+     ""
+    ],
+    [
+     "Bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Makanya jangan mikir yang aneh-aneh dulu.",
+   "rd": "마까냐 장안 미끼르 양 아느흐-아느흐 둘루.",
+   "ko": "그러니까 이상한 생각부터 하지 마.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "mikir",
+     "mikir",
+     ""
+    ],
+    [
+     "aneh-aneh",
+     "aneh",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tapi laporanku belum selesai, kamu duluan aja.",
+   "rd": "따삐 라뽀란꾸 블룸 슬르사이, 까무 둘루안 아자.",
+   "ko": "근데 나 보고서가 아직 안 끝났어, 너 먼저 가.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "laporanku",
+     "lapor",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "selesai",
+     "selesai",
+     ""
+    ],
+    [
+     "duluan",
+     "duluan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nggak seru sendirian, aku tunggu di parkiran sepeda.",
+   "rd": "응각 스루 슨디리안, 아꾸 뚱구 디 빠르끼란 세뻬다.",
+   "ko": "혼자는 재미없어, 자전거 세워 둔 데서 기다릴게.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "seru",
+     "seru",
+     ""
+    ],
+    [
+     "sendirian",
+     "sendiri",
+     ""
+    ],
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "parkiran",
+     "parkir",
+     ""
+    ],
+    [
+     "sepeda",
+     "sepeda",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Lima belas menit lagi aku susul, janji.",
+   "rd": "리마 블라스 므닛 라기 아꾸 수술, 잔지.",
+   "ko": "십오 분 뒤에 따라갈게, 약속.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "susul",
+     "susul",
+     ""
+    ],
+    [
+     "janji",
+     "janji",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Oke, nanti kubonceng, sepedaku kuat kok.",
+   "rd": "오께, 난띠 꾸본쯩, 스쁘다꾸 꾸앗 꼭.",
+   "ko": "좋아, 이따 뒤에 태워 줄게, 내 자전거 튼튼해.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "kubonceng",
+     "kubonceng",
+     ""
+    ],
+    [
+     "sepedaku",
+     "sepeda",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Di sana ada makanan nggak? Perutku kosong dari siang.",
+   "rd": "디 사나 아다 마까난 응각? 쁘룻꾸 꼬송 다리 시앙.",
+   "ko": "거기 먹을 것도 있어? 나 낮부터 배가 비었어.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "makanan",
+     "makan",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "kosong",
+     "kosong",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ada gorengan hangat, pas banget buat perut lapar.",
+   "rd": "아다 고릉안 항앗, 빠스 방읏 부앗 쁘룻 라빠르.",
+   "ko": "따끈한 튀김 있어, 배고플 때 딱이야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "gorengan",
+     "goreng",
+     ""
+    ],
+    [
+     "hangat",
+     "hangat",
+     ""
+    ],
+    [
+     "pas",
+     "pas",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "perut",
+     "perut",
+     ""
+    ],
+    [
+     "lapar",
+     "lapar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Tumben kamu ngajak, biasanya langsung pulang.",
+   "rd": "뚬븐 까무 은가작, 비아사냐 랑숭 뿔랑.",
+   "ko": "웬일로 네가 가자고 하네, 평소엔 바로 집에 가더니.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Tumben",
+     "tumben",
+     ""
+    ],
+    [
+     "ngajak",
+     "ngajak",
+     ""
+    ],
+    [
+     "biasanya",
+     "biasa",
+     ""
+    ],
+    [
+     "langsung",
+     "langsung",
+     ""
+    ],
+    [
+     "pulang",
+     "pulang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Hari ini kan genap sebulan kamu kerja di sini.",
+   "rd": "하리 이니 깐 그납 스불란 까무 끄르자 디 시니.",
+   "ko": "오늘이 너 여기서 일한 지 딱 한 달 되는 날이잖아.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "genap",
+     "genap",
+     ""
+    ],
+    [
+     "sebulan",
+     "bulan",
+     ""
+    ],
+    [
+     "kerja",
+     "kerja",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Kamu ingat? Aku sendiri aja lupa.",
+   "rd": "까무 잉앗? 아꾸 슨디리 아자 루빠.",
+   "ko": "그걸 기억해? 나도 잊고 있었는데.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ingat",
+     "ingat",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "lupa",
+     "lupa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Ingat dong, makanya hari ini aku yang traktir.",
+   "rd": "잉앗 동, 마까냐 하리 이니 아꾸 양 뜨락띠르.",
+   "ko": "기억하지, 그래서 오늘은 내가 쏘는 거야.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Ingat",
+     "ingat",
+     ""
+    ],
+    [
+     "makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "traktir",
+     "traktir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Kalau gitu aku pesan dua gelas!",
+   "rd": "깔라우 기뚜 아꾸 쁘산 두아 글라스!",
+   "ko": "그럼 나 두 잔 시킨다!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "gelas",
+     "gelas",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

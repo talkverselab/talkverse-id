@@ -1,0 +1,267 @@
+{
+ "id": "l1_27",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "박소 사장님",
+ "emoji": "🤝",
+ "scene": "Raka 가 올린 음식 사진을 보고 어디냐고 묻는 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "가게 사장님이라고 불러 줬더니 그 사장님은 지금 그릇을 닦고 있다",
+ "expressions": [
+  "Enak kayaknya",
+  "Uangku lagi tipis",
+  "Mulai sekarang"
+ ],
+ "expression_notes": [
+  {
+   "id": "Enak kayaknya",
+   "ko": "맛있어 보인다 — 「형용사 + kayaknya」로 '~인 것 같다'"
+  },
+  {
+   "id": "Uangku lagi tipis",
+   "ko": "요즘 돈이 없어 — 주머니 사정이 안 좋다고 할 때"
+  },
+  {
+   "id": "Mulai sekarang",
+   "ko": "이제부터 — 지금부터 달라질 일을 말할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "SNS",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, itu makan di mana? Enak kayaknya.",
+   "rd": "라까, 이뚜 마깐 디 마나? 에낙 까약냐.",
+   "ko": "Raka, 그거 어디서 먹는 거야? 맛있어 보인다.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ],
+    [
+     "Enak",
+     "enak",
+     ""
+    ],
+    [
+     "kayaknya",
+     "kayak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Di warung bakso dekat rumahku.",
+   "rd": "디 와룽 박소 드깟 루마흐꾸.",
+   "ko": "우리 집 근처 박소 가게야.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "warung",
+     "warung",
+     ""
+    ],
+    [
+     "bakso",
+     "bakso",
+     ""
+    ],
+    [
+     "dekat",
+     "dekat",
+     ""
+    ],
+    [
+     "rumahku",
+     "rumah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Mahal nggak? Uangku lagi tipis.",
+   "rd": "마할 응각? 우앙꾸 라기 띠삐스.",
+   "ko": "비싸? 나 요즘 돈이 없어서.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Mahal",
+     "mahal",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "tipis",
+     "tipis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tenang, buat kamu gratis.",
+   "rd": "뜨낭, 부앗 까무 그라띠스.",
+   "ko": "걱정 마, 너는 공짜야.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "gratis",
+     "gratis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Gratis? Kok bisa?",
+   "rd": "그라띠스? 꼭 비사?",
+   "ko": "공짜? 어떻게?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Gratis",
+     "gratis",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Itu usaha keluargaku sendiri.",
+   "rd": "이뚜 우사하 끌루아르가꾸 슨디리.",
+   "ko": "거기 우리 가족이 하는 가게거든.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "usaha",
+     "usaha",
+     ""
+    ],
+    [
+     "keluargaku",
+     "keluarga",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah! Mulai sekarang kupanggil Bos Bakso.",
+   "rd": "와! 물라이 스까랑 꾸빵길 보스 박소.",
+   "ko": "와! 이제부터 박소 사장님이라고 부를게.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Mulai",
+     "mulai",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "kupanggil",
+     "kupanggil",
+     ""
+    ],
+    [
+     "Bos",
+     "bos",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Siap. Bos lagi cuci mangkuk, nih.",
+   "rd": "시압. 보스 라기 쭈찌 망꾹, 니흐.",
+   "ko": "그래. 사장님 지금 그릇 닦는 중이야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "Bos",
+     "bos",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "cuci",
+     "cuci",
+     ""
+    ],
+    [
+     "mangkuk",
+     "mangkuk",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

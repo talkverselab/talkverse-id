@@ -1,0 +1,287 @@
+{
+ "id": "l1_19",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "지금 건다",
+ "emoji": "🤝",
+ "scene": "Raka 가 영상 통화 할 시간이 되는지 묻는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "밤 여덟 시에 하자던 Raka 가 방도 치우기 전에 지금 걸겠다고 한다",
+ "expressions": [
+  "Jam berapa enaknya?",
+  "Nggak usah",
+  "santai aja"
+ ],
+ "expression_notes": [
+  {
+   "id": "Jam berapa enaknya?",
+   "ko": "몇 시가 좋을까? — 서로 편한 시간을 물을 때"
+  },
+  {
+   "id": "Nggak usah",
+   "ko": "~할 필요 없어 — 그럴 것 없다고 말릴 때"
+  },
+  {
+   "id": "santai aja",
+   "ko": "편하게 해 — 긴장하지 말라고 할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "약속",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, nanti malam bisa video call?",
+   "rd": "{name}, 난띠 말람 비사 피드오 짤르?",
+   "ko": "{name}, 이따 밤에 영상 통화 돼?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "video",
+     "video",
+     ""
+    ],
+    [
+     "call",
+     "call",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Bisa. Jam berapa enaknya?",
+   "rd": "비사. 잠 브라빠 으낙냐?",
+   "ko": "돼. 몇 시가 좋을까?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "enaknya",
+     "enak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Jam delapan, aku baru pulang kantor.",
+   "rd": "잠 들라빤, 아꾸 바루 뿔랑 깐또르.",
+   "ko": "여덟 시, 그때 회사에서 돌아오거든.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "pulang",
+     "pulang",
+     ""
+    ],
+    [
+     "kantor",
+     "kantor",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Oke. Aku siap-siap dulu ya.",
+   "rd": "오께. 아꾸 시압-시압 둘루 야.",
+   "ko": "알았어. 나 준비 좀 할게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "siap-siap",
+     "siap",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Nggak usah dandan, santai aja.",
+   "rd": "응각 우사흐 단단, 산따이 아자.",
+   "ko": "꾸밀 필요 없어, 편하게 해.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "usah",
+     "usah",
+     ""
+    ],
+    [
+     "dandan",
+     "dandan",
+     ""
+    ],
+    [
+     "santai",
+     "santai",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Siapa yang dandan? Aku beresin kamar.",
+   "rd": "시아빠 양 단단? 아꾸 브르신 까마르.",
+   "ko": "누가 꾸민대? 방 치우는 거야.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "dandan",
+     "dandan",
+     ""
+    ],
+    [
+     "beresin",
+     "resin",
+     ""
+    ],
+    [
+     "kamar",
+     "kamar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bagus, soalnya aku telepon sekarang.",
+   "rd": "바구스, 소알냐 아꾸 뗄레뽄 스까랑.",
+   "ko": "잘됐네, 나 지금 걸 거거든.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "soalnya",
+     "soal",
+     ""
+    ],
+    [
+     "telepon",
+     "telepon",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Jangan! Kamarku masih berantakan!",
+   "rd": "장안! 까마르꾸 마시흐 브란따깐!",
+   "ko": "안 돼! 방 아직 엉망이야!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "berantakan",
+     "beranta",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

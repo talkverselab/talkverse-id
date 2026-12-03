@@ -1,0 +1,401 @@
+{
+ "id": "l2_31",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "새 손주 후보",
+ "emoji": "💘",
+ "scene": "Ayu 가 명절에 모인 대가족을 한 명씩 소개하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "「친구」라고 소개했는데, 할머니는 벌써 새 손주 후보로 보고 계셨다.",
+ "expressions": [
+  "kumpul di rumah Eyang",
+  "Kukira",
+  "Sini, Dik",
+  "kenalan dulu",
+  "terus kamu jawab apa"
+ ],
+ "expression_notes": [
+  {
+   "id": "kumpul di rumah Eyang",
+   "ko": "할머니(할아버지) 댁에 모이다 — 명절에 온 가족이 모인다고 할 때"
+  },
+  {
+   "id": "Kukira",
+   "ko": "~인 줄 알았는데 — 내 짐작과 달랐을 때"
+  },
+  {
+   "id": "Sini, Dik",
+   "ko": "이리 와, 얘 — 어린 동생뻘을 부를 때"
+  },
+  {
+   "id": "kenalan dulu",
+   "ko": "인사부터 하자 — 처음 보는 사람끼리 소개시킬 때"
+  },
+  {
+   "id": "terus kamu jawab apa",
+   "ko": "그래서 넌 뭐라고 했어 — 뒷얘기가 궁금해 캐물을 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가족",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Tiap hari raya, semua saudaraku kumpul di rumah Eyang.",
+   "rd": "띠압 하리 라야, 스무아 사우다라꾸 꿈뿔 디 루마흐 으양.",
+   "ko": "명절마다 우리 친척이 다 할머니 댁에 모여.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "raya",
+     "raya",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "saudaraku",
+     "saudara",
+     ""
+    ],
+    [
+     "kumpul",
+     "kumpul",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Ramai banget! Yang duduk di kursi itu kakek kamu?",
+   "rd": "라마이 방읏! 양 두둑 디 꾸르시 이뚜 까끅 까무?",
+   "ko": "엄청 북적이네! 저 의자에 앉으신 분이 너희 할아버지야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ramai",
+     "ramai",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "duduk",
+     "duduk",
+     ""
+    ],
+    [
+     "kursi",
+     "kursi",
+     ""
+    ],
+    [
+     "kakek",
+     "kakek",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya, itu Kakek. Cucunya dua puluh orang, lho.",
+   "rd": "이야, 이뚜 까끅. 쭈쭈냐 두아 뿔루흐 오랑, 로.",
+   "ko": "응, 할아버지셔. 손주가 스무 명이나 돼.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dua puluh? Terus yang pakai baju hijau siapa?",
+   "rd": "두아 뿔루흐? 뜨루스 양 빠까이 바주 히자우 시아빠?",
+   "ko": "스무 명? 그럼 초록 옷 입으신 분은 누구야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Dua",
+     "dua",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "baju",
+     "baju",
+     ""
+    ],
+    [
+     "hijau",
+     "hijau",
+     ""
+    ],
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Itu Bibi Rina, adik Mami yang lahir di Solo.",
+   "rd": "이뚜 비비 리나, 아딕 마미 양 라히르 디 솔로.",
+   "ko": "저분은 Rina 이모, 솔로에서 태어난 엄마 동생이야.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "adik",
+     "adik",
+     ""
+    ],
+    [
+     "lahir",
+     "lahir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kamu panggil ibumu Mami? Kukira Mak atau Ibu.",
+   "rd": "까무 빵길 이부무 마미? 꾸끼라 막 아따우 이부.",
+   "ko": "너 엄마를 마미라고 불러? 막이나 이부일 줄 알았는데.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "panggil",
+     "panggil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mami sama Papi. Kalau Mak Ijah itu yang masak opor.",
+   "rd": "마미 사마 빠삐. 깔라우 막 이자흐 이뚜 양 마삭 오뽀르.",
+   "ko": "마미랑 파피야. Mak Ijah 는 오포르 끓여 주시는 분이고.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Mami",
+     "mami",
+     ""
+    ],
+    [
+     "masak",
+     "masak",
+     ""
+    ],
+    [
+     "opor",
+     "opor",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Terus anak kecil yang dari tadi lihat aku?",
+   "rd": "뜨루스 아낙 끄찔 양 다리 따디 리핫 아꾸?",
+   "ko": "그럼 아까부터 나를 쳐다보는 꼬마는?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "anak",
+     "anak",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Itu putri bungsu Bibi. Sini, Dik, kenalan dulu!",
+   "rd": "이뚜 뿟리 붕수 비비. 시니, 딕, 끄날란 둘루!",
+   "ko": "이모네 막내딸이야. 이리 와, 얘, 인사부터 해!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bungsu",
+     "bungsu",
+     ""
+    ],
+    [
+     "kenalan",
+     "kenal",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Halo, Dik. Aku {name}, sahabatnya Kak Ayu.",
+   "rd": "할로, 딕. 아꾸 {name}, 사하밧냐 깍 아유.",
+   "ko": "안녕, 얘. 난 {name}, Ayu 언니랑 친한 친구야.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "sahabatnya",
+     "sahabat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Sahabat? Tadi Eyang tanya, itu calon cucu baru ya?",
+   "rd": "사하밧? 따디 으양 따냐, 이뚜 짤론 쭈쭈 바루 야?",
+   "ko": "친구? 아까 할머니가 물으시던데, 저 애가 새 손주 될 사람이냐고.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sahabat",
+     "sahabat",
+     ""
+    ],
+    [
+     "Tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "calon",
+     "calon",
+     ""
+    ],
+    [
+     "cucu",
+     "cucu",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Aduh, terus kamu jawab apa?",
+   "rd": "아두흐, 뜨루스 까무 자왑 아빠?",
+   "ko": "헉, 그래서 넌 뭐라고 했어?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "jawab",
+     "jawab",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

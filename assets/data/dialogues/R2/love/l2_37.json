@@ -1,0 +1,501 @@
+{
+ "id": "l2_37",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "줄거리 누설 금지",
+ "emoji": "💘",
+ "scene": "옛날 사극 드라마를 같이 보다 Nadia 와 다투는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "줄거리를 줄줄 흘린 Nadia, 알고 보니 A 와 같이 보려고 두 번째 보는 중이었다.",
+ "expressions": [
+  "balas dendam",
+  "Jangan bocorin",
+  "Dikit doang",
+  "Jangan marah dong",
+  "Ya udah"
+ ],
+ "expression_notes": [
+  {
+   "id": "balas dendam",
+   "ko": "복수하다 — 드라마·이야기에서 되갚는다고 할 때"
+  },
+  {
+   "id": "Jangan bocorin",
+   "ko": "미리 말하지 마 — 줄거리를 흘리지 말라고 할 때"
+  },
+  {
+   "id": "Dikit doang",
+   "ko": "조금만·조금뿐이야 — 별거 아니라고 둘러댈 때"
+  },
+  {
+   "id": "Jangan marah dong",
+   "ko": "화내지 마 — 토라진 상대를 달랠 때"
+  },
+  {
+   "id": "Ya udah",
+   "ko": "알았어·그럼 됐어 — 한발 물러서 받아들일 때"
+  }
+ ],
+ "region": "R2",
+ "part": "다툼",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Jahat banget! Raja mau bercerai dari Ratu demi kekuasaan.",
+   "rd": "자핫 방읏! 라자 마우 브르쯔라이 다리 라뚜 드미 끄꾸아사안.",
+   "ko": "진짜 나쁘다! 왕이 권력 때문에 왕비랑 이혼하려고 해.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Jahat",
+     "jahat",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "bercerai",
+     "cerai",
+     ""
+    ],
+    [
+     "demi",
+     "demi",
+     ""
+    ],
+    [
+     "kekuasaan",
+     "kuasa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Padahal Ratu lagi hamil. Aku amat benci raja ini.",
+   "rd": "빠다할 라뚜 라기 하밀. 아꾸 아맛 븐찌 라자 이니.",
+   "ko": "왕비는 임신 중인데. 난 이 왕이 몹시 싫어.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Padahal",
+     "padahal",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "hamil",
+     "hamil",
+     ""
+    ],
+    [
+     "amat",
+     "amat",
+     ""
+    ],
+    [
+     "benci",
+     "benci",
+     ""
+    ],
+    [
+     "raja",
+     "raja",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Tunggu aja, nanti Ratu balas dendam pelan-pelan.",
+   "rd": "뚱구 아자, 난띠 라뚜 발라스 든담 쁠란-쁠란.",
+   "ko": "기다려 봐, 나중에 왕비가 천천히 복수해.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "balas",
+     "balas",
+     ""
+    ],
+    [
+     "dendam",
+     "dendam",
+     ""
+    ],
+    [
+     "pelan-pelan",
+     "pelan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Jangan bocorin! Bukankah kamu janji nggak cerita dulu?",
+   "rd": "장안 보쪼린! 부깐까흐 까무 잔지 응각 쯔리따 둘루?",
+   "ko": "미리 말하지 마! 먼저 얘기 안 하기로 약속하지 않았어?",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "bocorin",
+     "bocorin",
+     ""
+    ],
+    [
+     "janji",
+     "janji",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "cerita",
+     "cerita",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Dikit doang. Nanti ada perintah mengubur mayat palsu, lho.",
+   "rd": "디낏 도앙. 난띠 아다 쁘린따흐 믕우부르 마얏 빨수, 로.",
+   "ko": "조금만. 나중에 가짜 시신을 묻으라는 명령이 내려와.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Dikit",
+     "dikit",
+     ""
+    ],
+    [
+     "doang",
+     "doang",
+     ""
+    ],
+    [
+     "Nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "perintah",
+     "perintah",
+     ""
+    ],
+    [
+     "mengubur",
+     "kubur",
+     ""
+    ],
+    [
+     "mayat",
+     "mayat",
+     ""
+    ],
+    [
+     "palsu",
+     "palsu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Nadia! Sekarang aku udah tahu semua ceritanya.",
+   "rd": "나디아! 스까랑 아꾸 우다흐 따후 스무아 쯔리따냐.",
+   "ko": "Nadia! 이제 나 줄거리 다 알아 버렸잖아.",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "ceritanya",
+     "cerita",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Maaf. Tapi jiwa Raja nggak tenang, tubuhnya makin lemah, lalu…",
+   "rd": "마아프. 따삐 지와 라자 응각 뜨낭, 뚜부흐냐 마낀 르마흐, 랄루…",
+   "ko": "미안. 근데 왕의 영혼이 편치 않아서 몸이 점점 약해지고, 그러다가…",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "jiwa",
+     "jiwa",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "tubuhnya",
+     "tubuh",
+     ""
+    ],
+    [
+     "makin",
+     "makin",
+     ""
+    ],
+    [
+     "lemah",
+     "lemah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Cukup! Aku nonton sendiri aja di kamar.",
+   "rd": "쭈꿉! 아꾸 논똔 슨디리 아자 디 까마르.",
+   "ko": "그만! 난 그냥 방에서 혼자 볼래.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Cukup",
+     "cukup",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "kamar",
+     "kamar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jangan marah dong. Aku menyesal, sumpah.",
+   "rd": "장안 마라흐 동. 아꾸 므느살, 숨빠흐.",
+   "ko": "화내지 마. 나 후회해, 진짜야.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "marah",
+     "marah",
+     ""
+    ],
+    [
+     "menyesal",
+     "sesal",
+     ""
+    ],
+    [
+     "sumpah",
+     "sumpah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Menyesal? Kamu udah nonton ini duluan tanpa aku, kan?",
+   "rd": "므느살? 까무 우다흐 논똔 이니 둘루안 딴빠 아꾸, 깐?",
+   "ko": "후회한다고? 너 이거 나 빼고 먼저 봤지?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Menyesal",
+     "sesal",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "duluan",
+     "duluan",
+     ""
+    ],
+    [
+     "tanpa",
+     "tanpa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Iya, tapi aku nonton lagi biar bisa bareng kamu.",
+   "rd": "이야, 따삐 아꾸 논똔 라기 비아르 비사 바릉 까무.",
+   "ko": "응, 근데 너랑 같이 보려고 또 보는 거야.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ya udah. Tapi mulutmu aku kunci.",
+   "rd": "야 우다흐. 따삐 물룻무 아꾸 꾼찌.",
+   "ko": "알았어. 대신 네 입은 내가 잠근다.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "mulutmu",
+     "mulut",
+     ""
+    ],
+    [
+     "kunci",
+     "kunci",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

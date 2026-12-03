@@ -1,0 +1,705 @@
+{
+ "id": "l3_41",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "반얀나무의 정령",
+ "emoji": "🏠",
+ "scene": "Pak Darto 가 고향의 무당과 정령 이야기를 들려주는 저녁의 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pak Darto"
+ },
+ "register": "casual",
+ "kick": "해 지기 전에 돌아가라던 정령의 정체는, 손주 일찍 들어오게 하려던 할아버지.",
+ "expressions": [
+  "Malam begini enaknya",
+  "saya penakut",
+  "Katanya begitu",
+  "Kata orang",
+  "sebelum magrib",
+  "Ternyata"
+ ],
+ "expression_notes": [
+  {
+   "id": "Malam begini enaknya",
+   "ko": "이런 밤엔 ~이 제격이지 — 지금 분위기에 딱 맞는 걸 권할 때"
+  },
+  {
+   "id": "saya penakut",
+   "ko": "제가 겁이 많아요 — 무서운 걸 못 본다고 미리 말할 때"
+  },
+  {
+   "id": "Katanya begitu",
+   "ko": "그렇다고들 해요 — 들은 얘기라 확실치 않을 때"
+  },
+  {
+   "id": "Kata orang",
+   "ko": "사람들 말로는 — 떠도는 얘기를 전할 때"
+  },
+  {
+   "id": "sebelum magrib",
+   "ko": "해 지기 전에 — 저녁 기도 시간 전, 아이들을 집에 부르는 때"
+  },
+  {
+   "id": "Ternyata",
+   "ko": "알고 보니 — 뜻밖의 사실이 드러날 때"
+  }
+ ],
+ "region": "R3",
+ "part": "생활",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Malam begini enaknya cerita seram. Mau dengar cerita dari kampung saya?",
+   "rd": "말람 브기니 으낙냐 쯔리따 스람. 마우 등아르 쯔리따 다리 깜뿡 사야?",
+   "ko": "이런 밤엔 무서운 얘기가 제격이지. 내 고향 얘기 들어 볼래요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Malam",
+     "malam",
+     ""
+    ],
+    [
+     "enaknya",
+     "enak",
+     ""
+    ],
+    [
+     "cerita",
+     "cerita",
+     ""
+    ],
+    [
+     "seram",
+     "seram",
+     ""
+    ],
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "dengar",
+     "dengar",
+     ""
+    ],
+    [
+     "kampung",
+     "kampung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Mau, Pak! Tapi jangan terlalu seram ya, saya penakut.",
+   "rd": "마우, 빡! 따삐 장안 뜨르랄루 스람 야, 사야 쁘나꿋.",
+   "ko": "좋아요, 아저씨! 그런데 너무 무섭게는 말고요, 제가 겁이 많아서요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "terlalu",
+     "terlalu",
+     ""
+    ],
+    [
+     "seram",
+     "seram",
+     ""
+    ],
+    [
+     "penakut",
+     "takut",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Dulu di kampung ada dukun tua, namanya Mbah Karto.",
+   "rd": "둘루 디 깜뿡 아다 두꾼 뚜아, 나마냐 음바흐 까르또.",
+   "ko": "옛날에 마을에 늙은 무당이 있었어요, Karto 어르신이라고.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "kampung",
+     "kampung",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "dukun",
+     "dukun",
+     ""
+    ],
+    [
+     "tua",
+     "tua",
+     ""
+    ],
+    [
+     "namanya",
+     "nama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dukun? Beliau bisa menyembuhkan orang sakit, Pak?",
+   "rd": "두꾼? 블리아우 비사 므늠부흐깐 오랑 사낏, 빡?",
+   "ko": "무당이요? 그분이 아픈 사람을 낫게 할 수 있었어요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Dukun",
+     "dukun",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "menyembuhkan",
+     "sembuh",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "sakit",
+     "sakit",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Katanya begitu. Pakde saya pernah diobati beliau waktu menderita demam lama.",
+   "rd": "까따냐 브기뚜. 빡드 사야 쁘르나흐 디오바띠 블리아우 왁뚜 믄드리따 드맘 라마.",
+   "ko": "그렇다더군요. 우리 큰아버지가 열병으로 오래 고생할 때 그분한테 치료받았어요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Katanya",
+     "kata",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "diobati",
+     "obat",
+     ""
+    ],
+    [
+     "beliau",
+     "beliau",
+     ""
+    ],
+    [
+     "waktu",
+     "waktu",
+     ""
+    ],
+    [
+     "menderita",
+     "derita",
+     ""
+    ],
+    [
+     "demam",
+     "demam",
+     ""
+    ],
+    [
+     "lama",
+     "lama",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Terus sembuh? Atau cuma kabar yang disebar orang kampung?",
+   "rd": "뜨루스 슴부흐? 아따우 쭈마 까바르 양 디스바르 오랑 깜뿡?",
+   "ko": "그래서 나았어요? 아니면 마을 사람들이 퍼뜨린 소문일 뿐이에요?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sembuh",
+     "sembuh",
+     ""
+    ],
+    [
+     "kabar",
+     "kabar",
+     ""
+    ],
+    [
+     "disebar",
+     "sebar",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "kampung",
+     "kampung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sembuh. Tapi Emak saya bilang, itu karena Pakde rajin minum jamu.",
+   "rd": "슴부흐. 따삐 으막 사야 빌랑, 이뚜 까르나 빡드 라진 미눔 자무.",
+   "ko": "나았지. 그런데 우리 엄마는 큰아버지가 약초물을 열심히 마셔서라고 하셨어요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Sembuh",
+     "sembuh",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "rajin",
+     "rajin",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ],
+    [
+     "jamu",
+     "jamu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Emak Bapak pintar. Terus cerita seramnya di mana?",
+   "rd": "으막 바빡 삔따르. 뜨루스 쯔리따 스람냐 디 마나?",
+   "ko": "어머님이 현명하시네요. 그럼 무서운 대목은 어디예요?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Emak",
+     "emak",
+     ""
+    ],
+    [
+     "pintar",
+     "pintar",
+     ""
+    ],
+    [
+     "cerita",
+     "cerita",
+     ""
+    ],
+    [
+     "seramnya",
+     "seram",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami.",
+   "rd": "까따 오랑, 아다 진 쁘눙구 뽀혼 브링인 디 따나흐 와리산 끌루아르가 까미.",
+   "ko": "사람들 말이, 우리 집안이 물려받은 땅의 반얀나무에 정령이 산다는 거예요.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Kata",
+     "kata",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "jin",
+     "jin",
+     ""
+    ],
+    [
+     "penunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "pohon",
+     "pohon",
+     ""
+    ],
+    [
+     "beringin",
+     "beringin",
+     ""
+    ],
+    [
+     "tanah",
+     "tanah",
+     ""
+    ],
+    [
+     "warisan",
+     "waris",
+     ""
+    ],
+    [
+     "keluarga",
+     "keluarga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aduh. Wujudnya seperti apa? Bapak pernah lihat arwah atau jin itu?",
+   "rd": "아두흐. 우줏냐 스쁘르띠 아빠? 바빡 쁘르나흐 리핫 아롸흐 아따우 진 이뚜?",
+   "ko": "아이고. 어떻게 생겼는데요? 아저씨는 그 혼령이나 정령을 본 적 있어요?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "arwah",
+     "arwah",
+     ""
+    ],
+    [
+     "jin",
+     "jin",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Pernah dengar suaranya. Hai, engkau anak kecil, pulanglah sebelum magrib!",
+   "rd": "쁘르나흐 등아르 수아라냐. 하이, 응까우 아낙 끄찔, 뿔랑라흐 스블룸 막립!",
+   "ko": "목소리는 들어 봤지. 얘, 그대 어린아이야, 해 지기 전에 돌아가거라!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "dengar",
+     "dengar",
+     ""
+    ],
+    [
+     "suaranya",
+     "suara",
+     ""
+    ],
+    [
+     "anak",
+     "anak",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ],
+    [
+     "pulanglah",
+     "pulang",
+     ""
+    ],
+    [
+     "sebelum",
+     "belum",
+     ""
+    ],
+    [
+     "magrib",
+     "magrib",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Seram banget! Terus Bapak lari pulang?",
+   "rd": "스람 방읏! 뜨루스 바빡 라리 뿔랑?",
+   "ko": "진짜 무섭다! 그래서 집으로 뛰어가셨어요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Seram",
+     "seram",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "lari",
+     "lari",
+     ""
+    ],
+    [
+     "pulang",
+     "pulang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Lari kencang. Sampai rumah saya teriak, Kek, Nek, ada jin di pohon!",
+   "rd": "라리 끈짱. 삼빠이 루마흐 사야 뜨리악, 껙, 늑, 아다 진 디 뽀혼!",
+   "ko": "냅다 뛰었지. 집에 와서 소리쳤어요, 할아버지, 할머니, 나무에 정령이 있어요!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Lari",
+     "lari",
+     ""
+    ],
+    [
+     "kencang",
+     "kencang",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "teriak",
+     "teriak",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "jin",
+     "jin",
+     ""
+    ],
+    [
+     "pohon",
+     "pohon",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Terus kakek dan nenek Bapak bilang apa?",
+   "rd": "뜨루스 까끅 단 네넥 바빡 빌랑 아빠?",
+   "ko": "그래서 할아버지 할머니가 뭐라고 하셨어요?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "kakek",
+     "kakek",
+     ""
+    ],
+    [
+     "nenek",
+     "nenek",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Nenek ketawa. Ternyata Kakek mengikat kain putih di pohon, lalu sembunyi.",
+   "rd": "네넥 끄따와. 뜨르냐따 까끅 믕이깟 까인 뿌띠흐 디 뽀혼, 랄루 슴부니.",
+   "ko": "할머니가 웃으셨어. 알고 보니 할아버지가 나무에 흰 천을 묶어 놓고 숨어 계셨던 거야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nenek",
+     "nenek",
+     ""
+    ],
+    [
+     "ketawa",
+     "ketawa",
+     ""
+    ],
+    [
+     "mengikat",
+     "ikat",
+     ""
+    ],
+    [
+     "kain",
+     "kain",
+     ""
+    ],
+    [
+     "putih",
+     "putih",
+     ""
+    ],
+    [
+     "pohon",
+     "pohon",
+     ""
+    ],
+    [
+     "sembunyi",
+     "sembunyi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Jadi jinnya kakek Bapak sendiri!",
+   "rd": "자디 진냐 까끅 바빡 슨디리!",
+   "ko": "그럼 정령이 아저씨 할아버지셨네요!",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "jinnya",
+     "jin",
+     ""
+    ],
+    [
+     "kakek",
+     "kakek",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

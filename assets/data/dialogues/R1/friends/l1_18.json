@@ -1,0 +1,282 @@
+{
+ "id": "l1_18",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "미뤄서 다행이야",
+ "emoji": "🤝",
+ "scene": "갑자기 일이 생겨 약속을 미루자는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "약속을 미루자니까 서운해할 줄 알았던 Ayu 가 마음을 놓는다, 방금 일어났으니까",
+ "expressions": [
+  "Kita kan udah janji",
+  "Bukan gitu!",
+  "aku yang bayar"
+ ],
+ "expression_notes": [
+  {
+   "id": "Kita kan udah janji",
+   "ko": "우리 약속했잖아 — 약속을 상기시킬 때"
+  },
+  {
+   "id": "Bukan gitu!",
+   "ko": "그게 아니라! — 오해를 바로 풀 때"
+  },
+  {
+   "id": "aku yang bayar",
+   "ko": "내가 낼게 — 「aku yang + 동사」로 '내가' 를 힘줘 말할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "약속",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, maaf, hari ini aku nggak bisa.",
+   "rd": "아유, 마아프, 하리 이니 아꾸 응각 비사.",
+   "ko": "Ayu, 미안, 오늘 나 안 되겠어.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Lho, kenapa? Kita kan udah janji.",
+   "rd": "로, 끄나빠? 끼따 깐 우다흐 잔지.",
+   "ko": "어, 왜? 우리 약속했잖아.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "janji",
+     "janji",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tiba-tiba ada kerjaan. Ketemu besok aja ya?",
+   "rd": "띠바-띠바 아다 끄르자안. 끄뜨무 베속 아자 야?",
+   "ko": "갑자기 일이 생겼어. 내일 보면 안 될까?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Tiba-tiba",
+     "tiba",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "kerjaan",
+     "kerja",
+     ""
+    ],
+    [
+     "besok",
+     "besok",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Hmm, aneh. Kok aku malah lega?",
+   "rd": "흐므므, 아느흐. 꼭 아꾸 말라흐 르가?",
+   "ko": "음, 이상하네. 왜 오히려 마음이 놓이지?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     ""
+    ],
+    [
+     "aneh",
+     "aneh",
+     ""
+    ],
+    [
+     "malah",
+     "malah",
+     ""
+    ],
+    [
+     "lega",
+     "lega",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lega? Kamu nggak mau ketemu aku?",
+   "rd": "르가? 까무 응각 마우 끄뜨무 아꾸?",
+   "ko": "마음이 놓여? 나 보기 싫었어?",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Lega",
+     "lega",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ketemu",
+     "ketemu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Bukan gitu! Aku baru bangun tidur.",
+   "rd": "부깐 기뚜! 아꾸 바루 방운 띠두르.",
+   "ko": "그게 아니라! 나 방금 일어났거든.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "bangun",
+     "bangun",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Ya ampun. Besok jangan telat, dong.",
+   "rd": "야 암뿐. 베속 장안 뜰랏, 동.",
+   "ko": "세상에. 내일은 늦지 마라.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "ampun",
+     "ampun",
+     ""
+    ],
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "telat",
+     "telat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Siap! Besok aku yang bayar.",
+   "rd": "시압! 베속 아꾸 양 바야르.",
+   "ko": "알겠습니다! 내일은 내가 살게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "bayar",
+     "bayar",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

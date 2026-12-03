@@ -1,0 +1,252 @@
+{
+ "id": "l1_26",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "작년 사진이야",
+ "emoji": "🤝",
+ "scene": "Ayu 가 올린 바닷가 사진에 댓글을 달고 답을 받는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "파란 바다 사진은 작년 것, 지금은 선풍기도 고장 난 방에서 씻지도 않았다",
+ "expressions": [
+  "lagi liburan",
+  "biar nggak bosan",
+  "Terserah"
+ ],
+ "expression_notes": [
+  {
+   "id": "lagi liburan",
+   "ko": "휴가 중이야 — 「lagi + 동사」로 지금 하는 일을 말할 때"
+  },
+  {
+   "id": "biar nggak bosan",
+   "ko": "심심하지 않게 — 「biar nggak + 형용사」로 '~하지 않게'"
+  },
+  {
+   "id": "Terserah",
+   "ko": "마음대로 해 — 결정을 상대에게 맡길 때"
+  }
+ ],
+ "region": "R1",
+ "part": "SNS",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, foto pantainya bagus banget!",
+   "rd": "아유, 포또 빤따이냐 바구스 방읏!",
+   "ko": "Ayu, 바다 사진 진짜 예쁘다!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "foto",
+     "foto",
+     ""
+    ],
+    [
+     "pantainya",
+     "pantai",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Makasih! Lautnya biru banget, kan?",
+   "rd": "마까시흐! 라웃냐 비루 방읏, 깐?",
+   "ko": "고마워! 바다 엄청 파랗지?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "biru",
+     "biru",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Iya. Kamu lagi liburan di sana?",
+   "rd": "이야. 까무 라기 리부란 디 사나?",
+   "ko": "응. 지금 거기서 휴가 중이야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "liburan",
+     "libur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nggak. Itu foto tahun lalu.",
+   "rd": "응각. 이뚜 포또 따훈 랄루.",
+   "ko": "아니. 그거 작년 사진이야.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "foto",
+     "foto",
+     ""
+    ],
+    [
+     "tahun",
+     "tahun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, sekarang kamu di mana?",
+   "rd": "로, 스까랑 까무 디 마나?",
+   "ko": "어, 그럼 지금은 어디야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Di kamar. Kipas angin pun mati.",
+   "rd": "디 까마르. 끼빠스 앙인 뿐 마띠.",
+   "ko": "방이야. 선풍기마저 고장 났어.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "kamar",
+     "kamar",
+     ""
+    ],
+    [
+     "angin",
+     "angin",
+     ""
+    ],
+    [
+     "mati",
+     "mati",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Mau aku telepon biar nggak bosan?",
+   "rd": "마우 아꾸 뗄레뽄 비아르 응각 보산?",
+   "ko": "심심하지 않게 전화해 줄까?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Mau",
+     "mau",
+     ""
+    ],
+    [
+     "telepon",
+     "telepon",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "bosan",
+     "bosan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Terserah, tapi aku belum mandi.",
+   "rd": "뜨르스라흐, 따삐 아꾸 블룸 만디.",
+   "ko": "마음대로 해, 근데 나 아직 안 씻었어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Terserah",
+     "serah",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "mandi",
+     "mandi",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

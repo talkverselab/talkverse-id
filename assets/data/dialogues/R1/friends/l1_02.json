@@ -1,0 +1,297 @@
+{
+ "id": "l1_02",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "볶음밥 때문에 배워요",
+ "emoji": "🤝",
+ "scene": "언어교류 앱에서 Raka 가 왜 인도네시아어를 배우는지 물어보는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "또래 남자인 Raka 를 「Ibu」라고 불렀다가, 사과하면서 이번엔 「Pak」이라고 부른다",
+ "expressions": [
+  "Serius?",
+  "Iya sih",
+  "Aduh, maaf ya"
+ ],
+ "expression_notes": [
+  {
+   "id": "Serius?",
+   "ko": "진짜요? — 믿기지 않는 말을 들었을 때 되묻는 말"
+  },
+  {
+   "id": "Iya sih",
+   "ko": "그렇긴 하네요 — 상대 말에 일부 수긍할 때"
+  },
+  {
+   "id": "Aduh, maaf ya",
+   "ko": "앗, 죄송해요 — 실수를 깨닫고 바로 사과할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "첫 인사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, apa alasan belajar bahasa Indonesia?",
+   "rd": "{name}, 아빠 알라산 블라자르 바하사 인도느시아?",
+   "ko": "{name} 님, 인도네시아어를 배우는 이유가 뭐예요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "alasan",
+     "alas",
+     ""
+    ],
+    [
+     "belajar",
+     "ajar",
+     ""
+    ],
+    [
+     "bahasa",
+     "bahasa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Soalnya saya suka sekali nasi goreng.",
+   "rd": "소알냐 사야 수까 스깔리 나시 고렝.",
+   "ko": "나시고렝을 정말 좋아하거든요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Soalnya",
+     "soal",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ],
+    [
+     "nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Serius? Itu saja tujuannya?",
+   "rd": "스리우스? 이뚜 사자 뚜주안냐?",
+   "ko": "진짜요? 목표가 그게 다예요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "tujuannya",
+     "tuju",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Betul, mau coba pesan sendiri saat liburan nanti.",
+   "rd": "브뚤, 마우 쪼바 쁘산 슨디리 사앗 리부란 난띠.",
+   "ko": "맞아요, 나중에 여행 가면 직접 주문해 보고 싶어서요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "coba",
+     "coba",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "saat",
+     "saat",
+     ""
+    ],
+    [
+     "liburan",
+     "libur",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Belajarnya cepat sekali, sudah lancar begini.",
+   "rd": "블라자르냐 쯔빳 스깔리, 수다흐 란짜르 브기니.",
+   "ko": "진짜 빨리 배우시네요, 벌써 이렇게 술술 하시고.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Belajarnya",
+     "ajar",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "lancar",
+     "lancar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Enggak kok, saya malah masih sering salah.",
+   "rd": "엥각 꼭, 사야 말라흐 마시흐 스링 살라흐.",
+   "ko": "아니에요, 오히려 아직 자주 틀려요.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Enggak",
+     "enggak",
+     ""
+    ],
+    [
+     "malah",
+     "malah",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "sering",
+     "sering",
+     ""
+    ],
+    [
+     "salah",
+     "salah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Iya sih, soalnya tadi saya dipanggil Ibu.",
+   "rd": "이야 시흐, 소알냐 따디 사야 디빵길 이부.",
+   "ko": "그렇긴 해요, 아까 저를 「아주머니」라고 부르셨거든요.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "soalnya",
+     "soal",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "dipanggil",
+     "panggil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Aduh, maaf ya, Pak Raka!",
+   "rd": "아두흐, 마아프 야, 빡 라까!",
+   "ko": "앗, 죄송해요, Raka 아저씨!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "maaf",
+     "maaf",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "cg"
+}

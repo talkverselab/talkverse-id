@@ -1,0 +1,536 @@
+{
+ "id": "l2_03",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "오 분만 더",
+ "emoji": "💘",
+ "scene": "Nadia 와 밤늦게까지 이어지는, 끊기 아쉬운 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "오 분이 두 시간이 됐는데도 Nadia 는 \"먼저 인사하지 마\"라며 끊기 싫은 마음을 흘린다.",
+ "expressions": [
+  "Gara-gara kamu",
+  "Justru itu",
+  "Tuh kan",
+  "lima menit lagi",
+  "Habis itu"
+ ],
+ "expression_notes": [
+  {
+   "id": "Gara-gara kamu",
+   "ko": "너 때문에 — 탓하는 척 장난칠 때도 쓰는 말"
+  },
+  {
+   "id": "Justru itu",
+   "ko": "바로 그거야 — 상대 말이 오히려 이유라고 받아칠 때"
+  },
+  {
+   "id": "Tuh kan",
+   "ko": "거봐 — 내 말이 맞았다고 짚을 때"
+  },
+  {
+   "id": "lima menit lagi",
+   "ko": "오 분만 더 — 조금만 더 있자고 조를 때"
+  },
+  {
+   "id": "Habis itu",
+   "ko": "그다음엔 — 다음 차례를 말할 때"
+  }
+ ],
+ "region": "R2",
+ "part": "설렘",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, udah jam satu, kamu belum tidur?",
+   "rd": "나디아, 우다흐 잠 사뚜, 까무 블룸 띠두르?",
+   "ko": "Nadia, 벌써 한 시야. 아직 안 자?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Belum. Gara-gara kamu, aku jadi nggak ngantuk.",
+   "rd": "블룸. 가라-가라 까무, 아꾸 자디 응각 은간뚝.",
+   "ko": "아직. 너 때문에 잠이 다 깼어.",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ngantuk",
+     "ngantuk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kok gara-gara aku? Aku cuman cerita soal tukang nasi goreng.",
+   "rd": "꼭 가라-가라 아꾸? 아꾸 쭈만 쯔리따 소알 뚜깡 나시 고렝.",
+   "ko": "왜 나 때문이야? 난 볶음밥 아저씨 얘기밖에 안 했는데.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "gara-gara",
+     "gara",
+     ""
+    ],
+    [
+     "cuman",
+     "cuman",
+     ""
+    ],
+    [
+     "cerita",
+     "cerita",
+     ""
+    ],
+    [
+     "soal",
+     "soal",
+     ""
+    ],
+    [
+     "tukang",
+     "tukang",
+     ""
+    ],
+    [
+     "nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Justru itu, ceritamu seru banget, aku jadi lapar.",
+   "rd": "주스뜨루 이뚜, 쯔리따무 스루 방읏, 아꾸 자디 라빠르.",
+   "ko": "바로 그거야. 네 얘기가 너무 재밌어서 배까지 고파졌어.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Justru",
+     "justru",
+     ""
+    ],
+    [
+     "ceritamu",
+     "cerita",
+     ""
+    ],
+    [
+     "seru",
+     "seru",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "lapar",
+     "lapar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Ya udah, tidur yuk. Nanti dimarahi bunda kamu, lho.",
+   "rd": "야 우다흐, 띠두르 육. 난띠 디마라히 분다 까무, 로.",
+   "ko": "그럼 이제 자자. 너희 엄마한테 혼나겠다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "Nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "dimarahi",
+     "marah",
+     ""
+    ],
+    [
+     "bunda",
+     "bunda",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Bunda udah tidur. Bahkan suara motor di luar udah nggak ada.",
+   "rd": "분다 우다흐 띠두르. 바흐깐 수아라 모또르 디 루아르 우다흐 응각 아다.",
+   "ko": "엄마는 벌써 주무셔. 밖에 오토바이 소리도 안 나.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bunda",
+     "bunda",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "suara",
+     "suara",
+     ""
+    ],
+    [
+     "motor",
+     "motor",
+     ""
+    ],
+    [
+     "luar",
+     "luar",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tuh kan, semua udah tidur, tinggal kita berdua.",
+   "rd": "뚜흐 깐, 스무아 우다흐 띠두르, 띵갈 끼따 브르두아.",
+   "ko": "거봐, 다들 자고 우리 둘만 남았잖아.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "semua",
+     "semua",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "tinggal",
+     "tinggal",
+     ""
+    ],
+    [
+     "berdua",
+     "dua",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Makanya jangan kabur dulu, temani aku lima menit lagi.",
+   "rd": "마까냐 장안 까부르 둘루, 뜨마니 아꾸 리마 므닛 라기.",
+   "ko": "그러니까 도망가지 말고 오 분만 더 같이 있어 줘.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Makanya",
+     "makanya",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "kabur",
+     "kabur",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "temani",
+     "teman",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Lima menit kamu tadi udah jadi dua jam.",
+   "rd": "리마 므닛 까무 따디 우다흐 자디 두아 잠.",
+   "ko": "아까 네 오 분이 벌써 두 시간이 됐거든.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Habisnya kalau ngobrol sama kamu, waktu cepat banget.",
+   "rd": "하비스냐 깔라우 은곱롤 사마 까무, 왁뚜 쯔빳 방읏.",
+   "ko": "너랑 얘기하면 시간이 너무 빨리 가는걸.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Habisnya",
+     "habis",
+     ""
+    ],
+    [
+     "ngobrol",
+     "ngobrol",
+     ""
+    ],
+    [
+     "waktu",
+     "waktu",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Oke, lima menit lagi. Habis itu beneran tidur ya.",
+   "rd": "오께, 리마 므닛 라기. 하비스 이뚜 브느란 띠두르 야.",
+   "ko": "알았어, 오 분만 더. 그다음엔 진짜 자는 거다.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
+     "beneran",
+     "beneran",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Iya... tapi kamu jangan pamit duluan ya.",
+   "rd": "이야... 따삐 까무 장안 빠밋 둘루안 야.",
+   "ko": "응... 근데 네가 먼저 잘 자라고 하지는 마.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "pamit",
+     "pamit",
+     ""
+    ],
+    [
+     "duluan",
+     "duluan",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

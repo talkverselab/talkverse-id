@@ -1,0 +1,257 @@
+{
+ "id": "l1_07",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "아홉 시 회의",
+ "emoji": "🤝",
+ "scene": "아침에 Nadia 와 잘 잤는지, 오늘 뭐 하는지 묻는 문자",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "푹 잤다고 자랑하던 Nadia, 회의 시간인 아홉 시에 아직 침대 위였다",
+ "expressions": [
+  "Ya ampun",
+  "Tuh kan",
+  "kayak bayi"
+ ],
+ "expression_notes": [
+  {
+   "id": "Ya ampun",
+   "ko": "세상에, 맙소사 — 놀라거나 큰일 났을 때 터져 나오는 말"
+  },
+  {
+   "id": "Tuh kan",
+   "ko": "거봐, 내가 뭐랬어 — 예상대로 됐을 때 핀잔 주며"
+  },
+  {
+   "id": "kayak bayi",
+   "ko": "아기처럼 — 「kayak + 명사」로 '~처럼'"
+  }
+ ],
+ "region": "R1",
+ "part": "근황",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pagi, Nadia! Tidurnya nyenyak semalam?",
+   "rd": "빠기, 나디아! 띠두르냐 느냑 스말람?",
+   "ko": "좋은 아침, Nadia! 어젯밤에 푹 잤어?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "nyenyak",
+     "nyenyak",
+     ""
+    ],
+    [
+     "semalam",
+     "malam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pagi! Nyenyak banget, kayak bayi.",
+   "rd": "빠기! 느냑 방읏, 까약 바이.",
+   "ko": "좋은 아침! 아기처럼 완전 푹 잤어.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "bayi",
+     "bayi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Hari ini ada acara apa?",
+   "rd": "하리 이니 아다 아짜라 아빠?",
+   "ko": "오늘은 무슨 일정 있어?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "acara",
+     "acara",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ada rapat besar jam sembilan.",
+   "rd": "아다 라빳 브사르 잠 슴빌란.",
+   "ko": "아홉 시에 큰 회의가 있어.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Ada",
+     "ada",
+     ""
+    ],
+    [
+     "rapat",
+     "rapat",
+     ""
+    ],
+    [
+     "besar",
+     "besar",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "sembilan",
+     "sembilan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lho, di sana kan sudah jam sembilan.",
+   "rd": "로, 디 사나 깐 수다흐 잠 슴빌란.",
+   "ko": "어, 거기 지금 벌써 아홉 시잖아.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "sembilan",
+     "sembilan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Ya ampun, aku masih di kasur!",
+   "rd": "야 암뿐, 아꾸 마시흐 디 까수르!",
+   "ko": "세상에, 나 아직 침대야!",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "ampun",
+     "ampun",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "kasur",
+     "kasur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tuh kan, kamu selalu begini.",
+   "rd": "뚜흐 깐, 까무 슬랄루 브기니.",
+   "ko": "거봐, 넌 맨날 이래.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "selalu",
+     "selalu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Udahlah, aku lari dulu ya!",
+   "rd": "우다흐라흐, 아꾸 라리 둘루 야!",
+   "ko": "됐고, 나 일단 뛴다!",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Udahlah",
+     "udahlah",
+     ""
+    ],
+    [
+     "lari",
+     "lari",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,441 @@
+{
+ "id": "l2_22",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "여섯 시간 만의 답장",
+ "emoji": "💘",
+ "scene": "답장이 늦었다고 Raka 가 서운해하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "안 기다렸다더니 몇 분마다 폰을 본 Raka, 그 삐짐은 밥 한 끼에 무너진다.",
+ "expressions": [
+  "Akhirnya dibalas juga",
+  "santai aja",
+  "Jujur ya",
+  "telat balas",
+  "Siapa bilang"
+ ],
+ "expression_notes": [
+  {
+   "id": "Akhirnya dibalas juga",
+   "ko": "드디어 답장이 왔네 — 오래 기다린 끝에 하는 말"
+  },
+  {
+   "id": "santai aja",
+   "ko": "괜찮아, 신경 쓰지 마 — 아무렇지 않은 척할 때도 쓰는 말"
+  },
+  {
+   "id": "Jujur ya",
+   "ko": "솔직히 말하면 — 속마음을 털어놓기 전에"
+  },
+  {
+   "id": "telat balas",
+   "ko": "답장이 늦다 — 연락이 늦은 걸 사과할 때"
+  },
+  {
+   "id": "Siapa bilang",
+   "ko": "누가 그래 — 상대 짐작을 뒤집을 때"
+  }
+ ],
+ "region": "R2",
+ "part": "다툼",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Akhirnya dibalas juga. Enam jam, lho.",
+   "rd": "악히르냐 디발라스 주가. 에남 잠, 로.",
+   "ko": "드디어 답장이 왔네. 여섯 시간 만이야.",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Akhirnya",
+     "akhir",
+     ""
+    ],
+    [
+     "dibalas",
+     "balas",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Maaf, Raka. Tadi aku kuliah, terus ketiduran.",
+   "rd": "마아프, 라까. 따디 아꾸 꿀리아흐, 뜨루스 끄띠두란.",
+   "ko": "미안해, Raka. 수업 듣고 와서 그대로 잠들어 버렸어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "Tadi",
+     "tadi",
+     ""
+    ],
+    [
+     "kuliah",
+     "kuliah",
+     ""
+    ],
+    [
+     "ketiduran",
+     "tidur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Oh, santai aja. Aku nggak nunggu kok.",
+   "rd": "오, 산따이 아자. 아꾸 응각 눙구 꼭.",
+   "ko": "아, 괜찮아. 기다린 것도 아닌데 뭐.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "santai",
+     "santai",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "nunggu",
+     "nunggu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Beneran? Kok nadanya agak beda ya?",
+   "rd": "브느란? 꼭 나다냐 아각 브다 야?",
+   "ko": "진짜? 근데 말투가 좀 다른데?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Beneran",
+     "beneran",
+     ""
+    ],
+    [
+     "nadanya",
+     "nada",
+     ""
+    ],
+    [
+     "agak",
+     "agak",
+     ""
+    ],
+    [
+     "beda",
+     "beda",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jujur ya, aku cek ponsel beberapa menit sekali.",
+   "rd": "주주르 야, 아꾸 쩩 뽄슬 브브라빠 므닛 스깔리.",
+   "ko": "솔직히 말하면, 몇 분에 한 번씩 폰을 확인했어.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Jujur",
+     "jujur",
+     ""
+    ],
+    [
+     "cek",
+     "cek",
+     ""
+    ],
+    [
+     "ponsel",
+     "ponsel",
+     ""
+    ],
+    [
+     "beberapa",
+     "beberapa",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "sekali",
+     "sekali",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tuh kan, kamu ngambek. Maaf ya telat balas.",
+   "rd": "뚜흐 깐, 까무 은감븍. 마아프 야 뜰랏 발라스.",
+   "ko": "거봐, 삐졌네. 답장 늦어서 미안해.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ngambek",
+     "ngambek",
+     ""
+    ],
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "telat",
+     "telat",
+     ""
+    ],
+    [
+     "balas",
+     "balas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nggak ngambek. Cuma hari tanpa kamu agak sepi.",
+   "rd": "응각 은감븍. 쭈마 하리 딴빠 까무 아각 스삐.",
+   "ko": "삐진 거 아니야. 그냥 네가 없는 하루가 좀 허전했을 뿐이야.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ngambek",
+     "ngambek",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "tanpa",
+     "tanpa",
+     ""
+    ],
+    [
+     "agak",
+     "agak",
+     ""
+    ],
+    [
+     "sepi",
+     "sepi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Besok kita makan bareng deh, aku traktir.",
+   "rd": "베속 끼따 마깐 바릉 데흐, 아꾸 뜨락띠르.",
+   "ko": "내일 같이 밥 먹자, 내가 살게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "bareng",
+     "bareng",
+     ""
+    ],
+    [
+     "traktir",
+     "traktir",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Nggak usah nyogok. Apalagi pakai makanan.",
+   "rd": "응각 우사흐 뇨곡. 아빨라기 빠까이 마까난.",
+   "ko": "뇌물은 필요 없어. 그것도 먹을 걸로는 더더욱.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "usah",
+     "usah",
+     ""
+    ],
+    [
+     "nyogok",
+     "nyogok",
+     ""
+    ],
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "makanan",
+     "makan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Ya udah, kalau gitu nggak jadi?",
+   "rd": "야 우다흐, 깔라우 기뚜 응각 자디?",
+   "ko": "그래, 그럼 없던 걸로 할까?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "gitu",
+     "gitu",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Jadi! Siapa bilang aku menolak makanan?",
+   "rd": "자디! 시아빠 빌랑 아꾸 므놀락 마까난?",
+   "ko": "가야지! 내가 언제 밥을 거절한댔어?",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "Siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "menolak",
+     "tolak",
+     ""
+    ],
+    [
+     "makanan",
+     "makan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ngambek kamu ternyata kalah sama makanan ya.",
+   "rd": "은감븍 까무 뜨르냐따 깔라흐 사마 마까난 야.",
+   "ko": "네 삐짐은 결국 밥한테 지는구나.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ngambek",
+     "ngambek",
+     ""
+    ],
+    [
+     "ternyata",
+     "nyata",
+     ""
+    ],
+    [
+     "kalah",
+     "kalah",
+     ""
+    ],
+    [
+     "makanan",
+     "makan",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

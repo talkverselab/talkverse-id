@@ -1,0 +1,406 @@
+{
+ "id": "l2_15",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "세 번째 만에 성공한 요리",
+ "emoji": "💘",
+ "scene": "Nadia 가 직접 만든 음식을 처음 맛보는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "손까지 베어 가며 세 번 만에 만든 요리, 누군가에게 해 준 건 A 가 처음이다.",
+ "expressions": [
+  "Nah, ini dia",
+  "Cobain dulu",
+  "Kepedasan ya",
+  "Tapi enak kok",
+  "Aku habisin semua"
+ ],
+ "expression_notes": [
+  {
+   "id": "Nah, ini dia",
+   "ko": "자, 여기 나왔어 — 기다리던 걸 내놓을 때"
+  },
+  {
+   "id": "Cobain dulu",
+   "ko": "일단 먹어 봐 — 맛이나 물건을 권할 때"
+  },
+  {
+   "id": "Kepedasan ya",
+   "ko": "너무 매워? — ke-an 으로 \"지나치게 ~하다\"를 물을 때"
+  },
+  {
+   "id": "Tapi enak kok",
+   "ko": "근데 맛있어 — 걱정하는 상대를 안심시킬 때"
+  },
+  {
+   "id": "Aku habisin semua",
+   "ko": "내가 다 먹을게 — 맛있다는 걸 행동으로 보일 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가까워짐",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Nah, ini dia. Aku taruh di sini ya.",
+   "rd": "나흐, 이니 디아. 아꾸 따루흐 디 시니 야.",
+   "ko": "자, 나왔습니다. 여기 놓을게.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "taruh",
+     "taruh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, kamu masak sendiri? Wanginya enak banget.",
+   "rd": "와, 까무 마삭 슨디리? 왕이냐 에낙 방읏.",
+   "ko": "와, 직접 만든 거야? 냄새 진짜 좋다.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "masak",
+     "masak",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Resep mbah aku. Tapi awalnya hancur, lho.",
+   "rd": "르습 음바흐 아꾸. 따삐 아왈냐 한쭈르, 로.",
+   "ko": "우리 할머니 레시피야. 근데 처음엔 완전 망했어.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Resep",
+     "resep",
+     ""
+    ],
+    [
+     "mbah",
+     "mbah",
+     ""
+    ],
+    [
+     "awalnya",
+     "awal",
+     ""
+    ],
+    [
+     "hancur",
+     "hancur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Hancur gimana? Ini kelihatannya bagus kok.",
+   "rd": "한쭈르 기마나? 이니 끌리하딴냐 바구스 꼭.",
+   "ko": "망했다니? 이건 멀쩡해 보이는데.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Hancur",
+     "hancur",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "kelihatannya",
+     "lihat",
+     ""
+    ],
+    [
+     "bagus",
+     "bagus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Itu percobaan ketiga. Jariku aja sampai berdarah.",
+   "rd": "이뚜 쁘르쪼바안 끄띠가. 자리꾸 아자 삼빠이 브르다라흐.",
+   "ko": "그건 세 번째 거야. 손가락에 피까지 났어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "percobaan",
+     "coba",
+     ""
+    ],
+    [
+     "ketiga",
+     "tiga",
+     ""
+    ],
+    [
+     "berdarah",
+     "darah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kasihan... Sini, coba aku lihat jarinya.",
+   "rd": "까시한... 시니, 쪼바 아꾸 리핫 자리냐.",
+   "ko": "아이고... 이리 줘 봐, 손가락 좀 보자.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Kasihan",
+     "kasihan",
+     ""
+    ],
+    [
+     "coba",
+     "coba",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "jarinya",
+     "jari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Udah nggak apa-apa. Cobain dulu, aku deg-degan.",
+   "rd": "우다흐 응각 아빠-아빠. 쪼바인 둘루, 아꾸 덱-드간.",
+   "ko": "이제 괜찮아. 일단 먹어 봐, 나 떨려.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "deg-degan",
+     "deg",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Hmm... Aduh, pedas! Ini sambal setan ya?",
+   "rd": "흐므므... 아두흐, 뻬다스! 이니 삼발 스딴 야?",
+   "ko": "음... 아, 매워! 이거 악마 삼발이야?",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Hmm",
+     "hmm",
+     ""
+    ],
+    [
+     "pedas",
+     "pedas",
+     ""
+    ],
+    [
+     "sambal",
+     "sambal",
+     ""
+    ],
+    [
+     "setan",
+     "setan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Maaf! Kepedasan ya? Bentar, aku ambilin minum!",
+   "rd": "마아프! 끄쁘다산 야? 븐따르, 아꾸 암빌린 미눔!",
+   "ko": "미안! 너무 매워? 잠깐만, 물 갖다 줄게!",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "ambilin",
+     "ambilin",
+     ""
+    ],
+    [
+     "minum",
+     "minum",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Tapi enak kok. Asinnya tepat, aku suka.",
+   "rd": "따삐 에낙 꼭. 아신냐 뜨빳, 아꾸 수까.",
+   "ko": "근데 맛있어. 간이 딱 맞아, 내 입에 맞아.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "enak",
+     "enak",
+     ""
+    ],
+    [
+     "tepat",
+     "tepat",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Beneran? Aku belum pernah masak buat orang lain.",
+   "rd": "브느란? 아꾸 블룸 쁘르나흐 마삭 부앗 오랑 라인.",
+   "ko": "진짜? 나 다른 사람한테 요리해 준 거 처음이야.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Beneran",
+     "beneran",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "pernah",
+     "pernah",
+     ""
+    ],
+    [
+     "masak",
+     "masak",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "lain",
+     "lain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Berarti aku yang pertama? Aku habisin semua!",
+   "rd": "브라르띠 아꾸 양 쁘르따마? 아꾸 하비신 스무아!",
+   "ko": "그럼 내가 처음이네? 싹 다 먹을게!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Berarti",
+     "arti",
+     ""
+    ],
+    [
+     "pertama",
+     "pertama",
+     ""
+    ],
+    [
+     "habisin",
+     "habisin",
+     ""
+    ],
+    [
+     "semua",
+     "semua",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

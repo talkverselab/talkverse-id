@@ -1,0 +1,295 @@
+{
+ "id": "l1_41",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "이미 엄마 집으로",
+ "emoji": "🏠",
+ "scene": "온라인 가게 고객센터 상담원과 주문을 바꾸는 정중한 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Petugas"
+ },
+ "register": "polite",
+ "kick": "급하게 바꾸려던 배송지가 알고 보니 처음부터 엄마 집 주소였다.",
+ "expressions": [
+  "jika boleh tahu",
+  "Mohon tunggu",
+  "sedang diantar"
+ ],
+ "expression_notes": [
+  {
+   "id": "jika boleh tahu",
+   "ko": "실례지만 여쭤봐도 될까요 — 정중하게 물어볼 때 끝에 붙이는 말"
+  },
+  {
+   "id": "Mohon tunggu",
+   "ko": "잠시만 기다려 주세요 — 상담·안내에서 기다려 달라고 할 때"
+  },
+  {
+   "id": "sedang diantar",
+   "ko": "배송 중이다 — 소포가 지금 오고 있다고 알릴 때"
+  }
+ ],
+ "region": "R1",
+ "part": "격식",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Selamat siang, saya ingin mengubah pesanan saya.",
+   "rd": "슬라맛 시앙, 사야 잉인 믕우바흐 쁘사난 사야.",
+   "ko": "안녕하세요, 주문을 변경하고 싶은데요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ],
+    [
+     "ingin",
+     "ingin",
+     ""
+    ],
+    [
+     "mengubah",
+     "ubah",
+     ""
+    ],
+    [
+     "pesanan",
+     "pesan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Baik, Kak. Apakah Anda ingin mengubah alamatnya?",
+   "rd": "바익, 깍. 아빠까흐 안다 잉인 믕우바흐 알라맛냐?",
+   "ko": "네, 고객님. 주소를 변경하고 싶으신가요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Baik",
+     "baik",
+     ""
+    ],
+    [
+     "ingin",
+     "ingin",
+     ""
+    ],
+    [
+     "mengubah",
+     "ubah",
+     ""
+    ],
+    [
+     "alamatnya",
+     "alamat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Betul. Bagaimana caranya, jika boleh tahu?",
+   "rd": "브뚤. 바가이마나 짜라냐, 지까 볼레흐 따후?",
+   "ko": "맞아요. 실례지만 어떻게 하면 되나요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "Bagaimana",
+     "bagaimana",
+     ""
+    ],
+    [
+     "caranya",
+     "cara",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "tahu",
+     "tahu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Mohon tunggu, saya sedang memeriksa pesanan Anda.",
+   "rd": "모혼 뚱구, 사야 스당 므므릭사 쁘사난 안다.",
+   "ko": "잠시만 기다려 주세요, 주문을 확인하는 중입니다.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Mohon",
+     "mohon",
+     ""
+    ],
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "sedang",
+     "sedang",
+     ""
+    ],
+    [
+     "memeriksa",
+     "periksa",
+     ""
+    ],
+    [
+     "pesanan",
+     "pesan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Itu adalah hadiah, mohon kirim kepada ibu saya.",
+   "rd": "이뚜 아달라흐 하디아흐, 모혼 끼림 끄빠다 이부 사야.",
+   "ko": "그게 선물이라서요, 저희 어머니께 보내 주세요.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "adalah",
+     "adalah",
+     ""
+    ],
+    [
+     "hadiah",
+     "hadiah",
+     ""
+    ],
+    [
+     "mohon",
+     "mohon",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ],
+    [
+     "kepada",
+     "kepada",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Maaf, paket Anda sedang diantar kurir sekarang.",
+   "rd": "마아프, 빠끗 안다 스당 디안따르 꾸리르 스까랑.",
+   "ko": "죄송합니다, 고객님 소포는 지금 배송 중입니다.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "paket",
+     "paket",
+     ""
+    ],
+    [
+     "sedang",
+     "sedang",
+     ""
+    ],
+    [
+     "diantar",
+     "antar",
+     ""
+    ],
+    [
+     "kurir",
+     "kurir",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aduh! Diantar ke alamat yang mana?",
+   "rd": "아두흐! 디안따르 끄 알라맛 양 마나?",
+   "ko": "아이고! 어느 주소로 가고 있는데요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "alamat",
+     "alamat",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ke alamat ibu Anda, Kak.",
+   "rd": "끄 알라맛 이부 안다, 깍.",
+   "ko": "고객님 어머니 주소로요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "alamat",
+     "alamat",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c",
+ "genders": {
+  "B": "female"
+ }
+}

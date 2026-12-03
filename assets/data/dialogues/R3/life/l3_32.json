@@ -1,0 +1,544 @@
+{
+ "id": "l3_32",
+ "free": false,
+ "island": "life",
+ "kind": "short",
+ "title": "깎을수록 싸지는 값",
+ "emoji": "🏠",
+ "scene": "전통 시장에서 값을 흥정하는 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pedagang"
+ },
+ "register": "casual",
+ "kick": "구만을 불렀는데 팔만에 주더니, 기분 좋아진 내가 두 장을 사게 만드는 게 상인의 진짜 수",
+ "expressions": [
+  "Bisa kurang nggak",
+  "belum balik modal",
+  "saya nggak nawar lagi",
+  "Justru itu",
+  "buat penglaris",
+  "kok malah",
+  "intinya memang itu"
+ ],
+ "expression_notes": [
+  {
+   "id": "Bisa kurang nggak",
+   "ko": "좀 깎아 줄 수 있어요? — 값을 흥정할 때 첫마디"
+  },
+  {
+   "id": "belum balik modal",
+   "ko": "본전도 안 나온다 — 상인이 더는 못 깎아 준다고 할 때"
+  },
+  {
+   "id": "saya nggak nawar lagi",
+   "ko": "더는 안 깎을게요 — 마지막 값을 부를 때"
+  },
+  {
+   "id": "Justru itu",
+   "ko": "오히려 그래서 — 상대 예상을 뒤집으며 이유를 댈 때"
+  },
+  {
+   "id": "buat penglaris",
+   "ko": "마수걸이로 — 첫 손님에게 싸게 줄 때 상인이 하는 말"
+  },
+  {
+   "id": "kok malah",
+   "ko": "왜 오히려 — 예상과 반대로 될 때"
+  },
+  {
+   "id": "intinya memang itu",
+   "ko": "핵심이 바로 그거다 — 하고 싶은 말의 요점을 짚을 때"
+  }
+ ],
+ "region": "R3",
+ "part": "쇼핑·맛집",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Bu, taplak meja batik ini berapa harganya?",
+   "rd": "부, 땁락 메자 바띡 이니 브라빠 하르가냐?",
+   "ko": "아주머니, 이 바틱 식탁보 얼마예요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "taplak",
+     "taplak",
+     ""
+    ],
+    [
+     "meja",
+     "meja",
+     ""
+    ],
+    [
+     "batik",
+     "batik",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "harganya",
+     "harga",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Yang gede seratus lima puluh ribu, Kak.",
+   "rd": "양 게데 스라뚜스 리마 뿔루흐 리부, 깍.",
+   "ko": "큰 건 십오만 루피아예요.",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gede",
+     "gede",
+     ""
+    ],
+    [
+     "seratus",
+     "ratus",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Wah, mahal, Bu. Bisa kurang nggak?",
+   "rd": "와, 마할, 부. 비사 꾸랑 응각?",
+   "ko": "와, 비싸네요. 좀 깎아 주실 수 있어요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "mahal",
+     "mahal",
+     ""
+    ],
+    [
+     "Bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "kurang",
+     "kurang",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ini batik tulis, Kak, bukan cetakan pabrik.",
+   "rd": "이니 바띡 뚤리스, 깍, 부깐 쯔따깐 빱릭.",
+   "ko": "이건 손으로 그린 바틱이에요, 공장에서 찍은 게 아니라.",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "batik",
+     "batik",
+     ""
+    ],
+    [
+     "tulis",
+     "tulis",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "cetakan",
+     "cetak",
+     ""
+    ],
+    [
+     "pabrik",
+     "pabrik",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sembilan puluh ribu, ya, Bu? Saya masih pelajar.",
+   "rd": "슴빌란 뿔루흐 리부, 야, 부? 사야 마시흐 쁠라자르.",
+   "ko": "구만 루피아에 해 주세요. 저 아직 학생이에요.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Sembilan",
+     "sembilan",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "pelajar",
+     "pelajar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aduh, belum balik modal itu, Kak.",
+   "rd": "아두흐, 블룸 발릭 모달 이뚜, 깍.",
+   "ko": "아이고, 그럼 본전도 안 나와요.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "balik",
+     "balik",
+     ""
+    ],
+    [
+     "modal",
+     "modal",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Seratus ribu deh, Bu, saya nggak nawar lagi.",
+   "rd": "스라뚜스 리부 데흐, 부, 사야 응각 나와르 라기.",
+   "ko": "그럼 십만 루피아요, 더는 안 깎을게요.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Seratus",
+     "ratus",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "nawar",
+     "nawar",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Kakak ini pembeli pertama yang datang hari ini, lho.",
+   "rd": "까깍 이니 쁨블리 쁘르따마 양 다땅 하리 이니, 로.",
+   "ko": "손님이 오늘 온 첫 손님이에요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kakak",
+     "kakak",
+     ""
+    ],
+    [
+     "pembeli",
+     "beli",
+     ""
+    ],
+    [
+     "pertama",
+     "pertama",
+     ""
+    ],
+    [
+     "datang",
+     "datang",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Terus, Bu? Jadi nggak boleh, ya?",
+   "rd": "뜨루스, 부? 자디 응각 볼레흐, 야?",
+   "ko": "그래서요? 안 된다는 말씀이죠?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "boleh",
+     "boleh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Justru itu, buat penglaris Ibu kasih delapan puluh ribu.",
+   "rd": "주스뜨루 이뚜, 부앗 쁭라리스 이부 까시흐 들라빤 뿔루흐 리부.",
+   "ko": "오히려 그래서, 마수걸이로 팔만 루피아에 줄게요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Justru",
+     "justru",
+     ""
+    ],
+    [
+     "penglaris",
+     "laris",
+     ""
+    ],
+    [
+     "kasih",
+     "kasih",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, kok malah lebih murah dari tawaran saya?",
+   "rd": "로, 꼭 말라흐 르비흐 무라흐 다리 따와란 사야?",
+   "ko": "어, 왜 제가 부른 값보다 더 싸져요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "malah",
+     "malah",
+     ""
+    ],
+    [
+     "lebih",
+     "lebih",
+     ""
+    ],
+    [
+     "murah",
+     "murah",
+     ""
+    ],
+    [
+     "tawaran",
+     "tawar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Kakak nawarnya sopan, Ibu jadi senang.",
+   "rd": "까깍 나와르냐 소빤, 이부 자디 스낭.",
+   "ko": "손님이 예의 바르게 깎으니까 내 기분이 좋아서요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Kakak",
+     "kakak",
+     ""
+    ],
+    [
+     "nawarnya",
+     "nawarnya",
+     ""
+    ],
+    [
+     "sopan",
+     "sopan",
+     ""
+    ],
+    [
+     "jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "senang",
+     "senang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Kalau begitu saya ambil dua, Bu, satu buat teman.",
+   "rd": "깔라우 브기뚜 사야 암빌 두아, 부, 사뚜 부앗 뜨만.",
+   "ko": "그럼 두 장 살게요, 하나는 친구 주려고요.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ambil",
+     "ambil",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "teman",
+     "teman",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Nah, intinya memang itu, Kak.",
+   "rd": "나흐, 인띠냐 므망 이뚜, 깍.",
+   "ko": "그렇지, 핵심이 바로 그거예요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "intinya",
+     "inti",
+     ""
+    ],
+    [
+     "memang",
+     "memang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Wah, ternyata saya yang kena jurus Ibu.",
+   "rd": "와, 뜨르냐따 사야 양 끄나 주루스 이부.",
+   "ko": "와, 알고 보니 제가 아주머니 수에 넘어갔네요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ternyata",
+     "nyata",
+     ""
+    ],
+    [
+     "kena",
+     "kena",
+     ""
+    ],
+    [
+     "jurus",
+     "jurus",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

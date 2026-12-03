@@ -1,0 +1,267 @@
+{
+ "id": "l1_36",
+ "free": false,
+ "island": "friends",
+ "kind": "short",
+ "title": "무슨 시험이야",
+ "emoji": "🤝",
+ "scene": "시험을 앞둔 Nadia 를 응원하는 문자",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "kick": "학교 시험인 줄 알고 응원했는데, 기둥 때문에 세 번 떨어진 오토바이 면허 시험이었다",
+ "expressions": [
+  "Semangat!",
+  "tentu aja",
+  "gara-gara"
+ ],
+ "expression_notes": [
+  {
+   "id": "Semangat!",
+   "ko": "힘내! — 시험이나 큰일을 앞둔 사람에게"
+  },
+  {
+   "id": "tentu aja",
+   "ko": "당연히 — 틀림없다고 북돋울 때"
+  },
+  {
+   "id": "gara-gara",
+   "ko": "~ 때문에 — 안 좋은 일의 원인을 댈 때"
+  }
+ ],
+ "region": "R1",
+ "part": "마음",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, besok ujian ya? Semangat!",
+   "rd": "나디아, 베속 우지안 야? 스망앗!",
+   "ko": "Nadia, 내일 시험이지? 힘내!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "besok",
+     "besok",
+     ""
+    ],
+    [
+     "ujian",
+     "uji",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Makasih. Aku gugup gila, nih.",
+   "rd": "마까시흐. 아꾸 구굽 길라, 니흐.",
+   "ko": "고마워. 나 미치게 떨려.",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "gugup",
+     "gugup",
+     ""
+    ],
+    [
+     "gila",
+     "gila",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kamu kan pintar, tentu aja lulus.",
+   "rd": "까무 깐 삔따르, 뜬뚜 아자 룰루스.",
+   "ko": "넌 똑똑하잖아, 당연히 붙지.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "pintar",
+     "pintar",
+     ""
+    ],
+    [
+     "tentu",
+     "tentu",
+     ""
+    ],
+    [
+     "lulus",
+     "lulus",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kalo gagal lagi, aku malu.",
+   "rd": "깔로 가갈 라기, 아꾸 말루.",
+   "ko": "또 떨어지면 창피해.",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Kalo",
+     "kalo",
+     ""
+    ],
+    [
+     "gagal",
+     "gagal",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "malu",
+     "malu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lagi? Emang udah berapa kali?",
+   "rd": "라기? 으망 우다흐 브라빠 깔리?",
+   "ko": "또? 대체 몇 번 봤는데?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Tiga kali, gara-gara tiang kecil.",
+   "rd": "띠가 깔리, 가라-가라 띠앙 끄찔.",
+   "ko": "세 번, 작은 기둥 때문에.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "kali",
+     "kali",
+     ""
+    ],
+    [
+     "gara-gara",
+     "gara",
+     ""
+    ],
+    [
+     "tiang",
+     "tiang",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tunggu, ini ujian apa sih?",
+   "rd": "뚱구, 이니 우지안 아빠 시흐?",
+   "ko": "잠깐, 이거 무슨 시험이야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "ujian",
+     "uji",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ujian SIM motor. Kamu nggak tau?",
+   "rd": "우지안 심 모또르. 까무 응각 따우?",
+   "ko": "오토바이 면허 시험. 몰랐어?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ujian",
+     "uji",
+     ""
+    ],
+    [
+     "motor",
+     "motor",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "tau",
+     "tau",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

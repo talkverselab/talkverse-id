@@ -1,0 +1,277 @@
+{
+ "id": "l1_05",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "머리 위의 고양이",
+ "emoji": "🤝",
+ "scene": "Ayu 가 프로필 사진 속 고양이를 보고 말을 거는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu"
+ },
+ "register": "casual",
+ "kick": "프로필 사진만 그런 줄 알았는데, 채팅하는 지금도 고양이가 머리 위에 있다",
+ "expressions": [
+  "Lucu, kan?",
+  "Lucu banget!",
+  "baru turun"
+ ],
+ "expression_notes": [
+  {
+   "id": "Lucu, kan?",
+   "ko": "귀엽죠? — 상대의 맞장구를 바라며 물을 때"
+  },
+  {
+   "id": "Lucu banget!",
+   "ko": "너무 귀여워요! — 귀엽거나 웃긴 것을 보고 바로 나오는 말"
+  },
+  {
+   "id": "baru turun",
+   "ko": "그제야 내려와요 — 「baru + 동사」로 '그때서야 ~한다'"
+  }
+ ],
+ "region": "R1",
+ "part": "첫 인사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Itu kucing Kakak yang ada di foto profil?",
+   "rd": "이뚜 꾸찡 까깍 양 아다 디 포또 쁘로필?",
+   "ko": "프로필 사진에 있는 거, 키우시는 고양이예요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kucing",
+     "kucing",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "foto",
+     "foto",
+     ""
+    ],
+    [
+     "profil",
+     "profil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Betul, namanya Mochi. Lucu, kan?",
+   "rd": "브뚤, 나마냐 모츠히. 루쭈, 깐?",
+   "ko": "맞아요, 이름은 모찌예요. 귀엽죠?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "namanya",
+     "nama",
+     ""
+    ],
+    [
+     "Lucu",
+     "lucu",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Lucu banget! Kok bisa di atas kepala?",
+   "rd": "루쭈 방읏! 꼭 비사 디 아따스 끄빨라?",
+   "ko": "너무 귀여워요! 어떻게 머리 위에 있어요?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Lucu",
+     "lucu",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "atas",
+     "atas",
+     ""
+    ],
+    [
+     "kepala",
+     "kepala",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dia nggak mau turun-turun dari sana.",
+   "rd": "디아 응각 마우 뚜룬-뚜룬 다리 사나.",
+   "ko": "거기서 도무지 안 내려오려고 해요.",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "turun-turun",
+     "turun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Terus, kapan dia mau turunnya?",
+   "rd": "뜨루스, 까빤 디아 마우 뚜룬냐?",
+   "ko": "그럼 언제 내려와요?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kapan",
+     "kapan",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "turunnya",
+     "turun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kalau sudah dikasih makan, baru turun.",
+   "rd": "깔라우 수다흐 디까시흐 마깐, 바루 뚜룬.",
+   "ko": "밥을 주고 나야 내려와요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "dikasih",
+     "kasih",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "turun",
+     "turun",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sekarang kucingnya lagi di mana?",
+   "rd": "스까랑 꾸찡냐 라기 디 마나?",
+   "ko": "지금 고양이는 어디 있는데요?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "kucingnya",
+     "kucing",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Masih di atas kepala saya, nih.",
+   "rd": "마시흐 디 아따스 끄빨라 사야, 니흐.",
+   "ko": "아직도 제 머리 위에 있어요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Masih",
+     "masih",
+     ""
+    ],
+    [
+     "atas",
+     "atas",
+     ""
+    ],
+    [
+     "kepala",
+     "kepala",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "cg"
+}

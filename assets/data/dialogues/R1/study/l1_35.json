@@ -1,0 +1,272 @@
+{
+ "id": "l1_35",
+ "free": false,
+ "island": "study",
+ "kind": "short",
+ "title": "그게 중요했어",
+ "emoji": "🎓",
+ "scene": "Raka 가 보낸 음성 메시지가 너무 빨라 다시 말해 달라는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "kick": "두 번이나 다시 들은 음성 메시지 내용은 「뭐 해?」, 그게 Raka 한텐 중요했다",
+ "expressions": [
+  "putus-putus",
+  "Aku ulang ya",
+  "lagi apa"
+ ],
+ "expression_notes": [
+  {
+   "id": "putus-putus",
+   "ko": "뚝뚝 끊겨 — 통화나 음성이 끊겨 들릴 때"
+  },
+  {
+   "id": "Aku ulang ya",
+   "ko": "다시 말할게 — 못 알아들은 상대에게"
+  },
+  {
+   "id": "lagi apa",
+   "ko": "뭐 해 — 가까운 사이에 가볍게 묻는 안부"
+  }
+ ],
+ "region": "R1",
+ "part": "부탁",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, pesan suaramu cepat banget.",
+   "rd": "라까, 쁘산 수아라무 쯔빳 방읏.",
+   "ko": "Raka, 네 음성 메시지 너무 빨라.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pesan",
+     "pesan",
+     ""
+    ],
+    [
+     "suaramu",
+     "suara",
+     ""
+    ],
+    [
+     "cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Masa? Padahal aku ngomong biasa.",
+   "rd": "마사? 빠다할 아꾸 은고몽 비아사.",
+   "ko": "그래? 난 평소대로 말했는데.",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Masa",
+     "masa",
+     ""
+    ],
+    [
+     "ngomong",
+     "ngomong",
+     ""
+    ],
+    [
+     "biasa",
+     "biasa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Suaranya juga putus-putus. Kamu di luar?",
+   "rd": "수아라냐 주가 뿌뚜스-뿌뚜스. 까무 디 루아르?",
+   "ko": "소리도 뚝뚝 끊겨. 밖이야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Suaranya",
+     "suara",
+     ""
+    ],
+    [
+     "putus-putus",
+     "putus",
+     ""
+    ],
+    [
+     "luar",
+     "luar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Iya, tempatnya ramai. Aku ulang ya.",
+   "rd": "이야, 뜸빳냐 라마이. 아꾸 울랑 야.",
+   "ko": "응, 여기가 시끄러워. 다시 말할게.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "tempatnya",
+     "tempat",
+     ""
+    ],
+    [
+     "ramai",
+     "ramai",
+     ""
+    ],
+    [
+     "ulang",
+     "ulang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Tolong kirim lagi, yang pelan.",
+   "rd": "똘롱 끼림 라기, 양 쁠란.",
+   "ko": "다시 보내 줘, 천천히 말한 걸로.",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Tolong",
+     "tolong",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "pelan",
+     "pelan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Udah. Sekarang kedengaran jelas?",
+   "rd": "우다흐. 스까랑 끄등아란 즐라스?",
+   "ko": "보냈어. 이제 잘 들려?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Udah",
+     "udah",
+     ""
+    ],
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "kedengaran",
+     "dengar",
+     ""
+    ],
+    [
+     "jelas",
+     "jelas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Jelas. Jadi cuma tanya lagi apa?",
+   "rd": "즐라스. 자디 쭈마 따냐 라기 아빠?",
+   "ko": "잘 들려. 그러니까 그냥 뭐 하냐고 물은 거야?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Jelas",
+     "jelas",
+     ""
+    ],
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "tanya",
+     "tanya",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Iya. Itu penting buatku.",
+   "rd": "이야. 이뚜 쁜띵 부앗꾸.",
+   "ko": "응. 나한텐 그게 중요해.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "penting",
+     "penting",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}

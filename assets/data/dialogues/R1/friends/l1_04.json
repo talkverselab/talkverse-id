@@ -1,0 +1,282 @@
+{
+ "id": "l1_04",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "결혼사진 예약",
+ "emoji": "🤝",
+ "scene": "언어교류 앱에서 Dimas 와 하는 일·공부를 서로 소개하는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "결혼사진부터 예약해 놓고 정작 결혼할 사람은 「나중에 알아서」 구하겠다고 한다",
+ "expressions": [
+  "Wah, keren!",
+  "Kerjanya gimana?",
+  "saya urus nanti"
+ ],
+ "expression_notes": [
+  {
+   "id": "Wah, keren!",
+   "ko": "와, 멋있다! — 상대의 일이나 물건에 감탄할 때"
+  },
+  {
+   "id": "Kerjanya gimana?",
+   "ko": "일은 어때요? — 상대의 일이 할 만한지 물을 때"
+  },
+  {
+   "id": "saya urus nanti",
+   "ko": "그건 제가 나중에 알아서 할게요 — 당장은 미뤄 두겠다고 할 때"
+  }
+ ],
+ "region": "R1",
+ "part": "첫 인사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Selamat malam, {name}. Kerjanya apa?",
+   "rd": "슬라맛 말람, {name}. 끄르자냐 아빠?",
+   "ko": "안녕하세요, {name} 님. 무슨 일 하세요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Selamat",
+     "selamat",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Saya masih mahasiswa. Dimas sendiri?",
+   "rd": "사야 마시흐 마하시솨. 디마스 슨디리?",
+   "ko": "저는 아직 대학생이에요. Dimas 님은요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "mahasiswa",
+     "mahasiswa",
+     ""
+    ],
+    [
+     "sendiri",
+     "sendiri",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Saya fotografer, seringnya foto pernikahan.",
+   "rd": "사야 포똑라프르, 스링냐 포또 쁘르니까한.",
+   "ko": "사진작가예요, 주로 결혼식 사진을 찍어요.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "fotografer",
+     "fotografer",
+     ""
+    ],
+    [
+     "seringnya",
+     "sering",
+     ""
+    ],
+    [
+     "foto",
+     "foto",
+     ""
+    ],
+    [
+     "pernikahan",
+     "nikah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Wah, keren! Kerjanya gimana, sih?",
+   "rd": "와, 께렌! 끄르자냐 기마나, 시흐?",
+   "ko": "와, 멋있다! 일은 어때요?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "keren",
+     "keren",
+     ""
+    ],
+    [
+     "gimana",
+     "gimana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Rasa capeknya hilang kalau sudah lihat hasilnya.",
+   "rd": "라사 짜쁙냐 힐랑 깔라우 수다흐 리핫 하실냐.",
+   "ko": "결과물을 보면 피곤이 싹 사라져요.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Rasa",
+     "rasa",
+     ""
+    ],
+    [
+     "capeknya",
+     "capek",
+     ""
+    ],
+    [
+     "hilang",
+     "hilang",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "hasilnya",
+     "hasil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Nanti tolong fotoin pernikahan saya, ya!",
+   "rd": "난띠 똘롱 포또인 쁘르니까한 사야, 야!",
+   "ko": "나중에 제 결혼식 사진도 찍어 주세요!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "tolong",
+     "tolong",
+     ""
+    ],
+    [
+     "fotoin",
+     "fotoin",
+     ""
+    ],
+    [
+     "pernikahan",
+     "nikah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Boleh banget. Calon pasangannya sudah ada?",
+   "rd": "볼레흐 방읏. 짤론 빠상안냐 수다흐 아다?",
+   "ko": "당연히 되죠. 결혼할 분은 있어요?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "pasangannya",
+     "pasang",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Belum ada, itu saya urus nanti.",
+   "rd": "블룸 아다, 이뚜 사야 우루스 난띠.",
+   "ko": "아직 없어요, 그건 제가 나중에 알아서 할게요.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "urus",
+     "urus",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "cg"
+}

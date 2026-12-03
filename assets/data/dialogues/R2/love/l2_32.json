@@ -1,0 +1,476 @@
+{
+ "id": "l2_32",
+ "free": false,
+ "island": "love",
+ "kind": "short",
+ "title": "온 마을에 퍼진 소식",
+ "emoji": "💘",
+ "scene": "Dimas 의 고향 마을에 처음 같이 가는 길의 대화",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dimas"
+ },
+ "register": "casual",
+ "kick": "엄마한테만 말했다는 「그 소식」 때문에 온 마을이 A 를 구경하러 나왔다.",
+ "expressions": [
+  "belok kanan",
+  "jauh juga ya",
+  "Ketika kecil",
+  "Emangnya kamu bilang apa",
+  "Jawab dulu"
+ ],
+ "expression_notes": [
+  {
+   "id": "belok kanan",
+   "ko": "오른쪽으로 꺾다 — 길을 알려 줄 때"
+  },
+  {
+   "id": "jauh juga ya",
+   "ko": "꽤 멀구나 — 생각보다 멀다고 느낄 때"
+  },
+  {
+   "id": "Ketika kecil",
+   "ko": "어릴 때 — 어린 시절 얘기를 꺼낼 때"
+  },
+  {
+   "id": "Emangnya kamu bilang apa",
+   "ko": "도대체 뭐라고 했는데 — 상대가 한 말이 수상할 때 따지는 말"
+  },
+  {
+   "id": "Jawab dulu",
+   "ko": "대답부터 해 — 말을 돌리는 상대를 붙잡을 때"
+  }
+ ],
+ "region": "R2",
+ "part": "가족",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Dari sini kita belok kanan, kemudian lewat hutan kecil.",
+   "rd": "다리 시니 끼따 블록 까난, 끄무디안 르왓 후딴 끄찔.",
+   "ko": "여기서 오른쪽으로 꺾고, 그다음에 작은 숲을 지나.",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "belok",
+     "belok",
+     ""
+    ],
+    [
+     "kanan",
+     "kanan",
+     ""
+    ],
+    [
+     "lewat",
+     "lewat",
+     ""
+    ],
+    [
+     "hutan",
+     "hutan",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Desa kamu jauh juga ya. Di sana ada hotel?",
+   "rd": "데사 까무 자우흐 주가 야. 디 사나 아다 호뜰?",
+   "ko": "너희 마을 꽤 멀구나. 거기 호텔은 있어?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Desa",
+     "desa",
+     ""
+    ],
+    [
+     "jauh",
+     "jauh",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "hotel",
+     "hotel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Hotel? Nggak ada. Kamu tidur di rumah nenekku.",
+   "rd": "호뜰? 응각 아다. 까무 띠두르 디 루마흐 느늑꾸.",
+   "ko": "호텔? 없어. 넌 우리 할머니 댁에서 자.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Hotel",
+     "hotel",
+     ""
+    ],
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "nenekku",
+     "nenek",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Waduh. Tapi alamnya indah banget, kayak di pulau lain.",
+   "rd": "와두흐. 따삐 알람냐 인다흐 방읏, 까약 디 뿔라우 라인.",
+   "ko": "헉. 그래도 자연이 진짜 예쁘다, 다른 섬에 온 것 같아.",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "alamnya",
+     "alam",
+     ""
+    ],
+    [
+     "indah",
+     "indah",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "kayak",
+     "kayak",
+     ""
+    ],
+    [
+     "pulau",
+     "pulau",
+     ""
+    ],
+    [
+     "lain",
+     "lain",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Tanahnya subur. Ketika kecil, aku main di sawah itu.",
+   "rd": "따나흐냐 수부르. 끄띠까 끄찔, 아꾸 마인 디 사와흐 이뚜.",
+   "ko": "땅이 기름져. 어릴 때 난 저 논에서 놀았어.",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Tanahnya",
+     "tanah",
+     ""
+    ],
+    [
+     "subur",
+     "subur",
+     ""
+    ],
+    [
+     "kecil",
+     "kecil",
+     ""
+    ],
+    [
+     "main",
+     "main",
+     ""
+    ],
+    [
+     "sawah",
+     "sawah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Lihat, ada burung putih terbang di atas sawah!",
+   "rd": "리핫, 아다 부룽 뿌띠흐 뜨르방 디 아따스 사와흐!",
+   "ko": "봐, 하얀 새가 논 위로 날아가!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "burung",
+     "burung",
+     ""
+    ],
+    [
+     "putih",
+     "putih",
+     ""
+    ],
+    [
+     "terbang",
+     "terbang",
+     ""
+    ],
+    [
+     "atas",
+     "atas",
+     ""
+    ],
+    [
+     "sawah",
+     "sawah",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Itu burung kuntul. Kawan-kawanku dulu suka kejar mereka.",
+   "rd": "이뚜 부룽 꾼뚤. 까완-까완꾸 둘루 수까 끄자르 므르까.",
+   "ko": "저건 백로야. 내 친구들이 옛날에 쫓아다니곤 했지.",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "burung",
+     "burung",
+     ""
+    ],
+    [
+     "kuntul",
+     "kuntul",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ],
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "kejar",
+     "kejar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh, kenapa banyak orang berdiri di depan gapura?",
+   "rd": "에, 끄나빠 바냑 오랑 브르디리 디 드빤 가뿌라?",
+   "ko": "어, 왜 마을 입구에 사람들이 저렇게 많이 서 있어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "banyak",
+     "banyak",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ],
+    [
+     "berdiri",
+     "diri",
+     ""
+    ],
+    [
+     "depan",
+     "depan",
+     ""
+    ],
+    [
+     "gapura",
+     "gapura",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Itu warga desa. Mereka mau lihat kamu.",
+   "rd": "이뚜 와르가 데사. 므르까 마우 리핫 까무.",
+   "ko": "마을 주민들이야. 널 보러 나온 거야.",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "warga",
+     "warga",
+     ""
+    ],
+    [
+     "desa",
+     "desa",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "lihat",
+     "lihat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Lihat aku? Emangnya kamu bilang apa ke mereka?",
+   "rd": "리핫 아꾸? 으망냐 까무 빌랑 아빠 끄 므르까?",
+   "ko": "나를? 도대체 사람들한테 뭐라고 했는데?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Lihat",
+     "lihat",
+     ""
+    ],
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa.",
+   "rd": "쭈마 끄 이부. 따삐 까바르냐 스그라 삼빠이 끄 슬루루흐 데사.",
+   "ko": "엄마한테만 말했어. 근데 소식이 금세 온 마을에 퍼졌어.",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "kabarnya",
+     "kabar",
+     ""
+    ],
+    [
+     "segera",
+     "segera",
+     ""
+    ],
+    [
+     "seluruh",
+     "seluruh",
+     ""
+    ],
+    [
+     "desa",
+     "desa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kabar apa, Dimas? Jawab dulu!",
+   "rd": "까바르 아빠, 디마스? 자왑 둘루!",
+   "ko": "무슨 소식인데, Dimas? 대답부터 해!",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Kabar",
+     "kabar",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "Jawab",
+     "jawab",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
+  }
+ ],
+ "written_by": "c"
+}
