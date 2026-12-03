@@ -1,0 +1,85 @@
+{
+ "id": "l1_38",
+ "level": "L1",
+ "part": "마음",
+ "title": "더 운 없는 사람",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, hari ini aku sial banget.",
+   "ko": "Dimas, 나 오늘 진짜 운이 없어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kenapa? Sini, cerita sama aku.",
+   "ko": "왜? 자, 나한테 얘기해 봐.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Busku lewat, terus aku telat.",
+   "ko": "버스를 놓쳐서 지각했어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Aduh. Terus bosmu marah?",
+   "ko": "저런. 그래서 상사가 화냈어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Dua kali! Aku nggak bisa jawab.",
+   "ko": "두 번이나! 아무 대답도 못 했어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Tenang, hariku lebih parah, kok.",
+   "ko": "괜찮아, 내 하루가 더 심했어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Masa? Emang kamu kenapa?",
+   "ko": "설마? 넌 무슨 일인데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Celanaku robek, belum ganti sampai sekarang.",
+   "ko": "바지가 찢어졌는데 아직도 못 갈아입었어.",
+   "emotion": "flustered"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "aku sial banget",
+   "ko": "나 진짜 운이 없어 — 일이 계속 꼬이는 날"
+  },
+  {
+   "id": "cerita sama aku",
+   "ko": "나한테 얘기해 — 털어놓으라고 할 때"
+  },
+  {
+   "id": "lebih parah",
+   "ko": "더 심해 — 상대보다 더 안 좋은 상황을 말할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  3,
+  8
+ ],
+ "kick": "위로하던 Dimas 가 사실은 찢어진 바지를 입은 채 하루를 버티고 있었다"
+}

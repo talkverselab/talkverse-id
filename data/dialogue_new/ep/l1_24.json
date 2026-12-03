@@ -1,0 +1,85 @@
+{
+ "id": "l1_24",
+ "level": "L1",
+ "part": "취미",
+ "title": "내일의 외출",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, kalau libur biasanya ngapain?",
+   "ko": "Nadia, 쉬는 날엔 보통 뭐 해?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Rebahan aja, remote di tangan.",
+   "ko": "그냥 누워 있어, 손에 리모컨 들고.",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Nggak keluar rumah sama sekali?",
+   "ko": "집 밖엔 아예 안 나가?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Jarang. Bulan ini baru sekali.",
+   "ko": "거의 안 나가. 이번 달엔 딱 한 번.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Udah dari tahun lalu begini?",
+   "ko": "작년부터 쭉 이랬어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya. Tapi besok aku mau keluar.",
+   "ko": "응. 근데 내일은 나갈 거야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, tumben! Mau ke mana?",
+   "ko": "와, 웬일이야! 어디 가는데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Ke depan, ambil paket.",
+   "ko": "문 앞에, 택배 가지러.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "biasanya ngapain",
+   "ko": "보통 뭐 해 — 평소 습관을 물을 때"
+  },
+  {
+   "id": "sama sekali",
+   "ko": "전혀, 아예 — 부정을 강하게 할 때 뒤에 붙여"
+  },
+  {
+   "id": "Wah, tumben!",
+   "ko": "와, 웬일이야! — 평소와 다른 모습을 봤을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  7
+ ],
+ "kick": "드디어 외출한다던 Nadia 의 목적지는 문 앞 택배"
+}

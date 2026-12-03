@@ -1,0 +1,85 @@
+{
+ "id": "l1_19",
+ "level": "L1",
+ "part": "약속",
+ "title": "지금 건다",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, nanti malam bisa video call?",
+   "ko": "{name}, 이따 밤에 영상 통화 돼?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Bisa. Jam berapa enaknya?",
+   "ko": "돼. 몇 시가 좋을까?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Jam delapan, aku baru pulang kantor.",
+   "ko": "여덟 시, 그때 회사에서 돌아오거든.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Oke. Aku siap-siap dulu ya.",
+   "ko": "알았어. 나 준비 좀 할게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Nggak usah dandan, santai aja.",
+   "ko": "꾸밀 필요 없어, 편하게 해.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Siapa yang dandan? Aku beresin kamar.",
+   "ko": "누가 꾸민대? 방 치우는 거야.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bagus, soalnya aku telepon sekarang.",
+   "ko": "잘됐네, 나 지금 걸 거거든.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Jangan! Kamarku masih berantakan!",
+   "ko": "안 돼! 방 아직 엉망이야!",
+   "emotion": "shout"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Jam berapa enaknya?",
+   "ko": "몇 시가 좋을까? — 서로 편한 시간을 물을 때"
+  },
+  {
+   "id": "Nggak usah",
+   "ko": "~할 필요 없어 — 그럴 것 없다고 말릴 때"
+  },
+  {
+   "id": "santai aja",
+   "ko": "편하게 해 — 긴장하지 말라고 할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5,
+  7
+ ],
+ "kick": "밤 여덟 시에 하자던 Raka 가 방도 치우기 전에 지금 걸겠다고 한다"
+}

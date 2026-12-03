@@ -1,0 +1,85 @@
+{
+ "id": "l1_27",
+ "level": "L1",
+ "part": "SNS",
+ "title": "박소 사장님",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, itu makan di mana? Enak kayaknya.",
+   "ko": "Raka, 그거 어디서 먹는 거야? 맛있어 보인다.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Di warung bakso dekat rumahku.",
+   "ko": "우리 집 근처 박소 가게야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Mahal nggak? Uangku lagi tipis.",
+   "ko": "비싸? 나 요즘 돈이 없어서.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tenang, buat kamu gratis.",
+   "ko": "걱정 마, 너는 공짜야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Gratis? Kok bisa?",
+   "ko": "공짜? 어떻게?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Itu usaha keluargaku sendiri.",
+   "ko": "거기 우리 가족이 하는 가게거든.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah! Mulai sekarang kupanggil Bos Bakso.",
+   "ko": "와! 이제부터 박소 사장님이라고 부를게.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Siap. Bos lagi cuci mangkuk, nih.",
+   "ko": "그래. 사장님 지금 그릇 닦는 중이야.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Enak kayaknya",
+   "ko": "맛있어 보인다 — 「형용사 + kayaknya」로 '~인 것 같다'"
+  },
+  {
+   "id": "Uangku lagi tipis",
+   "ko": "요즘 돈이 없어 — 주머니 사정이 안 좋다고 할 때"
+  },
+  {
+   "id": "Mulai sekarang",
+   "ko": "이제부터 — 지금부터 달라질 일을 말할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  3,
+  7
+ ],
+ "kick": "가게 사장님이라고 불러 줬더니 그 사장님은 지금 그릇을 닦고 있다"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "l1_37",
+ "level": "L1",
+ "part": "마음",
+ "title": "정장은 잠옷뿐",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, aku diterima kerja! Nggak percaya!",
+   "ko": "{name}, 나 취직했어! 안 믿겨!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, selamat ya! Hebat banget!",
+   "ko": "와, 축하해! 진짜 대단하다!",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Semalam aku sampai nggak bisa tidur.",
+   "ko": "어젯밤엔 잠도 못 잤어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Terus, mulai kerjanya kapan?",
+   "ko": "그래서 출근은 언제부터야?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Senin depan. Tapi aku panik, nih.",
+   "ko": "다음 주 월요일. 근데 나 지금 큰일 났어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Panik kenapa? Ini kan kabar bagus.",
+   "ko": "왜? 좋은 소식이잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bajuku yang rapi cuma piyama.",
+   "ko": "내 옷 중에 단정한 건 잠옷뿐이야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Yuk ketemu, kita main ke mal.",
+   "ko": "만나자, 같이 쇼핑몰 가자.",
+   "emotion": "cheerful"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "selamat ya",
+   "ko": "축하해 — 좋은 소식에 바로 건네는 말"
+  },
+  {
+   "id": "sampai nggak bisa tidur",
+   "ko": "잠도 못 잘 정도로 — 「sampai + 결과」로 정도를 말할 때"
+  },
+  {
+   "id": "main ke mal",
+   "ko": "쇼핑몰에 놀러 가다 — 「main ke + 장소」로 '~에 놀러 가다'"
+  }
+ ],
+ "dictation": [
+  1,
+  3,
+  7
+ ],
+ "kick": "취직은 했는데 단정한 옷이 잠옷뿐이라 발을 동동 구른다"
+}

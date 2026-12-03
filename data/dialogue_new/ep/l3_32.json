@@ -1,0 +1,150 @@
+{
+ "id": "l3_32",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "깎을수록 싸지는 값",
+ "b": "상인",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Bu, taplak meja batik ini berapa harganya?",
+   "ko": "아주머니, 이 바틱 식탁보 얼마예요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Yang gede seratus lima puluh ribu, Kak.",
+   "ko": "큰 건 십오만 루피아예요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Wah, mahal, Bu. Bisa kurang nggak?",
+   "ko": "와, 비싸네요. 좀 깎아 주실 수 있어요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ini batik tulis, Kak, bukan cetakan pabrik.",
+   "ko": "이건 손으로 그린 바틱이에요, 공장에서 찍은 게 아니라.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sembilan puluh ribu, ya, Bu? Saya masih pelajar.",
+   "ko": "구만 루피아에 해 주세요. 저 아직 학생이에요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aduh, belum balik modal itu, Kak.",
+   "ko": "아이고, 그럼 본전도 안 나와요.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Seratus ribu deh, Bu, saya nggak nawar lagi.",
+   "ko": "그럼 십만 루피아요, 더는 안 깎을게요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Kakak ini pembeli pertama yang datang hari ini, lho.",
+   "ko": "손님이 오늘 온 첫 손님이에요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Terus, Bu? Jadi nggak boleh, ya?",
+   "ko": "그래서요? 안 된다는 말씀이죠?",
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Justru itu, buat penglaris Ibu kasih delapan puluh ribu.",
+   "ko": "오히려 그래서, 마수걸이로 팔만 루피아에 줄게요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, kok malah lebih murah dari tawaran saya?",
+   "ko": "어, 왜 제가 부른 값보다 더 싸져요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Kakak nawarnya sopan, Ibu jadi senang.",
+   "ko": "손님이 예의 바르게 깎으니까 내 기분이 좋아서요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Kalau begitu saya ambil dua, Bu, satu buat teman.",
+   "ko": "그럼 두 장 살게요, 하나는 친구 주려고요.",
+   "emotion": "excited"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Nah, intinya memang itu, Kak.",
+   "ko": "그렇지, 핵심이 바로 그거예요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Wah, ternyata saya yang kena jurus Ibu.",
+   "ko": "와, 알고 보니 제가 아주머니 수에 넘어갔네요.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Bisa kurang nggak",
+   "ko": "좀 깎아 줄 수 있어요? — 값을 흥정할 때 첫마디"
+  },
+  {
+   "id": "belum balik modal",
+   "ko": "본전도 안 나온다 — 상인이 더는 못 깎아 준다고 할 때"
+  },
+  {
+   "id": "saya nggak nawar lagi",
+   "ko": "더는 안 깎을게요 — 마지막 값을 부를 때"
+  },
+  {
+   "id": "Justru itu",
+   "ko": "오히려 그래서 — 상대 예상을 뒤집으며 이유를 댈 때"
+  },
+  {
+   "id": "buat penglaris",
+   "ko": "마수걸이로 — 첫 손님에게 싸게 줄 때 상인이 하는 말"
+  },
+  {
+   "id": "kok malah",
+   "ko": "왜 오히려 — 예상과 반대로 될 때"
+  },
+  {
+   "id": "intinya memang itu",
+   "ko": "핵심이 바로 그거다 — 하고 싶은 말의 요점을 짚을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  11
+ ],
+ "kick": "구만을 불렀는데 팔만에 주더니, 기분 좋아진 내가 두 장을 사게 만드는 게 상인의 진짜 수"
+}

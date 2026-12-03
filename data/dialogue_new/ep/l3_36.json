@@ -1,0 +1,150 @@
+{
+ "id": "l3_36",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "텅 빈 챔피언 벽",
+ "b": "점원",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Selamat malam, Kak, mau pesan apa?",
+   "ko": "어서 오세요, 뭐 주문하시겠어요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Nasi goreng satu, Mbak, yang paling pedas, ya.",
+   "ko": "나시고렝 하나요, 제일 매운 걸로요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Yakin, Kak? Pedasnya ada level satu sampai lima.",
+   "ko": "정말요? 맵기가 1단계부터 5단계까지 있어요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Level lima dong, saya kan jago makan pedas.",
+   "ko": "당연히 5단계죠, 저 매운 거 잘 먹거든요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Level satu di sini aja pakai sepuluh cabai rawit, Kak.",
+   "ko": "여기는 1단계만 해도 매운 고추가 열 개 들어가요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Sepuluh? Terus level lima berapa cabainya?",
+   "ko": "열 개요? 그럼 5단계는 몇 개예요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Lima puluh, Kak, itu masakan andalan warung ini.",
+   "ko": "오십 개요, 그게 이 가게 간판 요리예요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Eh… kalau begitu level tiga aja deh.",
+   "ko": "어… 그럼 그냥 3단계로 할게요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kemarin ada yang pesan level tiga, perutnya ribut sampai pagi.",
+   "ko": "어제 3단계 시킨 분은 아침까지 배 속이 난리였대요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Level satu, Mbak, saya nggak mau gaya-gayaan lagi.",
+   "ko": "1단계요, 이제 허세 안 부릴게요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Sip, Kak. Minumnya es teh pakai es batu banyak?",
+   "ko": "네. 음료는 얼음 많이 넣은 아이스티로 드릴까요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Iya, es batunya yang banyak, buat jaga-jaga.",
+   "ko": "네, 얼음 많이요, 혹시 모르니까.",
+   "emotion": "worried"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Kalau habis, foto Kakak layak dipajang di dinding juara.",
+   "ko": "다 드시면 손님 사진이 챔피언 벽에 걸릴 자격이 생겨요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Level satu aja bisa masuk dinding juara?",
+   "ko": "1단계만 먹어도 챔피언 벽에 올라가요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Bisa, Kak, sampai sekarang dindingnya masih kosong.",
+   "ko": "네, 지금까지 그 벽이 텅 비어 있거든요.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "mau pesan apa",
+   "ko": "뭐 주문하시겠어요? — 가게에서 주문받을 때"
+  },
+  {
+   "id": "yang paling pedas",
+   "ko": "제일 매운 것 — yang paling 으로 '가장 ~한 것'"
+  },
+  {
+   "id": "jago makan pedas",
+   "ko": "매운 걸 잘 먹는다 — jago 로 '~을 잘한다'"
+  },
+  {
+   "id": "kalau begitu",
+   "ko": "그렇다면 — 상대 말을 듣고 마음을 바꿀 때"
+  },
+  {
+   "id": "gaya-gayaan",
+   "ko": "허세 부리기, 폼 잡기 — 괜히 센 척할 때"
+  },
+  {
+   "id": "buat jaga-jaga",
+   "ko": "혹시 모르니까 — 만일에 대비할 때"
+  },
+  {
+   "id": "sampai sekarang",
+   "ko": "지금까지 — 여태 이어지는 상태를 말할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  10,
+  12
+ ],
+ "kick": "5단계를 외치다 1단계로 내려왔는데, 그것만 다 먹어도 아무도 못 오른 챔피언 벽에 걸린다"
+}

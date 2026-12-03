@@ -1,0 +1,157 @@
+{
+ "id": "l3_27",
+ "level": "L3",
+ "part": "학교·일",
+ "title": "이미 끝난 결승전",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, final nanti malam kamu pegang tim mana?",
+   "ko": "{name}, 오늘 밤 결승 넌 어느 팀이야?",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Tim merah dong, mereka jarang kalah musim ini.",
+   "ko": "당연히 빨간 팀이지, 이번 시즌에 거의 안 졌잖아.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Ah, tim biru lebih kuat, apalagi di sisi kiri.",
+   "ko": "에이, 파란 팀이 더 세지, 특히 왼쪽 측면이.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Tapi striker merah selalu muncul di menit akhir.",
+   "ko": "근데 빨간 팀 공격수는 꼭 막판에 나타나거든.",
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Kalau biru kalah, pelatihnya pasti dipecat besok pagi.",
+   "ko": "파란 팀이 지면 감독은 내일 아침에 바로 잘릴걸.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Yakin banget kamu, berani taruhan nggak?",
+   "ko": "자신만만하네, 내기할 자신 있어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Berani! Yang kalah traktir bakso seminggu.",
+   "ko": "있지! 지는 사람이 일주일 동안 박소 사기.",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Seminggu penuh, ya? Jangan nyesel, lho.",
+   "ko": "일주일 꼬박이다? 후회하지 마.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Nggak bakal, aku pegang biru, kamu merah.",
+   "ko": "절대 안 해, 난 파랑, 넌 빨강.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Oke, sepakat, kita salaman dulu.",
+   "ko": "좋아, 합의, 악수부터 하자.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Kok kamu senyum-senyum sendiri sih dari tadi?",
+   "ko": "근데 넌 왜 아까부터 혼자 실실 웃어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Soalnya finalnya udah main semalam, itu siaran ulang.",
+   "ko": "왜냐면 결승은 어젯밤에 이미 했거든, 그건 재방송이야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Hah? Terus siapa yang menang?",
+   "ko": "뭐? 그럼 누가 이겼는데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Merah, dua kosong, golnya di menit akhir.",
+   "ko": "빨강, 이 대 영, 골은 막판에 들어갔어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Curang kamu! Ini namanya penipuan!",
+   "ko": "반칙이야! 이건 사기라고!",
+   "emotion": "shout"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Baksonya mulai besok siang, ya.",
+   "ko": "박소는 내일 점심부터다.",
+   "emotion": "teasing"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "pegang tim mana",
+   "ko": "어느 팀 편이야? — 응원하는 팀을 물을 때"
+  },
+  {
+   "id": "jarang kalah",
+   "ko": "좀처럼 안 진다 — jarang 으로 '드물게'를 말할 때"
+  },
+  {
+   "id": "berani taruhan nggak",
+   "ko": "내기할 자신 있어? — 내기를 걸 때"
+  },
+  {
+   "id": "Jangan nyesel, lho",
+   "ko": "후회하지 마 — 미리 경고할 때"
+  },
+  {
+   "id": "Nggak bakal",
+   "ko": "절대 안 그래 — 그럴 일 없다고 잘라 말할 때"
+  },
+  {
+   "id": "senyum-senyum sendiri",
+   "ko": "혼자 실실 웃다 — 수상하게 웃는 사람을 가리킬 때"
+  },
+  {
+   "id": "Curang kamu",
+   "ko": "너 반칙이야 — 상대가 치사하게 굴 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6,
+  12
+ ],
+ "kick": "결승은 어젯밤에 끝났고, 결과를 다 아는 내가 재방송으로 내기를 걸었다"
+}

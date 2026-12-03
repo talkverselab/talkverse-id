@@ -1,0 +1,139 @@
+{
+ "id": "l3_02",
+ "level": "L3",
+ "part": "만남",
+ "title": "사십 년째 사는 케이크",
+ "b": "Pak Darto",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pagi, Pak Darto. Lagi jalan pagi, ya, Pak?",
+   "ko": "안녕하세요, 다르토 아저씨. 아침 산책 중이세요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pagi, {name}. Iya, biasa, sepuluh ribu langkah sehari.",
+   "ko": "좋은 아침, {name}. 응, 늘 하던 대로 하루 만 보지.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Pantas Bapak jalannya tegap, kayak jenderal.",
+   "ko": "어쩐지 걸음이 꼿꼿하시더라고요, 장군님 같으세요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ah, jenderal pensiun mungkin. Eh, semalam lampu depan rumah kamu nyala nggak?",
+   "ko": "허허, 퇴역 장군이겠지. 참, 어젯밤에 자네 집 앞 가로등 켜졌나?",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Nggak, Pak. Gelap banget, saya sampai pakai senter HP.",
+   "ko": "아니요. 너무 깜깜해서 휴대폰 손전등까지 켰어요.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sama. Nanti saya lapor Pak RT, biar cepat diperbaiki.",
+   "ko": "우리 집도 그래. 내가 통장님한테 말해서 빨리 고치게 할게.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Makasih, Pak. Omong-omong, Bapak beli kue? Tumben, Pak.",
+   "ko": "감사합니다. 그런데 케이크 사셨어요? 웬일이세요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Sst, pelan-pelan. Ini buat istri saya.",
+   "ko": "쉿, 조용조용. 이거 우리 집사람 줄 거야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Wah, ada acara apa, Pak?",
+   "ko": "와, 무슨 날이에요?",
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Hari ini ulang tahun pernikahan kami. Sudah empat puluh tahun.",
+   "ko": "오늘이 우리 결혼기념일이야. 벌써 사십 년이지.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Empat puluh tahun? Hebat. Tiap tahun Bapak beli kue?",
+   "ko": "사십 년이요? 대단하세요. 해마다 케이크 사세요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Tiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang.",
+   "ko": "해마다. 옛날에 딱 한 번 까먹었다가 목숨이 날아갈 뻔했거든.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Wah, romantis juga ya, Bapak ini.",
+   "ko": "와, 아저씨 은근히 로맨틱하시네요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Bukan romantis, {name}. Takut.",
+   "ko": "로맨틱한 게 아니야, {name}. 무서워서 그래.",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Iya, biasa",
+   "ko": "응, 늘 하던 대로 — 평소 하던 일이라고 가볍게 답할 때"
+  },
+  {
+   "id": "Omong-omong",
+   "ko": "그건 그렇고 — 화제를 바꿀 때"
+  },
+  {
+   "id": "Tumben",
+   "ko": "웬일이야 — 평소 안 하던 행동을 봤을 때"
+  },
+  {
+   "id": "ada acara apa",
+   "ko": "무슨 날이에요, 무슨 일 있어요 — 특별한 준비를 한 사람에게"
+  },
+  {
+   "id": "nyawa saya hampir melayang",
+   "ko": "목숨이 날아갈 뻔했다 — 크게 혼날 뻔했다고 과장할 때"
+  },
+  {
+   "id": "Tiap tahun",
+   "ko": "해마다 — 매년 되풀이하는 일을 말할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  7,
+  12
+ ],
+ "kick": "사십 년 케이크의 비결은 사랑이 아니라 공포였다."
+}

@@ -1,0 +1,157 @@
+{
+ "id": "l3_14",
+ "level": "L3",
+ "part": "친구",
+ "title": "오후 다섯 시, 개인 일정",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, lihat, nih. Jadwal liburan kita sudah aku bikin.",
+   "ko": "{name}, 이것 좀 봐. 우리 여행 일정표 다 짰어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, rapi banget. Tunggu, bangun jam lima pagi?",
+   "ko": "와, 엄청 깔끔하다. 잠깐, 새벽 다섯 시 기상?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya, dong. Kita harus manfaatin waktu sebaik mungkin.",
+   "ko": "당연하지. 시간을 최대한 알차게 써야지.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Nadia, ini liburan, bukan latihan tentara.",
+   "ko": "나디아, 이건 휴가야, 군사 훈련이 아니라.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan protes. Jam enam sarapan, jam tujuh sudah di pantai.",
+   "ko": "토 달지 마. 여섯 시 아침, 일곱 시엔 벌써 바닷가야.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Siap, Komandan. Terus, payung ini buat apa? Kan lagi musim kemarau.",
+   "ko": "네, 대장님. 근데 우산은 왜 챙겨? 지금 건기잖아.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sedia payung sebelum hujan. Kamu kan gampang sakit.",
+   "ko": "비 오기 전에 우산 챙기랬어. 너 잘 아프잖아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Perhatian banget. Eh, ini apa? Jam lima sore, acara pribadi?",
+   "ko": "엄청 챙겨 주네. 어, 이건 뭐야? 오후 다섯 시, 개인 일정?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Oh, itu. Itu nggak usah dibaca dulu.",
+   "ko": "아, 그거. 그건 아직 안 읽어도 돼.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Acara pribadi siapa? Kamu mau ketemu orang di sana?",
+   "ko": "누구 개인 일정? 거기서 누구 만나?",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Bukan. Itu acara kita berdua.",
+   "ko": "아니. 그건 우리 둘의 일정이야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kita berdua? Emang mau ngapain?",
+   "ko": "우리 둘? 뭐 할 건데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Lihat matahari terbenam. Nggak boleh ada yang main HP.",
+   "ko": "노을 보기. 휴대폰 만지기 없기.",
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Oh. Kalau yang itu, aku nggak akan protes.",
+   "ko": "아. 그거라면 나 토 안 달게.",
+   "emotion": "shy"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Bagus. Tapi tetap bangun jam lima, ya.",
+   "ko": "좋아. 그래도 다섯 시 기상은 그대로야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Demi yang jam lima sore, siap, Komandan.",
+   "ko": "오후 다섯 시를 위해서라면, 네, 대장님.",
+   "emotion": "cheerful"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Iya, dong",
+   "ko": "당연하지 — 당연한 걸 묻는다는 투로 답할 때"
+  },
+  {
+   "id": "sebaik mungkin",
+   "ko": "최대한 잘, 알차게 — 최선을 다한다고 할 때"
+  },
+  {
+   "id": "Jangan protes",
+   "ko": "토 달지 마 — 불평을 막을 때"
+  },
+  {
+   "id": "Siap, Komandan",
+   "ko": "네, 대장님 — 지시를 장난스럽게 받을 때"
+  },
+  {
+   "id": "Sedia payung sebelum hujan",
+   "ko": "비 오기 전에 우산을 챙겨라, 유비무환 — 미리 대비하자는 속담"
+  },
+  {
+   "id": "Perhatian banget",
+   "ko": "엄청 챙겨 주네 — 세심한 배려에 감동하거나 놀릴 때"
+  },
+  {
+   "id": "nggak usah",
+   "ko": "~하지 않아도 돼 — 할 필요 없다고 말릴 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  13
+ ],
+ "kick": "군대식 일정표 속 수상한 한 줄 '개인 일정'의 정체는 둘이서 노을 보기."
+}

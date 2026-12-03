@@ -1,0 +1,153 @@
+{
+ "id": "l3_38",
+ "level": "L3",
+ "part": "생활",
+ "title": "범인은 나였다",
+ "b": "Pak Darto",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pak Darto, maaf mengganggu, air di kamar saya mati.",
+   "ko": "다르토 아저씨, 죄송한데 제 방 물이 안 나와요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Lho, sejak kapan, {name}?",
+   "ko": "어, 언제부터, {name}?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Sejak pagi, Pak, mungkin sudah takdir saya nggak mandi hari ini.",
+   "ko": "아침부터요, 오늘은 못 씻을 운명인가 봐요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kamar lain lancar, tampaknya cuma kamar kamu.",
+   "ko": "다른 방은 잘 나오는데, 네 방만 그런 것 같네.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Apa pipanya bocor, ya, Pak?",
+   "ko": "배관이 새는 걸까요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Sebentar, saya ambil kunci pipa, alat saya lengkap kok.",
+   "ko": "잠깐만, 렌치 가져올게, 연장은 다 있어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Maaf, ya, Pak, jadi merepotkan pagi-pagi.",
+   "ko": "아침부터 번거롭게 해서 죄송해요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Nggak apa-apa, memang sudah tugas saya.",
+   "ko": "괜찮아, 원래 내 일인걸.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Gimana, Pak, rusaknya parah?",
+   "ko": "어때요, 많이 고장 났어요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Hmm, keran utamanya tertutup rapat. Siapa yang tutup?",
+   "ko": "흠, 메인 밸브가 꽉 잠겨 있네. 누가 잠갔지?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Oh… semalam saya putar, saya kira itu yang bikin berisik.",
+   "ko": "아… 어젯밤에 제가 돌렸어요, 그게 시끄러운 소리 내는 줄 알고요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Yang berisik itu pompa, bukan keran, {name}.",
+   "ko": "시끄러운 건 밸브가 아니라 펌프야, {name}.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Aduh, saya malu banget, Pak.",
+   "ko": "아이고, 너무 창피하네요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Dibanding penghuni dulu yang bakar panci, ini mah kecil.",
+   "ko": "냄비 태워 먹던 예전 세입자에 비하면 이건 아무것도 아니야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Kalau begitu saya masih penghuni teladan, ya, Pak?",
+   "ko": "그럼 저는 아직 모범 세입자인 거죠?",
+   "emotion": "amused"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Teladan, asal jangan sentuh keran itu lagi.",
+   "ko": "모범이지, 그 밸브만 다시 안 건드리면.",
+   "emotion": "teasing"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "maaf mengganggu",
+   "ko": "방해해서 죄송해요 — 부탁하러 말을 걸 때"
+  },
+  {
+   "id": "sejak kapan",
+   "ko": "언제부터 — 일이 시작된 때를 물을 때"
+  },
+  {
+   "id": "jadi merepotkan",
+   "ko": "번거롭게 해 드렸네요 — 신세 질 때 미안함을 전하는 말"
+  },
+  {
+   "id": "memang sudah tugas saya",
+   "ko": "원래 제 일인걸요 — 고맙다는 말에 겸손하게 답할 때"
+  },
+  {
+   "id": "saya kira",
+   "ko": "~인 줄 알았다 — 착각했다고 털어놓을 때"
+  },
+  {
+   "id": "ini mah kecil",
+   "ko": "이건 아무것도 아니다 — 별일 아니라고 달랠 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  11
+ ],
+ "kick": "연장까지 챙겨 와서 찾아낸 고장 원인은 어젯밤 내가 잠근 메인 밸브"
+}

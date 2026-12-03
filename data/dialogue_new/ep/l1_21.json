@@ -1,0 +1,85 @@
+{
+ "id": "l1_21",
+ "level": "L1",
+ "part": "취미",
+ "title": "엄마 손 꼭 잡고",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas lagi nonton drama apa sekarang?",
+   "ko": "Dimas 는 요즘 무슨 드라마 봐?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Drama detektif, tentang kasus pembunuhan.",
+   "ko": "탐정 드라마, 살인 사건 얘기야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Seram dong! Kamu berani nonton sendiri?",
+   "ko": "무섭겠다! 혼자 볼 수 있어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nggak. Aku nonton sama mama.",
+   "ko": "아니. 엄마랑 같이 봐.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Mamamu suka drama kayak gini?",
+   "ko": "어머니가 이런 드라마 좋아하셔?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Suka banget. Dia jauh lebih berani.",
+   "ko": "엄청 좋아하셔. 나보다 훨씬 겁이 없어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Terus kamu ngapain pas adegan seram?",
+   "ko": "그럼 넌 무서운 장면에서 뭐 해?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Tutup mata, pegang tangan mama.",
+   "ko": "눈 감고, 엄마 손 잡아.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Seram dong!",
+   "ko": "무섭겠다! — 「형용사 + dong」으로 '~하겠다' 하고 맞장구칠 때"
+  },
+  {
+   "id": "kayak gini",
+   "ko": "이런, 이렇게 — 눈앞의 것을 가리키며"
+  },
+  {
+   "id": "jauh lebih berani",
+   "ko": "훨씬 더 용감해 — 「jauh lebih + 형용사」로 '훨씬 더'"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  7
+ ],
+ "kick": "살인 사건 드라마를 본다던 Dimas, 무서운 장면에서는 눈 감고 엄마 손을 잡는다"
+}

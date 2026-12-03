@@ -1,0 +1,157 @@
+{
+ "id": "l3_25",
+ "level": "L3",
+ "part": "학교·일",
+ "title": "한잔의 정체",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, pulang kerja minum dulu, yuk!",
+   "ko": "{name}, 퇴근하고 한잔하자!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aduh, aku nggak kuat minum, segelas aja udah mabuk.",
+   "ko": "아이고, 나 술 못 해, 한 잔만 마셔도 취해.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Mabuk apaan, kita minum es cendol di depan kantor.",
+   "ko": "취하긴 뭘 취해, 회사 앞에서 첸돌 마시자는 거야.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Oh, es cendol! Bilang dong dari tadi.",
+   "ko": "아, 첸돌! 진작 그렇게 말하지.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Makanya jangan mikir yang aneh-aneh dulu.",
+   "ko": "그러니까 이상한 생각부터 하지 마.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tapi laporanku belum selesai, kamu duluan aja.",
+   "ko": "근데 나 보고서가 아직 안 끝났어, 너 먼저 가.",
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nggak seru sendirian, aku tunggu di parkiran sepeda.",
+   "ko": "혼자는 재미없어, 자전거 세워 둔 데서 기다릴게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Lima belas menit lagi aku susul, janji.",
+   "ko": "십오 분 뒤에 따라갈게, 약속.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Oke, nanti kubonceng, sepedaku kuat kok.",
+   "ko": "좋아, 이따 뒤에 태워 줄게, 내 자전거 튼튼해.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Di sana ada makanan nggak? Perutku kosong dari siang.",
+   "ko": "거기 먹을 것도 있어? 나 낮부터 배가 비었어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Ada gorengan hangat, pas banget buat perut lapar.",
+   "ko": "따끈한 튀김 있어, 배고플 때 딱이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Tumben kamu ngajak, biasanya langsung pulang.",
+   "ko": "웬일로 네가 가자고 하네, 평소엔 바로 집에 가더니.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Hari ini kan genap sebulan kamu kerja di sini.",
+   "ko": "오늘이 너 여기서 일한 지 딱 한 달 되는 날이잖아.",
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Kamu ingat? Aku sendiri aja lupa.",
+   "ko": "그걸 기억해? 나도 잊고 있었는데.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "id": "Ingat dong, makanya hari ini aku yang traktir.",
+   "ko": "기억하지, 그래서 오늘은 내가 쏘는 거야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Kalau gitu aku pesan dua gelas!",
+   "ko": "그럼 나 두 잔 시킨다!",
+   "emotion": "excited"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "nggak kuat minum",
+   "ko": "술을 못 마신다, 술이 약하다 — 술자리를 사양할 때"
+  },
+  {
+   "id": "Bilang dong dari tadi",
+   "ko": "진작 말하지 — 뒤늦게 알고 가볍게 타박할 때"
+  },
+  {
+   "id": "kamu duluan aja",
+   "ko": "너 먼저 가 — 먼저 가라고 할 때"
+  },
+  {
+   "id": "aku susul",
+   "ko": "내가 뒤따라갈게 — 나중에 합류하겠다고 할 때"
+  },
+  {
+   "id": "pas banget buat",
+   "ko": "~에 딱이다 — 안성맞춤이라고 할 때"
+  },
+  {
+   "id": "aku yang traktir",
+   "ko": "내가 쏠게 — 한턱내겠다고 할 때"
+  },
+  {
+   "id": "Kalau gitu",
+   "ko": "그렇다면 — 상대 말을 받아 결론을 낼 때"
+  }
+ ],
+ "dictation": [
+  2,
+  6,
+  13
+ ],
+ "kick": "한잔은 술이 아니라 첸돌이었고, 디마스는 내 입사 한 달째 날을 혼자 기억하고 있었다"
+}

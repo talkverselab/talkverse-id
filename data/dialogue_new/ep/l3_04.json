@@ -1,0 +1,153 @@
+{
+ "id": "l3_04",
+ "level": "L3",
+ "part": "만남",
+ "title": "물 무서워하던 애가",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas? Ya ampun, ini beneran kamu?",
+   "ko": "디마스? 세상에, 진짜 너야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "{name}! Sudah berapa tahun ya kita nggak ketemu?",
+   "ko": "{name}! 우리 못 본 지 몇 년이냐?",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Lama banget. Eh, kulitmu kok jadi gelap begini?",
+   "ko": "진짜 오래됐지. 근데 너 피부가 왜 이렇게 탔어?",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Aku sekarang tinggal di daerah pantai, tiap hari kena matahari.",
+   "ko": "나 지금 바닷가 동네 살아. 날마다 햇볕 쬐거든.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Di pantai? Kerja apa kamu di sana?",
+   "ko": "바닷가? 거기서 무슨 일 하는데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Coba tebak. Dulu aku paling lemah di pelajaran apa?",
+   "ko": "맞혀 봐. 옛날에 내가 제일 못했던 과목이 뭐였지?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Olahraga. Lari satu putaran aja kamu sudah pucat.",
+   "ko": "체육. 한 바퀴만 뛰어도 얼굴이 하얘졌잖아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Nah, sekarang aku jadi pelatih selancar.",
+   "ko": "그런 내가 지금 서핑 강사야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Serius? Kamu yang dulu takut air itu?",
+   "ko": "진짜? 물 무서워하던 네가?",
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Serius. Aku kerja sambil belajar, pelan-pelan akhirnya bisa.",
+   "ko": "진짜야. 일하면서 배웠어. 천천히 하다 보니 되더라.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Gila, keren banget. Kedengarannya asyik hidupmu sekarang.",
+   "ko": "미쳤다, 진짜 멋있다. 요즘 사는 게 재밌겠는데.",
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Asyik, sih. Tapi ada satu yang belum tercapai.",
+   "ko": "재밌긴 해. 근데 아직 못 이룬 게 하나 있어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Apa itu? Punya sekolah selancar sendiri?",
+   "ko": "뭔데? 네 서핑 학교 차리는 거?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Ngajarin kamu berenang. Kamu dulu juga takut air, kan?",
+   "ko": "너 수영 가르치는 거. 너도 옛날에 물 무서워했잖아.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Waduh, masih ingat aja kamu.",
+   "ko": "아이고, 그걸 아직도 기억하네.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Mana mungkin aku lupa.",
+   "ko": "그걸 어떻게 잊냐.",
+   "emotion": "gentle"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Ya ampun",
+   "ko": "세상에 — 놀라거나 반가울 때 터져 나오는 말"
+  },
+  {
+   "id": "Coba tebak",
+   "ko": "맞혀 봐 — 바로 답하지 않고 뜸 들일 때"
+  },
+  {
+   "id": "pelan-pelan akhirnya bisa",
+   "ko": "천천히 하다 보니 결국 되더라 — 꾸준히 해서 해낸 얘기를 할 때"
+  },
+  {
+   "id": "Gila, keren banget",
+   "ko": "미쳤다, 진짜 멋있다 — 친구 소식에 크게 감탄할 때"
+  },
+  {
+   "id": "masih ingat aja",
+   "ko": "그걸 아직도 기억하네 — 상대가 옛일을 꺼내 민망할 때"
+  },
+  {
+   "id": "Mana mungkin aku lupa",
+   "ko": "내가 어떻게 잊겠어 — 잊을 리 없다고 힘주어 말할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  10,
+  14
+ ],
+ "kick": "체육 꼴찌가 서핑 강사가 됐고, 남은 꿈은 나한테 수영 가르치기."
+}

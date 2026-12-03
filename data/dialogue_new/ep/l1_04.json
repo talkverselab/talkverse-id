@@ -1,0 +1,85 @@
+{
+ "id": "l1_04",
+ "level": "L1",
+ "part": "첫 인사",
+ "title": "결혼사진 예약",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Selamat malam, {name}. Kerja apa?",
+   "ko": "안녕하세요, {name} 님. 무슨 일 하세요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Saya masih kuliah. Kalau Dimas?",
+   "ko": "저는 아직 대학생이에요. Dimas 님은요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Saya fotografer, biasanya foto pengantin.",
+   "ko": "사진작가예요, 주로 신랑 신부를 찍어요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Wah, keren! Kerjanya gimana?",
+   "ko": "와, 멋있다! 일은 어때요?",
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Capeknya hilang kalau lihat hasilnya.",
+   "ko": "결과물을 보면 피곤이 싹 사라져요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Nanti foto nikahan saya, ya!",
+   "ko": "나중에 제 결혼사진도 찍어 주세요!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Boleh. Calonnya sudah ada?",
+   "ko": "좋죠. 결혼할 분은 있어요?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Belum, itu saya urus nanti.",
+   "ko": "아직요, 그건 제가 나중에 알아서 할게요.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Wah, keren!",
+   "ko": "와, 멋있다! — 상대의 일이나 물건에 감탄할 때"
+  },
+  {
+   "id": "Kerjanya gimana?",
+   "ko": "일은 어때요? — 상대의 일이 할 만한지 물을 때"
+  },
+  {
+   "id": "saya urus nanti",
+   "ko": "그건 제가 나중에 알아서 할게요 — 당장은 미뤄 두겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  5,
+  8
+ ],
+ "kick": "결혼사진부터 예약해 놓고 정작 결혼할 사람은 「나중에 알아서」 구하겠다고 한다"
+}

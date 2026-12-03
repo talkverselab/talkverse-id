@@ -1,0 +1,85 @@
+{
+ "id": "l1_09",
+ "level": "L1",
+ "part": "근황",
+ "title": "마르타박 두 개",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, udah pulang kerja belum?",
+   "ko": "Dimas, 퇴근했어?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Baru di kereta. Capek banget hari ini.",
+   "ko": "이제 전철 탔어. 오늘 진짜 피곤하다.",
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kenapa? Tadi siang sibuk ya?",
+   "ko": "왜? 낮에 바빴어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Iya, makan siang aja nggak sempat.",
+   "ko": "응, 점심 먹을 틈도 없었어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Kamu butuh makan enak, tuh.",
+   "ko": "너 맛있는 거 좀 먹어야겠다.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Makanya tadi aku beli martabak dua.",
+   "ko": "그래서 아까 마르타박 두 개 샀지.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Loh, dua? Buat siapa satunya?",
+   "ko": "어, 두 개? 하나는 누구 건데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Buat aku juga. Sebentar lagi habis.",
+   "ko": "그것도 내 거야. 좀 있으면 다 먹어.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "udah pulang kerja belum",
+   "ko": "퇴근했어? — 「udah … belum」으로 했는지 안 했는지 물을 때"
+  },
+  {
+   "id": "nggak sempat",
+   "ko": "~할 틈이 없었어 — 바빠서 못 했다고 할 때"
+  },
+  {
+   "id": "Sebentar lagi",
+   "ko": "조금 있으면, 곧 — 금방 일어날 일을 말할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  4,
+  8
+ ],
+ "kick": "누구 주려고 두 개 샀나 했더니 둘 다 자기 거다"
+}

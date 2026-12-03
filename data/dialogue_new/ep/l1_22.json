@@ -1,0 +1,85 @@
+{
+ "id": "l1_22",
+ "level": "L1",
+ "part": "취미",
+ "title": "매운 건 못 먹어요",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name} paling suka makanan apa?",
+   "ko": "{name} 는 무슨 음식이 제일 좋아?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Sate ayam. Aku cinta banget!",
+   "ko": "닭꼬치. 진짜 사랑해!",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Kalau yang nggak bisa dimakan?",
+   "ko": "그럼 못 먹는 건?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Yang pedas. Aku nggak kuat.",
+   "ko": "매운 거. 난 못 버텨.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Masa? Sambal biasa aja nggak bisa?",
+   "ko": "설마? 보통 삼발도 안 돼?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Nggak bisa. Mulutku langsung kebakaran.",
+   "ko": "안 돼. 입에 바로 불이 나.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mulai latihan dari sekarang, yuk.",
+   "ko": "지금부터 연습 시작하자.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Boleh, tapi kamu siapin susu ya.",
+   "ko": "좋아, 대신 넌 우유 준비해.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Aku nggak kuat",
+   "ko": "난 못 버텨 — 맵거나 힘든 걸 감당 못 할 때"
+  },
+  {
+   "id": "Masa?",
+   "ko": "설마? — 믿기 어려운 말을 들었을 때"
+  },
+  {
+   "id": "dari sekarang",
+   "ko": "지금부터 — 바로 시작하자고 할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5,
+  6
+ ],
+ "kick": "매운 걸 연습하자는 말에 「넌 우유나 준비해」"
+}

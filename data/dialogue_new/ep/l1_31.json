@@ -1,0 +1,85 @@
+{
+ "id": "l1_31",
+ "level": "L1",
+ "part": "부탁",
+ "title": "아침마다 집을 짓는다",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, tolong cek kalimatku, nih.",
+   "ko": "Raka, 내 문장 좀 봐 줘.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Boleh. Kalimatnya tentang apa?",
+   "ko": "좋아. 무슨 내용인데?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tentang pagiku. Aku bangun rumah tiap pagi.",
+   "ko": "내 아침 얘기. 나는 아침마다 집을 지어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Hebat! Tiap pagi bikin rumah baru?",
+   "ko": "대단한데! 아침마다 새 집을 지어?",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Hah? Maksudku bangun tidur di rumah.",
+   "ko": "어? 집에서 일어난다는 말이었는데.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Oh, harusnya bangun di rumah.",
+   "ko": "아, 그럼 「bangun di rumah」라고 해야지.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aduh, malu banget aku.",
+   "ko": "아, 너무 창피하다.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Padahal rumahnya mau kubeli, sih.",
+   "ko": "그 집 내가 사려고 했는데.",
+   "emotion": "teasing"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "tolong cek",
+   "ko": "좀 확인해 줘 — 「tolong + 동사」로 부탁할 때"
+  },
+  {
+   "id": "bangun tidur",
+   "ko": "잠에서 깨다 — bangun 만 쓰면 '짓다'도 되니 통째로"
+  },
+  {
+   "id": "malu banget",
+   "ko": "너무 창피해 — 실수하고 나서"
+  }
+ ],
+ "dictation": [
+  3,
+  5,
+  8
+ ],
+ "kick": "「집에서 일어난다」를 「집을 짓는다」로 써서 아침마다 집 짓는 사람이 된다"
+}

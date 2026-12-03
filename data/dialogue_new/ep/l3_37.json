@@ -1,0 +1,146 @@
+{
+ "id": "l3_37",
+ "level": "L3",
+ "part": "생활",
+ "title": "샛길 끝에 같은 신호등",
+ "b": "기사",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Pak, kok dari tadi nggak gerak sama sekali?",
+   "ko": "기사님, 왜 아까부터 전혀 안 움직여요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Macet total, Kak, lampu merah di depan lama banget.",
+   "ko": "완전 막혔어요, 앞에 빨간불이 엄청 길어요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aduh, saya ada wawancara kerja setengah jam lagi.",
+   "ko": "아이고, 저 삼십 분 뒤에 면접 있는데요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Tenang, Kak, saya tahu jalan tikus di ujung sana.",
+   "ko": "걱정 마세요, 저 끝에 샛길을 알아요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Aman nggak, Pak? Gangnya kelihatan sempit banget.",
+   "ko": "안전한가요? 골목이 엄청 좁아 보이는데.",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aman, pegangan yang kuat aja, ya.",
+   "ko": "안전해요, 꽉만 잡으세요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Pak, pelan-pelan! Itu ada gerobak bakso!",
+   "ko": "기사님, 천천히요! 저기 박소 수레 있어요!",
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Jangan teriak di kuping saya, Kak, kaget saya.",
+   "ko": "귀에 대고 소리 지르지 마세요, 놀랐잖아요.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Maaf, Pak, jantung saya hampir copot tadi.",
+   "ko": "죄송해요, 방금 심장이 떨어지는 줄 알았어요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Nah, sudah keluar gang. Cepat, kan?",
+   "ko": "자, 골목 나왔어요. 빠르죠?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lho, Pak, ini kan lampu merah yang tadi?",
+   "ko": "어, 기사님, 여기 아까 그 신호등 아니에요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Betul, tapi sekarang kita di barisan paling depan.",
+   "ko": "맞아요, 근데 이제 우리가 맨 앞줄이에요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Jadi kita muter-muter cuma buat maju lima meter?",
+   "ko": "그럼 고작 오 미터 가려고 빙빙 돈 거예요?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Lima meter itu berharga, Kak, kalau jam segini.",
+   "ko": "이 시간엔 그 오 미터가 귀한 거예요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Ya sudah, begitu hijau langsung gas, Pak!",
+   "ko": "알겠어요, 파란불 되자마자 바로 밟아 주세요!",
+   "emotion": "excited"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "nggak gerak sama sekali",
+   "ko": "전혀 안 움직인다 — sama sekali 로 '전혀'를 강조할 때"
+  },
+  {
+   "id": "Macet total",
+   "ko": "완전히 꽉 막혔다 — 길이 아예 서 있을 때"
+  },
+  {
+   "id": "jalan tikus",
+   "ko": "샛길, 뒷골목 지름길 — 막힐 때 빠져나가는 좁은 길"
+  },
+  {
+   "id": "pegangan yang kuat",
+   "ko": "꽉 잡으세요 — 오토바이 뒤에 탄 사람에게"
+  },
+  {
+   "id": "jantung saya hampir copot",
+   "ko": "심장이 떨어지는 줄 알았다 — 크게 놀랐을 때"
+  },
+  {
+   "id": "langsung gas",
+   "ko": "바로 출발, 바로 밟아 — 지체 없이 가자고 할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  9,
+  13
+ ],
+ "kick": "목숨 걸고 샛길을 돌아 나왔더니 아까 그 신호등, 다만 맨 앞줄이다"
+}

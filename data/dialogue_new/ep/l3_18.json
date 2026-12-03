@@ -1,0 +1,153 @@
+{
+ "id": "l3_18",
+ "level": "L3",
+ "part": "취미",
+ "title": "운동보다 사진 먼저",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Lho, Nadia? Sejak kapan kamu jadi anggota di sini?",
+   "ko": "어, 나디아? 너 언제부터 여기 회원이었어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Sudah tiga bulan, dong. Jangan kaget begitu.",
+   "ko": "벌써 석 달 됐지. 그렇게 놀라지 마.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tiga bulan? Kok aku nggak pernah lihat kamu?",
+   "ko": "석 달? 근데 왜 한 번도 못 봤지?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ya, soalnya aku baru datang dua kali.",
+   "ko": "그게, 이제 겨우 두 번 왔거든.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Dua kali dalam tiga bulan? Percuma bayar mahal-mahal, dong.",
+   "ko": "석 달에 두 번? 비싼 돈 낸 게 아깝잖아.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Makanya sekarang aku serius. Bulan depan aku mau ke pantai.",
+   "ko": "그래서 이제 진지하게 하려고. 다음 달에 바다 가거든.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Oh, pantas. Mau kelihatan kayak artis, ya?",
+   "ko": "아, 어쩐지. 연예인처럼 보이고 싶은 거구나?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Iya, dong. Fotonya harus bagus dari semua sisi.",
+   "ko": "당연하지. 사진이 어느 쪽에서 찍어도 잘 나와야 해.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Ya sudah, ayo mulai. Lari sepuluh menit dulu.",
+   "ko": "그럼 시작하자. 먼저 십 분 달리기.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Bentar, aku foto di depan kaca dulu.",
+   "ko": "잠깐, 거울 앞에서 사진부터 찍고.",
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Nadia, kamu belum keringetan sama sekali.",
+   "ko": "나디아, 너 아직 땀 한 방울도 안 났어.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Justru itu. Kalau sudah keringetan, bajuku kotor, fotonya jelek.",
+   "ko": "그러니까 지금 찍지. 땀 나면 옷 더러워지고 사진도 안 예뻐.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Jadi kamu ke sini buat olahraga atau buat foto?",
+   "ko": "그래서 넌 운동하러 온 거야, 사진 찍으러 온 거야?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Dua-duanya. Tapi fotonya dulu, olahraganya menyusul.",
+   "ko": "둘 다. 근데 사진이 먼저고 운동은 그다음이야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Menyusul kapan? Tiga bulan lagi?",
+   "ko": "그다음이 언젠데? 또 석 달 뒤?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "id": "Sst, senyum. Kamu ikut masuk foto, nih.",
+   "ko": "쉿, 웃어. 너도 사진에 같이 나와.",
+   "emotion": "teasing"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Jangan kaget begitu",
+   "ko": "그렇게 놀라지 마 — 의외라는 반응을 받았을 때"
+  },
+  {
+   "id": "Percuma bayar mahal-mahal",
+   "ko": "비싼 돈 낸 게 헛일이다 — 돈값을 못 할 때(Percuma ~)"
+  },
+  {
+   "id": "Oh, pantas",
+   "ko": "아, 어쩐지 — 이유를 알고 납득할 때"
+  },
+  {
+   "id": "sama sekali",
+   "ko": "전혀, 하나도 — 부정을 강조할 때"
+  },
+  {
+   "id": "Justru itu",
+   "ko": "그러니까 그런 거야 — 상대 지적을 오히려 이유로 삼을 때"
+  },
+  {
+   "id": "Dua-duanya",
+   "ko": "둘 다 — 둘 중 고르라는 말에"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  12
+ ],
+ "kick": "석 달에 두 번 온 회원의 운동 순서는 사진 먼저, 운동은 언젠가."
+}

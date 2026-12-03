@@ -1,0 +1,146 @@
+{
+ "id": "l3_34",
+ "level": "L3",
+ "part": "쇼핑·맛집",
+ "title": "간판 없는 삼십 년 맛집",
+ "b": "Bu Sri",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Bu Sri, di sekitar sini ada tempat makan enak nggak?",
+   "ko": "스리 아주머니, 이 근처에 맛있는 밥집 있어요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Ada, {name}. Kamu sukanya makanan yang kayak gimana?",
+   "ko": "있지, {name}. 어떤 음식 좋아하는데?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Yang berkuah, Bu, saya bosan makan mi instan terus.",
+   "ko": "국물 있는 거요, 맨날 라면만 먹어서 질렸어요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kasihan, nasib anak kos memang begitu, ya.",
+   "ko": "딱해라, 하숙생 팔자가 원래 그렇지.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Makanya, Bu, saya butuh rekomendasi.",
+   "ko": "그러니까요, 추천이 필요해요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Ada soto ayam, cita rasanya nggak ada lawan.",
+   "ko": "닭고기 소토가 있는데, 그 맛은 따라올 데가 없어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Wah, saya jadi penasaran. Tempatnya jauh, Bu?",
+   "ko": "와, 궁금해지네요. 거기 멀어요?",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Dekat banget, jalan kaki satu menit juga sampai.",
+   "ko": "엄청 가까워, 걸어서 일 분이면 가.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Kok saya nggak pernah lihat warungnya, ya?",
+   "ko": "근데 저는 왜 그 가게를 한 번도 못 봤죠?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Memang nggak ada papan namanya, tapi usianya sudah tiga puluh tahun.",
+   "ko": "간판이 없거든, 그래도 삼십 년이나 됐어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Harganya mahal nggak, Bu?",
+   "ko": "비싸진 않아요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Gratis, asal habis makan piringnya dicuci sendiri.",
+   "ko": "공짜야, 먹고 나서 그릇만 직접 씻으면.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Gratis? Tunggu, itu warung siapa, Bu?",
+   "ko": "공짜요? 잠깐, 거기 누구네 가게예요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Dapur Ibu sendiri, sotonya baru matang.",
+   "ko": "내 부엌이지, 소토 방금 다 끓었어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Bu Sri, saya ambil piring sekarang juga!",
+   "ko": "아주머니, 저 지금 당장 그릇 챙겨 올게요!",
+   "emotion": "excited"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "di sekitar sini",
+   "ko": "이 근처에 — 가까운 곳을 물을 때"
+  },
+  {
+   "id": "nasib anak kos",
+   "ko": "하숙생 팔자 — 자취생의 고단함을 농담처럼 말할 때"
+  },
+  {
+   "id": "nggak ada lawan",
+   "ko": "따라올 데가 없다, 최고다 — 맛이나 실력을 치켜세울 때"
+  },
+  {
+   "id": "saya jadi penasaran",
+   "ko": "궁금해지네요 — 호기심이 생겼을 때"
+  },
+  {
+   "id": "jalan kaki satu menit juga sampai",
+   "ko": "걸어서 일 분이면 닿는다 — 아주 가깝다고 할 때"
+  },
+  {
+   "id": "sekarang juga",
+   "ko": "지금 당장 — 바로 하겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8,
+  12
+ ],
+ "kick": "삼십 년 된 간판 없는 공짜 맛집은 스리 아주머니네 부엌이었다"
+}

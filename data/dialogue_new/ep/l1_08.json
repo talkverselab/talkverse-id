@@ -1,0 +1,85 @@
+{
+ "id": "l1_08",
+ "level": "L1",
+ "part": "근황",
+ "title": "비 오는 날 깜빡한 것",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, di sini hujan deras banget.",
+   "ko": "{name}, 여기 비가 엄청 쏟아져.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Enak dong, bisa tidur siang.",
+   "ko": "좋겠다, 낮잠 자기 딱이네.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Enak apanya, suara petirnya keras.",
+   "ko": "좋긴 뭐가 좋아, 천둥소리가 얼마나 큰데.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Jangan buka jendela dulu, ya.",
+   "ko": "창문은 당분간 열지 마.",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Eh, tunggu. Aku lupa sesuatu.",
+   "ko": "어, 잠깐. 나 뭐 잊어버린 거 있어.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Lupa apa? Payung kamu?",
+   "ko": "뭘 잊어? 우산?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Jemuranku masih di luar!",
+   "ko": "빨래를 아직 밖에 널어 놨어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Ya sudah, jelas basah semua.",
+   "ko": "끝났네, 보나 마나 다 젖었지.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Enak dong",
+   "ko": "좋겠다 — 상대 상황이 부러울 때 가볍게"
+  },
+  {
+   "id": "Enak apanya",
+   "ko": "좋긴 뭐가 좋아 — 「형용사 + apanya」로 상대 말을 받아칠 때"
+  },
+  {
+   "id": "Ya sudah",
+   "ko": "뭐 어쩔 수 없지, 됐네 — 이미 벌어진 일을 받아들일 때"
+  }
+ ],
+ "dictation": [
+  2,
+  3,
+  7
+ ],
+ "kick": "천둥소리에 투덜대다가 밖에 널어 둔 빨래가 생각난다"
+}

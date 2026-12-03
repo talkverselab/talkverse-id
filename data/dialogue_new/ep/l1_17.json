@@ -1,0 +1,85 @@
+{
+ "id": "l1_17",
+ "level": "L1",
+ "part": "약속",
+ "title": "뒤를 봐",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, aku udah sampai. Kamu di mana?",
+   "ko": "Dimas, 나 도착했어. 넌 어디야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Tenang, aku juga udah di sini.",
+   "ko": "걱정 마, 나도 벌써 와 있어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Di mana? Aku di dekat air mancur.",
+   "ko": "어디? 난 분수대 근처야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Kamu pakai jaket biru, kan?",
+   "ko": "너 파란 재킷 입었지?",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Iya. Kok kamu tahu?",
+   "ko": "응. 어떻게 알았어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Kamu kayak orang hilang, lho.",
+   "ko": "너 꼭 길 잃은 사람 같아.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kamu ngapain sih? Cepat ke sini!",
+   "ko": "너 뭐 하는 거야? 빨리 이리 와!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Coba lihat ke belakang.",
+   "ko": "뒤를 한번 봐 봐.",
+   "emotion": "teasing"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "aku udah sampai",
+   "ko": "나 도착했어 — 약속 장소에 닿았다고 알릴 때"
+  },
+  {
+   "id": "Kok kamu tahu?",
+   "ko": "어떻게 알았어? — 상대가 뜻밖에 알고 있을 때"
+  },
+  {
+   "id": "Coba lihat",
+   "ko": "한번 봐 봐 — 「coba + 동사」로 부드럽게 시킬 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6,
+  7
+ ],
+ "kick": "안 보인다고 찾던 Dimas 가 바로 뒤에서 지켜보고 있었다"
+}

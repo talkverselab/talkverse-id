@@ -1,0 +1,85 @@
+{
+ "id": "l1_18",
+ "level": "L1",
+ "part": "약속",
+ "title": "미뤄서 다행이야",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, maaf, hari ini aku nggak bisa.",
+   "ko": "Ayu, 미안, 오늘 나 안 되겠어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Lho, kenapa? Kita kan udah janji.",
+   "ko": "어, 왜? 우리 약속했잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tiba-tiba ada kerjaan. Ketemu besok aja ya?",
+   "ko": "갑자기 일이 생겼어. 내일 보면 안 될까?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Hmm, aneh. Kok aku malah lega?",
+   "ko": "음, 이상하네. 왜 오히려 마음이 놓이지?",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Lega? Kamu nggak mau ketemu aku?",
+   "ko": "마음이 놓여? 나 보기 싫었어?",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Bukan gitu! Aku baru bangun tidur.",
+   "ko": "그게 아니라! 나 방금 일어났거든.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Ya ampun. Besok jangan telat, dong.",
+   "ko": "세상에. 내일은 늦지 마라.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Siap! Besok aku yang bayar.",
+   "ko": "알겠습니다! 내일은 내가 살게.",
+   "emotion": "cheerful"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Kita kan udah janji",
+   "ko": "우리 약속했잖아 — 약속을 상기시킬 때"
+  },
+  {
+   "id": "Bukan gitu!",
+   "ko": "그게 아니라! — 오해를 바로 풀 때"
+  },
+  {
+   "id": "aku yang bayar",
+   "ko": "내가 낼게 — 「aku yang + 동사」로 '내가' 를 힘줘 말할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  6
+ ],
+ "kick": "약속을 미루자니까 서운해할 줄 알았던 Ayu 가 마음을 놓는다, 방금 일어났으니까"
+}

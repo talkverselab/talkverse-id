@@ -1,0 +1,85 @@
+{
+ "id": "l1_05",
+ "level": "L1",
+ "part": "첫 인사",
+ "title": "머리 위의 고양이",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Itu kucing Kakak di foto profil?",
+   "ko": "프로필 사진에 있는 거, 키우시는 고양이예요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Iya, namanya Mochi. Lucu, kan?",
+   "ko": "네, 이름은 모찌예요. 귀엽죠?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Lucu banget! Kok di atas kepala?",
+   "ko": "너무 귀여워요! 근데 왜 머리 위에 있어요?",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dia nggak mau turun dari situ.",
+   "ko": "거기서 안 내려오려고 해요.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Terus, kapan dia mau turun?",
+   "ko": "그럼 언제 내려와요?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kalau dikasih makan, baru turun.",
+   "ko": "밥을 줘야 내려와요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Sekarang dia lagi di mana?",
+   "ko": "지금은 어디 있는데요?",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Masih di kepala saya, nih.",
+   "ko": "아직도 제 머리 위에 있어요.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Lucu, kan?",
+   "ko": "귀엽죠? — 상대의 맞장구를 바라며 물을 때"
+  },
+  {
+   "id": "Lucu banget!",
+   "ko": "너무 귀여워요! — 귀엽거나 웃긴 것을 보고 바로 나오는 말"
+  },
+  {
+   "id": "baru turun",
+   "ko": "그제야 내려와요 — 「baru + 동사」로 '그때서야 ~한다'"
+  }
+ ],
+ "dictation": [
+  3,
+  4,
+  8
+ ],
+ "kick": "프로필 사진만 그런 줄 알았는데, 채팅하는 지금도 고양이가 머리 위에 있다"
+}

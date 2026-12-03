@@ -1,0 +1,85 @@
+{
+ "id": "l1_13",
+ "level": "L1",
+ "part": "근황",
+ "title": "잠이 오는 이야기",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, aku nggak bisa tidur.",
+   "ko": "Dimas, 나 잠이 안 와.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kamu kurang olahraga, mungkin.",
+   "ko": "너 운동이 부족한가 보다.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Mungkin. Udah coba dengar lagu juga.",
+   "ko": "그런가 봐. 노래도 들어 봤는데.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Terus tetap nggak ngantuk?",
+   "ko": "그런데도 안 졸려?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Iya, mataku tetap segar.",
+   "ko": "응, 눈이 여전히 말똥말똥해.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Ya udah, aku cerita soal kerjaanku deh.",
+   "ko": "그럼 내가 회사 얘기 해 줄게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Baru dengar itu, aku langsung ngantuk.",
+   "ko": "그 말 듣자마자 바로 졸리다.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Jahat! Tapi berhasil, kan?",
+   "ko": "너무해! 그래도 통했잖아?",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "nggak bisa tidur",
+   "ko": "잠이 안 와 — 밤에 잠 못 들 때"
+  },
+  {
+   "id": "Ya udah",
+   "ko": "그럼, 알았어 — 다음 제안으로 넘어갈 때"
+  },
+  {
+   "id": "Tapi berhasil, kan?",
+   "ko": "그래도 통했잖아? — 결과는 좋았다고 우길 때"
+  }
+ ],
+ "dictation": [
+  4,
+  6,
+  7
+ ],
+ "kick": "회사 얘기를 해 주겠다는 말만 듣고도 졸음이 쏟아진다"
+}
