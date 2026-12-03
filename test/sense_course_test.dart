@@ -12,6 +12,28 @@ Future<void> settle(WidgetTester t, Finder until) async {
 }
 
 void main() {
+  test('영상 자리: 원고 주소가 먼저, 없으면 회차 id 에서 — 지문을 붙인다', () {
+    expect(ServerLessonVideo.urlFor('L3-talk'), 'https://auth.talkverse.uk/art/video/id/sense_L3.mp4');
+    expect(ServerLessonVideo.urlFor('L3-talk', 'sense_L7'), 'https://auth.talkverse.uk/art/video/id/sense_L7.mp4');
+    expect(ServerLessonVideo.urlFor('L3-talk', 'https://x/y.mp4'), 'https://x/y.mp4');
+    expect(ServerLessonVideo.urlFor('L3-ref'), isNull);
+    expect(ServerLessonVideo.stamped('https://x/y.mp4', 'abcdef0123456789'), 'https://x/y.mp4?v=abcdef012345');
+    expect(ServerLessonVideo.stamped('https://x/y.mp4', ''), 'https://x/y.mp4');
+  });
+
+  test('세션 번호는 원고 차례 — 새 세션을 끼워도 차례대로', () {
+    final d = {
+      'levels': [
+        {'id': 'L1', 'lessons': [{'id': 'L1-talk'}]},
+        {'id': 'L9', 'lessons': [{'id': 'L9-talk'}]},
+        {'id': 'L2', 'lessons': <Map<String, dynamic>>[]},
+        {'id': 'L3', 'lessons': [{'id': 'L3-talk'}]},
+      ]
+    };
+    final lv = (d['levels'] as List).cast<Map<String, dynamic>>();
+    expect([sensePos(d, lv[0]), sensePos(d, lv[1]), sensePos(d, lv[3])], ['S1', 'S2', 'S3']);
+  });
+
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
   for (final w in const [320.0, 900.0]) {

@@ -2,6 +2,17 @@
 
 다음 세션은 `~/talkverse/CHANGES.md` → `VI_STANDARD.md` → 이 파일 → `docs/STATUS.md` 순서로 읽는다. 저장소 `CLAUDE.md` 는 2026-12-03 사용자 지시로 지웠고 새로 만들지 않는다 — 운영 사실은 바로 아래.
 
+## vi 한 주 체크리스트 대조(12-03, `~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`)
+
+넣은 것(12-03): 1-2 세션 번호를 원고 차례로 · 1-8 언어감각 영상을 서버 자리 `video/id/sense_L<n>.mp4`(원고 `video` 가 먼저)에서 찾고 주소에 파일 지문 · 1-3 원고 올리기 도구 대상 폴더를 vi 와 같게(없는 폴더는 지나감).
+이미 있던 것: 1-1 회화 원고 · 1-6 커리큘럼 · 1-7 음성 목록 · 1-9 그림 목록 · 1-10 환불 기준 · 2-10 결제 화면 한 줄 · 2-11 열람 기록(v2 키) · 3-2 언어교류앱 · 3-8·3-9 새 회화(진행 중).
+없는 것(사용자 답을 기다림 — 알림으로 물음):
+- 1-3 절벽 단어·접사 자료는 앱 묶음(csv·json → 기기 DB)에서만 읽음. 서버로 바꾸려면 읽는 길을 고쳐야 함. 종결사·기능어·지도 장소 자료는 인도네시아어 앱에 아예 없음.
+- 1-4·2-12 OPI·OPIc 메뉴(사용자가 넣을지 정함) · 1-5 주제 묶음 표(지금 8개가 코드에 박힘).
+- 2-2 화면 표기 L0~L4(지금 L0A·L0B·L1~L3) · 2-3 L0 과정 12문장 묶음·새 단어·문법 한 장·지도 핀(지금 20문장씩 10일) · 2-4 회화 앞 새 단어 · 2-5 문법 한 장 · 2-6 누적 단어 포함 · 2-7 문장 말하기 건너뛰기 · 2-8 달성률 탭·배지 20개 · 2-9 무료 범위(지금 1단계 전부 무료) · 2-13 부록 · 2-14 글자와 발음 새 화면.
+- 3-1 한국이 드러나는 대사: 공개 회화 3편(r1_travel_a4 · r3_study_a2 · r3_travel_a1), 언어감각 예문 2문장, 옛 이야기 L1 10곳 — 고치면 그 줄 음성도 다시 만들어야 함.
+- 언어감각 영상은 인도네시아어 것이 서버에 아직 없음(자리만 만듦).
+
 ## 운영 사실(옛 CLAUDE.md 에서 옮김, 2026-12-03)
 - **서명**: 폰에 깔린 앱과 같은 키만 쓴다. SHA-1 `9C:C4:BC:93:26:38:BE:43:A3:98:2D:F2:0B:71:C4:75:02:88:47:6B`. **새 키스토어를 만들지 않는다**(서명이 바뀌면 앱을 지워야 하고 학습 기록이 사라짐). 로컬 = `android/key.properties` + `android/app/signing-key.jks`(커밋 금지, 지우거나 덮어쓰지 말 것). 맥미니의 `~/.android/debug.keystore` 는 다른 키라 복사해 쓰지 않는다. Doppler `keys/prd`: `SIGNKEY_TALKVERSE_TR_ANDROID_APP_SIGNING_KEY_JKS`·`SIGNKEY_TALKVERSE_VI_ANDROID_KEY_PROPERTIES`(내용이 같은 파일은 한 이름, 찾기 `SIGNKEY_INDEX`). CI 는 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64` 를 복원해 서명 — 워크플로의 `Restore signing key` 단계와 `build.gradle.kts` release 서명을 바꾸지 않는다. 확인 `apksigner verify --print-certs <apk> | grep SHA-1`.
 - **배포**: `main` 푸시 → GitHub Actions(`.github/workflows/release.yml`)가 서명 APK·`latest.json` 을 `latest` 릴리스에 올림. 빌드 번호 = 워크플로 실행 번호, `pubspec.yaml` 은 `0.1.0+1` 그대로. `**.md` 만 고친 푸시·`[skip ci]` 는 빌드 안 함. 앱 안 「앱 업데이트」가 이 릴리스를 받는다(공개 저장소여야 함).

@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import '../services/script_sync.dart';
 import '../services/usage.dart';
+import 'package:http/http.dart' as http;
 import 'package:video_player/video_player.dart';
 
 import '../core/l10n.dart';
@@ -25,6 +26,12 @@ const _kAsset = 'assets/data/grammar/sense_course.json';
 
 /// 화면 이름 S1~S10(S = Session, VI_STANDARD §2) — 내부 id·page id·영상 주소는 L<n> 그대로.
 String senseLabel(String id) => id.replaceFirst(RegExp(r'^L(?=\d)'), 'S');
+
+/// 화면에 보이는 세션 번호 = 원고에 놓인 차례(1부터). 서버 원고에서 차례를 바꾸거나 새 세션을 끼워도 번호가 차례대로 붙는다(12-03).
+String sensePos(Map<String, dynamic> d, Map<String, dynamic> lv) {
+  final i = SenseCourse.levels(d).indexWhere((e) => e['id'] == lv['id']);
+  return i < 0 ? senseLabel('${lv['id']}') : 'S${i + 1}';
+}
 
 class SenseCourse {
   static Map<String, dynamic>? _cache;
@@ -129,7 +136,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in SenseCourse.levels(d)) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${senseLabel('${lv['id']}')}  ${lv['title']}',
+        child: Text('${sensePos(d, lv)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -261,7 +268,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${senseLabel('${lv['id']}')} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${_data == null ? senseLabel('${lv['id']}') : sensePos(_data!, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
@@ -371,7 +378,9 @@ class _Memorize extends StatelessWidget {
     const koStyle = TextStyle(fontSize: 14, color: AppColors.sumi, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       // 영상이 있는 회차만 칸을 보인다 — 빈 「영상 준비 중」 자리표시는 심사에서 미완성으로 보임(2026-11-22 uk 심사 정리)
-      if (video.isNotEmpty) ...[LessonVideo(url: video), const SizedBox(height: 12)],
+      // 영상 자리 = 원고의 video(서버 파일 이름 「sense_L3」 또는 전체 주소)가 먼저, 없으면 회차 id 에서(sense_L<급>.mp4).
+      // 서버에 올리기만 하면 새 빌드 없이 보이고, 없으면 칸째 숨긴다(심사 2.1 — 빈 자리표시 금지).
+      ServerLessonVideo(key: ValueKey('sense-video-${lesson['id']}-$video'), lessonId: '${lesson['id'] ?? ''}', video: video),
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
@@ -423,6 +432,61 @@ class _Memorize extends StatelessWidget {
         ),
       ],
     ]);
+  }
+}
+
+/// 서버의 정해진 자리(`video/id/sense_L<급>.mp4`)에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
+class ServerLessonVideo extends StatefulWidget {
+  final String lessonId; // 'L3-talk'
+  final String video; // 원고의 video — 서버 파일 이름 또는 전체 주소(비면 id 에서)
+  const ServerLessonVideo({super.key, required this.lessonId, this.video = ''});
+
+  static const root = 'https://auth.talkverse.uk/art/video/id/';
+
+  /// 테스트에서 갈아 끼우는 확인 함수 — 주소를 주면 (있음, 지문).
+  static Future<(bool, String)> Function(String url) probe = _head;
+
+  static Future<(bool, String)> _head(String u) async {
+    // 서버가 영상을 오래 캐시하게 내려 주므로, 물어볼 때는 시각을 붙여 캐시를 피한다.
+    final r = await http.head(Uri.parse('$u?t=${DateTime.now().millisecondsSinceEpoch ~/ 60000}')).timeout(const Duration(seconds: 6));
+    return (r.statusCode == 200, (r.headers['etag'] ?? r.headers['content-length'] ?? '').replaceAll(RegExp(r'[^A-Za-z0-9]'), ''));
+  }
+
+  static String? urlFor(String lessonId, [String video = '']) {
+    if (video.startsWith('http')) return video;
+    if (video.isNotEmpty) return '$root${video.endsWith('.mp4') ? video : '$video.mp4'}';
+    final m = RegExp(r'^L(\d+)-talk$').firstMatch(lessonId);
+    return m == null ? null : '${root}sense_L${m.group(1)}.mp4';
+  }
+
+  /// 재생 주소에 파일 지문을 붙인다 — 영상을 바꿔 올리면 주소가 달라져 옛 영상이 남지 않는다.
+  static String stamped(String url, String tag) => tag.isEmpty ? url : '$url?v=${tag.length > 12 ? tag.substring(0, 12) : tag}';
+
+  @override
+  State<ServerLessonVideo> createState() => _ServerLessonVideoState();
+}
+
+class _ServerLessonVideoState extends State<ServerLessonVideo> {
+  String? _url;
+
+  @override
+  void initState() {
+    super.initState();
+    final base = ServerLessonVideo.urlFor(widget.lessonId, widget.video);
+    if (base == null) return;
+    () async {
+      try {
+        final (ok, tag) = await ServerLessonVideo.probe(base);
+        if (ok && mounted) setState(() => _url = ServerLessonVideo.stamped(base, tag));
+      } catch (_) {}
+    }();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final url = _url;
+    if (url == null) return const SizedBox.shrink();
+    return Padding(padding: const EdgeInsets.only(bottom: 12), child: LessonVideo(url: url));
   }
 }
 
