@@ -1,5 +1,5 @@
 ## 세션 닫음(12-03 밤, 허브 전달) — 다음 세션이 할 일
-1. **서버 원고**: 사용자 허락(「서버 당연히 올려야지」)으로 `python3 tools/script_publish.py --publish` 를 돌렸다(바뀜 78 · 새로 147: 새 회화 126편, 무료 표시, 글쓴이 표시, 화면 문구 묶음 20개, 영어 뜻풀이). 끝났는지는 `git log -1 -- assets/data/script_rev.json` 과 `curl -s https://auth.talkverse.uk/art/script/id/index.json | head -c 200` 의 rev 로 확인 — rev 13 이 아니면 다시 돌리고 `assets/data/script_rev.json` 을 커밋한다. 이 허락은 이 한 번 것 — 다음에 올릴 때는 다시 묻는다.
+1. **서버 원고**: 사용자 허락(「서버 당연히 올려야지」)으로 `python3 tools/script_publish.py --publish` 를 돌렸다(바뀜 78 · 새로 147: 새 회화 126편, 무료 표시, 글쓴이 표시, 화면 문구 묶음 20개, 영어 뜻풀이). 끝났는지는 `git log -1 -- assets/data/script_rev.json` 과 `curl -s https://auth.talkverse.uk/art/script/id/index.json | head -c 200` 의 rev 로 확인 — → **끝남: 서버 rev 13, 커밋함.** 이 허락은 이 한 번 것 — 다음에 올릴 때는 다시 묻는다.
 2. **화면 문구 다시 옮기기**(멈춤 중): en · ja 끝, 나머지 18개 언어는 Fable 한도(12-08 09:00)가 풀리고 사용자가 다시 시작하라고 하면 zh-Hant · es 부터(아래 「화면 문구 전부 다시 옮기기」).
 3. **음성**: 새 회화 1,492줄 × 남·여는 `~/talkverse/train/moss_pending/id.tsv` 에 표시만. 사용자가 말하면 uk 가 한 번에 돌린다.
 4. 뜻풀이 번역 나머지 19개 언어(나중에 Sonnet), 새 회화 장면 그림·커리큘럼 단계 넣기, 사용자에게 물어 둔 것(L0 과정 다시 만들기 · 새 화면들 · 한국이 드러나는 대사 · 옛 이야기 무료 여부 · iOS)은 아래 기록 참고.
