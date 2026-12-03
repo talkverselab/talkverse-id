@@ -1,6 +1,17 @@
 # HANDOFF — talkverse-id (인도네시아어유니버스) · 2026-11-09
 
-다음 세션은 이 파일 → `CLAUDE.md` → `docs/STATUS.md` 순서로 읽는다. 빌드·서명 규칙은 CLAUDE.md §1·§2(새 키스토어 금지, CI APK 만 Zealot).
+다음 세션은 `~/talkverse/CHANGES.md` → `VI_STANDARD.md` → 이 파일 → `docs/STATUS.md` 순서로 읽는다. 저장소 `CLAUDE.md` 는 2026-12-03 사용자 지시로 지웠고 새로 만들지 않는다 — 운영 사실은 바로 아래.
+
+## 운영 사실(옛 CLAUDE.md 에서 옮김, 2026-12-03)
+- **서명**: 폰에 깔린 앱과 같은 키만 쓴다. SHA-1 `9C:C4:BC:93:26:38:BE:43:A3:98:2D:F2:0B:71:C4:75:02:88:47:6B`. **새 키스토어를 만들지 않는다**(서명이 바뀌면 앱을 지워야 하고 학습 기록이 사라짐). 로컬 = `android/key.properties` + `android/app/signing-key.jks`(커밋 금지, 지우거나 덮어쓰지 말 것). 맥미니의 `~/.android/debug.keystore` 는 다른 키라 복사해 쓰지 않는다. Doppler `keys/prd`: `SIGNKEY_TALKVERSE_TR_ANDROID_APP_SIGNING_KEY_JKS`·`SIGNKEY_TALKVERSE_VI_ANDROID_KEY_PROPERTIES`(내용이 같은 파일은 한 이름, 찾기 `SIGNKEY_INDEX`). CI 는 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64` 를 복원해 서명 — 워크플로의 `Restore signing key` 단계와 `build.gradle.kts` release 서명을 바꾸지 않는다. 확인 `apksigner verify --print-certs <apk> | grep SHA-1`.
+- **배포**: `main` 푸시 → GitHub Actions(`.github/workflows/release.yml`)가 서명 APK·`latest.json` 을 `latest` 릴리스에 올림. 빌드 번호 = 워크플로 실행 번호, `pubspec.yaml` 은 `0.1.0+1` 그대로. `**.md` 만 고친 푸시·`[skip ci]` 는 빌드 안 함. 앱 안 「앱 업데이트」가 이 릴리스를 받는다(공개 저장소여야 함).
+- **Zealot**: 앱이름 **인도네시아어유니버스**(고정). CI APK 만 올린다 — `gh run watch -R talkverselab/talkverse-id <run id>` → `bash tools/zealot_push.sh "<변경 한 줄>"`. 로컬 빌드는 올리지 않는다. PC 백업도 같은 APK(`pc:D:/OneDrive/app project/talkverse-id/talkverse-id-latest.apk` + `BUILD.txt`).
+- **폰에 케이블로 설치**: `adb -s <기기> install --user 0 -r <apk>` — `--user 0` 을 빼면 듀얼 메신저 프로필에도 깔려 아이콘이 둘이 된다.
+- **iOS**: `bash tools/ios_release.sh`(번들 ID `com.talkverse.indoUniverse`, 팀 `QP8QRMA9CC`, 빌드 번호 = KST `yymmddHHMM`). 지금 단독 iOS 빌드는 멈춤.
+- **아이콘**: `~/.venvs/img/bin/python tools/make_icon.py ID`. `flutter_launcher_icons` 는 쓰지 않는다.
+- **로그인·결제**: client_id `id`, 딥링크 `talkverse.id://auth`, 이용권 lang `id`(상품 iOS `com.talkverse.indoUniverse.lifetime` / Android `lang_id`). 안내서 `~/talkverse/TALKVERSE_ID_APP_GUIDE.md`. `flutter_secure_storage` 는 10.x 유지.
+- **서버 원고**: `python3 tools/script_publish.py --publish`(R2 `script/id`, rev 를 올림).
+- **공개 저장소**: 자막·말뭉치 제공처, 책 이름·쪽수, 드라마·영화 제목, 저작권 있는 원문을 코드·에셋·문서·파일명·화면 문구 어디에도 남기지 않는다. 문장은 자체 제작, 통계만 쓴다.
 
 ## 2026-12-03 — L0 200문장 녹음 끝
 - `PREFIX=l0_ TTS_TRIES=2 zsh tools/tts/dawn_id.sh`(편 `l0_day01`~`10`, 편은 `python3 tools/tts/l0_ep.py` 로 만듦). 남·여 400줄 전부 서버에 올림, 군말로 뺀 줄 0.
@@ -12,7 +23,6 @@
 - 잠금: OPI 메뉴는 권한 응답의 exam 값이 있어야 열림. 열람 목록에서 OPI 화면은 tier exam.
 - **넣을지·언제 넣을지는 사용자가 id 창에서 정한다 — 그 전에는 만들지 않는다.** 넣게 되면 uk 에 한 줄.
 - 음성학 자료(문법 세션): `~/talkverse/grammar-anim/phon/`(읽기만). 인도네시아어 음소 목록은 검수 전.
-- 저장소 CLAUDE.md 파일째 삭제(uk 전달): 사용자가 id 창에서 확인하면 실행. 아직 지우지 않음.
 
 ## 지금 배포된 것
 - 아래 「마지막 배포」 참고. 매번 **Zealot + TestFlight 를 함께** 올리고 둘 다 보고(사용자 지시 2026-11-07).
