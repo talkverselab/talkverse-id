@@ -7,7 +7,7 @@
 - **무료 범위**: 회화는 편 파일의 `"free": true` 만 본다(`dialogueLocked`, lib/widgets/lock.dart). 목록 = `data/review/free_episodes_id.json`(왕초보 14편 전부 · L1 30편 중 15편 · L2 5 · L3 5 · L4 1편뿐이라 1) → `python3 tools/free_mark_id.py` 로 편 파일에 표시. 옛 이야기(L1 묶음)와 커리큘럼 1단계는 그대로 무료 — uk 에 물어 둠. 화면 목록 100개 = 무료 60 · 유료 40(`tool/usage_catalog.json`).
 - **서버 원고에는 아직 안 올렸다**: `python3 tools/script_publish.py --publish` 가 세션 권한에서 막힘 → 사용자가 실행하거나 허락해야 함. 그 전까지 무료 표시는 새 빌드 묶음에만 있고, 옛 빌드는 옛 규칙(1단계 전부 무료)대로다. 올린 뒤 `assets/data/script_rev.json` 을 커밋할 것.
 - **L0 통합**: 화면 표기 L0·L1·L2·L3(절벽 단어 단추·앱 소개 구간표·학습 메뉴). 내부 키 R1~R5 와 기록은 그대로(R1·R2 = L0). 앱 구간 경계(139·249·523·2000)는 옛 계산 그대로이고 L4 는 앱에 아직 없음 — 새 경계(128·390·875·1,062·1,330)로 바꾸는 일은 단원·기록이 걸려 따로.
-- 남음: 진행률 아티팩트·`tools/freq/cliff_report_id.py`·`tools/review/progress_id.py` 의 L0A·L0B 표기.
+- 진행률 아티팩트는 L0 하나로 다시 게시함(12-03). 남음: `tools/freq/cliff_report_id.py` 안쪽 이름(NAMES)과 절벽 페이지 틀 — 진행률 도구가 앞 두 줄을 합쳐 보이므로 화면에는 안 나옴.
 
 ## vi 한 주 체크리스트 대조(12-03, `~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`)
 
