@@ -13,6 +13,12 @@
 - **서버 원고**: `python3 tools/script_publish.py --publish`(R2 `script/id`, rev 를 올림).
 - **공개 저장소**: 자막·말뭉치 제공처, 책 이름·쪽수, 드라마·영화 제목, 저작권 있는 원문을 코드·에셋·문서·파일명·화면 문구 어디에도 남기지 않는다. 문장은 자체 제작, 통계만 쓴다.
 
+## 2026-12-03 — 회화 프롬프트를 섀도잉 기준으로 처음부터 새로 씀
+- 전자책 세션 전달(사용자 지시): 섀도잉 학습서의 구성·방식(듣기 → 읽기 → 보며 따라 말하기 → 안 보고 따라 말하기 → 녹음)을 기준으로 대화 프롬프트를 새로 쓴다. 옛 프롬프트는 지움. 책 본문은 싣지 않는다(참고 자료 위치는 세션 메모리).
+- 새 것: `tools/dialogue/prompt_rules_id.md`(방 규칙) · `tools/dialogue/episodes_id.json`(110편: L1 40 · L2 30 · L3 40) · `tools/dialogue/make_prompts_id.py` → `data/review/prompts/<편id>.md` · `data/freq/level_words_id.json`. 설명 `docs/DIALOGUE.md` §9.
+- 지운 것: `tools/grok_rewrite_id.py`, `tools/grok/rewrite_grok_id.md`, `tools/grok/rewrite_run.sh`, `data/review/rewrite/*_prompt.md`, `data/review/grok/skel/`. 받은 답(`*_grok.md`, `grok/out/`)은 옛 편 기록이라 남김.
+- **아직 안 한 것**: 프롬프트를 보내 회화를 쓰는 일(Grok 정지 중 — 사용자가 풀 때), 보내는 도구(`tools/grok/grok_text.py` 로 새로 짬), 답을 편 JSON 으로 넣는 도구, 앱의 섀도잉 화면. 상황 110개와 규칙은 이 세션 초안 — 사용자 리뷰 전.
+
 ## 2026-12-03 — 출시국 43개국 — `~/talkverse/LAUNCH_COUNTRIES.md`
 - uk 전달(사용자 12-02 확정): 첫 출시는 한국 1개국, 중국 본토 제외, 스토어 등록 때 이 43개국만, 인도는 현지 가격. 스토어 설명문·등록 문서의 나라는 이 목록대로.
 - 인도네시아어에 걸리는 점: 인도네시아가 출시국에 들어 있음(동남아 11) — 다만 이 앱은 한국어 화자가 인도네시아어를 배우는 앱이라 첫 출시(한국)가 본 시장. 말레이시아·싱가포르·브루나이·동티모르도 목록에 있음.

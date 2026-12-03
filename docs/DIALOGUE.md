@@ -95,6 +95,13 @@
 - neutral 만 쓰지 않는다 — 대사 맥락으로 정한다. 작성 기준은 `data/tts/PLAN_GUIDE.md`.
 - 이미 쓴 편은 고치지 않고, 음성 작업 때 `data/tts/plan/<편id>.json` 으로 정한다.
 
+## 9. 새 회화 = 섀도잉용 (2026-12-03, 프롬프트를 처음부터 새로 씀)
+
+- 새 회화(L1~L3)는 **듣기 → 읽기(뜻·핵심 표현) → 글 보며 따라 말하기 → 글 없이 따라 말하기 → 녹음해 견주기**로 되풀이하는 섀도잉 글로 쓴다. 한 줄은 한 호흡, 지문·이모지 없음, 편마다 핵심 표현과 받아쓰기 줄.
+- 방 규칙 `tools/dialogue/prompt_rules_id.md`(한 번만 보냄) · 편 목록 `tools/dialogue/episodes_id.json`(L1 40 · L2 30 · L3 40, 상황 한 줄) · 편별 요청문 `python3 tools/dialogue/make_prompts_id.py` → `data/review/prompts/<편id>.md`.
+- 넣을 낱말은 `data/freq/level_words_id.json`(확정 절벽구간 L1~L3) 가운데 아직 새 회화에 안 나온 것을 남은 편에 나눠 준다. 10편쯤 쓸 때마다 다시 돌린다.
+- 옛 재작성 프롬프트(§7 의 `grok_rewrite_id.py`·`tools/grok/rewrite_grok_id.md`·뼈대)는 지웠다. §6·§7 의 톤·비율 기준은 옛 편 기록이고, 새 편은 위 규칙 파일이 기준이다.
+
 ## 원고 서버 받기(2026-11-18, 일본어앱 빌드 113·114 와 같은 구조)
 
 - 규격 = 일본어앱 `docs/CONTENT_SYNC.md` §6. 서버 R2 `talkverse-art` `script/id/…`, 앱이 읽는 주소 `https://auth.talkverse.uk/art/script/id/index.json`·`…/<경로>?v=<sha>`.
