@@ -62,6 +62,7 @@ flutter:
     - assets/data/version.json
     - assets/data/script_rev.json
     - assets/data/i18n/
+    - assets/data/i18n_content/
     - assets/curriculum_id.json
     - assets/data/dialogues/id/_meta.json
     - assets/data/dialogues/id/L1.json

@@ -31,7 +31,7 @@ PREFIX = 'script/id'
 def current():
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + [str(DATA / 'dialogues/id/L1.json'), str(DATA / 'grammar/sense_course.json')] + sorted(
         # 서버로 바꿀 수 있는 자료 폴더(vi 와 같은 목록, 12-03) — 폴더가 아직 없으면 그냥 지나간다. affixes 는 앱이 묶음에서만 읽어 뺀다.
-        p for d in ('particles', 'functionwords', 'cliff', 'sentences', 'opi', 'i18n') for p in glob.glob(str(DATA / d / '**/*.json'), recursive=True)) + [
+        p for d in ('particles', 'functionwords', 'cliff', 'sentences', 'opi', 'i18n', 'i18n_content') for p in glob.glob(str(DATA / d / '**/*.json'), recursive=True)) + [
         str(p) for p in [DATA / 'map_places.json'] if p.exists()]
     out = {}
     for p in paths:

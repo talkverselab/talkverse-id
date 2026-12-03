@@ -1,0 +1,805 @@
+[
+{
+"ko": "고치는 곳 = tools/freq/l0_build_id.py"
+},
+{
+"ko": "잘 지내요?",
+"id": "Apa kabar?"
+},
+{
+"ko": "잘 지내요, 고마워요. 당신은요?",
+"id": "Baik, terima kasih. Kamu bagaimana?"
+},
+{
+"ko": "안녕하세요(아침), 선생님.",
+"id": "Selamat pagi, Pak."
+},
+{
+"ko": "안녕하세요(밤), 아주머니.",
+"id": "Selamat malam, Bu."
+},
+{
+"ko": "또 봐요.",
+"id": "Sampai jumpa lagi, ya."
+},
+{
+"ko": "이따 봐요!",
+"id": "Sampai nanti!"
+},
+{
+"ko": "조심히 가요.",
+"id": "Hati-hati di jalan, ya."
+},
+{
+"ko": "밥 먹었어요?",
+"id": "Sudah makan belum?"
+},
+{
+"ko": "네, 아까 집에서 먹었어요.",
+"id": "Sudah, tadi di rumah."
+},
+{
+"ko": "아직요, 이따가요.",
+"id": "Belum, nanti saja."
+},
+{
+"ko": "어디 가요?",
+"id": "Mau ke mana?"
+},
+{
+"ko": "어디서 오는 길이에요?",
+"id": "Dari mana?"
+},
+{
+"ko": "뭐 하고 있어요?",
+"id": "Lagi apa?"
+},
+{
+"ko": "안녕, 오랜만이야!",
+"id": "Hai, lama tidak bertemu!"
+},
+{
+"ko": "자, 일단 안으로 들어와요.",
+"id": "Ayo masuk ke dalam dulu."
+},
+{
+"ko": "나 먼저 갈게요.",
+"id": "Aku pergi dulu, ya."
+},
+{
+"ko": "저 먼저 들어가 보겠습니다, 아주머니.",
+"id": "Saya pulang dulu, Bu."
+},
+{
+"ko": "내일 봐, 얘들아!",
+"id": "Sampai besok, teman-teman!"
+},
+{
+"ko": "이름이 뭐예요?",
+"id": "Siapa namamu?"
+},
+{
+"ko": "이쪽은 제 친구예요.",
+"id": "Ini teman saya."
+},
+{
+"ko": "정말 고맙습니다.",
+"id": "Terima kasih banyak."
+},
+{
+"ko": "고마워.",
+"id": "Makasih, ya."
+},
+{
+"ko": "천만에요.",
+"id": "Sama-sama."
+},
+{
+"ko": "죄송해요, 제가 늦었어요.",
+"id": "Maaf, saya terlambat."
+},
+{
+"ko": "미안, 나는 몰랐어.",
+"id": "Maaf, aku tidak tahu."
+},
+{
+"ko": "나 용서해 줘.",
+"id": "Maafin aku, ya."
+},
+{
+"ko": "괜찮아요.",
+"id": "Tidak apa-apa."
+},
+{
+"ko": "괜찮아, 정말.",
+"id": "Nggak apa-apa, kok."
+},
+{
+"ko": "네 잘못이 아니야.",
+"id": "Bukan salahmu."
+},
+{
+"ko": "죄송한데 한 번만 더 말해 줄래요?",
+"id": "Maaf, bisa bilang sekali lagi?"
+},
+{
+"ko": "와 줘서 고마워요.",
+"id": "Terima kasih sudah mau datang."
+},
+{
+"ko": "부디 저를 용서해 주세요.",
+"id": "Tolong maafkan saya."
+},
+{
+"ko": "잘못한 건 나야, 네가 아니야.",
+"id": "Aku yang salah, bukan kamu."
+},
+{
+"ko": "마음에 두지 마요.",
+"id": "Jangan dipikirkan."
+},
+{
+"ko": "너 정말 착하다.",
+"id": "Kamu baik sekali."
+},
+{
+"ko": "미안, 아까 밥 먹는 중이었어.",
+"id": "Maaf ya, tadi aku lagi makan."
+},
+{
+"ko": "모든 것에 감사해요.",
+"id": "Terima kasih untuk semuanya."
+},
+{
+"ko": "괜찮아, 우리 아직 시간 많아.",
+"id": "Tak apa, kita masih punya banyak waktu."
+},
+{
+"ko": "정말 아쉽네요.",
+"id": "Sayang sekali, ya."
+},
+{
+"ko": "괜찮습니다, 고마워요.",
+"id": "Tidak usah, terima kasih."
+},
+{
+"ko": "응, 맞아.",
+"id": "Iya, benar."
+},
+{
+"ko": "네, 알아요.",
+"id": "Ya, saya tahu."
+},
+{
+"ko": "아니요, 그게 아니에요.",
+"id": "Tidak, bukan itu."
+},
+{
+"ko": "아니, 싫어.",
+"id": "Enggak, ah."
+},
+{
+"ko": "몰라.",
+"id": "Gak tahu."
+},
+{
+"ko": "나는 아무것도 몰라.",
+"id": "Aku nggak tahu apa-apa."
+},
+{
+"ko": "정말 그렇긴 해.",
+"id": "Memang benar, sih."
+},
+{
+"ko": "내가 말했잖아.",
+"id": "Kan sudah aku bilang."
+},
+{
+"ko": "그렇군요.",
+"id": "Jadi begitu."
+},
+{
+"ko": "똑같아요.",
+"id": "Sama saja."
+},
+{
+"ko": "그럴 수도 있죠.",
+"id": "Mungkin saja."
+},
+{
+"ko": "됐어, 됐어.",
+"id": "Sudah, sudah."
+},
+{
+"ko": "그럼 됐어요.",
+"id": "Ya sudah, kalau begitu."
+},
+{
+"ko": "분명히 할 수 있어.",
+"id": "Pasti bisa."
+},
+{
+"ko": "아직 몰라, 나중에 알려 줄게.",
+"id": "Belum tahu, nanti aku kasih tahu."
+},
+{
+"ko": "바로 그거야!",
+"id": "Itu dia!"
+},
+{
+"ko": "내 말은 그게 아니야.",
+"id": "Bukan begitu maksudku."
+},
+{
+"ko": "설마?",
+"id": "Masa, sih?"
+},
+{
+"ko": "좋아, 네 마음대로 해.",
+"id": "Oke, terserah kamu saja."
+},
+{
+"ko": "나도.",
+"id": "Aku juga."
+},
+{
+"ko": "이게 뭐예요?",
+"id": "Ini apa?"
+},
+{
+"ko": "저 사람은 누구예요?",
+"id": "Itu siapa?"
+},
+{
+"ko": "무슨 일이에요?",
+"id": "Ada apa?"
+},
+{
+"ko": "왜 아까부터 말 안 했어?",
+"id": "Kenapa kamu tidak bilang dari tadi?"
+},
+{
+"ko": "너 지금 어디야?",
+"id": "Kamu di mana sekarang?"
+},
+{
+"ko": "집이 어디예요?",
+"id": "Rumahmu di mana?"
+},
+{
+"ko": "뭐 먹고 싶어?",
+"id": "Kamu mau makan apa?"
+},
+{
+"ko": "이거 누구 거예요?",
+"id": "Ini punya siapa?"
+},
+{
+"ko": "우리 지금 가는 게 어때요?",
+"id": "Bagaimana kalau kita pergi sekarang?"
+},
+{
+"ko": "너 벌써 알고 있었어?",
+"id": "Kamu sudah tahu belum?"
+},
+{
+"ko": "제가 도와드릴 일이 있을까요?",
+"id": "Ada yang bisa saya bantu?"
+},
+{
+"ko": "너희 어디 가?",
+"id": "Kalian mau ke mana?"
+},
+{
+"ko": "저 사람들은 누구예요?",
+"id": "Mereka itu siapa?"
+},
+{
+"ko": "너 뭘 보고 있어?",
+"id": "Kau melihat apa?"
+},
+{
+"ko": "너 대체 어디야?",
+"id": "Lo lagi di mana, sih?"
+},
+{
+"ko": "왜 아직 안 들어갔어?",
+"id": "Kenapa belum pulang?"
+},
+{
+"ko": "어느 거요?",
+"id": "Yang mana?"
+},
+{
+"ko": "몇 명이에요?",
+"id": "Ada berapa orang?"
+},
+{
+"ko": "여기 와 본 적 있어?",
+"id": "Kamu pernah ke sini?"
+},
+{
+"ko": "맞아요, 아니에요?",
+"id": "Benar tidak?"
+},
+{
+"ko": "저 좀 도와주세요.",
+"id": "Tolong bantu saya."
+},
+{
+"ko": "나 좀 도와줘.",
+"id": "Bantuin aku dong."
+},
+{
+"ko": "부탁 좀 할게요.",
+"id": "Aku mau minta tolong."
+},
+{
+"ko": "이리 줘, 내가 도울게.",
+"id": "Sini, aku bantu."
+},
+{
+"ko": "우리 밥 먹자!",
+"id": "Ayo kita makan!"
+},
+{
+"ko": "자, 우리 지금 가자.",
+"id": "Ayo, kita pergi sekarang."
+},
+{
+"ko": "잠깐만 기다려 줘.",
+"id": "Tunggu sebentar, ya."
+},
+{
+"ko": "밥 먹는 거 잊지 마.",
+"id": "Jangan lupa makan."
+},
+{
+"ko": "아무 데도 가지 마.",
+"id": "Jangan ke mana-mana, ya."
+},
+{
+"ko": "아무한테도 말하지 마.",
+"id": "Jangan bilang siapa-siapa."
+},
+{
+"ko": "이것 먼저 봐.",
+"id": "Lihat ini dulu."
+},
+{
+"ko": "먼저 드세요.",
+"id": "Makanlah dulu."
+},
+{
+"ko": "도착하면 나한테 알려 줘.",
+"id": "Kasih tahu aku kalau sudah sampai."
+},
+{
+"ko": "이것 좀 잠깐 봐 줄 수 있어요?",
+"id": "Bisa tolong lihat ini sebentar?"
+},
+{
+"ko": "앉으세요, 선생님.",
+"id": "Silakan duduk, Pak."
+},
+{
+"ko": "나 너 따라갈게.",
+"id": "Aku ikut kamu, ya."
+},
+{
+"ko": "됐어, 더 생각하지 마.",
+"id": "Sudah, jangan dipikirin lagi."
+},
+{
+"ko": "너 많이 먹어야 해.",
+"id": "Kamu harus makan yang banyak."
+},
+{
+"ko": "이리 와, 봐!",
+"id": "Sini, lihat!"
+},
+{
+"ko": "이것 좀 어머니께 드려 줘.",
+"id": "Tolong kasih ini ke ibu."
+},
+{
+"ko": "사랑해.",
+"id": "Aku sayang kamu."
+},
+{
+"ko": "저는 외국인이에요.",
+"id": "Saya orang asing."
+},
+{
+"ko": "저는 아직 인도네시아어를 못해요.",
+"id": "Saya belum bisa bahasa Indonesia."
+},
+{
+"ko": "나 아직 집이야.",
+"id": "Aku masih di rumah."
+},
+{
+"ko": "나 가는 길이야.",
+"id": "Gue lagi di jalan."
+},
+{
+"ko": "나 혼자 집에 갈래.",
+"id": "Aku mau pulang sendiri."
+},
+{
+"ko": "나 아까부터 여기 있었어.",
+"id": "Aku sudah di sini dari tadi."
+},
+{
+"ko": "저는 아이가 둘 있어요.",
+"id": "Saya punya dua anak."
+},
+{
+"ko": "여기가 우리 집이야.",
+"id": "Ini rumahku."
+},
+{
+"ko": "나랑 그 애는 오래된 친구야.",
+"id": "Aku dan dia sudah lama berteman."
+},
+{
+"ko": "저희는 외국에서 왔어요.",
+"id": "Kami dari luar negeri."
+},
+{
+"ko": "우리 똑같네.",
+"id": "Kita sama, ya."
+},
+{
+"ko": "네가 할 수 있다는 거 알아.",
+"id": "Aku tahu kamu bisa."
+},
+{
+"ko": "나 거기 아직 가 본 적 없어.",
+"id": "Aku belum pernah ke sana."
+},
+{
+"ko": "저는 여기서 일해요.",
+"id": "Saya bekerja di sini."
+},
+{
+"ko": "나 친구 기다리는 중이야.",
+"id": "Aku lagi nunggu teman."
+},
+{
+"ko": "나는 이게 더 좋아.",
+"id": "Aku lebih suka yang ini."
+},
+{
+"ko": "그 사람은 사람이 좋아.",
+"id": "Dia orangnya baik."
+},
+{
+"ko": "나 지금 가야 해.",
+"id": "Aku harus pergi sekarang."
+},
+{
+"ko": "너는 나에 대해 아무것도 몰라.",
+"id": "Kau tak tahu apa-apa tentang aku."
+},
+{
+"ko": "어머니 들어오셨어요?",
+"id": "Ibu sudah pulang?"
+},
+{
+"ko": "아버지 어머니 집에 계세요?",
+"id": "Bapak dan ibu ada di rumah?"
+},
+{
+"ko": "어머니는 집에서 요리 중이세요.",
+"id": "Ibu lagi masak di rumah."
+},
+{
+"ko": "아이들은 다 밥 먹었어요.",
+"id": "Anak-anak sudah makan semua."
+},
+{
+"ko": "형(오빠), 이것 좀 봐 줘요.",
+"id": "Mas, tolong lihat ini."
+},
+{
+"ko": "그 집은 아이가 벌써 둘이에요.",
+"id": "Anaknya sudah dua."
+},
+{
+"ko": "그들은 제 친구들이에요.",
+"id": "Mereka teman-teman saya."
+},
+{
+"ko": "여기 사람이 많네요.",
+"id": "Banyak orang di sini."
+},
+{
+"ko": "모든 사람이 이미 알아요.",
+"id": "Semua orang sudah tahu."
+},
+{
+"ko": "그분은 저에게 어머니 같은 분이에요.",
+"id": "Dia sudah seperti ibu bagi saya."
+},
+{
+"ko": "그 사람은 여기 사람이 아니에요.",
+"id": "Dia bukan orang sini."
+},
+{
+"ko": "어머니가 우리 지금 집에 가야 한대.",
+"id": "Kata ibu, kita harus pulang sekarang."
+},
+{
+"ko": "선생님, 이 아이가 제 아이예요.",
+"id": "Pak, ini anak saya."
+},
+{
+"ko": "아주머니, 드릴 말씀이 있어요.",
+"id": "Bu, saya mau bilang sesuatu."
+},
+{
+"ko": "아까 그 친구는 누구야?",
+"id": "Temanmu yang tadi itu siapa?"
+},
+{
+"ko": "저희 아버지는 아직 일하세요.",
+"id": "Ayah saya masih bekerja."
+},
+{
+"ko": "그 애가 첫째예요.",
+"id": "Dia anak pertama."
+},
+{
+"ko": "너희 둘은 똑같아.",
+"id": "Kalian berdua sama saja."
+},
+{
+"ko": "그 애 어머니는 나한테 정말 잘해 주셔.",
+"id": "Ibunya baik sekali sama aku."
+},
+{
+"ko": "그 사람은 벌써 애인이 있어.",
+"id": "Dia sudah punya pacar."
+},
+{
+"ko": "이걸로 하나 주세요.",
+"id": "Aku mau yang ini satu."
+},
+{
+"ko": "이거 얼마예요?",
+"id": "Ini berapa?"
+},
+{
+"ko": "더 싼 거 있어요?",
+"id": "Ada yang lebih murah?"
+},
+{
+"ko": "음식이 정말 맛있어요.",
+"id": "Makanannya enak sekali."
+},
+{
+"ko": "여기서 드세요, 포장하세요?",
+"id": "Mau makan di sini atau dibungkus?"
+},
+{
+"ko": "여기서 먹을게요.",
+"id": "Makan di sini aja."
+},
+{
+"ko": "두 개 사고 싶어요.",
+"id": "Saya mau membeli dua."
+},
+{
+"ko": "안 맵게 해 주세요.",
+"id": "Jangan pedas, ya."
+},
+{
+"ko": "나 방금 밥 먹었어.",
+"id": "Aku baru saja makan."
+},
+{
+"ko": "음료는 뭘로 하시겠어요?",
+"id": "Minumannya apa?"
+},
+{
+"ko": "하나 더 주세요.(젊은 여자 직원에게)",
+"id": "Satu lagi, Mbak."
+},
+{
+"ko": "이건 네 거야.",
+"id": "Ini untuk kamu."
+},
+{
+"ko": "우리 오늘 저녁에 뭐 먹어?",
+"id": "Kita makan apa nanti malam?"
+},
+{
+"ko": "내가 밥 해 줄게.",
+"id": "Aku buatkan makanan, ya."
+},
+{
+"ko": "카드로 계산해도 돼요?",
+"id": "Boleh bayar pakai kartu?"
+},
+{
+"ko": "다른 건 없어요?",
+"id": "Tidak ada yang lain?"
+},
+{
+"ko": "다 됐어요, 그게 전부예요.",
+"id": "Sudah semua, itu saja."
+},
+{
+"ko": "사는 사람이 정말 많네요.",
+"id": "Pembelinya banyak sekali."
+},
+{
+"ko": "나 맛있는 음식 찾는 중이야.",
+"id": "Aku lagi nyari makanan yang enak."
+},
+{
+"ko": "이건 뭘로 만든 거예요?",
+"id": "Ini dibuat dari apa?"
+},
+{
+"ko": "오늘은 그냥 집에 있어.",
+"id": "Hari ini aku di rumah saja."
+},
+{
+"ko": "나중에, 나 지금 바빠.",
+"id": "Nanti saja, aku lagi sibuk."
+},
+{
+"ko": "예전에 나 여기 살았어.",
+"id": "Dulu aku tinggal di sini."
+},
+{
+"ko": "여기서 너희 집까지 멀어?",
+"id": "Dari sini ke rumahmu jauh tidak?"
+},
+{
+"ko": "나 집에 도착했어.",
+"id": "Aku sudah sampai di rumah."
+},
+{
+"ko": "여기서 그냥 쭉 가면 돼요.",
+"id": "Kita terus saja dari sini."
+},
+{
+"ko": "너 언제까지 여기 있어?",
+"id": "Sampai kapan kamu di sini?"
+},
+{
+"ko": "나 내일까지는 여기 있어.",
+"id": "Aku masih ada di sini sampai besok."
+},
+{
+"ko": "아까 그 사람 여기 있었어요.",
+"id": "Tadi dia ada di sini."
+},
+{
+"ko": "정말 오래됐어요.",
+"id": "Sudah lama sekali."
+},
+{
+"ko": "이번이 두 번째예요.",
+"id": "Ini yang kedua kalinya."
+},
+{
+"ko": "예전부터 지금까지 여전히 똑같아요.",
+"id": "Dari dulu sampai sekarang masih sama."
+},
+{
+"ko": "갈 길이 아직 멀어요.",
+"id": "Perjalanannya masih jauh."
+},
+{
+"ko": "조금만 더 가면 도착해요.",
+"id": "Sebentar lagi sampai."
+},
+{
+"ko": "거기 한 번 더 가고 싶어.",
+"id": "Aku ingin ke sana sekali lagi."
+},
+{
+"ko": "그래서, 너는 뭐라고 했어?",
+"id": "Terus, kamu bilang apa?"
+},
+{
+"ko": "그다음에 우리 집에 가자.",
+"id": "Setelah itu kita pulang."
+},
+{
+"ko": "도착하면 말해 줘.",
+"id": "Kalau sudah sampai, bilang, ya."
+},
+{
+"ko": "딱 한 번만 더.",
+"id": "Cuma satu kali lagi saja."
+},
+{
+"ko": "어젯밤에 나 잠을 못 잤어.",
+"id": "Tadi malam aku tidak bisa tidur."
+},
+{
+"ko": "나는 싫어.",
+"id": "Aku tidak mau."
+},
+{
+"ko": "나는 못 해.",
+"id": "Aku tidak bisa."
+},
+{
+"ko": "뭘 해야 할지 아직 모르겠어.",
+"id": "Aku belum tahu harus melakukan apa."
+},
+{
+"ko": "나도 그렇게 생각해.",
+"id": "Aku pikir juga begitu."
+},
+{
+"ko": "그래서 내가 하지 말라고 했잖아.",
+"id": "Karena itu aku bilang jangan."
+},
+{
+"ko": "하지만 난 아직 그 사람을 사랑해.",
+"id": "Tapi aku masih sayang sama dia."
+},
+{
+"ko": "네가 원하면 나도 좋아.",
+"id": "Kalau kamu mau, aku juga mau."
+},
+{
+"ko": "나는 항상 네 곁에 있을게.",
+"id": "Aku akan selalu ada untukmu."
+},
+{
+"ko": "결국엔 다 잘될 거야.",
+"id": "Pada akhirnya semua akan baik-baik saja."
+},
+{
+"ko": "말도 안 돼!",
+"id": "Yang benar saja!"
+},
+{
+"ko": "너를 만나게 돼서 정말 기뻐.",
+"id": "Aku senang sekali bisa bertemu dengan kamu."
+},
+{
+"ko": "그건 네가 상관할 일이 아니야.",
+"id": "Itu bukan urusanmu."
+},
+{
+"ko": "됐어, 생각할 필요 없어.",
+"id": "Udah, nggak usah dipikirin."
+},
+{
+"ko": "난 알고 싶지 않아.",
+"id": "Gue gak mau tahu."
+},
+{
+"ko": "너 나를 믿어야 해.",
+"id": "Kamu harus percaya sama aku."
+},
+{
+"ko": "이건 저한테 너무 많아요.",
+"id": "Ini terlalu banyak untuk saya."
+},
+{
+"ko": "그 사람이 최고야.",
+"id": "Dia yang terbaik."
+},
+{
+"ko": "나는 그저 네가 행복한 걸 보고 싶어.",
+"id": "Aku hanya mau lihat kamu bahagia."
+},
+{
+"ko": "무슨 일이 있어도 우리는 계속 함께해야 해.",
+"id": "Apa pun yang terjadi, kita harus terus bersama."
+},
+{
+"ko": "우리 둘 말고는 아무도 몰라.",
+"id": "Tidak ada yang tahu kecuali kita berdua."
+}
+]

@@ -120,6 +120,9 @@ class UiLang {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
     try {
+      texts.add(await ScriptSync.instance.load('i18n_content/$code.json')); // 앱 안(·서버 원고)의 뜻풀이 묶음 — 있는 언어만
+    } catch (_) {}
+    try {
       final f = await _contentFile(code);
       if (f.existsSync()) texts.add(await f.readAsString());
     } catch (_) {}

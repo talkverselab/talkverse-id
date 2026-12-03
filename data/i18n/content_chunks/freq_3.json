@@ -1,0 +1,1514 @@
+[
+{
+"ko": "값을 깎다",
+"id": "tawar"
+},
+{
+"ko": "무기",
+"id": "senjata"
+},
+{
+"ko": "자르다",
+"id": "potong"
+},
+{
+"ko": "~외에",
+"id": "selain"
+},
+{
+"ko": "검다",
+"id": "hitam"
+},
+{
+"ko": "잠시/한편",
+"id": "sementara"
+},
+{
+"ko": "신발",
+"id": "sepatu"
+},
+{
+"ko": "어이",
+"id": "heh"
+},
+{
+"ko": "여덟",
+"id": "delapan"
+},
+{
+"ko": "완벽하다",
+"id": "sempurna"
+},
+{
+"ko": "텔레비전",
+"id": "tv"
+},
+{
+"ko": "돌리다·틀다",
+"id": "putar"
+},
+{
+"ko": "그냥·~뿐(구어)",
+"id": "cuman"
+},
+{
+"ko": "밴드",
+"id": "band"
+},
+{
+"ko": "맛있는/즐거운",
+"id": "nikmat"
+},
+{
+"ko": "이슬람 기도",
+"id": "salat"
+},
+{
+"ko": "녹음·녹화하다",
+"id": "rekam"
+},
+{
+"ko": "쉬다·휴일",
+"id": "libur"
+},
+{
+"ko": "숲",
+"id": "hutan"
+},
+{
+"ko": "아무렇게나",
+"id": "sembarang"
+},
+{
+"ko": "섞다",
+"id": "campur"
+},
+{
+"ko": "나무",
+"id": "pohon"
+},
+{
+"ko": "시대",
+"id": "zaman"
+},
+{
+"ko": "증인",
+"id": "saksi"
+},
+{
+"ko": "큰일 나다",
+"id": "celaka"
+},
+{
+"ko": "형·친구 (=bro)",
+"id": "bro"
+},
+{
+"ko": "보다(영상)",
+"id": "nonton"
+},
+{
+"ko": "그다음",
+"id": "kemudian"
+},
+{
+"ko": "이끌다",
+"id": "pimpin"
+},
+{
+"ko": "모습",
+"id": "rupa"
+},
+{
+"ko": "죄",
+"id": "dosa"
+},
+{
+"ko": "고등학교",
+"id": "sma"
+},
+{
+"ko": "손주",
+"id": "cucu"
+},
+{
+"ko": "독립",
+"id": "merdeka"
+},
+{
+"ko": "도와줘(구어)",
+"id": "bantuin"
+},
+{
+"ko": "합격하다",
+"id": "lulus"
+},
+{
+"ko": "묻다 (=bertanya)",
+"id": "nanya"
+},
+{
+"ko": "상태",
+"id": "kondisi"
+},
+{
+"ko": "국민",
+"id": "rakyat"
+},
+{
+"ko": "겪다·자연의",
+"id": "alami"
+},
+{
+"ko": "모질다",
+"id": "tega"
+},
+{
+"ko": "일본",
+"id": "jepang"
+},
+{
+"ko": "섬",
+"id": "pulau"
+},
+{
+"ko": "실망하다",
+"id": "kecewa"
+},
+{
+"ko": "멈춰",
+"id": "stop"
+},
+{
+"ko": "놀람(kaget 와 비슷)",
+"id": "kejut"
+},
+{
+"ko": "진짜의/원래의",
+"id": "asli"
+},
+{
+"ko": "응원하다",
+"id": "dukung"
+},
+{
+"ko": "깜짝 놀라다",
+"id": "kaget"
+},
+{
+"ko": "시끄럽다",
+"id": "berisik"
+},
+{
+"ko": "닮다",
+"id": "mirip"
+},
+{
+"ko": "감옥",
+"id": "penjara"
+},
+{
+"ko": "태도",
+"id": "sikap"
+},
+{
+"ko": "선물",
+"id": "hadiah"
+},
+{
+"ko": "편안하다",
+"id": "nyaman"
+},
+{
+"ko": "진심으로 받아들이다",
+"id": "ikhlas"
+},
+{
+"ko": "이따가(구어)",
+"id": "ntar"
+},
+{
+"ko": "바람",
+"id": "angin"
+},
+{
+"ko": "인형",
+"id": "boneka"
+},
+{
+"ko": "언니·누나(순다)",
+"id": "teteh"
+},
+{
+"ko": "식당",
+"id": "restoran"
+},
+{
+"ko": "빠르다(구어)",
+"id": "cepet"
+},
+{
+"ko": "위치",
+"id": "posisi"
+},
+{
+"ko": "심하다",
+"id": "parah"
+},
+{
+"ko": "비키다",
+"id": "minggir"
+},
+{
+"ko": "전쟁",
+"id": "perang"
+},
+{
+"ko": "합의하다",
+"id": "sepakat"
+},
+{
+"ko": "여왕",
+"id": "ratu"
+},
+{
+"ko": "어둡다",
+"id": "gelap"
+},
+{
+"ko": "야!",
+"id": "woi"
+},
+{
+"ko": "휴대폰",
+"id": "ponsel"
+},
+{
+"ko": "시험·시험하다",
+"id": "uji"
+},
+{
+"ko": "원한",
+"id": "dendam"
+},
+{
+"ko": "숨",
+"id": "napas"
+},
+{
+"ko": "참석하다",
+"id": "hadir"
+},
+{
+"ko": "어지럽다·골치 아프다",
+"id": "pusing"
+},
+{
+"ko": "이혼하다",
+"id": "cerai"
+},
+{
+"ko": "~하면서",
+"id": "sambil"
+},
+{
+"ko": "회의·촘촘하다",
+"id": "rapat"
+},
+{
+"ko": "간호사",
+"id": "suster"
+},
+{
+"ko": "뽑다·뜨다(구어)",
+"id": "cabut"
+},
+{
+"ko": "대학 캠퍼스",
+"id": "kampus"
+},
+{
+"ko": "후회(menyesal 어근)",
+"id": "sesal"
+},
+{
+"ko": "엉망이다",
+"id": "kacau"
+},
+{
+"ko": "도구",
+"id": "alat"
+},
+{
+"ko": "시신",
+"id": "mayat"
+},
+{
+"ko": "미안(구어)",
+"id": "sori"
+},
+{
+"ko": "지휘관",
+"id": "komandan"
+},
+{
+"ko": "내 생각엔",
+"id": "kurasa"
+},
+{
+"ko": "큰엄마·이모(자와)",
+"id": "bude"
+},
+{
+"ko": "밀다",
+"id": "dorong"
+},
+{
+"ko": "요리사",
+"id": "chef"
+},
+{
+"ko": "짐작하다",
+"id": "sangka"
+},
+{
+"ko": "나머지",
+"id": "sisa"
+},
+{
+"ko": "날짜",
+"id": "tanggal"
+},
+{
+"ko": "기억하다(구어)",
+"id": "inget"
+},
+{
+"ko": "편들다",
+"id": "bela"
+},
+{
+"ko": "찾다(구어)",
+"id": "nyari"
+},
+{
+"ko": "비용",
+"id": "biaya"
+},
+{
+"ko": "맙소사(이슬람식)",
+"id": "astagfirullah"
+},
+{
+"ko": "들어 봐(구어)",
+"id": "dengerin"
+},
+{
+"ko": "더러운",
+"id": "kotor"
+},
+{
+"ko": "힌두 사원",
+"id": "pura"
+},
+{
+"ko": "배",
+"id": "perut"
+},
+{
+"ko": "~이 아니던가",
+"id": "bukankah"
+},
+{
+"ko": "안다",
+"id": "peluk"
+},
+{
+"ko": "나타나다",
+"id": "muncul"
+},
+{
+"ko": "금지하다",
+"id": "larang"
+},
+{
+"ko": "친(친부모·친형제)",
+"id": "kandung"
+},
+{
+"ko": "책상·탁자",
+"id": "meja"
+},
+{
+"ko": "종교",
+"id": "agama"
+},
+{
+"ko": "걸다",
+"id": "gantung"
+},
+{
+"ko": "꿈(cita-cita)",
+"id": "cita"
+},
+{
+"ko": "비록 ~지만",
+"id": "meski"
+},
+{
+"ko": "돌",
+"id": "batu"
+},
+{
+"ko": "훔치다",
+"id": "curi"
+},
+{
+"ko": "소리치다",
+"id": "teriak"
+},
+{
+"ko": "싸다",
+"id": "murah"
+},
+{
+"ko": "지극히(신 앞에)",
+"id": "maha"
+},
+{
+"ko": "케이크",
+"id": "kue"
+},
+{
+"ko": "재미있다",
+"id": "asyik"
+},
+{
+"ko": "모양",
+"id": "bentuk"
+},
+{
+"ko": "학문·지식",
+"id": "ilmu"
+},
+{
+"ko": "바닥/층",
+"id": "lantai"
+},
+{
+"ko": "부탁이야",
+"id": "kumohon"
+},
+{
+"ko": "오다(구어)",
+"id": "dateng"
+},
+{
+"ko": "속이다",
+"id": "tipu"
+},
+{
+"ko": "주다(구어)",
+"id": "ngasih"
+},
+{
+"ko": "금",
+"id": "emas"
+},
+{
+"ko": "카드",
+"id": "kartu"
+},
+{
+"ko": "(구어 호칭, 순다)",
+"id": "cing"
+},
+{
+"ko": "재산",
+"id": "harta"
+},
+{
+"ko": "주소",
+"id": "alamat"
+},
+{
+"ko": "역사",
+"id": "sejarah"
+},
+{
+"ko": "연예인",
+"id": "artis"
+},
+{
+"ko": "켜지다",
+"id": "nyala"
+},
+{
+"ko": "민족/국가",
+"id": "bangsa"
+},
+{
+"ko": "귀찮다·게으르다",
+"id": "malas"
+},
+{
+"ko": "선장",
+"id": "kapten"
+},
+{
+"ko": "지구",
+"id": "bumi"
+},
+{
+"ko": "바람피우다",
+"id": "selingkuh"
+},
+{
+"ko": "밝다",
+"id": "terang"
+},
+{
+"ko": "의심하다",
+"id": "curiga"
+},
+{
+"ko": "납치하다",
+"id": "culik"
+},
+{
+"ko": "이슬람",
+"id": "islam"
+},
+{
+"ko": "화장실",
+"id": "toilet"
+},
+{
+"ko": "어차피·뭐",
+"id": "toh"
+},
+{
+"ko": "엄마(이슬람 가정)",
+"id": "umi"
+},
+{
+"ko": "미국",
+"id": "amerika"
+},
+{
+"ko": "해질녘",
+"id": "senja"
+},
+{
+"ko": "운명",
+"id": "nasib"
+},
+{
+"ko": "월급",
+"id": "gaji"
+},
+{
+"ko": "시끄럽다·다투다",
+"id": "ribut"
+},
+{
+"ko": "등·불",
+"id": "lampu"
+},
+{
+"ko": "수다 떨다",
+"id": "ngobrol"
+},
+{
+"ko": "큰아빠·삼촌(자와)",
+"id": "pakde"
+},
+{
+"ko": "계단",
+"id": "tangga"
+},
+{
+"ko": "단정하다",
+"id": "rapi"
+},
+{
+"ko": "크다(구어)",
+"id": "gede"
+},
+{
+"ko": "아빠(이슬람 가정)",
+"id": "abi"
+},
+{
+"ko": "지역",
+"id": "daerah"
+},
+{
+"ko": "영국/영어",
+"id": "inggris"
+},
+{
+"ko": "언니·누나(호칭)",
+"id": "mba"
+},
+{
+"ko": "동쪽",
+"id": "timur"
+},
+{
+"ko": "합치다·가입하다",
+"id": "gabung"
+},
+{
+"ko": "특별하다",
+"id": "spesial"
+},
+{
+"ko": "그리다",
+"id": "lukis"
+},
+{
+"ko": "학생",
+"id": "murid"
+},
+{
+"ko": "프로젝트",
+"id": "proyek"
+},
+{
+"ko": "정보",
+"id": "informasi"
+},
+{
+"ko": "청혼하다·지원하다",
+"id": "lamar"
+},
+{
+"ko": "엄마(자카르타 은어)",
+"id": "nyokap"
+},
+{
+"ko": "얼음·아이스",
+"id": "es"
+},
+{
+"ko": "얻다(구어)",
+"id": "dapet"
+},
+{
+"ko": "만지다",
+"id": "sentuh"
+},
+{
+"ko": "군인",
+"id": "tentara"
+},
+{
+"ko": "아들",
+"id": "putra"
+},
+{
+"ko": "내가 말했잖아",
+"id": "kubilang"
+},
+{
+"ko": "회원",
+"id": "anggota"
+},
+{
+"ko": "~을 빼고",
+"id": "kecuali"
+},
+{
+"ko": "불",
+"id": "api"
+},
+{
+"ko": "듣다 (=dengar)",
+"id": "denger"
+},
+{
+"ko": "유창하다·순조롭다",
+"id": "lancar"
+},
+{
+"ko": "고객",
+"id": "klien"
+},
+{
+"ko": "자전거",
+"id": "sepeda"
+},
+{
+"ko": "만족하다",
+"id": "puas"
+},
+{
+"ko": "드물다",
+"id": "jarang"
+},
+{
+"ko": "웃다",
+"id": "tertawa"
+},
+{
+"ko": "목숨",
+"id": "nyawa"
+},
+{
+"ko": "이슬람 선생님",
+"id": "ustaz"
+},
+{
+"ko": "붐비다",
+"id": "ramai"
+},
+{
+"ko": "기꺼이 하다",
+"id": "rela"
+},
+{
+"ko": "지혜",
+"id": "akal"
+},
+{
+"ko": "한국",
+"id": "korea"
+},
+{
+"ko": "요리",
+"id": "masakan"
+},
+{
+"ko": "취소되다",
+"id": "batal"
+},
+{
+"ko": "~처럼(구어)·할아버지",
+"id": "kek"
+},
+{
+"ko": "묵다",
+"id": "inap"
+},
+{
+"ko": "아빠(자카르타 은어)",
+"id": "bokap"
+},
+{
+"ko": "대통령",
+"id": "presiden"
+},
+{
+"ko": "지루한",
+"id": "bosan"
+},
+{
+"ko": "약한",
+"id": "lemah"
+},
+{
+"ko": "완전하다",
+"id": "lengkap"
+},
+{
+"ko": "과정",
+"id": "proses"
+},
+{
+"ko": "로맨틱하다",
+"id": "romantis"
+},
+{
+"ko": "경계",
+"id": "batas"
+},
+{
+"ko": "부인·사모님",
+"id": "nyonya"
+},
+{
+"ko": "만들다",
+"id": "cipta"
+},
+{
+"ko": "상황",
+"id": "situasi"
+},
+{
+"ko": "하늘",
+"id": "langit"
+},
+{
+"ko": "적다",
+"id": "catat"
+},
+{
+"ko": "수술/작전",
+"id": "operasi"
+},
+{
+"ko": "개인의",
+"id": "pribadi"
+},
+{
+"ko": "울다(구어)",
+"id": "nangis"
+},
+{
+"ko": "할머니(호칭)",
+"id": "nek"
+},
+{
+"ko": "감정",
+"id": "emosi"
+},
+{
+"ko": "소용없다",
+"id": "percuma"
+},
+{
+"ko": "사회/대중",
+"id": "masyarakat"
+},
+{
+"ko": "생물",
+"id": "makhluk"
+},
+{
+"ko": "임무",
+"id": "misi"
+},
+{
+"ko": "행동",
+"id": "tindak"
+},
+{
+"ko": "정령",
+"id": "jin"
+},
+{
+"ko": "웬일로",
+"id": "tumben"
+},
+{
+"ko": "취하다",
+"id": "mabuk"
+},
+{
+"ko": "아홉",
+"id": "sembilan"
+},
+{
+"ko": "돌아다니다",
+"id": "keliling"
+},
+{
+"ko": "기차",
+"id": "kereta"
+},
+{
+"ko": "궁금하다",
+"id": "penasaran"
+},
+{
+"ko": "스타일",
+"id": "gaya"
+},
+{
+"ko": "심장",
+"id": "jantung"
+},
+{
+"ko": "평화",
+"id": "damai"
+},
+{
+"ko": "정원",
+"id": "kebun"
+},
+{
+"ko": "장군",
+"id": "jenderal"
+},
+{
+"ko": "짜증 나다",
+"id": "kesal"
+},
+{
+"ko": "돌보다",
+"id": "rawat"
+},
+{
+"ko": "피부",
+"id": "kulit"
+},
+{
+"ko": "흩어지다",
+"id": "bubar"
+},
+{
+"ko": "~와(구어)",
+"id": "ama"
+},
+{
+"ko": "끝내준다",
+"id": "mantap"
+},
+{
+"ko": "그대",
+"id": "engkau"
+},
+{
+"ko": "바",
+"id": "bar"
+},
+{
+"ko": "환자",
+"id": "pasien"
+},
+{
+"ko": "일반의",
+"id": "umum"
+},
+{
+"ko": "바지",
+"id": "celana"
+},
+{
+"ko": "등록하다·목록",
+"id": "daftar"
+},
+{
+"ko": "쫓아내다",
+"id": "usir"
+},
+{
+"ko": "천국",
+"id": "surga"
+},
+{
+"ko": "택시",
+"id": "taksi"
+},
+{
+"ko": "당황하다",
+"id": "panik"
+},
+{
+"ko": "기다리다(구어)",
+"id": "nunggu"
+},
+{
+"ko": "파란색",
+"id": "biru"
+},
+{
+"ko": "반지",
+"id": "cincin"
+},
+{
+"ko": "조건",
+"id": "syarat"
+},
+{
+"ko": "헌·쓰던",
+"id": "bekas"
+},
+{
+"ko": "빨리빨리",
+"id": "cepetan"
+},
+{
+"ko": "수영",
+"id": "renang"
+},
+{
+"ko": "옆/면",
+"id": "sisi"
+},
+{
+"ko": "묶다",
+"id": "ikat"
+},
+{
+"ko": "산",
+"id": "gunung"
+},
+{
+"ko": "스트레스",
+"id": "stres"
+},
+{
+"ko": "망설이다",
+"id": "ragu"
+},
+{
+"ko": "구독(langganan 어근)",
+"id": "langgan"
+},
+{
+"ko": "기계",
+"id": "mesin"
+},
+{
+"ko": "측",
+"id": "pihak"
+},
+{
+"ko": "도둑",
+"id": "maling"
+},
+{
+"ko": "조용하다 (=diam)",
+"id": "diem"
+},
+{
+"ko": "표",
+"id": "tiket"
+},
+{
+"ko": "고통",
+"id": "derita"
+},
+{
+"ko": "곧다",
+"id": "lurus"
+},
+{
+"ko": "곁에 있어 주다",
+"id": "menemani"
+},
+{
+"ko": "무당",
+"id": "dukun"
+},
+{
+"ko": "담배",
+"id": "rokok"
+},
+{
+"ko": "우승자",
+"id": "juara"
+},
+{
+"ko": "부딪치다",
+"id": "tabrak"
+},
+{
+"ko": "대표/부~",
+"id": "wakil"
+},
+{
+"ko": "데이터",
+"id": "data"
+},
+{
+"ko": "그분",
+"id": "beliau"
+},
+{
+"ko": "조금(구어)",
+"id": "dikit"
+},
+{
+"ko": "시합",
+"id": "tanding"
+},
+{
+"ko": "어른",
+"id": "dewasa"
+},
+{
+"ko": "차례(giliran 어근)",
+"id": "gilir"
+},
+{
+"ko": "수업",
+"id": "pelajaran"
+},
+{
+"ko": "추억하다",
+"id": "kenang"
+},
+{
+"ko": "잘생긴",
+"id": "tampan"
+},
+{
+"ko": "상속",
+"id": "waris"
+},
+{
+"ko": "비교하다",
+"id": "banding"
+},
+{
+"ko": "재료",
+"id": "bahan"
+},
+{
+"ko": "모시다(layanan 어근)",
+"id": "layan"
+},
+{
+"ko": "쇼핑하다",
+"id": "belanja"
+},
+{
+"ko": "해변",
+"id": "pantai"
+},
+{
+"ko": "깨지다",
+"id": "pecah"
+},
+{
+"ko": "전문가",
+"id": "ahli"
+},
+{
+"ko": "배신",
+"id": "khianat"
+},
+{
+"ko": "관련되다(terlibat 어근)",
+"id": "libat"
+},
+{
+"ko": "무섭다",
+"id": "seram"
+},
+{
+"ko": "건물",
+"id": "gedung"
+},
+{
+"ko": "예",
+"id": "contoh"
+},
+{
+"ko": "(이름 앞 높임)",
+"id": "sang"
+},
+{
+"ko": "새",
+"id": "burung"
+},
+{
+"ko": "각자(masing-masing)",
+"id": "masing"
+},
+{
+"ko": "인터뷰",
+"id": "wawancara"
+},
+{
+"ko": "안녕(작별)",
+"id": "dadah"
+},
+{
+"ko": "발리",
+"id": "bali"
+},
+{
+"ko": "사납다",
+"id": "galak"
+},
+{
+"ko": "적",
+"id": "musuh"
+},
+{
+"ko": "부러지다",
+"id": "patah"
+},
+{
+"ko": "핵심",
+"id": "inti"
+},
+{
+"ko": "카페",
+"id": "kafe"
+},
+{
+"ko": "생각하다(구어)",
+"id": "mikir"
+},
+{
+"ko": "부엌",
+"id": "dapur"
+},
+{
+"ko": "질투하다",
+"id": "cemburu"
+},
+{
+"ko": "자격 있다",
+"id": "layak"
+},
+{
+"ko": "회장/대표",
+"id": "ketua"
+},
+{
+"ko": "장사",
+"id": "dagang"
+},
+{
+"ko": "누르다",
+"id": "tekan"
+},
+{
+"ko": "이루다",
+"id": "capai"
+},
+{
+"ko": "무료",
+"id": "gratis"
+},
+{
+"ko": "보호 시설",
+"id": "panti"
+},
+{
+"ko": "매체",
+"id": "media"
+},
+{
+"ko": "고양이",
+"id": "kucing"
+},
+{
+"ko": "정식이다",
+"id": "sah"
+},
+{
+"ko": "보증하다",
+"id": "jamin"
+},
+{
+"ko": "없다(문어)",
+"id": "tiada"
+},
+{
+"ko": "촬영",
+"id": "syuting"
+},
+{
+"ko": "상자",
+"id": "kotak"
+},
+{
+"ko": "걸음",
+"id": "langkah"
+},
+{
+"ko": "해고하다",
+"id": "pecat"
+},
+{
+"ko": "사실은(구어)",
+"id": "sebenernya"
+},
+{
+"ko": "고기",
+"id": "daging"
+},
+{
+"ko": "작품",
+"id": "karya"
+},
+{
+"ko": "패거리",
+"id": "geng"
+},
+{
+"ko": "족자(도시)",
+"id": "jogja"
+},
+{
+"ko": "들르다",
+"id": "mampir"
+},
+{
+"ko": "따뜻한",
+"id": "hangat"
+},
+{
+"ko": "손해 보다",
+"id": "rugi"
+},
+{
+"ko": "퍼뜨리다",
+"id": "sebar"
+},
+{
+"ko": "폭탄",
+"id": "bom"
+},
+{
+"ko": "계란",
+"id": "telur"
+},
+{
+"ko": "빛",
+"id": "cahaya"
+},
+{
+"ko": "전기",
+"id": "listrik"
+},
+{
+"ko": "우유",
+"id": "susu"
+},
+{
+"ko": "태양",
+"id": "matahari"
+},
+{
+"ko": "시",
+"id": "puisi"
+},
+{
+"ko": "예의 바르다",
+"id": "sopan"
+},
+{
+"ko": "얻어 타다",
+"id": "tumpang"
+},
+{
+"ko": "이익",
+"id": "manfaat"
+},
+{
+"ko": "가난하다",
+"id": "miskin"
+},
+{
+"ko": "함정에 빠뜨리다",
+"id": "jebak"
+},
+{
+"ko": "부디(silakan 어근)",
+"id": "silah"
+},
+{
+"ko": "자라다",
+"id": "tumbuh"
+},
+{
+"ko": "왕자",
+"id": "pangeran"
+},
+{
+"ko": "여자 귀신",
+"id": "kuntilanak"
+},
+{
+"ko": "거만하다",
+"id": "sombong"
+},
+{
+"ko": "이웃",
+"id": "tetangga"
+},
+{
+"ko": "쓰레기",
+"id": "sampah"
+},
+{
+"ko": "구름",
+"id": "awan"
+},
+{
+"ko": "똑같다",
+"id": "persis"
+},
+{
+"ko": "십~(11~19)",
+"id": "belas"
+},
+{
+"ko": "유럽",
+"id": "eropa"
+},
+{
+"ko": "영화관",
+"id": "bioskop"
+},
+{
+"ko": "모스크",
+"id": "masjid"
+},
+{
+"ko": "지우다",
+"id": "hapus"
+},
+{
+"ko": "상쾌하다",
+"id": "segar"
+},
+{
+"ko": "에이전트",
+"id": "agen"
+},
+{
+"ko": "그리고·계속(구어)",
+"id": "trus"
+},
+{
+"ko": "줄곧",
+"id": "melulu"
+},
+{
+"ko": "비난하다",
+"id": "tuduh"
+},
+{
+"ko": "신",
+"id": "dewa"
+},
+{
+"ko": "묘",
+"id": "makam"
+},
+{
+"ko": "데이트",
+"id": "kencan"
+},
+{
+"ko": "직원",
+"id": "karyawan"
+},
+{
+"ko": "내버려 둬(구어)",
+"id": "biarin"
+},
+{
+"ko": "충실하다",
+"id": "setia"
+},
+{
+"ko": "점",
+"id": "titik"
+},
+{
+"ko": "눈멀다",
+"id": "buta"
+},
+{
+"ko": "싸움(bertengkar 어근)",
+"id": "tengkar"
+},
+{
+"ko": "영향",
+"id": "pengaruh"
+},
+{
+"ko": "옆",
+"id": "samping"
+}
+]

@@ -1,0 +1,1593 @@
+[
+{
+"ko": "오히려 사무직에 딱 맞는다는 신호인 것 같아요.",
+"id": "Mungkin itu tanda cocok kerja di kantor."
+},
+{
+"ko": "cocok = 딱 맞다",
+"id": "Mungkin itu tanda cocok kerja di kantor."
+},
+{
+"ko": "창의적인 답이네요, 적어 둘게요.",
+"id": "Jawaban kreatif, saya catat."
+},
+{
+"ko": "kreatif = 창의적인",
+"id": "Jawaban kreatif, saya catat."
+},
+{
+"ko": "가산점인가요, 감점인가요?",
+"id": "Itu nilai plus atau minus, Pak?"
+},
+{
+"ko": "nilai plus = 가산점",
+"id": "Itu nilai plus atau minus, Pak?"
+},
+{
+"ko": "결과는 다음 주예요. 계속 공부하세요.",
+"id": "Hasilnya minggu depan. Terus belajar ya."
+},
+{
+"ko": "hasilnya = 결과",
+"id": "Hasilnya minggu depan. Terus belajar ya."
+},
+{
+"ko": "잃어버린 여권",
+"id": "r3_travel_a1"
+},
+{
+"ko": "공항 출국 심사 직전. 여권이 없다는 걸 알았다. 직원 Ayu가 돕는다",
+"id": "r3_travel_a1"
+},
+{
+"ko": "여권을 잃어버렸어요, 비행기 두 시간 남았어요.",
+"id": "Saya kehilangan paspor, pesawat tinggal dua jam."
+},
+{
+"ko": "Kehilangan paspor = 여권을 잃다",
+"id": "Saya kehilangan paspor, pesawat tinggal dua jam."
+},
+{
+"ko": "진정하세요. 마지막으로 본 곳이 어디예요?",
+"id": "Tenang, Kak. Terakhir kali lihat di mana?"
+},
+{
+"ko": "Terakhir kali = 마지막으로",
+"id": "Tenang, Kak. Terakhir kali lihat di mana?"
+},
+{
+"ko": "체크인 카운터에서 캐리어 위에 올려뒀어요.",
+"id": "Di atas koper, di konter check-in."
+},
+{
+"ko": "konter check-in = 체크인 카운터",
+"id": "Di atas koper, di konter check-in."
+},
+{
+"ko": "캐리어는 이미 부치셨어요?",
+"id": "Kopernya sudah dititipkan?"
+},
+{
+"ko": "dititipkan = 맡기다",
+"id": "Kopernya sudah dititipkan?"
+},
+{
+"ko": "네. 여권이 같이 들어갔을 수도 있어요.",
+"id": "Sudah, Kak. Mungkin paspor ikut masuk."
+},
+{
+"ko": "ikut masuk = 같이 들어가다",
+"id": "Sudah, Kak. Mungkin paspor ikut masuk."
+},
+{
+"ko": "지금 수하물 쪽에 연락할게요.",
+"id": "Saya hubungi bagian bagasi sekarang."
+},
+{
+"ko": "bagian bagasi = 수하물 부서",
+"id": "Saya hubungi bagian bagasi sekarang."
+},
+{
+"ko": "못 찾으면 어떡하죠?",
+"id": "Kalau nggak ketemu gimana, Kak?"
+},
+{
+"ko": "nggak ketemu = 못 찾다",
+"id": "Kalau nggak ketemu gimana, Kak?"
+},
+{
+"ko": "경찰 신고랑 대사관 긴급 서류가 필요해요.",
+"id": "Perlu laporan polisi dan surat darurat kedutaan."
+},
+{
+"ko": "Laporan = 신고/보고서",
+"id": "Perlu laporan polisi dan surat darurat kedutaan."
+},
+{
+"ko": "며칠이나 걸리나요?",
+"id": "Itu bisa makan waktu berapa hari?"
+},
+{
+"ko": "makan waktu = 시간이 걸리다",
+"id": "Itu bisa makan waktu berapa hari?"
+},
+{
+"ko": "수하물 쪽에서 전화 왔어요.",
+"id": "Ada telepon dari bagasi."
+},
+{
+"ko": "여권 찾았어요?",
+"id": "Ketemu paspornya, Kak?"
+},
+{
+"ko": "ketemu = 찾다",
+"id": "Ketemu paspornya, Kak?"
+},
+{
+"ko": "찾긴 했는데 캐리어가 다른 섬 가는 비행기에 실렸어요.",
+"id": "Ketemu, tapi koper naik pesawat ke pulau lain."
+},
+{
+"ko": "pulau lain = 다른 섬",
+"id": "Ketemu, tapi koper naik pesawat ke pulau lain."
+},
+{
+"ko": "저는 서울로 가요!",
+"id": "Saya mau ke Seoul!"
+},
+{
+"ko": "mau ke = ~로 가다",
+"id": "Saya mau ke Seoul!"
+},
+{
+"ko": "현지인 맛집",
+"id": "r3_travel_a2"
+},
+{
+"ko": "족자카르타 골목. 오젝 기사 Pak Darto가 진짜 맛집을 알려 주겠다며 길을 돈다",
+"id": "r3_travel_a2"
+},
+{
+"ko": "진짜 구덱 드시려면 큰길 가게는 가지 마세요.",
+"id": "Kalau mau gudeg yang asli, jangan ke toko besar."
+},
+{
+"ko": "Yang asli = 진짜",
+"id": "Kalau mau gudeg yang asli, jangan ke toko besar."
+},
+{
+"ko": "왜요?",
+"id": "Kenapa, Pak?"
+},
+{
+"ko": "거긴 관광객 입맛에 맞춘 맛이라 별로예요.",
+"id": "Itu rasa untuk turis, kurang enak."
+},
+{
+"ko": "turis = 관광객",
+"id": "Itu rasa untuk turis, kurang enak."
+},
+{
+"ko": "기사님 단골로 데려다 주세요.",
+"id": "Bawa saya ke langganan Bapak dong."
+},
+{
+"ko": "langganan = 단골",
+"id": "Bawa saya ke langganan Bapak dong."
+},
+{
+"ko": "장소가 골목 안쪽이에요.",
+"id": "Tempatnya di dalam gang, Nak."
+},
+{
+"ko": "gang = 골목",
+"id": "Tempatnya di dalam gang, Nak."
+},
+{
+"ko": "아직 멀었어요?",
+"id": "Masih jauh, Pak?"
+},
+{
+"ko": "Masih jauh = 아직 멀다",
+"id": "Masih jauh, Pak?"
+},
+{
+"ko": "조금 더요, 이 모스크 또 지나가요.",
+"id": "Sedikit lagi, kita lewat masjid ini lagi."
+},
+{
+"ko": "sedikit lagi = 조금 더",
+"id": "Sedikit lagi, kita lewat masjid ini lagi."
+},
+{
+"ko": "요금이 벌써 꽤 나왔어요.",
+"id": "Tarifnya sudah lumayan tinggi."
+},
+{
+"ko": "tarif = 요금",
+"id": "Tarifnya sudah lumayan tinggi."
+},
+{
+"ko": "여기 제가 옛날부터 다니는 단골 와룽이에요.",
+"id": "Ini warung langganan saya dari dulu."
+},
+{
+"ko": "Langganan = 단골",
+"id": "Ini warung langganan saya dari dulu."
+},
+{
+"ko": "주인이 기사님을 아세요?",
+"id": "Pemiliknya kenal Bapak?"
+},
+{
+"ko": "pemilik = 주인",
+"id": "Pemiliknya kenal Bapak?"
+},
+{
+"ko": "네, 제 아내예요.",
+"id": "Iya, itu istri saya."
+},
+{
+"ko": "istri = 아내",
+"id": "Iya, itu istri saya."
+},
+{
+"ko": "맛있으면 요금 다 낼게요.",
+"id": "Kalau enak, saya bayar penuh."
+},
+{
+"ko": "bayar penuh = 다 내다",
+"id": "Kalau enak, saya bayar penuh."
+},
+{
+"ko": "맛없으면 밥값은 공짜로 할게요.",
+"id": "Kalau nggak enak, makanannya gratis."
+},
+{
+"ko": "연봉 협상",
+"id": "r3_work_a1"
+},
+{
+"ko": "1년 차 평가 면담. 팀장 Dimas와 연봉 이야기를 해야 한다",
+"id": "r3_work_a1"
+},
+{
+"ko": "올해 성과 평가가 아주 좋아요.",
+"id": "Penilaian kinerja tahun ini sangat baik."
+},
+{
+"ko": "Penilaian kinerja = 성과 평가",
+"id": "Penilaian kinerja tahun ini sangat baik."
+},
+{
+"ko": "감사합니다, 디마스 팀장님.",
+"id": "Terima kasih, Pak Dimas."
+},
+{
+"ko": "연봉 인상 이야기 해볼까요.",
+"id": "Kita bicara soal kenaikan gaji."
+},
+{
+"ko": "Kenaikan gaji = 연봉 인상",
+"id": "Kita bicara soal kenaikan gaji."
+},
+{
+"ko": "10% 인상을 조심스럽게 부탁드립니다.",
+"id": "Saya berharap naik sepuluh persen."
+},
+{
+"ko": "Saya berharap = 저는 바랍니다",
+"id": "Saya berharap naik sepuluh persen."
+},
+{
+"ko": "구체적인 이유가 뭐예요?",
+"id": "Alasan spesifiknya apa?"
+},
+{
+"ko": "alasan = 이유",
+"id": "Alasan spesifiknya apa?"
+},
+{
+"ko": "맡은 수출 프로젝트가 두 배로 늘었어요.",
+"id": "Proyek ekspor yang saya pegang jadi dua kali lipat."
+},
+{
+"ko": "dua kali lipat = 두 배",
+"id": "Proyek ekspor yang saya pegang jadi dua kali lipat."
+},
+{
+"ko": "야근도 자주 하셨죠?",
+"id": "Lembur juga sering ya?"
+},
+{
+"ko": "lembur = 야근",
+"id": "Lembur juga sering ya?"
+},
+{
+"ko": "네, 거의 매주요.",
+"id": "Iya Pak, hampir setiap minggu."
+},
+{
+"ko": "hampir setiap minggu = 거의 매주",
+"id": "Iya Pak, hampir setiap minggu."
+},
+{
+"ko": "바로 그 야근이 문제예요.",
+"id": "Justru lembur itu masalahnya."
+},
+{
+"ko": "justru = 바로 그",
+"id": "Justru lembur itu masalahnya."
+},
+{
+"ko": "제 요청이 거절이라는 뜻인가요?",
+"id": "Maksudnya permintaan saya ditolak?"
+},
+{
+"ko": "ditolak = 거절되다",
+"id": "Maksudnya permintaan saya ditolak?"
+},
+{
+"ko": "15% 올리고 사람 한 명 더 뽑을게요.",
+"id": "Saya naikkan lima belas persen, plus rekrut satu orang."
+},
+{
+"ko": "rekrut = 채용하다",
+"id": "Saya naikkan lima belas persen, plus rekrut satu orang."
+},
+{
+"ko": "제가 잘못 들은 거 아니죠?",
+"id": "Saya dengar benar, Pak?"
+},
+{
+"ko": "dengar benar = 제대로 듣다",
+"id": "Saya dengar benar, Pak?"
+},
+{
+"ko": "맞아요, 대신 내일부터 여섯 시에 퇴근하세요.",
+"id": "Benar, tapi besok pulang jam enam."
+},
+{
+"ko": "pulang jam enam = 6시에 퇴근",
+"id": "Benar, tapi besok pulang jam enam."
+},
+{
+"ko": "거래처 실수",
+"id": "r3_work_a2"
+},
+{
+"ko": "월요일 아침. 거래처에 보낸 견적서 금액에 0이 하나 더 붙었다",
+"id": "r3_work_a2"
+},
+{
+"ko": "고객사 메일 보셨어요?",
+"id": "Sudah lihat email dari klien?"
+},
+{
+"ko": "klien = 고객사",
+"id": "Sudah lihat email dari klien?"
+},
+{
+"ko": "아직이요. 무슨 일이에요?",
+"id": "Belum, Pak. Ada apa?"
+},
+{
+"ko": "ada apa = 무슨 일",
+"id": "Belum, Pak. Ada apa?"
+},
+{
+"ko": "견적서 가격이 원래의 열 배로 적혀 있어요.",
+"id": "Harga di penawaran tertulis sepuluh kali lipat."
+},
+{
+"ko": "sepuluh kali lipat = 열 배",
+"id": "Harga di penawaran tertulis sepuluh kali lipat."
+},
+{
+"ko": "제 오타예요. 바로 고치겠습니다.",
+"id": "Itu kesalahan saya. Segera saya perbaiki."
+},
+{
+"ko": "Ada kesalahan = 실수가 있다",
+"id": "Itu kesalahan saya. Segera saya perbaiki."
+},
+{
+"ko": "답장을 끝까지 읽어 보세요.",
+"id": "Baca balasannya sampai selesai dulu."
+},
+{
+"ko": "balasan = 답장",
+"id": "Baca balasannya sampai selesai dulu."
+},
+{
+"ko": "그 가격에 동의했대요?",
+"id": "Mereka setuju dengan harga itu?"
+},
+{
+"ko": "네, 열 배 가격을 받아들였어요.",
+"id": "Iya, mereka terima penawaran sepuluh kali."
+},
+{
+"ko": "terima = 받아들이다",
+"id": "Iya, mereka terima penawaran sepuluh kali."
+},
+{
+"ko": "그래도 솔직하게 알려야 해요.",
+"id": "Tetap harus kita beritahu yang benar."
+},
+{
+"ko": "beritahu = 알려주다",
+"id": "Tetap harus kita beritahu yang benar."
+},
+{
+"ko": "동의해요. 전화는 카카가 하세요.",
+"id": "Setuju. Kak yang bertanggung jawab telepon."
+},
+{
+"ko": "Bertanggung jawab = 책임지다",
+"id": "Setuju. Kak yang bertanggung jawab telepon."
+},
+{
+"ko": "알겠습니다, 지금 연락할게요.",
+"id": "Baik, saya hubungi sekarang."
+},
+{
+"ko": "hubungi = 연락하다",
+"id": "Baik, saya hubungi sekarang."
+},
+{
+"ko": "화났어요?",
+"id": "Mereka marah?"
+},
+{
+"ko": "marah = 화나다",
+"id": "Mereka marah?"
+},
+{
+"ko": "아니요, 오히려 두 배를 더 주문했어요.",
+"id": "Tidak, malah pesan dua kali lebih banyak."
+},
+{
+"ko": "dua kali lebih banyak = 두 배 더",
+"id": "Tidak, malah pesan dua kali lebih banyak."
+},
+{
+"ko": "솔직해서 그래요. 오늘 커피는 제가 살게요.",
+"id": "Karena jujur. Kopi hari ini saya yang bayar."
+},
+{
+"ko": "jujur = 솔직한",
+"id": "Karena jujur. Kopi hari ini saya yang bayar."
+},
+{
+"ko": "마지막 편지",
+"id": "r4_love_a1"
+},
+{
+"ko": "결혼식 전날 밤. 오래 사귄 Raka가 처음 만난 날 썼던 편지를 꺼낸다",
+"id": "r4_love_a1"
+},
+{
+"ko": "내일이면 정식 부부인데, 아직 안 믿겨.",
+"id": "Besok kita resmi jadi suami istri, masih nggak percaya."
+},
+{
+"ko": "resmi = 정식으로",
+"id": "Besok kita resmi jadi suami istri, masih nggak percaya."
+},
+{
+"ko": "그 낡은 봉투는 뭐야?",
+"id": "Amplop tua itu apa?"
+},
+{
+"ko": "amplop = 봉투",
+"id": "Amplop tua itu apa?"
+},
+{
+"ko": "처음 만난 날 쓴 편지야.",
+"id": "Surat yang aku tulis hari pertama ketemu."
+},
+{
+"ko": "surat = 편지",
+"id": "Surat yang aku tulis hari pertama ketemu."
+},
+{
+"ko": "그날은 정류장에서 5분 이야기한 게 다였는데.",
+"id": "Hari itu cuma ngobrol lima menit di halte."
+},
+{
+"ko": "halte = 정류장",
+"id": "Hari itu cuma ngobrol lima menit di halte."
+},
+{
+"ko": "그 5분이면 세 장 쓰기에 충분했어.",
+"id": "Lima menit cukup buat nulis tiga lembar."
+},
+{
+"ko": "왜 한 번도 안 줬어?",
+"id": "Kenapa nggak pernah dikasih?"
+},
+{
+"ko": "nggak pernah = 한 번도",
+"id": "Kenapa nggak pernah dikasih?"
+},
+{
+"ko": "너무 솔직해서 네가 도망갈까 봐 무서웠어.",
+"id": "Terlalu jujur, takut kamu kabur."
+},
+{
+"ko": "kabur = 도망가다",
+"id": "Terlalu jujur, takut kamu kabur."
+},
+{
+"ko": "이젠 도망 못 가.",
+"id": "Sekarang nggak bisa kabur lagi."
+},
+{
+"ko": "nggak bisa kabur = 도망 못 가다",
+"id": "Sekarang nggak bisa kabur lagi."
+},
+{
+"ko": "오늘 밤 마지막 문장 읽어 줄게.",
+"id": "Malam ini aku bacain yang terakhir."
+},
+{
+"ko": "bacain = 읽어 주다",
+"id": "Malam ini aku bacain yang terakhir."
+},
+{
+"ko": "듣고 있어.",
+"id": "Aku dengerin."
+},
+{
+"ko": "dengerin = 듣다",
+"id": "Aku dengerin."
+},
+{
+"ko": "내일도 같은 버스를 타면 결혼하겠다고.",
+"id": "Seandainya besok naik bus yang sama, aku nikah."
+},
+{
+"ko": "다음 날 정말 그 버스를 또 탈 줄은 몰랐어.",
+"id": "Tak pernah kusangka aku benar-benar naik lagi."
+},
+{
+"ko": "Tak pernah kusangka = 전혀 생각 못 했다",
+"id": "Tak pernah kusangka aku benar-benar naik lagi."
+},
+{
+"ko": "새벽부터 정류장에서 기다렸어.",
+"id": "Aku nunggu di halte dari subuh."
+},
+{
+"ko": "우연이 아니었구나.",
+"id": "Bukan kebetulan ya?"
+},
+{
+"ko": "kebetulan = 우연",
+"id": "Bukan kebetulan ya?"
+},
+{
+"ko": "내일도 식장 복도 끝에서 기다릴게.",
+"id": "Besok aku nunggu lagi di ujung lorong."
+},
+{
+"ko": "ujung lorong = 복도 끝",
+"id": "Besok aku nunggu lagi di ujung lorong."
+},
+{
+"ko": "L1 — 언어교류앱 narrative (200 turn 목표)"
+},
+{
+"ko": "외국인 Mark 와 인도네시아 여성 Sari 의 첫 만남 → 약속 → 가족 → 갈등 → 미래. 5 ep × 40 turn = 200. (현재 ep1·ep2 완성 = 80턴)"
+},
+{
+"ko": "외국인 학습자(남)"
+},
+{
+"ko": "인도네시아 여성(여)"
+},
+{
+"ko": "언어교류앱",
+"id": "ep1"
+},
+{
+"ko": "Mark 언어교류앱 첫 메시지 → Sari 자기소개 → 직업·취미 → 렌당 약속 → 토요일 카페 약속 확정",
+"id": "ep1"
+},
+{
+"ko": "안녕하세요! 잘 지내세요?",
+"id": "Halo! Apa kabar?"
+},
+{
+"ko": "halo=안녕 apa=무엇 kabar=소식",
+"id": "Halo! Apa kabar?"
+},
+{
+"ko": "apa kabar = 인사 관용구 (직역: 소식이 뭐예요?). MS 는 khabar 철자.",
+"id": "Halo! Apa kabar?"
+},
+{
+"ko": "잘 지내요, 고마워요. 그런데 누구세요?",
+"id": "Baik, terima kasih. Kamu siapa, ya?"
+},
+{
+"ko": "baik=좋은 terima kasih=고맙다 kamu=너 siapa=누구 ya=(부드러운 확인)",
+"id": "Baik, terima kasih. Kamu siapa, ya?"
+},
+{
+"ko": "문말 소사 ya — 부드럽게 묻기. 의문사 siapa 는 문장 끝에도 옴 (어순 자유). MS 는 kamu 대신 awak.",
+"id": "Baik, terima kasih. Kamu siapa, ya?"
+},
+{
+"ko": "제 이름은 마크예요. 저는 한국 사람이에요.",
+"id": "Nama saya Mark. Saya orang Korea."
+},
+{
+"ko": "nama=이름 saya=나(의) orang=사람 Korea=한국",
+"id": "Nama saya Mark. Saya orang Korea."
+},
+{
+"ko": "수식어 후치 (DM 법칙): nama saya = 이름+나의 / orang Korea = 사람+한국. be동사 없음.",
+"id": "Nama saya Mark. Saya orang Korea."
+},
+{
+"ko": "아, 만나서 반가워요! 제 이름은 사리예요.",
+"id": "Oh, senang berkenalan! Nama saya Sari."
+},
+{
+"ko": "senang=기쁜 ber-kenal-an=서로 알게 되다",
+"id": "Oh, senang berkenalan! Nama saya Sari."
+},
+{
+"ko": "ber-…-an 접환사: kenal(알다) → berkenalan(서로 알게 되다, 통성명하다).",
+"id": "Oh, senang berkenalan! Nama saya Sari."
+},
+{
+"ko": "사리 씨는 자카르타에 살아요?",
+"id": "Sari tinggal di Jakarta?"
+},
+{
+"ko": "tinggal=살다 di=~에",
+"id": "Sari tinggal di Jakarta?"
+},
+{
+"ko": "이름을 2인칭 대신 사용 (kamu 보다 정중). 의문문은 어순 그대로 + 억양만 올림.",
+"id": "Sari tinggal di Jakarta?"
+},
+{
+"ko": "네, 남부 자카르타에 살아요. 당신은요?",
+"id": "Iya, saya tinggal di Jakarta Selatan. Kamu?"
+},
+{
+"ko": "iya=네 selatan=남쪽",
+"id": "Iya, saya tinggal di Jakarta Selatan. Kamu?"
+},
+{
+"ko": "Jakarta Selatan = 자카르타+남쪽 (수식어 후치). 구어 iya / 표준 ya.",
+"id": "Iya, saya tinggal di Jakarta Selatan. Kamu?"
+},
+{
+"ko": "저는 지난주에 자카르타에 막 왔어요.",
+"id": "Saya baru datang ke Jakarta minggu lalu."
+},
+{
+"ko": "baru=막·방금 datang=오다 ke=~로 minggu=주 lalu=지난",
+"id": "Saya baru datang ke Jakarta minggu lalu."
+},
+{
+"ko": "baru + 동사 = 막 ~했다 (완료 근접). minggu lalu = 주+지난 (후치).",
+"id": "Saya baru datang ke Jakarta minggu lalu."
+},
+{
+"ko": "와, 벌써 인도네시아어 할 수 있어요?",
+"id": "Wah, sudah bisa bahasa Indonesia?"
+},
+{
+"ko": "wah=와 sudah=이미 bisa=할 수 있다 bahasa=언어",
+"id": "Wah, sudah bisa bahasa Indonesia?"
+},
+{
+"ko": "sudah = 완료상 표지 / bisa = 능력. 주어 kamu 생략. MS 는 bisa 대신 boleh.",
+"id": "Wah, sudah bisa bahasa Indonesia?"
+},
+{
+"ko": "조금씩요. 아직 배우는 중이에요.",
+"id": "Sedikit-sedikit. Saya masih belajar."
+},
+{
+"ko": "sedikit=조금 masih=아직 bel-ajar=배우다",
+"id": "Sedikit-sedikit. Saya masih belajar."
+},
+{
+"ko": "중첩(kata ulang) sedikit-sedikit = 조금씩. masih = 진행·지속. belajar = ber-+ajar 의 변이형 bel-.",
+"id": "Sedikit-sedikit. Saya masih belajar."
+},
+{
+"ko": "좋아요! 나중에 또 얘기해요.",
+"id": "Bagus! Nanti kita ngobrol lagi, ya."
+},
+{
+"ko": "bagus=좋다 nanti=나중에 kita=우리(청자 포함) ngobrol=수다 떨다 lagi=다시",
+"id": "Bagus! Nanti kita ngobrol lagi, ya."
+},
+{
+"ko": "kita(청자 포함) vs kami(청자 제외). ngobrol 은 자카르타 구어 (표준 mengobrol). MS 는 berbual.",
+"id": "Bagus! Nanti kita ngobrol lagi, ya."
+},
+{
+"ko": "사리 씨는 무슨 일 해요?",
+"id": "Sari kerja apa?"
+},
+{
+"ko": "kerja=일하다 apa=무엇",
+"id": "Sari kerja apa?"
+},
+{
+"ko": "kerja apa = 일하다+무엇 (의문사 후치). 구어에서 bekerja 대신 kerja.",
+"id": "Sari kerja apa?"
+},
+{
+"ko": "캠퍼스 근처 카페에서 일해요. 당신은요?",
+"id": "Saya bekerja di kafe dekat kampus. Kamu?"
+},
+{
+"ko": "be-kerja=일하다 dekat=가까운 kampus=캠퍼스",
+"id": "Saya bekerja di kafe dekat kampus. Kamu?"
+},
+{
+"ko": "bekerja = be-+kerja (r 앞 be- 변이). dekat kampus = 전치사 없이 '~근처'.",
+"id": "Saya bekerja di kafe dekat kampus. Kamu?"
+},
+{
+"ko": "저는 학교에서 영어를 가르쳐요.",
+"id": "Saya mengajar bahasa Inggris di sekolah."
+},
+{
+"ko": "meng-ajar=가르치다 Inggris=영국·영어 sekolah=학교",
+"id": "Saya mengajar bahasa Inggris di sekolah."
+},
+{
+"ko": "mengajar = meng-+ajar (모음 앞 meng-). belajar(배우다)와 같은 어근 ajar!",
+"id": "Saya mengajar bahasa Inggris di sekolah."
+},
+{
+"ko": "와, 멋지다! 그럼 선생님이시네요.",
+"id": "Wah, keren! Jadi kamu guru, ya."
+},
+{
+"ko": "keren=멋진 jadi=그래서·되다 guru=교사",
+"id": "Wah, keren! Jadi kamu guru, ya."
+},
+{
+"ko": "jadi = 문두에서 '그럼·그러니까'. keren 은 구어 칭찬.",
+"id": "Wah, keren! Jadi kamu guru, ya."
+},
+{
+"ko": "네. 근데 제 인도네시아어는 아직 형편없어요.",
+"id": "Iya. Tapi bahasa Indonesia saya masih jelek."
+},
+{
+"ko": "tapi=하지만 jelek=나쁜·못생긴",
+"id": "Iya. Tapi bahasa Indonesia saya masih jelek."
+},
+{
+"ko": "tapi = tetapi 의 구어형. bahasa Indonesia saya = 언어+인도네시아+나의 (2중 후치).",
+"id": "Iya. Tapi bahasa Indonesia saya masih jelek."
+},
+{
+"ko": "괜찮아요. 천천히 하면 돼요.",
+"id": "Tidak apa-apa. Pelan-pelan saja."
+},
+{
+"ko": "tidak apa-apa=괜찮다 pelan-pelan=천천히 saja=그냥·~만",
+"id": "Tidak apa-apa. Pelan-pelan saja."
+},
+{
+"ko": "중첩 2개: apa-apa(아무것도), pelan-pelan(천천히). saja = '그냥 ~하면 돼'. MS 구어 tak = tidak.",
+"id": "Tidak apa-apa. Pelan-pelan saja."
+},
+{
+"ko": "요리하는 거 좋아해요?",
+"id": "Kamu suka masak?"
+},
+{
+"ko": "suka=좋아하다 masak=요리하다",
+"id": "Kamu suka masak?"
+},
+{
+"ko": "suka + 동사원형 = ~하기를 좋아하다. memasak 의 구어형 masak.",
+"id": "Kamu suka masak?"
+},
+{
+"ko": "완전 좋아해요! 저 렌당 자주 만들어요.",
+"id": "Suka banget! Aku sering masak rendang."
+},
+{
+"ko": "banget=완전·매우(구어) aku=나(친근) sering=자주 rendang=렌당",
+"id": "Suka banget! Aku sering masak rendang."
+},
+{
+"ko": "banget = sekali 의 자카르타 구어. saya → aku 전환 = 친해졌다는 신호!",
+"id": "Suka banget! Aku sering masak rendang."
+},
+{
+"ko": "렌당요? 저 아직 한 번도 안 먹어봤어요.",
+"id": "Rendang? Aku belum pernah coba."
+},
+{
+"ko": "belum=아직 안 pernah=~한 적 있다 coba=시도하다",
+"id": "Rendang? Aku belum pernah coba."
+},
+{
+"ko": "belum pernah = 아직 ~해 본 적 없다 (경험 부정). tidak pernah(절대 안)과 구별.",
+"id": "Rendang? Aku belum pernah coba."
+},
+{
+"ko": "정말요? 그럼 나중에 내가 만들어 줄게요.",
+"id": "Serius? Nanti aku masakkan, deh."
+},
+{
+"ko": "serius=진심 masak-kan=만들어 주다 deh=(제안 강조)",
+"id": "Serius? Nanti aku masakkan, deh."
+},
+{
+"ko": "-kan 수혜 용법: masak(요리하다) → masakkan(요리해 주다). 소사 deh = '~할게, 그래'.",
+"id": "Serius? Nanti aku masakkan, deh."
+},
+{
+"ko": "와, 완전 좋아요! 언제요?",
+"id": "Wah, mau banget! Kapan?"
+},
+{
+"ko": "mau=원하다 kapan=언제",
+"id": "Wah, mau banget! Kapan?"
+},
+{
+"ko": "MS: mau→nak, kapan→bila, banget→sangat. 의문사 kapan 은 단독 사용 가능.",
+"id": "Wah, mau banget! Kapan?"
+},
+{
+"ko": "음, 토요일에 시간 있어요?",
+"id": "Hmm, hari Sabtu kamu ada waktu?"
+},
+{
+"ko": "hari=날 Sabtu=토요일 ada=있다 waktu=시간",
+"id": "Hmm, hari Sabtu kamu ada waktu?"
+},
+{
+"ko": "ada = 존재·소유 겸용 ('시간이 있다'). hari Sabtu = 날+토요일.",
+"id": "Hmm, hari Sabtu kamu ada waktu?"
+},
+{
+"ko": "있어요. 토요일은 비어 있어요.",
+"id": "Ada. Sabtu aku kosong."
+},
+{
+"ko": "kosong=비어 있는·0",
+"id": "Ada. Sabtu aku kosong."
+},
+{
+"ko": "kosong = 빈. 전화번호 읽을 때 0도 kosong. 한 단어 대답 Ada 가 자연스러움.",
+"id": "Ada. Sabtu aku kosong."
+},
+{
+"ko": "좋아요, 우리 어디서 만날까요?",
+"id": "Oke, kita ketemu di mana, ya?"
+},
+{
+"ko": "ketemu=만나다(구어) di mana=어디서",
+"id": "Oke, kita ketemu di mana, ya?"
+},
+{
+"ko": "ketemu = bertemu 의 구어형. di mana = 전치사+의문사. MS 는 jumpa.",
+"id": "Oke, kita ketemu di mana, ya?"
+},
+{
+"ko": "당신이 일하는 카페에서 어때요?",
+"id": "Di kafe tempat kamu kerja, bagaimana?"
+},
+{
+"ko": "tempat=장소 bagaimana=어떻게·어때",
+"id": "Di kafe tempat kamu kerja, bagaimana?"
+},
+{
+"ko": "tempat kamu kerja = 관계절 없이 '장소+네가+일하다'. MS 는 bagaimana 대신 macam mana.",
+"id": "Di kafe tempat kamu kerja, bagaimana?"
+},
+{
+"ko": "좋아요! 몇 시에요?",
+"id": "Boleh! Jam berapa?"
+},
+{
+"ko": "boleh=해도 된다·좋다 jam=시 berapa=몇",
+"id": "Boleh! Jam berapa?"
+},
+{
+"ko": "boleh = 허가·승낙 '좋아요'. jam berapa = 시+몇 (수량 의문사 후치).",
+"id": "Boleh! Jam berapa?"
+},
+{
+"ko": "낮 2시, 가능해요?",
+"id": "Jam dua siang, bisa?"
+},
+{
+"ko": "dua=2 siang=낮",
+"id": "Jam dua siang, bisa?"
+},
+{
+"ko": "jam dua = 2시 (jam+숫자). siang(11~15시)·pagi·sore·malam 으로 시간대 구분.",
+"id": "Jam dua siang, bisa?"
+},
+{
+"ko": "가능해요. 늦지 마세요!",
+"id": "Bisa. Jangan telat, ya!"
+},
+{
+"ko": "jangan=~하지 마 telat=늦다(구어)",
+"id": "Bisa. Jangan telat, ya!"
+},
+{
+"ko": "jangan + 동사 = 금지 명령. telat 는 terlambat 의 구어형.",
+"id": "Bisa. Jangan telat, ya!"
+},
+{
+"ko": "걱정 마세요. 전 항상 일찍 와요.",
+"id": "Tenang saja. Aku selalu datang lebih awal."
+},
+{
+"ko": "tenang=침착한 selalu=항상 lebih=더 awal=이른",
+"id": "Tenang saja. Aku selalu datang lebih awal."
+},
+{
+"ko": "tenang saja = '진정해, 걱정 마'. lebih + 형용사 = 비교급 (lebih awal 더 일찍).",
+"id": "Tenang saja. Aku selalu datang lebih awal."
+},
+{
+"ko": "좋아요. 아 맞다, 커피 좋아해요?",
+"id": "Bagus. Oh iya, kamu suka kopi?"
+},
+{
+"ko": "oh iya=아 맞다 kopi=커피",
+"id": "Bagus. Oh iya, kamu suka kopi?"
+},
+{
+"ko": "oh iya = 화제 전환 '아 맞다'.",
+"id": "Bagus. Oh iya, kamu suka kopi?"
+},
+{
+"ko": "좋아해요. 한국에서 매일 커피 마셨어요.",
+"id": "Suka. Di Korea aku minum kopi setiap hari."
+},
+{
+"ko": "minum=마시다 setiap=매 hari=날",
+"id": "Suka. Di Korea aku minum kopi setiap hari."
+},
+{
+"ko": "setiap hari = 매일. 시제 변화 없음 — 과거도 동사 그대로 (문맥으로 판단).",
+"id": "Suka. Di Korea aku minum kopi setiap hari."
+},
+{
+"ko": "그러면 인도네시아 커피 마셔 봐요. 진짜 맛있어요!",
+"id": "Kalau begitu, coba kopi Indonesia. Enak sekali!"
+},
+{
+"ko": "kalau begitu=그렇다면 enak=맛있는 sekali=매우",
+"id": "Kalau begitu, coba kopi Indonesia. Enak sekali!"
+},
+{
+"ko": "kalau begitu = 그렇다면. 형용사+sekali = 매우 ~하다 (후치 강조).",
+"id": "Kalau begitu, coba kopi Indonesia. Enak sekali!"
+},
+{
+"ko": "토라자 커피가 유명하다고 들었어요.",
+"id": "Aku dengar kopi Toraja terkenal."
+},
+{
+"ko": "dengar=듣다 ter-kenal=유명한",
+"id": "Aku dengar kopi Toraja terkenal."
+},
+{
+"ko": "terkenal = ter-+kenal (알려진→유명한). ter- 의 상태 용법.",
+"id": "Aku dengar kopi Toraja terkenal."
+},
+{
+"ko": "맞아요! 많이 아시네요.",
+"id": "Betul! Kamu tahu banyak, ya."
+},
+{
+"ko": "betul=맞다 tahu=알다 banyak=많이",
+"id": "Betul! Kamu tahu banyak, ya."
+},
+{
+"ko": "betul = benar 와 같은 '맞다'. tahu 발음 [타우] — h 묵음 주의 (두부 tahu 는 [타후]).",
+"id": "Betul! Kamu tahu banyak, ya."
+},
+{
+"ko": "매일 밤 인도네시아에 대해 읽어요.",
+"id": "Aku membaca tentang Indonesia setiap malam."
+},
+{
+"ko": "mem-baca=읽다 tentang=~에 대해 malam=밤",
+"id": "Aku membaca tentang Indonesia setiap malam."
+},
+{
+"ko": "membaca = mem-+baca. tentang = ~에 관해.",
+"id": "Aku membaca tentang Indonesia setiap malam."
+},
+{
+"ko": "정말 부지런하네요! 왜 인도네시아어를 배워요?",
+"id": "Rajin sekali! Kenapa kamu belajar bahasa Indonesia?"
+},
+{
+"ko": "rajin=부지런한 kenapa=왜",
+"id": "Rajin sekali! Kenapa kamu belajar bahasa Indonesia?"
+},
+{
+"ko": "kenapa = mengapa 의 구어형.",
+"id": "Rajin sekali! Kenapa kamu belajar bahasa Indonesia?"
+},
+{
+"ko": "여기서 오래 살고 싶어서요.",
+"id": "Karena aku mau tinggal di sini lama."
+},
+{
+"ko": "karena=왜냐하면 di sini=여기 lama=오래",
+"id": "Karena aku mau tinggal di sini lama."
+},
+{
+"ko": "karena = 이유 접속사 (MS 철자 kerana). mau + 동사 = ~하고 싶다.",
+"id": "Karena aku mau tinggal di sini lama."
+},
+{
+"ko": "그래요? 그 말 들으니 기쁘네요.",
+"id": "Oh ya? Senangnya dengar itu."
+},
+{
+"ko": "senang-nya=기쁘게도 itu=그것",
+"id": "Oh ya? Senangnya dengar itu."
+},
+{
+"ko": "형용사+-nya = 감탄·부사화 (senangnya = '기쁘기도 해라').",
+"id": "Oh ya? Senangnya dengar itu."
+},
+{
+"ko": "토요일에 봐요, 사리.",
+"id": "Sampai ketemu hari Sabtu, Sari."
+},
+{
+"ko": "sampai=~까지 ketemu=만나다",
+"id": "Sampai ketemu hari Sabtu, Sari."
+},
+{
+"ko": "sampai ketemu / sampai jumpa = '또 만나요' 작별 인사.",
+"id": "Sampai ketemu hari Sabtu, Sari."
+},
+{
+"ko": "또 봐요, 마크! 좋은 밤 되세요.",
+"id": "Sampai jumpa, Mark! Selamat malam."
+},
+{
+"ko": "selamat=축복·안녕 malam=밤",
+"id": "Sampai jumpa, Mark! Selamat malam."
+},
+{
+"ko": "selamat + 시간대 = 인사 (selamat pagi/siang/sore/malam).",
+"id": "Sampai jumpa, Mark! Selamat malam."
+},
+{
+"ko": "첫 만남",
+"id": "ep2"
+},
+{
+"ko": "토요일 카페 — 늦은 Mark, 커피 주문, 서로 알아가기, 렌당 약속 재확인",
+"id": "ep2"
+},
+{
+"ko": "마크! 여기예요!",
+"id": "Mark! Di sini!"
+},
+{
+"ko": "di sini=여기",
+"id": "Mark! Di sini!"
+},
+{
+"ko": "di sini(여기)·di situ(거기)·di sana(저기) 3단 지시.",
+"id": "Mark! Di sini!"
+},
+{
+"ko": "안녕하세요, 사리! 미안해요, 조금 늦었어요.",
+"id": "Halo, Sari! Maaf, aku telat sedikit."
+},
+{
+"ko": "maaf=미안 telat=늦다 sedikit=조금",
+"id": "Halo, Sari! Maaf, aku telat sedikit."
+},
+{
+"ko": "maaf = 사과. sedikit 은 문미에서 '조금'.",
+"id": "Halo, Sari! Maaf, aku telat sedikit."
+},
+{
+"ko": "괜찮아요. 겨우 5분인걸요.",
+"id": "Tidak apa-apa. Baru lima menit, kok."
+},
+{
+"ko": "lima=5 menit=분 kok=(가벼운 반박·안심)",
+"id": "Tidak apa-apa. Baru lima menit, kok."
+},
+{
+"ko": "소사 kok = '~인걸, 뭘'. baru + 수량 = 겨우 ~밖에. MS 철자 minit.",
+"id": "Tidak apa-apa. Baru lima menit, kok."
+},
+{
+"ko": "길이 엄청 막혔어요.",
+"id": "Jalanan macet sekali."
+},
+{
+"ko": "jalanan=도로 macet=막히다",
+"id": "Jalanan macet sekali."
+},
+{
+"ko": "macet = 교통 체증 (자카르타 필수 단어!). jalanan = jalan+-an (도로 전반).",
+"id": "Jalanan macet sekali."
+},
+{
+"ko": "늘 그래요, 자카르타가 원래 그렇죠.",
+"id": "Biasa, Jakarta memang begitu."
+},
+{
+"ko": "biasa=보통·늘 있는 일 memang=원래·정말 begitu=그렇게",
+"id": "Biasa, Jakarta memang begitu."
+},
+{
+"ko": "memang = '원래, 사실'. begitu = begini(이렇게)의 짝.",
+"id": "Biasa, Jakarta memang begitu."
+},
+{
+"ko": "이 카페 좋네요. 여기 자주 와요?",
+"id": "Kafe ini bagus. Kamu sering ke sini?"
+},
+{
+"ko": "ini=이 ke sini=여기로",
+"id": "Kafe ini bagus. Kamu sering ke sini?"
+},
+{
+"ko": "kafe ini = 카페+이 (지시사도 후치!). ke sini = 여기로 (동사 datang 생략).",
+"id": "Kafe ini bagus. Kamu sering ke sini?"
+},
+{
+"ko": "매일요! 저 여기서 일하잖아요.",
+"id": "Setiap hari! Kan aku kerja di sini."
+},
+{
+"ko": "kan=~잖아",
+"id": "Setiap hari! Kan aku kerja di sini."
+},
+{
+"ko": "소사 kan = 상대도 아는 사실 환기 '~잖아'.",
+"id": "Setiap hari! Kan aku kerja di sini."
+},
+{
+"ko": "아 맞다, 그렇죠. 깜빡했어요.",
+"id": "Oh iya, benar. Aku lupa."
+},
+{
+"ko": "benar=맞다 lupa=잊다",
+"id": "Oh iya, benar. Aku lupa."
+},
+{
+"ko": "lupa = 잊다 (아무 접사 없이 그대로 사용).",
+"id": "Oh iya, benar. Aku lupa."
+},
+{
+"ko": "뭐 마실래요?",
+"id": "Kamu mau minum apa?"
+},
+{
+"ko": "mau=원하다 minum=마시다",
+"id": "Kamu mau minum apa?"
+},
+{
+"ko": "mau + 동사 + apa = 뭘 ~할래? (주문 표현).",
+"id": "Kamu mau minum apa?"
+},
+{
+"ko": "블랙커피로 할게요. 설탕은 빼고요.",
+"id": "Kopi hitam saja. Tidak pakai gula."
+},
+{
+"ko": "hitam=검은 pakai=사용하다 gula=설탕",
+"id": "Kopi hitam saja. Tidak pakai gula."
+},
+{
+"ko": "kopi hitam = 커피+검은. tidak pakai X = X 빼고 (주문 필수 표현).",
+"id": "Kopi hitam saja. Tidak pakai gula."
+},
+{
+"ko": "알겠어요. 먼저 주문할게요.",
+"id": "Oke. Aku pesan dulu, ya."
+},
+{
+"ko": "pesan=주문하다 dulu=먼저",
+"id": "Oke. Aku pesan dulu, ya."
+},
+{
+"ko": "동사 + dulu = 먼저 ~하다. pesan 은 '주문하다·메시지' 겸용.",
+"id": "Oke. Aku pesan dulu, ya."
+},
+{
+"ko": "고마워요. 계산은 제가 해야죠.",
+"id": "Terima kasih. Aku yang bayar, dong."
+},
+{
+"ko": "yang=~하는 쪽 bayar=내다 dong=(당연·응석)",
+"id": "Terima kasih. Aku yang bayar, dong."
+},
+{
+"ko": "aku yang bayar = '내가 (바로 그) 내는 사람' — yang 강조 구문. 소사 dong = '당연히 ~해야지'.",
+"id": "Terima kasih. Aku yang bayar, dong."
+},
+{
+"ko": "그럴 필요 없어요! 손님이잖아요.",
+"id": "Tidak usah! Kamu kan tamu."
+},
+{
+"ko": "tidak usah=~할 필요 없다 tamu=손님",
+"id": "Tidak usah! Kamu kan tamu."
+},
+{
+"ko": "tidak usah = 부드러운 거절 '안 그래도 돼'. MS 는 tak payah, tamu→tetamu.",
+"id": "Tidak usah! Kamu kan tamu."
+},
+{
+"ko": "알겠어요. 다음엔 제가 살게요.",
+"id": "Baiklah. Lain kali aku yang traktir."
+},
+{
+"ko": "lain kali=다음번 traktir=한턱내다",
+"id": "Baiklah. Lain kali aku yang traktir."
+},
+{
+"ko": "traktir = 한턱내다. MS 는 belanja (ID 에서 belanja 는 '쇼핑'! 뜻 충돌 주의).",
+"id": "Baiklah. Lain kali aku yang traktir."
+},
+{
+"ko": "그래요, 그래야 공평하죠.",
+"id": "Nah, itu baru adil."
+},
+{
+"ko": "nah=자·그래 adil=공평한",
+"id": "Nah, itu baru adil."
+},
+{
+"ko": "nah = 동의·주의 환기. itu baru X = '그게 바로 X지'.",
+"id": "Nah, itu baru adil."
+},
+{
+"ko": "인도네시아어가 너무 빨라요. 아직 다 못 알아들어요.",
+"id": "Bahasa Indonesia kamu cepat sekali. Aku belum mengerti semua."
+},
+{
+"ko": "cepat=빠른 mengerti=이해하다 semua=전부",
+"id": "Bahasa Indonesia kamu cepat sekali. Aku belum mengerti semua."
+},
+{
+"ko": "mengerti = meng-+erti (이해하다). belum = '아직 안' (나중엔 할 것 암시).",
+"id": "Bahasa Indonesia kamu cepat sekali. Aku belum mengerti semua."
+},
+{
+"ko": "미안해요! 천천히 말할게요.",
+"id": "Maaf! Aku bicara pelan-pelan, ya."
+},
+{
+"ko": "bicara=말하다 pelan-pelan=천천히",
+"id": "Maaf! Aku bicara pelan-pelan, ya."
+},
+{
+"ko": "중첩 부사 pelan-pelan. MS 는 bicara 대신 cakap.",
+"id": "Maaf! Aku bicara pelan-pelan, ya."
+},
+{
+"ko": "고마워요. 천천히면 알아들을 수 있어요.",
+"id": "Terima kasih. Pelan-pelan aku bisa mengerti."
+},
+{
+"ko": "부사구를 문두로 이동 가능 (어순 유연).",
+"id": "Terima kasih. Pelan-pelan aku bisa mengerti."
+},
+{
+"ko": "누가 당신 언어가 형편없대요? 이미 잘하는걸요!",
+"id": "Kata siapa bahasa kamu jelek? Sudah bagus, kok!"
+},
+{
+"ko": "kata siapa=누가 그래",
+"id": "Kata siapa bahasa kamu jelek? Sudah bagus, kok!"
+},
+{
+"ko": "kata siapa = '누가 그래?' 반박 관용구. sudah bagus = 이미 좋다.",
+"id": "Kata siapa bahasa kamu jelek? Sudah bagus, kok!"
+},
+{
+"ko": "너무 친절하시네요.",
+"id": "Kamu terlalu baik."
+},
+{
+"ko": "terlalu=너무(과도)",
+"id": "Kamu terlalu baik."
+},
+{
+"ko": "terlalu + 형용사 = 지나치게 ~한. ter- 접두사와 다른 독립 부사.",
+"id": "Kamu terlalu baik."
+},
+{
+"ko": "하하. 아 맞다, 여기 커피요.",
+"id": "Hahaha. Oh iya, ini kopinya."
+},
+{
+"ko": "kopi-nya=그 커피",
+"id": "Hahaha. Oh iya, ini kopinya."
+},
+{
+"ko": "-nya 한정 용법: kopinya = '(주문한 바로 그) 커피'. 영어 the 에 가까움.",
+"id": "Hahaha. Oh iya, ini kopinya."
+},
+{
+"ko": "와, 향이 진짜 좋네요. 이거 무슨 커피예요?",
+"id": "Wah, harum sekali. Ini kopi apa?"
+},
+{
+"ko": "harum=향기로운",
+"id": "Wah, harum sekali. Ini kopi apa?"
+},
+{
+"ko": "kopi apa = 커피+무엇 (종류 묻기).",
+"id": "Wah, harum sekali. Ini kopi apa?"
+},
+{
+"ko": "가요 커피예요, 아체산이요.",
+"id": "Kopi Gayo, dari Aceh."
+},
+{
+"ko": "dari=~에서·~산",
+"id": "Kopi Gayo, dari Aceh."
+},
+{
+"ko": "dari = 출신·유래 (사람·물건 모두).",
+"id": "Kopi Gayo, dari Aceh."
+},
+{
+"ko": "맛있어요! 쓴맛이 딱 좋아요.",
+"id": "Enak! Pahitnya pas."
+},
+{
+"ko": "pahit-nya=쓴맛이 pas=딱 맞다",
+"id": "Enak! Pahitnya pas."
+},
+{
+"ko": "형용사+-nya = 명사화 (pahitnya = 그 쓴 정도). pas = 딱 맞음.",
+"id": "Enak! Pahitnya pas."
+},
+{
+"ko": "그렇죠? 인도네시아 커피가 세계 최고예요.",
+"id": "Kan? Kopi Indonesia terbaik di dunia."
+},
+{
+"ko": "ter-baik=가장 좋은 dunia=세계",
+"id": "Kan? Kopi Indonesia terbaik di dunia."
+},
+{
+"ko": "ter-+형용사 = 최상급 (terbaik = 최고). kan 단독 = '그렇지?'.",
+"id": "Kan? Kopi Indonesia terbaik di dunia."
+},
+{
+"ko": "한국에선 이런 커피 엄청 비싸요.",
+"id": "Di Korea, kopi seperti ini mahal sekali."
+},
+{
+"ko": "seperti=~같은 mahal=비싼",
+"id": "Di Korea, kopi seperti ini mahal sekali."
+},
+{
+"ko": "seperti ini = 이것 같은 → '이런'.",
+"id": "Di Korea, kopi seperti ini mahal sekali."
+},
+{
+"ko": "여긴 싸요. 그러니까 한국 돌아가지 마요.",
+"id": "Di sini murah. Makanya, jangan pulang ke Korea."
+},
+{
+"ko": "murah=싼 makanya=그러니까 pulang=집·고국에 돌아가다",
+"id": "Di sini murah. Makanya, jangan pulang ke Korea."
+},
+{
+"ko": "makanya = maka+-nya '그러니까'. pulang = '(자기 자리로) 돌아가다' 전용 동사.",
+"id": "Di sini murah. Makanya, jangan pulang ke Korea."
+},
+{
+"ko": "하하. 당신이 있으면 돌아가고 싶지 않아요.",
+"id": "Hahaha. Kalau ada kamu, aku tidak mau pulang."
+},
+{
+"ko": "kalau=만약 ada=있다",
+"id": "Hahaha. Kalau ada kamu, aku tidak mau pulang."
+},
+{
+"ko": "kalau ada kamu = 네가 있다면. 플러팅 라인!",
+"id": "Hahaha. Kalau ada kamu, aku tidak mau pulang."
+},
+{
+"ko": "어머, 느끼해!",
+"id": "Aduh, gombal!"
+},
+{
+"ko": "aduh=어이쿠 gombal=입발린 말",
+"id": "Aduh, gombal!"
+},
+{
+"ko": "aduh = 감탄사. gombal = 달콤한 거짓말·작업 멘트 (구어 필수 단어).",
+"id": "Aduh, gombal!"
+},
+{
+"ko": "곰발이 뭐예요?",
+"id": "Gombal itu apa?"
+},
+{
+"ko": "X itu apa? = X가 뭐예요? (뜻 묻기 만능 패턴).",
+"id": "Gombal itu apa?"
+},
+{
+"ko": "뜻은... 거짓인 달콤한 말이요.",
+"id": "Artinya... kata-kata manis yang bohong."
+},
+{
+"ko": "arti-nya=그 뜻은 kata-kata=말들 manis=달콤한 bohong=거짓",
+"id": "Artinya... kata-kata manis yang bohong."
+},
+{
+"ko": "kata-kata = 중첩 복수. yang = 관계절 연결 (달콤한 말+yang+거짓).",
+"id": "Artinya... kata-kata manis yang bohong."
+},
+{
+"ko": "거짓말 아니에요! 진심이에요.",
+"id": "Bukan bohong! Aku serius."
+},
+{
+"ko": "bukan=~이 아니다(명사 부정)",
+"id": "Bukan bohong! Aku serius."
+},
+{
+"ko": "bukan = 명사 부정 / tidak = 동사·형용사 부정. 구별 필수!",
+"id": "Bukan bohong! Aku serius."
+},
+{
+"ko": "네네. 믿어 줄게요.",
+"id": "Iya, iya. Aku percaya, deh."
+},
+{
+"ko": "percaya=믿다",
+"id": "Iya, iya. Aku percaya, deh."
+},
+{
+"ko": "iya, iya 반복 = '알았어 알았어'. deh = 양보 '~할게 뭐'.",
+"id": "Iya, iya. Aku percaya, deh."
+},
+{
+"ko": "다음 주에 렌당 만들어 주는 거 맞죠?",
+"id": "Minggu depan kamu masak rendang untuk aku, kan?"
+},
+{
+"ko": "minggu depan=다음 주 untuk=~를 위해",
+"id": "Minggu depan kamu masak rendang untuk aku, kan?"
+},
+{
+"ko": "minggu depan = 주+앞(다음 주) / minggu lalu = 지난주. untuk = ~를 위해.",
+"id": "Minggu depan kamu masak rendang untuk aku, kan?"
+},
+{
+"ko": "네! 12시에 우리 집으로 와요.",
+"id": "Iya! Datang ke rumahku jam dua belas."
+},
+{
+"ko": "rumah-ku=내 집 dua belas=12",
+"id": "Iya! Datang ke rumahku jam dua belas."
+},
+{
+"ko": "-ku = aku 의 소유 접미형 (rumahku = 내 집). belas = 11~19 의 단위.",
+"id": "Iya! Datang ke rumahku jam dua belas."
+},
+{
+"ko": "뭐 가져갈까요? 과일? 케이크?",
+"id": "Aku bawa apa? Buah? Kue?"
+},
+{
+"ko": "bawa=가져가다 buah=과일 kue=과자·케이크",
+"id": "Aku bawa apa? Buah? Kue?"
+},
+{
+"ko": "손님 문화: 방문 시 선물 제안이 예의.",
+"id": "Aku bawa apa? Buah? Kue?"
+},
+{
+"ko": "아무것도 안 가져와도 돼요. 그냥 와요.",
+"id": "Tidak usah bawa apa-apa. Datang saja."
+},
+{
+"ko": "apa-apa=아무것도",
+"id": "Tidak usah bawa apa-apa. Datang saja."
+},
+{
+"ko": "부정문 + apa-apa = 아무것도 (~않다). 동사 + saja = 그냥 ~해.",
+"id": "Tidak usah bawa apa-apa. Datang saja."
+},
+{
+"ko": "알겠어요. 기대돼요!",
+"id": "Baik. Aku tidak sabar!"
+},
+{
+"ko": "sabar=참을성 있는",
+"id": "Baik. Aku tidak sabar!"
+},
+{
+"ko": "tidak sabar = 직역 '못 참겠다' → 기대된다 (영어 can't wait).",
+"id": "Baik. Aku tidak sabar!"
+},
+{
+"ko": "저도요. 조심히 가요.",
+"id": "Aku juga. Hati-hati di jalan, ya."
+},
+{
+"ko": "juga=~도 hati-hati=조심히",
+"id": "Aku juga. Hati-hati di jalan, ya."
+},
+{
+"ko": "hati(마음) 중첩 = 조심히. 헤어질 때 관용구.",
+"id": "Aku juga. Hati-hati di jalan, ya."
+},
+{
+"ko": "또 봐요, 사리!",
+"id": "Sampai jumpa, Sari!"
+},
+{
+"ko": "sampai jumpa — ID·MS 공통 작별 인사.",
+"id": "Sampai jumpa, Sari!"
+},
+{
+"ko": "인도네시아어 표준어 (Bahasa Indonesia baku) / 자카르타 구어 참고"
+},
+{
+"ko": "ep1·ep2 완성 (80/200턴)"
+},
+{
+"ko": "미작성"
+},
+{
+"ko": "미결정"
+},
+{
+"ko": "인도네시아어 원문"
+},
+{
+"ko": "말레이어 대응문 (선택 — 차이가 있을 때만)"
+},
+{
+"ko": "한국어 뜻"
+},
+{
+"ko": "단어별 뜻 (선택)"
+},
+{
+"ko": "학습 포인트 (접사·소사·어순·대명사)"
+},
+{
+"ko": "말레이시아 표준 말레이어 (Bahasa Melayu Malaysia)"
+},
+{
+"ko": "별도 L*.json 을 만들지 않고 id/L*.json 각 턴의 `ms` 필드로 차이만 기록. 차이가 없는 턴은 ms 생략."
+},
+{
+"ko": "id/L1.json 의 ms 필드 참조"
+},
+{
+"ko": "말레이시아 여성(여)"
+}
+]

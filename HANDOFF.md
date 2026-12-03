@@ -8,7 +8,9 @@
 - 번역 흐름: `tools/i18n/extract_ui.py`(문장 839 · 틀 42 → `data/i18n/ui_src.json`) → 담당이 `data/i18n/TRANSLATE_BRIEF.md` 대로 `data/i18n/out/<코드>.json`(번호순 목록, 스스로 검사 `tools/i18n/check_out.py <코드>`) → `python3 tools/i18n/merge_out.py ~/talkverse/vi/data/i18n/tr`(원문이 같은 약 220문장은 vi 번역을 씀) → `python3 tools/i18n/pack_ui.py` → `assets/data/i18n/<코드>.json`.
 - 번역 20개 언어 모두 끝(12-03): 문장 717~742/839 · 틀 27/42(베트남어는 전부 새로 옮김). 묶음 `assets/data/i18n/<코드>.json` 20개.
 - 빈 값(언어마다 100~125개)은 한글로 적은 발음 표기·개발 기록 문구 — 한국어 그대로 나온다. 「글자와 발음」 화면의 한글 독음 칸을 번역 언어에서 어떻게 보일지는 미정.
-- 서버 원고로는 아직 안 올림(`script_publish --publish` 사용자 허락 대기). 다음: ② 학습 자료 뜻풀이(영어 먼저, vi a7b98dc·45b7779).
+- 서버 원고로는 아직 안 올림(`script_publish --publish` 사용자 허락 대기).
+- ② 학습 자료 뜻풀이: `tools/i18n/extract_content.py`(4,184문장 → `data/i18n/content_src/`, 14묶음 `content_chunks/`) → 담당이 `data/i18n/TRANSLATE_CONTENT_BRIEF.md` 대로 `data/i18n/content_out/<코드>/<묶음>.json`(번호순, 검사 `tools/i18n/check_content.py <코드> <묶음>`) → `python3 tools/i18n/pack_content.py` → `assets/data/i18n_content/<코드>.json`(vi 와 달리 앱 안에 넣음 — 서버 올리기가 막혀 있어서; 서버 원고 대상에도 들어 있음). **영어 끝(문장 4,096 · 이름 틀 3, 빈 값 0)**, 나머지 19개 언어는 uk 가 차례를 주면(번역 담당 동시에 2개까지).
+- 번역 담당이 번호를 밀려 쓰는 일이 있었다(스스로 고침) — 받으면 로마자 낱말이 원문·번역에 같이 있는지로 짝을 한 번 확인할 것.
 
 ## 무료 범위·L0 통합(12-03, uk 공지)
 
