@@ -1,0 +1,166 @@
+{
+ "ep": "l0_day03",
+ "cast": {},
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Iya, benar."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ya, saya tahu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Tidak, bukan itu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Enggak, ah."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Gak tahu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Aku nggak tahu apa-apa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Memang benar, sih."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kan sudah aku bilang."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Jadi begitu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sama saja."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Mungkin saja."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Sudah, sudah."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Ya sudah, kalau begitu."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Pasti bisa."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Belum tahu, nanti aku kasih tahu."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "neutral",
+     "Itu dia!"
+    ]
+   ]
+  },
+  "17": {
+   "segs": [
+    [
+     "neutral",
+     "Bukan begitu maksudku."
+    ]
+   ]
+  },
+  "18": {
+   "segs": [
+    [
+     "neutral",
+     "Masa, sih?"
+    ]
+   ]
+  },
+  "19": {
+   "segs": [
+    [
+     "neutral",
+     "Oke, terserah kamu saja."
+    ]
+   ]
+  },
+  "20": {
+   "segs": [
+    [
+     "neutral",
+     "Aku juga."
+    ]
+   ]
+  }
+ }
+}

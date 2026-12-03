@@ -1,0 +1,169 @@
+{
+ "id": "l0_day07",
+ "title": "L0 자주 쓰는 문장 7일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ibu sudah pulang?",
+   "rd": "이부 수다흐 뿔랑?",
+   "ko": "어머니 들어오셨어요?",
+   "sid": "s121"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Bapak dan ibu ada di rumah?",
+   "rd": "바빡 단 이부 아다 디 루마흐?",
+   "ko": "아버지 어머니 집에 계세요?",
+   "sid": "s122"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Ibu lagi masak di rumah.",
+   "rd": "이부 라기 마삭 디 루마흐.",
+   "ko": "어머니는 집에서 요리 중이세요.",
+   "sid": "s123"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Anak-anak sudah makan semua.",
+   "rd": "아낙-아낙 수다흐 마깐 스무아.",
+   "ko": "아이들은 다 밥 먹었어요.",
+   "sid": "s124"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Mas, tolong lihat ini.",
+   "rd": "마스, 똘롱 리핫 이니.",
+   "ko": "형(오빠), 이것 좀 봐 줘요.",
+   "sid": "s125"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Anaknya sudah dua.",
+   "rd": "아낙냐 수다흐 두아.",
+   "ko": "그 집은 아이가 벌써 둘이에요.",
+   "sid": "s126"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Mereka teman-teman saya.",
+   "rd": "므르까 뜨만-뜨만 사야.",
+   "ko": "그들은 제 친구들이에요.",
+   "sid": "s127"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Banyak orang di sini.",
+   "rd": "바냑 오랑 디 시니.",
+   "ko": "여기 사람이 많네요.",
+   "sid": "s128"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Semua orang sudah tahu.",
+   "rd": "스무아 오랑 수다흐 따후.",
+   "ko": "모든 사람이 이미 알아요.",
+   "sid": "s129"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Dia sudah seperti ibu bagi saya.",
+   "rd": "디아 수다흐 스쁘르띠 이부 바기 사야.",
+   "ko": "그분은 저에게 어머니 같은 분이에요.",
+   "sid": "s130"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Dia bukan orang sini.",
+   "rd": "디아 부깐 오랑 시니.",
+   "ko": "그 사람은 여기 사람이 아니에요.",
+   "sid": "s131"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kata ibu, kita harus pulang sekarang.",
+   "rd": "까따 이부, 끼따 하루스 뿔랑 스까랑.",
+   "ko": "어머니가 우리 지금 집에 가야 한대.",
+   "sid": "s132"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Pak, ini anak saya.",
+   "rd": "빡, 이니 아낙 사야.",
+   "ko": "선생님, 이 아이가 제 아이예요.",
+   "sid": "s133"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Bu, saya mau bilang sesuatu.",
+   "rd": "부, 사야 마우 빌랑 스수아뚜.",
+   "ko": "아주머니, 드릴 말씀이 있어요.",
+   "sid": "s134"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Temanmu yang tadi itu siapa?",
+   "rd": "뜨만무 양 따디 이뚜 시아빠?",
+   "ko": "아까 그 친구는 누구야?",
+   "sid": "s135"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Ayah saya masih bekerja.",
+   "rd": "아야흐 사야 마시흐 브끄르자.",
+   "ko": "저희 아버지는 아직 일하세요.",
+   "sid": "s136"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Dia anak pertama.",
+   "rd": "디아 아낙 쁘르따마.",
+   "ko": "그 애가 첫째예요.",
+   "sid": "s137"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Kalian berdua sama saja.",
+   "rd": "깔리안 브르두아 사마 사자.",
+   "ko": "너희 둘은 똑같아.",
+   "sid": "s138"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Ibunya baik sekali sama aku.",
+   "rd": "이부냐 바익 스깔리 사마 아꾸.",
+   "ko": "그 애 어머니는 나한테 정말 잘해 주셔.",
+   "sid": "s139"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Dia sudah punya pacar.",
+   "rd": "디아 수다흐 뿌냐 빠짜르.",
+   "ko": "그 사람은 벌써 애인이 있어.",
+   "sid": "s140"
+  }
+ ]
+}

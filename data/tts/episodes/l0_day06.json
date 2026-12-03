@@ -1,0 +1,169 @@
+{
+ "id": "l0_day06",
+ "title": "L0 자주 쓰는 문장 6일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Aku sayang kamu.",
+   "rd": "아꾸 사양 까무.",
+   "ko": "사랑해.",
+   "sid": "s101"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Saya orang asing.",
+   "rd": "사야 오랑 아싱.",
+   "ko": "저는 외국인이에요.",
+   "sid": "s102"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Saya belum bisa bahasa Indonesia.",
+   "rd": "사야 블룸 비사 바하사 인도네시아.",
+   "ko": "저는 아직 인도네시아어를 못해요.",
+   "sid": "s103"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aku masih di rumah.",
+   "rd": "아꾸 마시흐 디 루마흐.",
+   "ko": "나 아직 집이야.",
+   "sid": "s104"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Gue lagi di jalan.",
+   "rd": "구에 라기 디 잘란.",
+   "ko": "나 가는 길이야.",
+   "sid": "s105"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aku mau pulang sendiri.",
+   "rd": "아꾸 마우 뿔랑 슨디리.",
+   "ko": "나 혼자 집에 갈래.",
+   "sid": "s106"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aku sudah di sini dari tadi.",
+   "rd": "아꾸 수다흐 디 시니 다리 따디.",
+   "ko": "나 아까부터 여기 있었어.",
+   "sid": "s107"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Saya punya dua anak.",
+   "rd": "사야 뿌냐 두아 아낙.",
+   "ko": "저는 아이가 둘 있어요.",
+   "sid": "s108"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Ini rumahku.",
+   "rd": "이니 루마흐꾸.",
+   "ko": "여기가 우리 집이야.",
+   "sid": "s109"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aku dan dia sudah lama berteman.",
+   "rd": "아꾸 단 디아 수다흐 라마 브르뜨만.",
+   "ko": "나랑 그 애는 오래된 친구야.",
+   "sid": "s110"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kami dari luar negeri.",
+   "rd": "까미 다리 루아르 느그리.",
+   "ko": "저희는 외국에서 왔어요.",
+   "sid": "s111"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kita sama, ya.",
+   "rd": "끼따 사마, 야.",
+   "ko": "우리 똑같네.",
+   "sid": "s112"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Aku tahu kamu bisa.",
+   "rd": "아꾸 따후 까무 비사.",
+   "ko": "네가 할 수 있다는 거 알아.",
+   "sid": "s113"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Aku belum pernah ke sana.",
+   "rd": "아꾸 블룸 쁘르나흐 끄 사나.",
+   "ko": "나 거기 아직 가 본 적 없어.",
+   "sid": "s114"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Saya bekerja di sini.",
+   "rd": "사야 브끄르자 디 시니.",
+   "ko": "저는 여기서 일해요.",
+   "sid": "s115"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Aku lagi nunggu teman.",
+   "rd": "아꾸 라기 눙구 뜨만.",
+   "ko": "나 친구 기다리는 중이야.",
+   "sid": "s116"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Aku lebih suka yang ini.",
+   "rd": "아꾸 르비흐 수까 양 이니.",
+   "ko": "나는 이게 더 좋아.",
+   "sid": "s117"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Dia orangnya baik.",
+   "rd": "디아 오랑냐 바익.",
+   "ko": "그 사람은 사람이 좋아.",
+   "sid": "s118"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Aku harus pergi sekarang.",
+   "rd": "아꾸 하루스 쁘르기 스까랑.",
+   "ko": "나 지금 가야 해.",
+   "sid": "s119"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Kau tak tahu apa-apa tentang aku.",
+   "rd": "까우 딱 따후 아빠-아빠 뜬땅 아꾸.",
+   "ko": "너는 나에 대해 아무것도 몰라.",
+   "sid": "s120"
+  }
+ ]
+}

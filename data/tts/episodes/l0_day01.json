@@ -1,0 +1,169 @@
+{
+ "id": "l0_day01",
+ "title": "L0 자주 쓰는 문장 1일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Apa kabar?",
+   "rd": "아빠 까바르?",
+   "ko": "잘 지내요?",
+   "sid": "s001"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Baik, terima kasih. Kamu bagaimana?",
+   "rd": "바익, 뜨리마 까시흐. 까무 바가이마나?",
+   "ko": "잘 지내요, 고마워요. 당신은요?",
+   "sid": "s002"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Selamat pagi, Pak.",
+   "rd": "슬라맛 빠기, 빡.",
+   "ko": "안녕하세요(아침), 선생님.",
+   "sid": "s003"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Selamat malam, Bu.",
+   "rd": "슬라맛 말람, 부.",
+   "ko": "안녕하세요(밤), 아주머니.",
+   "sid": "s004"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sampai jumpa lagi, ya.",
+   "rd": "삼빠이 줌빠 라기, 야.",
+   "ko": "또 봐요.",
+   "sid": "s005"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Sampai nanti!",
+   "rd": "삼빠이 난띠!",
+   "ko": "이따 봐요!",
+   "sid": "s006"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Hati-hati di jalan, ya.",
+   "rd": "하띠-하띠 디 잘란, 야.",
+   "ko": "조심히 가요.",
+   "sid": "s007"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Sudah makan belum?",
+   "rd": "수다흐 마깐 블룸?",
+   "ko": "밥 먹었어요?",
+   "sid": "s008"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Sudah, tadi di rumah.",
+   "rd": "수다흐, 따디 디 루마흐.",
+   "ko": "네, 아까 집에서 먹었어요.",
+   "sid": "s009"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Belum, nanti saja.",
+   "rd": "블룸, 난띠 사자.",
+   "ko": "아직요, 이따가요.",
+   "sid": "s010"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Mau ke mana?",
+   "rd": "마우 끄 마나?",
+   "ko": "어디 가요?",
+   "sid": "s011"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Dari mana?",
+   "rd": "다리 마나?",
+   "ko": "어디서 오는 길이에요?",
+   "sid": "s012"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Lagi apa?",
+   "rd": "라기 아빠?",
+   "ko": "뭐 하고 있어요?",
+   "sid": "s013"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Hai, lama tidak bertemu!",
+   "rd": "하이, 라마 띠닥 브르뜨무!",
+   "ko": "안녕, 오랜만이야!",
+   "sid": "s014"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Ayo masuk ke dalam dulu.",
+   "rd": "아요 마숙 끄 달람 둘루.",
+   "ko": "자, 일단 안으로 들어와요.",
+   "sid": "s015"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Aku pergi dulu, ya.",
+   "rd": "아꾸 쁘르기 둘루, 야.",
+   "ko": "나 먼저 갈게요.",
+   "sid": "s016"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Saya pulang dulu, Bu.",
+   "rd": "사야 뿔랑 둘루, 부.",
+   "ko": "저 먼저 들어가 보겠습니다, 아주머니.",
+   "sid": "s017"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Sampai besok, teman-teman!",
+   "rd": "삼빠이 베속, 뜨만-뜨만!",
+   "ko": "내일 봐, 얘들아!",
+   "sid": "s018"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Siapa namamu?",
+   "rd": "시아빠 나마무?",
+   "ko": "이름이 뭐예요?",
+   "sid": "s019"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Ini teman saya.",
+   "rd": "이니 뜨만 사야.",
+   "ko": "이쪽은 제 친구예요.",
+   "sid": "s020"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "l0_day08",
+ "title": "L0 자주 쓰는 문장 8일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Aku mau yang ini satu.",
+   "rd": "아꾸 마우 양 이니 사뚜.",
+   "ko": "이걸로 하나 주세요.",
+   "sid": "s141"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Ini berapa?",
+   "rd": "이니 브라빠?",
+   "ko": "이거 얼마예요?",
+   "sid": "s142"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Ada yang lebih murah?",
+   "rd": "아다 양 르비흐 무라흐?",
+   "ko": "더 싼 거 있어요?",
+   "sid": "s143"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Makanannya enak sekali.",
+   "rd": "마까난냐 에낙 스깔리.",
+   "ko": "음식이 정말 맛있어요.",
+   "sid": "s144"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Mau makan di sini atau dibungkus?",
+   "rd": "마우 마깐 디 시니 아따우 디붕꾸스?",
+   "ko": "여기서 드세요, 포장하세요?",
+   "sid": "s145"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Makan di sini aja.",
+   "rd": "마깐 디 시니 아자.",
+   "ko": "여기서 먹을게요.",
+   "sid": "s146"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Saya mau membeli dua.",
+   "rd": "사야 마우 믐블리 두아.",
+   "ko": "두 개 사고 싶어요.",
+   "sid": "s147"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Jangan pedas, ya.",
+   "rd": "장안 뻬다스, 야.",
+   "ko": "안 맵게 해 주세요.",
+   "sid": "s148"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Aku baru saja makan.",
+   "rd": "아꾸 바루 사자 마깐.",
+   "ko": "나 방금 밥 먹었어.",
+   "sid": "s149"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Minumannya apa?",
+   "rd": "미누만냐 아빠?",
+   "ko": "음료는 뭘로 하시겠어요?",
+   "sid": "s150"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Satu lagi, Mbak.",
+   "rd": "사뚜 라기, 음박.",
+   "ko": "하나 더 주세요.(젊은 여자 직원에게)",
+   "sid": "s151"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ini untuk kamu.",
+   "rd": "이니 운뚝 까무.",
+   "ko": "이건 네 거야.",
+   "sid": "s152"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Kita makan apa nanti malam?",
+   "rd": "끼따 마깐 아빠 난띠 말람?",
+   "ko": "우리 오늘 저녁에 뭐 먹어?",
+   "sid": "s153"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Aku buatkan makanan, ya.",
+   "rd": "아꾸 부앗깐 마까난, 야.",
+   "ko": "내가 밥 해 줄게.",
+   "sid": "s154"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Boleh bayar pakai kartu?",
+   "rd": "볼레흐 바야르 빠까이 까르뚜?",
+   "ko": "카드로 계산해도 돼요?",
+   "sid": "s155"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Tidak ada yang lain?",
+   "rd": "띠닥 아다 양 라인?",
+   "ko": "다른 건 없어요?",
+   "sid": "s156"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Sudah semua, itu saja.",
+   "rd": "수다흐 스무아, 이뚜 사자.",
+   "ko": "다 됐어요, 그게 전부예요.",
+   "sid": "s157"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Pembelinya banyak sekali.",
+   "rd": "쁨블리냐 바냑 스깔리.",
+   "ko": "사는 사람이 정말 많네요.",
+   "sid": "s158"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Aku lagi nyari makanan yang enak.",
+   "rd": "아꾸 라기 냐리 마까난 양 에낙.",
+   "ko": "나 맛있는 음식 찾는 중이야.",
+   "sid": "s159"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Ini dibuat dari apa?",
+   "rd": "이니 디부앗 다리 아빠?",
+   "ko": "이건 뭘로 만든 거예요?",
+   "sid": "s160"
+  }
+ ]
+}

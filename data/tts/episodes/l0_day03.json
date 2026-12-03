@@ -1,0 +1,169 @@
+{
+ "id": "l0_day03",
+ "title": "L0 자주 쓰는 문장 3일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Iya, benar.",
+   "rd": "이야, 브나르.",
+   "ko": "응, 맞아.",
+   "sid": "s041"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Ya, saya tahu.",
+   "rd": "야, 사야 따후.",
+   "ko": "네, 알아요.",
+   "sid": "s042"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Tidak, bukan itu.",
+   "rd": "띠닥, 부깐 이뚜.",
+   "ko": "아니요, 그게 아니에요.",
+   "sid": "s043"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Enggak, ah.",
+   "rd": "엥각, 아흐.",
+   "ko": "아니, 싫어.",
+   "sid": "s044"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Gak tahu.",
+   "rd": "각 따후.",
+   "ko": "몰라.",
+   "sid": "s045"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aku nggak tahu apa-apa.",
+   "rd": "아꾸 응각 따후 아빠-아빠.",
+   "ko": "나는 아무것도 몰라.",
+   "sid": "s046"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Memang benar, sih.",
+   "rd": "므망 브나르, 시흐.",
+   "ko": "정말 그렇긴 해.",
+   "sid": "s047"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Kan sudah aku bilang.",
+   "rd": "깐 수다흐 아꾸 빌랑.",
+   "ko": "내가 말했잖아.",
+   "sid": "s048"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Jadi begitu.",
+   "rd": "자디 브기뚜.",
+   "ko": "그렇군요.",
+   "sid": "s049"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Sama saja.",
+   "rd": "사마 사자.",
+   "ko": "똑같아요.",
+   "sid": "s050"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Mungkin saja.",
+   "rd": "뭉낀 사자.",
+   "ko": "그럴 수도 있죠.",
+   "sid": "s051"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Sudah, sudah.",
+   "rd": "수다흐, 수다흐.",
+   "ko": "됐어, 됐어.",
+   "sid": "s052"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Ya sudah, kalau begitu.",
+   "rd": "야 수다흐, 깔라우 브기뚜.",
+   "ko": "그럼 됐어요.",
+   "sid": "s053"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Pasti bisa.",
+   "rd": "빠스띠 비사.",
+   "ko": "분명히 할 수 있어.",
+   "sid": "s054"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Belum tahu, nanti aku kasih tahu.",
+   "rd": "블룸 따후, 난띠 아꾸 까시흐 따후.",
+   "ko": "아직 몰라, 나중에 알려 줄게.",
+   "sid": "s055"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Itu dia!",
+   "rd": "이뚜 디아!",
+   "ko": "바로 그거야!",
+   "sid": "s056"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Bukan begitu maksudku.",
+   "rd": "부깐 브기뚜 막숫꾸.",
+   "ko": "내 말은 그게 아니야.",
+   "sid": "s057"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Masa, sih?",
+   "rd": "마사, 시흐?",
+   "ko": "설마?",
+   "sid": "s058"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Oke, terserah kamu saja.",
+   "rd": "오께, 뜨르스라흐 까무 사자.",
+   "ko": "좋아, 네 마음대로 해.",
+   "sid": "s059"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Aku juga.",
+   "rd": "아꾸 주가.",
+   "ko": "나도.",
+   "sid": "s060"
+  }
+ ]
+}

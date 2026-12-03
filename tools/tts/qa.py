@@ -7,6 +7,8 @@ import difflib, glob, json, os, re, shutil, subprocess, sys
 import mlx_whisper
 import ttslib as L
 M = 'mlx-community/whisper-large-v3-turbo'
+TRIES = int(os.environ.get('TTS_TRIES', '3'))
+HYP = {}   # 파일 → 받아쓴 글(군말 판정용)
 norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())   # 인도네시아어: 소문자화 뒤 공백·문장부호 제거
 
 
@@ -29,6 +31,7 @@ def score(f, text):
     if len(w) <= 4:                       # 아주 짧은 말은 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
     g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='id', condition_on_previous_text=False)['text'])
+    HYP[f] = g
     return difflib.SequenceMatcher(None, w, g).ratio(), d
 
 
@@ -51,16 +54,18 @@ def main():
                 q.update(sim=0.0, ok=False); bad += 1; continue
             sig = _sig(f, text)  # 캐시 키 = 파일 내용 + 대사(같은 이름으로 다시 만든 조각에 옛 점수가 남던 문제, 한국어앱 c6433c4 와 같은 수정 2026-11-23)
             if 'sim' not in q or q.get('sig') != sig:
-                q['sim'], q['dur'] = score(f, text); q['sig'] = sig
+                q['sim'], q['dur'] = score(f, text); q['sig'] = sig; q['hyp'] = HYP.get(f, '')
             for c in sorted(glob.glob(f'{wav}/retake/{k[:-4]}.t*.wav')):          # 받아 온 재생성본 중 더 나은 것을 본 파일로
                 s, d = score(c, text)
                 if s > q['sim']:
-                    shutil.copy(c, f); q['sim'], q['dur'] = s, d; q['sig'] = _sig(f, text)
+                    shutil.copy(c, f); q['sim'], q['dur'] = s, d; q['sig'] = _sig(f, text); q['hyp'] = HYP.get(c, '')
                 os.remove(c)
             q['ok'] = q['sim'] >= 0.72
+            w = norm(text)   # 군말 = 받아쓴 글이 대사보다 눈에 띄게 길거나, 길이 규칙에 걸림(sim 0) — pack --drop-extra 가 그 줄을 뺀다
+            q['extra'] = (not q['ok']) and (q['sim'] == 0.0 or len(q.get('hyp', '')) > len(w) + max(3, len(w) // 5))
             if not q['ok']:
                 bad += 1
-                if q['tries'] < 3:
+                if q['tries'] < TRIES:
                     q['tries'] += 1
                     jobs.append({**L.job(ep, name, voice, emo, text, out=f"id/retake/{k[:-4]}.t{q['tries']}.wav"), 'seed': 42 + 97 * q['tries']})
     json.dump(Q, open(qf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

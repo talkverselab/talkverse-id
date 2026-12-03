@@ -1,0 +1,169 @@
+{
+ "id": "l0_day02",
+ "title": "L0 자주 쓰는 문장 2일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Terima kasih banyak.",
+   "rd": "뜨리마 까시흐 바냑.",
+   "ko": "정말 고맙습니다.",
+   "sid": "s021"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Makasih, ya.",
+   "rd": "마까시흐, 야.",
+   "ko": "고마워.",
+   "sid": "s022"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Sama-sama.",
+   "rd": "사마-사마.",
+   "ko": "천만에요.",
+   "sid": "s023"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Maaf, saya terlambat.",
+   "rd": "마아프, 사야 뜨르람밧.",
+   "ko": "죄송해요, 제가 늦었어요.",
+   "sid": "s024"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Maaf, aku tidak tahu.",
+   "rd": "마아프, 아꾸 띠닥 따후.",
+   "ko": "미안, 나는 몰랐어.",
+   "sid": "s025"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Maafin aku, ya.",
+   "rd": "마아핀 아꾸, 야.",
+   "ko": "나 용서해 줘.",
+   "sid": "s026"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tidak apa-apa.",
+   "rd": "띠닥 아빠-아빠.",
+   "ko": "괜찮아요.",
+   "sid": "s027"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Nggak apa-apa, kok.",
+   "rd": "응각 아빠-아빠, 꼭.",
+   "ko": "괜찮아, 정말.",
+   "sid": "s028"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Bukan salahmu.",
+   "rd": "부깐 살라흐무.",
+   "ko": "네 잘못이 아니야.",
+   "sid": "s029"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Maaf, bisa bilang sekali lagi?",
+   "rd": "마아프, 비사 빌랑 스깔리 라기?",
+   "ko": "죄송한데 한 번만 더 말해 줄래요?",
+   "sid": "s030"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Terima kasih sudah mau datang.",
+   "rd": "뜨리마 까시흐 수다흐 마우 다땅.",
+   "ko": "와 줘서 고마워요.",
+   "sid": "s031"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Tolong maafkan saya.",
+   "rd": "똘롱 마아프깐 사야.",
+   "ko": "부디 저를 용서해 주세요.",
+   "sid": "s032"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Aku yang salah, bukan kamu.",
+   "rd": "아꾸 양 살라흐, 부깐 까무.",
+   "ko": "잘못한 건 나야, 네가 아니야.",
+   "sid": "s033"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Jangan dipikirkan.",
+   "rd": "장안 디삐끼르깐.",
+   "ko": "마음에 두지 마요.",
+   "sid": "s034"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Kamu baik sekali.",
+   "rd": "까무 바익 스깔리.",
+   "ko": "너 정말 착하다.",
+   "sid": "s035"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Maaf ya, tadi aku lagi makan.",
+   "rd": "마아프 야, 따디 아꾸 라기 마깐.",
+   "ko": "미안, 아까 밥 먹는 중이었어.",
+   "sid": "s036"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Terima kasih untuk semuanya.",
+   "rd": "뜨리마 까시흐 운뚝 스무아냐.",
+   "ko": "모든 것에 감사해요.",
+   "sid": "s037"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Tak apa, kita masih punya banyak waktu.",
+   "rd": "딱 아빠, 끼따 마시흐 뿌냐 바냑 왁뚜.",
+   "ko": "괜찮아, 우리 아직 시간 많아.",
+   "sid": "s038"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Sayang sekali, ya.",
+   "rd": "사양 스깔리, 야.",
+   "ko": "정말 아쉽네요.",
+   "sid": "s039"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Tidak usah, terima kasih.",
+   "rd": "띠닥 우사흐, 뜨리마 까시흐.",
+   "ko": "괜찮습니다, 고마워요.",
+   "sid": "s040"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "l0_day10",
+ "title": "L0 자주 쓰는 문장 10일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Aku tidak mau.",
+   "rd": "아꾸 띠닥 마우.",
+   "ko": "나는 싫어.",
+   "sid": "s181"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku tidak bisa.",
+   "rd": "아꾸 띠닥 비사.",
+   "ko": "나는 못 해.",
+   "sid": "s182"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aku belum tahu harus melakukan apa.",
+   "rd": "아꾸 블룸 따후 하루스 믈라꾸깐 아빠.",
+   "ko": "뭘 해야 할지 아직 모르겠어.",
+   "sid": "s183"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Aku pikir juga begitu.",
+   "rd": "아꾸 삐끼르 주가 브기뚜.",
+   "ko": "나도 그렇게 생각해.",
+   "sid": "s184"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Karena itu aku bilang jangan.",
+   "rd": "까르나 이뚜 아꾸 빌랑 장안.",
+   "ko": "그래서 내가 하지 말라고 했잖아.",
+   "sid": "s185"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tapi aku masih sayang sama dia.",
+   "rd": "따삐 아꾸 마시흐 사양 사마 디아.",
+   "ko": "하지만 난 아직 그 사람을 사랑해.",
+   "sid": "s186"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kalau kamu mau, aku juga mau.",
+   "rd": "깔라우 까무 마우, 아꾸 주가 마우.",
+   "ko": "네가 원하면 나도 좋아.",
+   "sid": "s187"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Aku akan selalu ada untukmu.",
+   "rd": "아꾸 아깐 슬랄루 아다 운뚝무.",
+   "ko": "나는 항상 네 곁에 있을게.",
+   "sid": "s188"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Pada akhirnya semua akan baik-baik saja.",
+   "rd": "빠다 악히르냐 스무아 아깐 바익-바익 사자.",
+   "ko": "결국엔 다 잘될 거야.",
+   "sid": "s189"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Yang benar saja!",
+   "rd": "양 브나르 사자!",
+   "ko": "말도 안 돼!",
+   "sid": "s190"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aku senang sekali bisa bertemu dengan kamu.",
+   "rd": "아꾸 스낭 스깔리 비사 브르뜨무 등안 까무.",
+   "ko": "너를 만나게 돼서 정말 기뻐.",
+   "sid": "s191"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Itu bukan urusanmu.",
+   "rd": "이뚜 부깐 우루산무.",
+   "ko": "그건 네가 상관할 일이 아니야.",
+   "sid": "s192"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Udah, nggak usah dipikirin.",
+   "rd": "우다흐, 응각 우사흐 디삐끼린.",
+   "ko": "됐어, 생각할 필요 없어.",
+   "sid": "s193"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Gue gak mau tahu.",
+   "rd": "구에 각 마우 따후.",
+   "ko": "난 알고 싶지 않아.",
+   "sid": "s194"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Kamu harus percaya sama aku.",
+   "rd": "까무 하루스 쁘르짜야 사마 아꾸.",
+   "ko": "너 나를 믿어야 해.",
+   "sid": "s195"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Ini terlalu banyak untuk saya.",
+   "rd": "이니 뜨르랄루 바냑 운뚝 사야.",
+   "ko": "이건 저한테 너무 많아요.",
+   "sid": "s196"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Dia yang terbaik.",
+   "rd": "디아 양 뜨르바익.",
+   "ko": "그 사람이 최고야.",
+   "sid": "s197"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Aku hanya mau lihat kamu bahagia.",
+   "rd": "아꾸 하냐 마우 리핫 까무 바하기아.",
+   "ko": "나는 그저 네가 행복한 걸 보고 싶어.",
+   "sid": "s198"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Apa pun yang terjadi, kita harus terus bersama.",
+   "rd": "아빠 뿐 양 뜨르자디, 끼따 하루스 뜨루스 브르사마.",
+   "ko": "무슨 일이 있어도 우리는 계속 함께해야 해.",
+   "sid": "s199"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Tidak ada yang tahu kecuali kita berdua.",
+   "rd": "띠닥 아다 양 따후 끄쭈알리 끼따 브르두아.",
+   "ko": "우리 둘 말고는 아무도 몰라.",
+   "sid": "s200"
+  }
+ ]
+}

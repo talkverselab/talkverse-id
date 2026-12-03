@@ -61,14 +61,19 @@ def main():
     if '--post' in a:
         i = a.index('--post'); PP = int(a[i + 1]) if i + 1 < len(a) and a[i + 1].isdigit() else 1; a = a[:i] + a[i + (2 if PP and i + 1 < len(a) and a[i + 1].isdigit() else 1):]
     KEEP = '--keep-id' in a  # 전편(run_all): 후처리를 하되 편 이름에 _pp 꼬리를 붙이지 않는다(2026-11-22 2단계로 정함)
-    a = [x for x in a if x not in ('--upload', '--no-db', '--keep-id')]; wav, eps = a[0], a[1:]
+    DROP = '--drop-extra' in a  # 군말이 붙은 조각(qa.json extra)이 든 줄은 올리지 않는다 → 앱은 그 줄을 기기 음성으로
+    a = [x for x in a if x not in ('--upload', '--no-db', '--keep-id', '--drop-extra')]; wav, eps = a[0], a[1:]
+    QA = json.load(open(f'{wav}/qa.json', encoding='utf-8')) if DROP and os.path.exists(f'{wav}/qa.json') else {}
     tmp = tempfile.mkdtemp(); q = lambda s: "'" + s.replace("'", "''") + "'"
     mf = f'{R}/data/tts/audio_id.json'
     for ep in eps:
         rows = []; oe = ep if KEEP else ep + ('_pp' if PP == 1 else f'_pp{PP}' if PP else '')
         for t in L.turns(ep):
             for g in 'mf':
-                x = t[g]; tag = 'c' if t['same'] else g; f = f"{tmp}/{oe}_{t['num']:02d}_{g}.mp4"
+                x = t[g]; tag = 'c' if t['same'] else g
+                if any(QA.get(f"{ep}/{t['num']:02d}_{i}_{tag}.wav", {}).get('extra') for i in range(len(x['segs']))):
+                    print('뺌(군말)', ep, t['num'], g, flush=True); continue
+                f = f"{tmp}/{oe}_{t['num']:02d}_{g}.mp4"
                 d = build(wav, ep, t['num'], tag, len(x['segs']), f, tmp, PP)
                 rows.append(dict(turn=t['num'], voice=g, speaker=x['voice'], emotion='+'.join(s[0] for s in x['segs']), key=f"audio/id/{oe}/{t['num']:02d}_{g}.mp4",
                                  sha1=hashlib.sha1(open(f, 'rb').read()).hexdigest(), ms=int(d * 1000), text=x['text'], reading=x['reading'], rd=x['rd'], ko=x['ko'], f=f))

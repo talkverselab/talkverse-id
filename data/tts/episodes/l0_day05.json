@@ -1,0 +1,169 @@
+{
+ "id": "l0_day05",
+ "title": "L0 자주 쓰는 문장 5일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Tolong bantu saya.",
+   "rd": "똘롱 반뚜 사야.",
+   "ko": "저 좀 도와주세요.",
+   "sid": "s081"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Bantuin aku dong.",
+   "rd": "반뚜인 아꾸 동.",
+   "ko": "나 좀 도와줘.",
+   "sid": "s082"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Aku mau minta tolong.",
+   "rd": "아꾸 마우 민따 똘롱.",
+   "ko": "부탁 좀 할게요.",
+   "sid": "s083"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Sini, aku bantu.",
+   "rd": "시니, 아꾸 반뚜.",
+   "ko": "이리 줘, 내가 도울게.",
+   "sid": "s084"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Ayo kita makan!",
+   "rd": "아요 끼따 마깐!",
+   "ko": "우리 밥 먹자!",
+   "sid": "s085"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Ayo, kita pergi sekarang.",
+   "rd": "아요, 끼따 쁘르기 스까랑.",
+   "ko": "자, 우리 지금 가자.",
+   "sid": "s086"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tunggu sebentar, ya.",
+   "rd": "뚱구 스븐따르, 야.",
+   "ko": "잠깐만 기다려 줘.",
+   "sid": "s087"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Jangan lupa makan.",
+   "rd": "장안 루빠 마깐.",
+   "ko": "밥 먹는 거 잊지 마.",
+   "sid": "s088"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Jangan ke mana-mana, ya.",
+   "rd": "장안 끄 마나-마나, 야.",
+   "ko": "아무 데도 가지 마.",
+   "sid": "s089"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Jangan bilang siapa-siapa.",
+   "rd": "장안 빌랑 시아빠-시아빠.",
+   "ko": "아무한테도 말하지 마.",
+   "sid": "s090"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Lihat ini dulu.",
+   "rd": "리핫 이니 둘루.",
+   "ko": "이것 먼저 봐.",
+   "sid": "s091"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Makanlah dulu.",
+   "rd": "마깐라흐 둘루.",
+   "ko": "먼저 드세요.",
+   "sid": "s092"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Kasih tahu aku kalau sudah sampai.",
+   "rd": "까시흐 따후 아꾸 깔라우 수다흐 삼빠이.",
+   "ko": "도착하면 나한테 알려 줘.",
+   "sid": "s093"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Bisa tolong lihat ini sebentar?",
+   "rd": "비사 똘롱 리핫 이니 스븐따르?",
+   "ko": "이것 좀 잠깐 봐 줄 수 있어요?",
+   "sid": "s094"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Silakan duduk, Pak.",
+   "rd": "실라깐 두둑, 빡.",
+   "ko": "앉으세요, 선생님.",
+   "sid": "s095"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Aku ikut kamu, ya.",
+   "rd": "아꾸 이꿋 까무, 야.",
+   "ko": "나 너 따라갈게.",
+   "sid": "s096"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Sudah, jangan dipikirin lagi.",
+   "rd": "수다흐, 장안 디삐끼린 라기.",
+   "ko": "됐어, 더 생각하지 마.",
+   "sid": "s097"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Kamu harus makan yang banyak.",
+   "rd": "까무 하루스 마깐 양 바냑.",
+   "ko": "너 많이 먹어야 해.",
+   "sid": "s098"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Sini, lihat!",
+   "rd": "시니, 리핫!",
+   "ko": "이리 와, 봐!",
+   "sid": "s099"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Tolong kasih ini ke ibu.",
+   "rd": "똘롱 까시흐 이니 끄 이부.",
+   "ko": "이것 좀 어머니께 드려 줘.",
+   "sid": "s100"
+  }
+ ]
+}

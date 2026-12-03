@@ -1,0 +1,169 @@
+{
+ "id": "l0_day04",
+ "title": "L0 자주 쓰는 문장 4일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ini apa?",
+   "rd": "이니 아빠?",
+   "ko": "이게 뭐예요?",
+   "sid": "s061"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Itu siapa?",
+   "rd": "이뚜 시아빠?",
+   "ko": "저 사람은 누구예요?",
+   "sid": "s062"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Ada apa?",
+   "rd": "아다 아빠?",
+   "ko": "무슨 일이에요?",
+   "sid": "s063"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Kenapa kamu tidak bilang dari tadi?",
+   "rd": "끄나빠 까무 띠닥 빌랑 다리 따디?",
+   "ko": "왜 아까부터 말 안 했어?",
+   "sid": "s064"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Kamu di mana sekarang?",
+   "rd": "까무 디 마나 스까랑?",
+   "ko": "너 지금 어디야?",
+   "sid": "s065"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Rumahmu di mana?",
+   "rd": "루마흐무 디 마나?",
+   "ko": "집이 어디예요?",
+   "sid": "s066"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Kamu mau makan apa?",
+   "rd": "까무 마우 마깐 아빠?",
+   "ko": "뭐 먹고 싶어?",
+   "sid": "s067"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Ini punya siapa?",
+   "rd": "이니 뿌냐 시아빠?",
+   "ko": "이거 누구 거예요?",
+   "sid": "s068"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Bagaimana kalau kita pergi sekarang?",
+   "rd": "바가이마나 깔라우 끼따 쁘르기 스까랑?",
+   "ko": "우리 지금 가는 게 어때요?",
+   "sid": "s069"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kamu sudah tahu belum?",
+   "rd": "까무 수다흐 따후 블룸?",
+   "ko": "너 벌써 알고 있었어?",
+   "sid": "s070"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Ada yang bisa saya bantu?",
+   "rd": "아다 양 비사 사야 반뚜?",
+   "ko": "제가 도와드릴 일이 있을까요?",
+   "sid": "s071"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kalian mau ke mana?",
+   "rd": "깔리안 마우 끄 마나?",
+   "ko": "너희 어디 가?",
+   "sid": "s072"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Mereka itu siapa?",
+   "rd": "므르까 이뚜 시아빠?",
+   "ko": "저 사람들은 누구예요?",
+   "sid": "s073"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Kau melihat apa?",
+   "rd": "까우 믈리핫 아빠?",
+   "ko": "너 뭘 보고 있어?",
+   "sid": "s074"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Lo lagi di mana, sih?",
+   "rd": "로 라기 디 마나, 시흐?",
+   "ko": "너 대체 어디야?",
+   "sid": "s075"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Kenapa belum pulang?",
+   "rd": "끄나빠 블룸 뿔랑?",
+   "ko": "왜 아직 안 들어갔어?",
+   "sid": "s076"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Yang mana?",
+   "rd": "양 마나?",
+   "ko": "어느 거요?",
+   "sid": "s077"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Ada berapa orang?",
+   "rd": "아다 브라빠 오랑?",
+   "ko": "몇 명이에요?",
+   "sid": "s078"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Kamu pernah ke sini?",
+   "rd": "까무 쁘르나흐 끄 시니?",
+   "ko": "여기 와 본 적 있어?",
+   "sid": "s079"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Benar tidak?",
+   "rd": "브나르 띠닥?",
+   "ko": "맞아요, 아니에요?",
+   "sid": "s080"
+  }
+ ]
+}

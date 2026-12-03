@@ -7,6 +7,8 @@ import glob, json, os, subprocess, sys, time
 import ttslib as L
 PC = 'Administrator@100.127.143.37'; HERE = os.path.dirname(os.path.abspath(__file__))
 work = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 else 12
+PREFIX = sys.argv[3] if len(sys.argv) > 3 else ''   # 편 id 앞머리(예: l0_) — 주면 그 편들만
+TRIES = int(os.environ.get('TTS_TRIES', '3'))      # 재생성 횟수
 os.makedirs(f'{work}/job', exist_ok=True); os.makedirs(f'{work}/wav', exist_ok=True)
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
 
@@ -35,19 +37,18 @@ def fetch(path):
 
 
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
-ids = [e for e in L.planned() if e not in done]
+ids = [e for e in L.planned() if e not in done and e.startswith(PREFIX)]
 log('남은 편', len(ids))
-STOP_AT = os.environ.get('STOP_AT')  # 예 '06:30' — 이 시각 뒤에는 새 묶음을 시작하지 않는다(음성은 새벽만, 2026-11-22)
 for i in range(0, len(ids), N):
     eps = ids[i:i + N]
     # 「비워 주세요」(다른 작업이 3090 을 씀) → work/PAUSE 파일을 만들면 묶음 경계에서 멈춘다(2026-11-23, 낮에도 실행)
-    if os.path.exists(f'{work}/PAUSE') or (STOP_AT and time.strftime('%H:%M') >= STOP_AT and time.strftime('%H:%M') < '12:00'):
+    if os.path.exists(f'{work}/PAUSE'):   # 시각 조건 없음(2026-12-02 사용자: 음성에 시간창 없음)
         left = sum(len(L.seg_files(e)) for e in ids[i:])
-        log('멈춤', 'PAUSE' if os.path.exists(f'{work}/PAUSE') else STOP_AT, '남은 편', len(ids) - i, '조각', left); open(f'{work}/left.txt', 'w').write(f'{len(ids) - i} {left}\n'); break
+        log('멈춤', 'PAUSE', '남은 편', len(ids) - i, '조각', left); open(f'{work}/left.txt', 'w').write(f'{len(ids) - i} {left}\n'); break
     sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps); pc_run()
     for ep in eps:
         fetch(ep)
-    for rnd in range(3):
+    for rnd in range(TRIES):
         # whisper 가 한 파일에서 멈추는 일이 있어(일본어 7시간) 편별 하위 프로세스 + 600초 제한. 넘기면 그 편 재생성본은 버리고 넘어간다.
         tot = 0
         for ep in eps:
@@ -81,7 +82,7 @@ for i in range(0, len(ids), N):
             for f in glob.glob(f'{work}/wav/retake/{ep}/*.wav'):
                 os.remove(f)
     for ep in eps:
-        r = sh(sys.executable, f'{HERE}/pack.py', f'{work}/wav', ep, '--upload', '--post', '2', '--keep-id', check=False)  # 후처리 2단계(2026-11-22 이 세션 판단 — 사용자 「진행」)
+        r = sh(sys.executable, f'{HERE}/pack.py', f'{work}/wav', ep, '--upload', '--post', '2', '--keep-id', '--drop-extra', check=False)  # 후처리 2단계(2026-11-22 이 세션 판단 — 사용자 「진행」)
         if r.returncode:
             log('실패', ep, (r.stderr or r.stdout)[-300:]); continue
         log(r.stdout.strip()); open(f'{work}/done.txt', 'a').write(ep + '\n')

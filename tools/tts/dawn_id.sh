@@ -39,5 +39,5 @@ if [ "$miss" != 0 ]; then
   miss=$(refs_missing); log "참고 음성 끝 — 없는 것 $miss"
   [ "$miss" != 0 ] && { log "참고 음성이 모자라 멈춤"; exit 4; }
 fi
-STOP_AT=${STOP_AT:-} $PY tools/tts/run_all.py $W 4 >> $W/run.log 2>&1
+$PY tools/tts/run_all.py $W 4 ${PREFIX:-} >> $W/run.log 2>&1   # PREFIX=l0_ 이면 L0 편만. 시각 조건 없음(2026-12-02)
 log "run_all 끝 $(cat $W/left.txt 2>/dev/null)"

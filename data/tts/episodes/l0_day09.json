@@ -1,0 +1,169 @@
+{
+ "id": "l0_day09",
+ "title": "L0 자주 쓰는 문장 9일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Hari ini aku di rumah saja.",
+   "rd": "하리 이니 아꾸 디 루마흐 사자.",
+   "ko": "오늘은 그냥 집에 있어.",
+   "sid": "s161"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Nanti saja, aku lagi sibuk.",
+   "rd": "난띠 사자, 아꾸 라기 시북.",
+   "ko": "나중에, 나 지금 바빠.",
+   "sid": "s162"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Dulu aku tinggal di sini.",
+   "rd": "둘루 아꾸 띵갈 디 시니.",
+   "ko": "예전에 나 여기 살았어.",
+   "sid": "s163"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dari sini ke rumahmu jauh tidak?",
+   "rd": "다리 시니 끄 루마흐무 자우흐 띠닥?",
+   "ko": "여기서 너희 집까지 멀어?",
+   "sid": "s164"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Aku sudah sampai di rumah.",
+   "rd": "아꾸 수다흐 삼빠이 디 루마흐.",
+   "ko": "나 집에 도착했어.",
+   "sid": "s165"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kita terus saja dari sini.",
+   "rd": "끼따 뜨루스 사자 다리 시니.",
+   "ko": "여기서 그냥 쭉 가면 돼요.",
+   "sid": "s166"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Sampai kapan kamu di sini?",
+   "rd": "삼빠이 까빤 까무 디 시니?",
+   "ko": "너 언제까지 여기 있어?",
+   "sid": "s167"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Aku masih ada di sini sampai besok.",
+   "rd": "아꾸 마시흐 아다 디 시니 삼빠이 베속.",
+   "ko": "나 내일까지는 여기 있어.",
+   "sid": "s168"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Tadi dia ada di sini.",
+   "rd": "따디 디아 아다 디 시니.",
+   "ko": "아까 그 사람 여기 있었어요.",
+   "sid": "s169"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Sudah lama sekali.",
+   "rd": "수다흐 라마 스깔리.",
+   "ko": "정말 오래됐어요.",
+   "sid": "s170"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Ini yang kedua kalinya.",
+   "rd": "이니 양 끄두아 깔리냐.",
+   "ko": "이번이 두 번째예요.",
+   "sid": "s171"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Dari dulu sampai sekarang masih sama.",
+   "rd": "다리 둘루 삼빠이 스까랑 마시흐 사마.",
+   "ko": "예전부터 지금까지 여전히 똑같아요.",
+   "sid": "s172"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Perjalanannya masih jauh.",
+   "rd": "쁘르잘라난냐 마시흐 자우흐.",
+   "ko": "갈 길이 아직 멀어요.",
+   "sid": "s173"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Sebentar lagi sampai.",
+   "rd": "스븐따르 라기 삼빠이.",
+   "ko": "조금만 더 가면 도착해요.",
+   "sid": "s174"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "id": "Aku ingin ke sana sekali lagi.",
+   "rd": "아꾸 잉인 끄 사나 스깔리 라기.",
+   "ko": "거기 한 번 더 가고 싶어.",
+   "sid": "s175"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "id": "Terus, kamu bilang apa?",
+   "rd": "뜨루스, 까무 빌랑 아빠?",
+   "ko": "그래서, 너는 뭐라고 했어?",
+   "sid": "s176"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "id": "Setelah itu kita pulang.",
+   "rd": "스뜰라흐 이뚜 끼따 뿔랑.",
+   "ko": "그다음에 우리 집에 가자.",
+   "sid": "s177"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "id": "Kalau sudah sampai, bilang, ya.",
+   "rd": "깔라우 수다흐 삼빠이, 빌랑, 야.",
+   "ko": "도착하면 말해 줘.",
+   "sid": "s178"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "id": "Cuma satu kali lagi saja.",
+   "rd": "쭈마 사뚜 깔리 라기 사자.",
+   "ko": "딱 한 번만 더.",
+   "sid": "s179"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "id": "Tadi malam aku tidak bisa tidur.",
+   "rd": "따디 말람 아꾸 띠닥 비사 띠두르.",
+   "ko": "어젯밤에 나 잠을 못 잤어.",
+   "sid": "s180"
+  }
+ ]
+}
