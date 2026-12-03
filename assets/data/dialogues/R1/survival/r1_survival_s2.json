@@ -1,5 +1,6 @@
 {
  "id": "r1_survival_s2",
+ "free": true,
  "island": "survival",
  "kind": "short",
  "title": "여권이 없어요",

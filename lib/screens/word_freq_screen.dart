@@ -26,12 +26,17 @@ class WordFreqScreen extends StatefulWidget {
 const int kWordCap = 2000;
 const int kUnit = 20;
 
-/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01). 내부 키는 R1~R5 그대로.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 화면 이름: L0·L1·L2·L3 — 옛 L0 두 구간은 하나로 합침(사용자 12-03). 내부 키 R1~R5 와 학습 기록은 그대로(R1·R2 = L0).
+const kCliffNames = ['L0', 'L1', 'L2', 'L3'];
 String cliffLabel(String region) {
   final n = RegExp(r'^R([1-5])$').firstMatch(region);
-  return n == null ? region : kCliffNames[int.parse(n.group(1)!) - 1];
+  if (n == null) return region;
+  final i = int.parse(n.group(1)!);
+  return kCliffNames[i <= 2 ? 0 : i - 2];
 }
+
+/// 고른 구간에 드는가 — L0 단추(R1)는 R1·R2 를 함께 보인다.
+bool inCliffFilter(String filter, String region) => filter == 'ALL' || region == filter || (filter == 'R1' && region == 'R2');
 
 class _WordFreqScreenState extends State<WordFreqScreen> {
   List<WordEntry> _words = [];
@@ -42,8 +47,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   static const Map<String, _Region> _regions = {
     'ALL': _Region('전체', AppColors.sumi),
-    'R1': _Region('L0A · 1-104', AppColors.beni),
-    'R2': _Region('L0B · 105-139', AppColors.beniLight),
+    'R1': _Region('L0 · 1-139', AppColors.beni),
     'R3': _Region('L1 · 140-249', AppColors.kinDeep),
     'R4': _Region('L2 · 250-523', AppColors.matcha),
     'R5': _Region('L3 · 524-2000', AppColors.muted),
@@ -87,7 +91,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   @override
   Widget build(BuildContext context) {
     final pool = _withConv ? [..._words, ..._conv] : _words;
-    final filtered = _filter == 'ALL' ? pool : pool.where((w) => w.region == _filter).toList();
+    final filtered = pool.where((w) => inCliffFilter(_filter, w.region)).toList();
     final units = <List<WordEntry>>[];
     for (var i = 0; i < filtered.length; i += kUnit) {
       units.add(filtered.sublist(i, (i + kUnit).clamp(0, filtered.length)));
@@ -211,7 +215,7 @@ class _UnitBlock extends StatelessWidget {
   Widget build(BuildContext context) {
     final first = words.first;
     final isConv = first.region == 'C';
-    final region = _WordFreqScreenState._regions[first.region];
+    final region = _WordFreqScreenState._regions[first.region == 'R2' ? 'R1' : first.region];
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),
       child: Column(

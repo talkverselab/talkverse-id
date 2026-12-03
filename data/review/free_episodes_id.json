@@ -1,0 +1,38 @@
+{
+ "_": "이용권 없이 열리는 회화 편(12-03 전 언어 규격: L0 전부 · L1 절반 · L2~L4 다섯 편씩). 여기를 고치고 tools/free_mark_id.py 를 돌리면 편 파일의 free 가 맞춰진다. R0(왕초보)는 전부.",
+ "R0": "all",
+ "R1": [
+  "r1_friends_a1",
+  "r1_friends_a2",
+  "r1_life_a1",
+  "r1_life_a2",
+  "r1_love_a1",
+  "r1_love_a2",
+  "r1_study_a1",
+  "r1_study_a2",
+  "r1_survival_s1",
+  "r1_survival_s2",
+  "r1_survival_s3",
+  "r1_travel_a1",
+  "r1_travel_a2",
+  "r1_work_a1",
+  "r1_work_a2"
+ ],
+ "R2": [
+  "r2_travel_a1",
+  "r2_life_a1",
+  "r2_friends_a1",
+  "r2_love_a1",
+  "r2_work_a1"
+ ],
+ "R3": [
+  "r3_travel_a2",
+  "r3_life_a1",
+  "r3_friends_a1",
+  "r3_love_a1",
+  "r3_work_a1"
+ ],
+ "R4": [
+  "r4_love_a1"
+ ]
+}

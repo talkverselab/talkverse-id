@@ -1,5 +1,6 @@
 {
  "id": "r1_survival_s3",
+ "free": true,
  "island": "survival",
  "kind": "short",
  "title": "잘못 탔어요",

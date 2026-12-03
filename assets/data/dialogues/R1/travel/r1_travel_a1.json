@@ -1,5 +1,6 @@
 {
  "id": "r1_travel_a1",
+ "free": true,
  "island": "travel",
  "kind": "short",
  "title": "지름길",

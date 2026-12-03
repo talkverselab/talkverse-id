@@ -79,11 +79,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
-                  _row(Icons.check_circle, tr('회화 2단계 이상(중급·고급·최상급) 편')),
+                  _row(Icons.check_circle, tr('회화 모든 편(단계마다 무료 편 말고 전부)')),
                   _row(Icons.check_circle, trf('언어감각 익히기 S{0} 이상', [CurriculumService.instance.freeSenseLevels + 1])),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
-                  _row(Icons.check_circle_outline, trf('1단계 회화·커리큘럼 1단계·언어감각 S{0}까지와 글자·발음·어근·접사·단어 기본은 무료', [CurriculumService.instance.freeSenseLevels]), muted: true),
+                  _row(Icons.check_circle_outline, trf('L0 문장 전부·L1 회화 절반·L2~L4 다섯 편씩·커리큘럼 1단계·언어감각 S{0}까지와 글자·발음·어근·접사·단어 기본은 무료', [CurriculumService.instance.freeSenseLevels]), muted: true),
                   if (noStore) ...[
                     const SizedBox(height: 10),
                     Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), key: const ValueKey('paywall-nostore'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),

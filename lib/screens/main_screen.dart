@@ -318,7 +318,7 @@ class LearnScreen extends StatelessWidget {
     _LessonItem('문법', '접사 체계', 'meN- / ber- / di- / ter- / -kan / -i / -an / ke-an', Icons.account_tree_outlined, AppColors.affixMe, (_) => const AffixScreen()),
     _LessonItem('단어', '외국어에서 온 말', 'kata serapan · 철자 규칙 · 3단계 · 퀴즈 복습', Icons.translate, AppColors.laut, (_) => const LoanwordScreen()),
     _LessonItem('회화', '만화책 읽기 회화', '장면 컷 + 대화 스크립트 · 모든 문장 듣기 · 그림 카드', Icons.auto_stories_outlined, AppColors.beni, (_) => const DialogueHomeScreen()),
-    _LessonItem('단어', '절벽 단어 L0A~L3', '빈도 2,000 · 20어 단원 · 회화 단어 포함', Icons.format_list_numbered, AppColors.laut, (_) => const WordFreqScreen()),
+    _LessonItem('단어', '절벽 단어 L0~L3', '빈도 2,000 · 20어 단원 · 회화 단어 포함', Icons.format_list_numbered, AppColors.laut, (_) => const WordFreqScreen()),
     _LessonItem('복습', '복습 플래시카드', '학습한 문장 랜덤 복습', Icons.style_outlined, AppColors.emasDeep, (_) => const FlashcardScreen()),
     _LessonItem('참고', '인니어 ↔ 말레이어', '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsScreen()),
   ];

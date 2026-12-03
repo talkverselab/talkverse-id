@@ -8,7 +8,7 @@ import 'package:indo_universe/services/dialogue_service.dart';
 import 'package:indo_universe/widgets/lock.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-Dialogue _d(String region) => Dialogue(id: 'x_$region', region: region, island: 'life', title: 't', emoji: '', scene: '', speakers: const {}, genders: const {}, expressions: const [], turns: const []);
+Dialogue _d(String region, {bool free = false}) => Dialogue(id: 'x_$region', region: region, free: free, island: 'life', title: 't', emoji: '', scene: '', speakers: const {}, genders: const {}, expressions: const [], turns: const []);
 
 void main() {
   setUp(() {
@@ -55,11 +55,12 @@ void main() {
     expect(find.text('닫기'), findsOneWidget);
   });
 
-  test('잠금 경계 — 1단계 열림·2단계 잠김·이용권 있으면 열림', () async {
+  test('잠금 경계 — free 붙은 편만 열림(단계와 무관)·이용권 있으면 열림', () async {
     await Entitlement.set(false);
     Purchase.owned.value = const {};
-    expect(dialogueLocked(_d('R0')), isFalse);
-    expect(dialogueLocked(_d('R1')), isFalse);
+    expect(dialogueLocked(_d('R1', free: true)), isFalse);
+    expect(dialogueLocked(_d('R1')), isTrue);
+    expect(dialogueLocked(_d('R3', free: true)), isFalse);
     expect(dialogueLocked(_d('R2')), isTrue);
     final svc = CurriculumService.instance..stages = const [CurStage('1', '1단계', '', ['a']), CurStage('2', '2단계', '', ['b'], free: false)];
     expect(svc.stageLocked('1'), isFalse);

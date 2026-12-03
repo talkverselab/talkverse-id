@@ -1,5 +1,6 @@
 {
  "id": "r3_travel_a2",
+ "free": true,
  "island": "travel",
  "kind": "short",
  "title": "현지인 맛집",

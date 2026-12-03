@@ -1,5 +1,6 @@
 {
  "id": "r1_survival_s1",
+ "free": true,
  "island": "survival",
  "kind": "survival",
  "title": "조금만 맵게",

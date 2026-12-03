@@ -1,5 +1,6 @@
 {
  "id": "r2_travel_a1",
+ "free": true,
  "island": "travel",
  "kind": "short",
  "title": "렌터카 대신",

@@ -82,17 +82,17 @@
   },
   {
    "page": "r1_friends_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "사테 열 개"
   },
   {
    "page": "r1_friends_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "비밀"
   },
   {
    "page": "r1_friends_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "음성 메시지"
   },
   {
@@ -107,17 +107,17 @@
   },
   {
    "page": "r1_life_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "공짜 아니었어"
   },
   {
    "page": "r1_life_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "양파 열 개"
   },
   {
    "page": "r1_life_a5",
-   "tier": "free",
+   "tier": "pro",
    "title": "아저씨 아니에요"
   },
   {
@@ -132,17 +132,17 @@
   },
   {
    "page": "r1_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "넌 내 거야"
   },
   {
    "page": "r1_love_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "누구랑 왔어?"
   },
   {
    "page": "r1_love_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "하트 세 개"
   },
   {
@@ -157,12 +157,12 @@
   },
   {
    "page": "r1_study_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "매일 같이"
   },
   {
    "page": "r1_study_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "발표 5분"
   },
   {
@@ -192,12 +192,12 @@
   },
   {
    "page": "r1_travel_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "지름길"
   },
   {
    "page": "r1_travel_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "마지막 탑승"
   },
   {
@@ -212,12 +212,12 @@
   },
   {
    "page": "r1_work_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "인사 연습"
   },
   {
    "page": "r1_work_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "사진 한 장"
   },
   {
@@ -232,7 +232,7 @@
   },
   {
    "page": "r2_friends_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "노래방"
   },
   {
@@ -247,7 +247,7 @@
   },
   {
    "page": "r2_life_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "택배가 이웃집에"
   },
   {
@@ -262,7 +262,7 @@
   },
   {
    "page": "r2_love_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "우산 하나"
   },
   {
@@ -287,7 +287,7 @@
   },
   {
    "page": "r2_travel_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "렌터카 대신"
   },
   {
@@ -297,7 +297,7 @@
   },
   {
    "page": "r2_work_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "첫 출근"
   },
   {
@@ -312,7 +312,7 @@
   },
   {
    "page": "r3_friends_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "단톡방 오해"
   },
   {
@@ -322,7 +322,7 @@
   },
   {
    "page": "r3_life_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "집주인과 계약"
   },
   {
@@ -332,7 +332,7 @@
   },
   {
    "page": "r3_love_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "헤어진 날의 비밀"
   },
   {
@@ -357,12 +357,12 @@
   },
   {
    "page": "r3_travel_a2",
-   "tier": "pro",
+   "tier": "free",
    "title": "현지인 맛집"
   },
   {
    "page": "r3_work_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "연봉 협상"
   },
   {
@@ -372,7 +372,7 @@
   },
   {
    "page": "r4_love_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "마지막 편지"
   },
   {

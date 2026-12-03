@@ -82,6 +82,9 @@ class Dialogue {
   final List<String> expressions;
   final List<DialogueTurn> turns;
   final String? art;
+
+  /// 이용권 없이 열리는 편(편 파일의 `free`) — L0 전부 · L1 절반 · L2~L4 다섯 편씩. 서버 원고로 바꿀 수 있다(12-03).
+  final bool free;
   const Dialogue({
     required this.id,
     required this.region,
@@ -94,6 +97,7 @@ class Dialogue {
     required this.expressions,
     required this.turns,
     this.art,
+    this.free = false,
   });
 
   /// 화면에 보일 턴: 생성 음성이 있으면 그 음성이 읽는 본문(학습자 성별판, 이름이 들어간 글) — 듣는 말과 글이 같아야 한다.
@@ -197,6 +201,7 @@ class DialogueService {
           next.add(Dialogue(
             id: '${level}_${m['id']}',
             region: level,
+            free: true, // 옛 이야기는 그대로 무료
             island: 'love', // 옛 L1 = 언어교류앱에서 시작하는 연애 이야기(원칙: 기존 연애 서사는 love 주제)
             title: m['title'] as String? ?? m['id'] as String,
             emoji: m['emoji'] as String? ?? '💬',
@@ -237,6 +242,7 @@ class DialogueService {
         out.add(Dialogue(
           id: m['id'] as String,
           region: m['region'] as String? ?? 'R1',
+          free: m['free'] == true,
           island: m['island'] as String? ?? 'life',
           title: m['title'] as String? ?? '',
           emoji: m['emoji'] as String? ?? '💬',

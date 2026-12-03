@@ -254,6 +254,7 @@ Dialogue _dialogueFromJson(Map<String, dynamic> m) {
   return Dialogue(
     id: m['id'] as String,
     region: m['region'] as String? ?? 'R1',
+    free: true, // 맞춤 회화는 만들 때 따로 잠근다
     island: m['island'] as String? ?? 'life',
     title: m['title'] as String? ?? '',
     emoji: m['emoji'] as String? ?? '💬',

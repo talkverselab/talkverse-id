@@ -8,8 +8,13 @@ import 'package:indo_universe/services/curriculum_service.dart';
 import 'package:indo_universe/services/usage.dart';
 
 void main() {
-  test('화면 이름: 절벽 구간 L0A·L0B·L1·L2·L3, 언어감각 S1~S10(내부 키는 그대로)', () {
-    expect([for (final r in ['R1', 'R2', 'R3', 'R4', 'R5', 'C']) cliffLabel(r)], ['L0A', 'L0B', 'L1', 'L2', 'L3', 'C']);
+  test('L0 단추는 옛 두 구간을 함께 보인다', () {
+    expect([for (final r in ['R1', 'R2', 'R3']) inCliffFilter('R1', r)], [true, true, false]);
+    expect(inCliffFilter('R2', 'R2'), isTrue);
+  });
+
+  test('화면 이름: 절벽 구간 L0·L1·L2·L3(옛 L0A·L0B 는 L0 하나), 언어감각 S1~S10(내부 키는 그대로)', () {
+    expect([for (final r in ['R1', 'R2', 'R3', 'R4', 'R5', 'C']) cliffLabel(r)], ['L0', 'L0', 'L1', 'L2', 'L3', 'C']);
     expect([senseLabel('L1'), senseLabel('L10')], ['S1', 'S10']);
   });
 

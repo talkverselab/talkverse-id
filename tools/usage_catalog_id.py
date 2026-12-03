@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """화면 열람 기록의 화면 목록을 tool/usage_catalog.json 으로 내보낸다(USAGE_LOG.md §앱 5, 2026-12-01).
   python3 tools/usage_catalog_id.py [빌드 번호]
-화면 ID 와 tier 는 앱과 같은 기준 — lib/services/usage.dart(ID) · lib/widgets/lock.dart(회화 R2 이상 유료) · sense_course_screen.dart(freeSenseLevels).
-  회화: 편 id. 옛 이야기는 L1_<ep>. 무료 = R0·R1·옛 이야기.
+화면 ID 와 tier 는 앱과 같은 기준 — lib/services/usage.dart(ID) · lib/widgets/lock.dart(회화는 편 파일의 free) · sense_course_screen.dart(freeSenseLevels).
+  회화: 편 id. 옛 이야기는 L1_<ep>. 무료 = 편 파일에 free 가 붙은 편·옛 이야기.
   L0 자주 쓰는 문장: l0/day<n>(하루 20문장). 모두 무료.
   언어감각: sense/<회 id>. 무료 = 앞에서 freeSenseLevels 급과 참고. 다른 메뉴로 가는 단추(open)는 화면이 아니라 뺀다.
 회화·언어감각이 늘거나 잠금 범위가 바뀌면 다시 내보내고 uk 세션에 알린다(올리기는 uk)."""
@@ -11,12 +11,11 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = f'{R}/assets/data'
 J = lambda p: json.load(open(p, encoding='utf-8'))
 free_sense = J(f'{R}/assets/curriculum_id.json')['freeSenseLevels']
-PAID = set(re.findall(r"'(R\d)'", re.search(r'paidRegions = \{([^}]*)\}', open(f'{R}/lib/widgets/lock.dart', encoding='utf-8').read()).group(1)))
 pages = []
 add = lambda page, tier, title: pages.append({'page': page, 'tier': tier, 'title': title})
 for f in sorted(glob.glob(f'{A}/dialogues/R*/*/*.json')):
     e = J(f)
-    add(e['id'], 'pro' if e.get('region', f.split('/')[-3]) in PAID else 'free', e.get('title') or e['id'])
+    add(e['id'], 'free' if e.get('free') is True else 'pro', e.get('title') or e['id'])
 old = J(f'{A}/dialogues/id/L1.json')
 for e in old['episodes']:
     if e.get('turns'):
