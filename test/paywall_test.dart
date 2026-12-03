@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:indo_universe/screens/curriculum_screen.dart';
 import 'package:indo_universe/data/entitlement.dart';
 import 'package:indo_universe/data/purchase.dart';
 import 'package:indo_universe/screens/paywall_screen.dart';
@@ -53,6 +54,13 @@ void main() {
     await t.pump();
     expect(find.byKey(const ValueKey('paywall-nostore')), findsOneWidget);
     expect(find.text('닫기'), findsOneWidget);
+  });
+
+  testWidgets('정규과정에서 연 편도 free 가 없으면 자물쇠 안내', (t) async {
+    await Entitlement.set(false);
+    Purchase.owned.value = const {};
+    await t.pumpWidget(MaterialApp(home: CurriculumPracticeScreen(dialogue: _d('R1'))));
+    expect(find.byKey(const ValueKey('lock-paywall')), findsOneWidget);
   });
 
   test('잠금 경계 — free 붙은 편만 열림(단계와 무관)·이용권 있으면 열림', () async {

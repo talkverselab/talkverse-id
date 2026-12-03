@@ -461,7 +461,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   @override
   void initState() {
     super.initState();
-    Usage.dialogue(d.id); // 열람 기록(회화 화면과 같은 ID)
+    if (!dialogueLocked(d)) Usage.dialogue(d.id); // 열람 기록(회화 화면과 같은 ID) — 잠긴 편은 남기지 않는다
   }
 
   @override
@@ -506,6 +506,15 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // 편 잠금은 「편을 여는 화면」에서 — 무료인 1단계 안에도 이용권 편이 들어 있다(12-03 uk).
+    if (dialogueLocked(d)) {
+      return ListenableBuilder(
+        listenable: premiumChanged,
+        builder: (context, _) => dialogueLocked(d)
+            ? Scaffold(backgroundColor: AppColors.washi, appBar: AppBar(title: Text('${d.emoji} ${d.title}')), body: LockedView(what: tr('이 회화는 이용권으로 열려요')))
+            : CurriculumPracticeScreen(dialogue: d),
+      );
+    }
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
