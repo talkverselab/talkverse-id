@@ -34,5 +34,6 @@ for i in ids:
     if lost: err.append('넣을 낱말 사라짐: ' + ', '.join(lost))
     if err:
         bad += 1; print(i, '·', ' | '.join(err)); continue
+    d['written_by'] = 'cg' if any(t['src'].startswith('gemma') for t in d['turns']) else 'c'   # 글쓴이 표시(12-03): c = 밑글 그대로 · cg = 밑글 + 바꿔쓰기 모델
     json.dump(d, open(f'{D}/final/{i}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('확정', len(ids) - bad, '/', len(ids), '· 줄: 젬마 그대로', tot['g'], '· 젬마를 고침', tot['f'], '· 밑글', tot['b'], '· 밑글을 고침', tot['c'])

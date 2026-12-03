@@ -233,7 +233,7 @@ if __name__ == '__main__':
     json.dump(out, open(f'{R}/data/review/l0/L0_id.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # 앱이 읽는 원고(서버 원고로도 올라감 — tools/script_publish.py)
     os.makedirs(f'{R}/assets/data/sentences', exist_ok=True)
-    json.dump({'rev_note': '고치는 곳 = tools/freq/l0_build_id.py', 'sentences': [{k: s[k] for k in ('sid', 'id', 'rd', 'ko')} for s in out['sentences']]},
+    json.dump({'rev_note': '고치는 곳 = tools/freq/l0_build_id.py', 'written_by': 'c', 'sentences': [{k: s[k] for k in ('sid', 'id', 'rd', 'ko')} for s in out['sentences']]},
               open(f'{R}/assets/data/sentences/id_l0_sentences.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     # 커버 값 — 절벽구간 분석과 같은 원형 묶기
     import io, contextlib, runpy, tempfile
