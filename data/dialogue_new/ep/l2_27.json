@@ -1,0 +1,121 @@
+{
+ "id": "l2_27",
+ "level": "L2",
+ "part": "멀리서",
+ "title": "비행기에서 열어 볼 편지",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Besok pesawatnya berangkat jam berapa?",
+   "ko": "내일 비행기 몇 시에 떠나?",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Dini hari. Sekitar jam empat aku harus ke bandara.",
+   "ko": "새벽에. 네 시쯤에는 공항으로 가야 해.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Pagi banget. Aku antar ya, jangan ditolak.",
+   "ko": "엄청 이르네. 내가 데려다줄게, 거절하지 마.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Nggak usah, kamu kan ada acara di rumah oma besok.",
+   "ko": "괜찮아, 너 내일 할머니 댁에 행사 있잖아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Acara bisa ditunda. Kota ini bakal sepi tanpa kamu.",
+   "ko": "행사는 미루면 돼. 네가 없으면 이 도시가 텅 빈 것 같을 거야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Nadia... Jangan gitu, nanti aku berat perginya.",
+   "ko": "Nadia... 그러지 마, 발이 안 떨어지잖아.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Oh iya, aku mau titip sesuatu buat kamu.",
+   "ko": "아 참, 너한테 맡길 게 있어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Titip apa? Koperku udah penuh, lho.",
+   "ko": "뭔데? 내 캐리어 벌써 꽉 찼어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kecil kok. Surat. Bukanya nanti di pesawat ya.",
+   "ko": "작은 거야. 편지. 이따 비행기 안에서 열어 봐.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kalau aku buka sekarang, gimana?",
+   "ko": "지금 열어 보면 어떻게 돼?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Stop! Nanti aku nangis di depan kamu.",
+   "ko": "그만! 그러면 나 네 앞에서 울어 버려.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Moga-moga isinya nyuruh aku cepat balik.",
+   "ko": "빨리 돌아오라는 내용이면 좋겠다.",
+   "emotion": "gentle"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Aku antar ya",
+   "ko": "내가 데려다줄게 — 배웅하겠다고 나설 때"
+  },
+  {
+   "id": "jangan ditolak",
+   "ko": "거절하지 마 — 호의를 꼭 받으라고 할 때"
+  },
+  {
+   "id": "Jangan gitu",
+   "ko": "그러지 마 — 마음 약해지게 하는 말을 말릴 때"
+  },
+  {
+   "id": "aku mau titip sesuatu",
+   "ko": "맡길 게 있어 — 물건을 전하거나 부탁할 때"
+  },
+  {
+   "id": "Moga-moga",
+   "ko": "부디 ~이기를 — 가볍게 바람을 말할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  9
+ ],
+ "kick": "꽉 찬 캐리어에 끼워 넣을 건 편지 한 통, 지금 열면 Nadia 가 울어 버린다."
+}

@@ -1,0 +1,121 @@
+{
+ "id": "l2_05",
+ "level": "L2",
+ "part": "설렘",
+ "title": "일곱 번 썼다 지운 답장",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, kok fotoku cuma dibaca doang?",
+   "ko": "{name}, 왜 내 사진 읽기만 하고 말아?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Maaf, aku bingung mau balas apa.",
+   "ko": "미안, 뭐라고 답할지 몰라서.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Bingung kenapa? Fotonya jelek ya?",
+   "ko": "뭘 몰라? 사진이 별로야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Bukan! Aku udah ngetik tujuh kali, terus kuhapus lagi.",
+   "ko": "아니야! 일곱 번이나 썼다가 다 지웠어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Tujuh kali? Emang pesannya panjang banget ya?",
+   "ko": "일곱 번? 그렇게 긴 말을 쓰려던 거야?",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Entah ya... Awalnya cuma mau bilang lucu.",
+   "ko": "글쎄... 처음엔 그냥 귀엽다고 하려고 했어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Lucu doang? Padahal rambutku udah kuatur lama, lho.",
+   "ko": "귀엽다가 끝? 머리 만지는 데 한참 걸렸는데.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Terus aku ngetik cantik, tapi takut kamu kaget.",
+   "ko": "그다음엔 예쁘다고 썼는데, 네가 놀랄까 봐.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jangan banyak alasan. Lapor yang jujur, sekarang!",
+   "ko": "핑계 대지 말고 솔직하게 보고해, 지금 당장!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Celaka... Oke. Kamu cantik banget, kayak bintang.",
+   "ko": "큰일 났네... 알았어. 너 진짜 예뻐, 별 같아.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Nah, gitu dong. Pesan ini aku simpan ya.",
+   "ko": "그래, 그렇게 말해야지. 이 메시지 저장해 둔다.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Aduh, jangan disimpan dong, aku malu!",
+   "ko": "아, 저장하지 마, 창피하단 말이야!",
+   "emotion": "flustered"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "cuma dibaca doang",
+   "ko": "읽기만 하고 말다 — 답장이 없을 때 서운해하며 하는 말"
+  },
+  {
+   "id": "bingung mau balas apa",
+   "ko": "뭐라고 답할지 모르겠다 — 답이 늦은 까닭을 말할 때"
+  },
+  {
+   "id": "Entah ya",
+   "ko": "글쎄 — 딱 잘라 말하기 어려울 때"
+  },
+  {
+   "id": "Jangan banyak alasan",
+   "ko": "핑계 대지 마 — 둘러대는 사람을 몰아붙일 때"
+  },
+  {
+   "id": "Nah, gitu dong",
+   "ko": "그래, 그래야지 — 바라던 말이나 행동이 나왔을 때"
+  }
+ ],
+ "dictation": [
+  4,
+  7,
+  10
+ ],
+ "kick": "읽씹이 아니라 \"예쁘다\"를 일곱 번 썼다 지운 거였고, Ayu 는 그 말을 저장해 버린다."
+}

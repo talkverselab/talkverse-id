@@ -1,0 +1,121 @@
+{
+ "id": "l2_13",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "친구라고 했더니",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, sini! Teman-teman kampungku udah nunggu dari tadi.",
+   "ko": "{name}, 이리 와! 고향 친구들이 아까부터 기다리고 있어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aduh, aku gugup. Mereka banyak banget, lho.",
+   "ko": "아, 나 긴장돼. 사람이 엄청 많잖아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Santai aja. Mereka cuma penasaran sama kamu.",
+   "ko": "편하게 있어. 다들 네가 궁금해서 그래.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Emang kamu cerita apa aja ke mereka?",
+   "ko": "걔네한테 내 얘기 뭐라고 했는데?",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Cuma bilang kamu tinggi, baik, terus lucu.",
+   "ko": "키 크고, 착하고, 웃기다고만 했어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tuh buktinya, pandangan mereka ke aku semua.",
+   "ko": "저 봐, 다들 나만 쳐다보잖아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Biarin. Kalau mereka usil, aku lindungi kamu.",
+   "ko": "내버려 둬. 장난치면 내가 지켜 줄게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Tadi temanmu tanya, di antara kita ada apa.",
+   "ko": "아까 네 친구가 물어보더라, 우리 둘이 무슨 사이냐고.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Terus? Kamu jawab apa ke dia?",
+   "ko": "그래서? 뭐라고 대답했어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aku bilang teman. Benar kan?",
+   "ko": "친구라고 했지. 맞잖아?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Itu hak kamu sih... tapi aku agak kecewa.",
+   "ko": "그건 네 마음이긴 한데... 나 좀 서운하다.",
+   "emotion": "sad"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kecewa? Ayu, maksudnya apa, jelasin dong!",
+   "ko": "서운해? Ayu, 그게 무슨 뜻이야, 말해 봐!",
+   "emotion": "flustered"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Santai aja",
+   "ko": "편하게 있어 — 긴장한 사람을 풀어 줄 때"
+  },
+  {
+   "id": "Tuh buktinya",
+   "ko": "저 봐, 저게 증거야 — 눈앞의 일을 가리키며 내 말이 맞다고 할 때"
+  },
+  {
+   "id": "Biarin",
+   "ko": "내버려 둬 — 신경 쓰지 말라고 할 때"
+  },
+  {
+   "id": "Benar kan",
+   "ko": "맞잖아 — 내 말에 동의를 구할 때"
+  },
+  {
+   "id": "aku agak kecewa",
+   "ko": "나 좀 서운해 — 섭섭한 마음을 살짝 드러낼 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8,
+  11
+ ],
+ "kick": "친구라고 대답했다는 말에 \"좀 서운하다\"는 Ayu — 그럼 뭐라고 하길 바랐던 걸까."
+}

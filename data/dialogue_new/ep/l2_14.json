@@ -1,0 +1,121 @@
+{
+ "id": "l2_14",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "그때 같은 학교였다면",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Udah dua jam kita ngobrol, kamu nggak ngantuk?",
+   "ko": "우리 벌써 두 시간째 통화 중인데, 안 졸려?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Belum. Cerita lagi dong, waktu kamu kecil gimana?",
+   "ko": "아직. 더 얘기해 줘, 너 어릴 땐 어땠어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Badanku kecil, tapi jago manjat pohon, lho.",
+   "ko": "몸집은 작았는데 나무 타기는 선수였어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Serius? Pernah jatuh nggak?",
+   "ko": "진짜? 떨어진 적은 없어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pernah. Suatu hari aku jatuh, lukanya masih ada.",
+   "ko": "있지. 어느 날 떨어졌는데 흉터가 아직도 있어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aduh, kasihan. Aku dulu malah jago kabur dari les.",
+   "ko": "아이고, 아팠겠다. 난 오히려 학원 땡땡이 선수였어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Dasar nakal! Terus ketahuan nggak?",
+   "ko": "이 말썽꾸러기! 그래서 들켰어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Ketahuan. Aku sembunyi di restoran paman, eh ketiduran.",
+   "ko": "들켰지. 삼촌 식당에 숨었다가 그만 잠들어 버렸거든.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Lumayan lucu juga ya, kamu waktu kecil.",
+   "ko": "너 어릴 때 꽤 귀여웠네.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kalau dulu kita satu sekolah, kira-kira gimana ya?",
+   "ko": "그때 우리가 같은 학교였으면 어땠을까?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Pasti aku yang tanggung jawab jagain kamu.",
+   "ko": "분명 내가 책임지고 널 챙겼겠지.",
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Sekarang juga boleh kok... eh, lupain aja!",
+   "ko": "지금도 그래 줘도 되는데... 아, 못 들은 걸로 해!",
+   "emotion": "flustered"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Cerita lagi dong",
+   "ko": "더 얘기해 줘 — 이야기를 조를 때"
+  },
+  {
+   "id": "Pernah jatuh nggak",
+   "ko": "떨어진 적 없어 — pernah 로 겪어 본 일을 물을 때"
+  },
+  {
+   "id": "Dasar nakal",
+   "ko": "이 말썽꾸러기 — 애정 섞어 놀릴 때"
+  },
+  {
+   "id": "kira-kira gimana ya",
+   "ko": "어땠을까 — 상상하며 물을 때"
+  },
+  {
+   "id": "lupain aja",
+   "ko": "잊어 줘 — 말실수를 얼른 거둘 때"
+  }
+ ],
+ "dictation": [
+  2,
+  8,
+  12
+ ],
+ "kick": "어릴 때 지켜 줬을 거라는 말에 \"지금도 돼\"가 튀어나와 버린 A."
+}

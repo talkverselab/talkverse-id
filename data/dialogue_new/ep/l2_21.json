@@ -1,0 +1,121 @@
+{
+ "id": "l2_21",
+ "level": "L2",
+ "part": "고백",
+ "title": "사귄 다음 날 아침",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Selamat pagi, Ayu. Eh... tidurnya nyenyak?",
+   "ko": "좋은 아침, Ayu. 저... 잘 잤어?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Pagi. Kok kaku banget sih, kayak ngomong sama nenek.",
+   "ko": "안녕. 왜 이렇게 딱딱해, 할머니한테 말하는 것 같잖아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Habisnya aku bingung, sekarang manggil kamu apa.",
+   "ko": "이제 널 뭐라고 불러야 할지 모르겠단 말이야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Ya Ayu aja. Selain itu mau manggil apa?",
+   "ko": "그냥 Ayu 라고 해. 그거 말고 뭐라고 부르려고?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Sayang? Aduh, nggak jadi, aku malu.",
+   "ko": "자기야? 아, 아니야, 못 하겠어, 창피해.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Tuh kan, aku jadi ikut malu. Kamu sehat kan?",
+   "ko": "거봐, 나까지 쑥스러워졌잖아. 몸은 괜찮지?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Sehat. Cuma semalam nggak bisa tidur.",
+   "ko": "괜찮아. 어젯밤에 잠을 못 잤을 뿐이야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Sama. Aku guling-guling kayak bayi sampai subuh.",
+   "ko": "나도. 새벽까지 아기처럼 뒹굴었어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Seumur hidup, baru kali ini aku kalah sama deg-degan.",
+   "ko": "평생 살면서 설렘한테 져 본 건 이번이 처음이야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Eh, tadi aku lewat toko bunga, ingat kamu.",
+   "ko": "참, 아까 꽃집 앞을 지나는데 네 생각이 났어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kok ingat aku? Aku kan bukan bunga.",
+   "ko": "왜 내 생각이 나? 난 꽃도 아닌데.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Soalnya sejak kemarin, semua yang indah ngingetin kamu.",
+   "ko": "어제부터는 예쁜 걸 보면 다 네 생각이 나거든.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Kok kaku banget sih",
+   "ko": "왜 이렇게 딱딱해 — 어색하게 구는 사람에게"
+  },
+  {
+   "id": "nggak jadi",
+   "ko": "아니야, 됐어 — 하려던 말이나 일을 거둘 때"
+  },
+  {
+   "id": "Tuh kan",
+   "ko": "거봐 — 그럴 줄 알았다고 할 때"
+  },
+  {
+   "id": "nggak bisa tidur",
+   "ko": "잠을 못 자다 — 설레거나 걱정돼 밤을 새웠을 때"
+  },
+  {
+   "id": "baru kali ini",
+   "ko": "이번이 처음이야 — 처음 겪는 일을 강조할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  8,
+  12
+ ],
+ "kick": "호칭 하나에 쩔쩔매던 아침, Ayu 가 \"예쁜 걸 보면 다 네 생각이 나\"로 판을 뒤집는다."
+}

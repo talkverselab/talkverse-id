@@ -1,0 +1,121 @@
+{
+ "id": "l2_28",
+ "level": "L2",
+ "part": "멀리서",
+ "title": "시계가 두 개인 사람",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, kamu belum tidur? Di sana kan tengah malam.",
+   "ko": "Dimas, 아직 안 잤어? 거긴 한밤중이잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Belum. Aku sengaja nungguin kamu bangun.",
+   "ko": "아직. 네가 일어날 때까지 일부러 기다렸어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Sumpah? Besok kamu kerja pagi, lho.",
+   "ko": "진짜? 너 내일 아침에 출근이잖아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nggak apa-apa. Kalau nggak gini, kita selisih terus.",
+   "ko": "괜찮아. 이렇게 안 하면 우리 계속 엇갈리잖아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Iya sih. Kemarin aku balas, kamu udah tidur.",
+   "ko": "그렇긴 해. 어제도 내가 답했을 땐 넌 벌써 자고 있었지.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Aku kecewa sama jam, bukan sama kamu.",
+   "ko": "내가 속상한 건 시계지, 네가 아니야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aku juga sedih. Rasanya kita dipisah laut dan waktu.",
+   "ko": "나도 속상해. 바다랑 시간이 우릴 갈라놓은 것 같아.",
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Coba bayangin, misalnya sekarang aku di sebelah kamu.",
+   "ko": "상상해 봐, 이를테면 지금 내가 네 옆에 있다고.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Terus kita ngapain kalau gitu?",
+   "ko": "그러면 우리 뭐 하는데?",
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Sarapan bareng. Eh, buat aku sih makan tengah malam.",
+   "ko": "같이 아침 먹지. 아, 나한테는 야식이겠네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Aneh ya, pagiku itu malam kamu.",
+   "ko": "신기해, 내 아침이 네 밤이라니.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Makanya di ponselku ada dua jam. Satunya jam kamu.",
+   "ko": "그래서 내 폰에는 시계가 두 개야. 하나는 네 시간.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "tengah malam",
+   "ko": "한밤중 — 밤 열두 시 무렵을 말할 때"
+  },
+  {
+   "id": "Sumpah",
+   "ko": "진짜야? — 믿기지 않아 되물을 때"
+  },
+  {
+   "id": "Iya sih",
+   "ko": "그렇긴 해 — 상대 말을 수긍할 때"
+  },
+  {
+   "id": "Coba bayangin",
+   "ko": "상상해 봐 — 가정해 보자고 할 때"
+  },
+  {
+   "id": "Terus kita ngapain",
+   "ko": "그럼 우리 뭐 해 — 다음 얘기를 재촉할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  8,
+  12
+ ],
+ "kick": "엇갈리는 시차 속에서 Dimas 의 폰에는 A 의 시간을 가리키는 시계가 하나 더 있다."
+}

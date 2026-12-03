@@ -1,0 +1,121 @@
+{
+ "id": "l2_29",
+ "level": "L2",
+ "part": "멀리서",
+ "title": "화면 너머의 한마디",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, kok diam aja? Flunya belum sembuh?",
+   "ko": "Ayu, 왜 말이 없어? 감기 아직 안 나았어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Bukan. Aku lagi perhatiin muka kamu.",
+   "ko": "아니. 네 얼굴 보고 있는 중이야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kenapa? Ada yang aneh di mukaku?",
+   "ko": "왜? 내 얼굴에 뭐 이상한 거 있어?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Nggak. Lewat layar beda ya sama aslinya.",
+   "ko": "아니. 화면으로 보니까 실물이랑은 다르네.",
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Ya iyalah. Udah tiga bulan kita nggak ketemu.",
+   "ko": "당연하지. 우리 못 본 지 벌써 석 달인데.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Tadi aku dengar musik yang biasa kita putar.",
+   "ko": "아까 우리가 자주 틀던 음악을 들었어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Terus? Kamu jadi ingat aku?",
+   "ko": "그래서? 내 생각이 났어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Baru sadar, aku... kangen banget sama kamu.",
+   "ko": "그제야 알았어, 나... 네가 너무 보고 싶어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Wah, aku kaget. Kamu nggak pernah bilang gitu.",
+   "ko": "와, 깜짝이야. 너 그런 말 한 번도 안 했잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Nggak kusangka aku bisa ngomong gini.",
+   "ko": "내가 이런 말을 하게 될 줄은 나도 몰랐어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Bilang sekali lagi dong, mau aku rekam.",
+   "ko": "한 번만 더 말해 줘, 녹음하게.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Nggak mau! Sekali aja udah bikin mukaku panas.",
+   "ko": "싫어! 한 번만으로도 얼굴이 화끈거려.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "kok diam aja",
+   "ko": "왜 말이 없어 — 조용한 상대에게 말을 걸 때"
+  },
+  {
+   "id": "Ya iyalah",
+   "ko": "당연하지 — 뻔한 말에 맞장구칠 때"
+  },
+  {
+   "id": "Baru sadar",
+   "ko": "이제야 알았어 — 뒤늦게 깨달았을 때"
+  },
+  {
+   "id": "kangen banget sama kamu",
+   "ko": "네가 너무 보고 싶어 — 그리운 마음을 전할 때"
+  },
+  {
+   "id": "Bilang sekali lagi dong",
+   "ko": "한 번만 더 말해 줘 — 듣기 좋은 말을 다시 조를 때"
+  }
+ ],
+ "dictation": [
+  2,
+  8,
+  12
+ ],
+ "kick": "석 달 만에 처음 나온 \"보고 싶어\", 한 번 더 해 달라니 얼굴이 화끈거려 못 한단다."
+}

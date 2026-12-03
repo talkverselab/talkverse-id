@@ -1,0 +1,121 @@
+{
+ "id": "l2_30",
+ "level": "L2",
+ "part": "멀리서",
+ "title": "공책에 적어 둔 일 번",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, jadi kita ketemu tanggal berapa?",
+   "ko": "{name}, 그래서 우리 며칠에 만나?",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Aku bisa akhir bulan depan. Kamu cocok nggak?",
+   "ko": "난 다음 달 말에 돼. 넌 괜찮아?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Cocok! Hampir aja aku ada tugas ke luar kota.",
+   "ko": "딱 좋아! 하마터면 출장이 잡힐 뻔했어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Kalau repot, diundur juga nggak apa-apa.",
+   "ko": "힘들면 미뤄도 괜찮아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jangan! Aku sengaja kerja keras biar dapat cuti seminggu.",
+   "ko": "안 돼! 일주일 휴가 받으려고 일부러 열심히 일했단 말이야.",
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Seminggu? Emang kita mau ngapain aja?",
+   "ko": "일주일? 우리 뭘 그렇게 할 건데?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Banyak. Aku udah tulis di buku catatan.",
+   "ko": "많아. 벌써 공책에 다 적어 놨어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Sampai ditulis? Coba bacain satu aja.",
+   "ko": "적기까지 했어? 하나만 읽어 줘 봐.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Nomor satu, peluk kamu pelan-pelan di bandara.",
+   "ko": "일 번, 공항에서 너를 천천히 안아 주기.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Aduh... Terus nomor dua apa?",
+   "ko": "아... 그럼 이 번은 뭐야?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Foto bareng. Kameranya udah aku beli kemarin.",
+   "ko": "같이 사진 찍기. 카메라는 어제 사 놨어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Sisanya rahasia aja, biar aku kaget nanti.",
+   "ko": "나머지는 비밀로 해 줘, 그날 놀라게.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Kamu cocok nggak",
+   "ko": "너는 괜찮아? — 날짜나 조건이 맞는지 물을 때"
+  },
+  {
+   "id": "Hampir aja",
+   "ko": "하마터면 — 아슬아슬하게 비껴간 일을 말할 때"
+  },
+  {
+   "id": "juga nggak apa-apa",
+   "ko": "~해도 괜찮아 — 상대 부담을 덜어 줄 때"
+  },
+  {
+   "id": "Coba bacain",
+   "ko": "좀 읽어 줘 봐 — 가볍게 부탁할 때"
+  },
+  {
+   "id": "Foto bareng",
+   "ko": "같이 사진 찍기 — bareng 으로 \"함께\"를 말할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  5,
+  9
+ ],
+ "kick": "다시 만나면 할 일을 공책에 적어 둔 Raka, 일 번은 공항에서 천천히 안아 주기."
+}

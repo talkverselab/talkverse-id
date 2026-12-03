@@ -1,0 +1,121 @@
+{
+ "id": "l2_20",
+ "level": "L2",
+ "part": "고백",
+ "title": "우리 무슨 사이야",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "{name}, aku mau tanya, tapi jangan ketawa ya.",
+   "ko": "{name}, 물어볼 게 있는데 웃지는 마.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Tanya apa? Kok serius banget sih?",
+   "ko": "뭘? 왜 이렇게 진지해?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Kita ini sebenarnya apa sih? Teman doang?",
+   "ko": "우리 사실 무슨 사이야? 그냥 친구?",
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Lho, kok tiba-tiba? Kamu lagi bercanda ya?",
+   "ko": "어, 왜 갑자기? 지금 장난치는 거지?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Nggak bercanda. Aku sampai nggak lapar mikirin ini.",
+   "ko": "장난 아니야. 이 생각 하느라 배도 안 고파.",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kenapa nggak tanya langsung waktu ketemu kemarin?",
+   "ko": "어제 만났을 때 직접 묻지 그랬어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Di hadapan kamu, aku nggak berani. Makanya lewat chat.",
+   "ko": "네 앞에서는 용기가 안 나. 그래서 채팅으로 묻는 거야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Terus, kalau jawabannya jelek gimana?",
+   "ko": "그러다 대답이 안 좋으면 어쩌려고?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Nggak peduli. Yang penting aku udah tanya.",
+   "ko": "상관없어. 물어봤다는 게 중요하지.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Hmm... menurutku, kita udah lebih dari teman.",
+   "ko": "음... 내 생각엔 우리 이미 친구 이상이야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Sepakat! Berarti urusan ini beres ya, pacarku?",
+   "ko": "동의! 그럼 이 건은 정리된 거지, 내 애인?",
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Cepat banget! Jangan-jangan besok kamu ngajak kawin.",
+   "ko": "진도 엄청 빠르네! 내일은 결혼하자고 하겠다.",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "jangan ketawa ya",
+   "ko": "웃지 마 — 진지한 말을 꺼내기 전에"
+  },
+  {
+   "id": "Kamu lagi bercanda ya",
+   "ko": "지금 장난치는 거지 — 믿기 어려운 말을 들었을 때"
+  },
+  {
+   "id": "Nggak peduli",
+   "ko": "상관없어 — 결과를 개의치 않는다고 할 때"
+  },
+  {
+   "id": "lebih dari teman",
+   "ko": "친구 이상 — 사이가 깊어졌다고 말할 때"
+  },
+  {
+   "id": "Jangan-jangan",
+   "ko": "설마 ~하는 거 아니야 — 짐작을 놀리듯 말할 때"
+  }
+ ],
+ "dictation": [
+  3,
+  7,
+  11
+ ],
+ "kick": "얼굴 보고는 못 묻던 Dimas, 친구 이상이라는 말 한마디에 바로 \"내 애인\"이라고 부른다."
+}

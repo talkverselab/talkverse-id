@@ -1,0 +1,121 @@
+{
+ "id": "l2_25",
+ "level": "L2",
+ "part": "다툼",
+ "title": "아이스크림 두 그릇",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Ayu, tunggu! Jangan jalan cepat-cepat dong.",
+   "ko": "Ayu, 기다려! 그렇게 빨리 걷지 마.",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Kamu sendiri yang bilang aku lambat tadi.",
+   "ko": "아까 나보고 느리다고 한 건 너잖아.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Itu bercanda! Otakku emang suka telat mikir.",
+   "ko": "그건 농담이었어! 내 머리가 원래 생각이 한 박자 늦어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Bercandanya buruk. Aku lagi lelah, tahu.",
+   "ko": "농담이 별로야. 나 지금 피곤하단 말이야.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Maaf. Kamu habis rapat delapan jam ya tadi?",
+   "ko": "미안. 오늘 여덟 시간이나 회의했지?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya. Terus pacarku bilang aku lambat. Lengkap deh.",
+   "ko": "응. 거기다 애인은 나보고 느리대. 아주 완벽한 하루네.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Aku salah. Sini, tasnya aku yang bawa.",
+   "ko": "내가 잘못했어. 이리 줘, 가방은 내가 들게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Nggak usah kejar-kejar aku. Aku bisa sendiri.",
+   "ko": "따라오지 마. 나 혼자 할 수 있어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Aku bakal kejar terus, sampai kamu senyum.",
+   "ko": "계속 따라갈 거야, 네가 웃을 때까지.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Gombal. Usahamu gagal, aku masih kesal.",
+   "ko": "느끼해. 작전 실패야, 나 아직 화 안 풀렸어.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Kalau es krim cokelat, masih gagal juga?",
+   "ko": "초코 아이스크림이면, 그래도 실패야?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Dua mangkuk ya. Baru aku pikir-pikir lagi.",
+   "ko": "두 그릇. 그러면 다시 생각해 볼게.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Kamu sendiri yang bilang",
+   "ko": "네가 그렇게 말했잖아 — 상대가 한 말을 되짚을 때"
+  },
+  {
+   "id": "Itu bercanda",
+   "ko": "그건 농담이었어 — 말실수를 수습할 때"
+  },
+  {
+   "id": "Aku salah",
+   "ko": "내가 잘못했어 — 깔끔하게 사과할 때"
+  },
+  {
+   "id": "Aku bisa sendiri",
+   "ko": "나 혼자 할 수 있어 — 토라져서 도움을 밀어낼 때"
+  },
+  {
+   "id": "aku pikir-pikir lagi",
+   "ko": "다시 생각해 볼게 — 바로 답하지 않고 여지를 줄 때"
+  }
+ ],
+ "dictation": [
+  3,
+  6,
+  9
+ ],
+ "kick": "웃을 때까지 따라가겠다는 말은 \"느끼해\"로 튕기고, 아이스크림 두 그릇에는 흔들리는 Ayu."
+}

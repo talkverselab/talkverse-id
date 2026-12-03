@@ -1,0 +1,121 @@
+{
+ "id": "l2_22",
+ "level": "L2",
+ "part": "다툼",
+ "title": "여섯 시간 만의 답장",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Akhirnya dibalas juga. Enam jam, lho.",
+   "ko": "드디어 답장이 왔네. 여섯 시간 만이야.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Maaf, Raka. Tadi aku kuliah, terus ketiduran.",
+   "ko": "미안해, Raka. 수업 듣고 와서 그대로 잠들어 버렸어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Oh, santai aja. Aku nggak nunggu kok.",
+   "ko": "아, 괜찮아. 기다린 것도 아닌데 뭐.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Beneran? Kok nadanya agak beda ya?",
+   "ko": "진짜? 근데 말투가 좀 다른데?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Jujur ya, aku cek ponsel beberapa menit sekali.",
+   "ko": "솔직히 말하면, 몇 분에 한 번씩 폰을 확인했어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Tuh kan, kamu ngambek. Maaf ya telat balas.",
+   "ko": "거봐, 삐졌네. 답장 늦어서 미안해.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Nggak ngambek. Cuma hari tanpa kamu agak sepi.",
+   "ko": "삐진 거 아니야. 그냥 네가 없는 하루가 좀 허전했을 뿐이야.",
+   "emotion": "sad"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Besok kita makan bareng deh, aku traktir.",
+   "ko": "내일 같이 밥 먹자, 내가 살게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Nggak usah nyogok. Apalagi pakai makanan.",
+   "ko": "뇌물은 필요 없어. 그것도 먹을 걸로는 더더욱.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Ya udah, kalau gitu nggak jadi?",
+   "ko": "그래, 그럼 없던 걸로 할까?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Jadi! Siapa bilang aku menolak makanan?",
+   "ko": "가야지! 내가 언제 밥을 거절한댔어?",
+   "emotion": "shout"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ngambek kamu ternyata kalah sama makanan ya.",
+   "ko": "네 삐짐은 결국 밥한테 지는구나.",
+   "emotion": "amused"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Akhirnya dibalas juga",
+   "ko": "드디어 답장이 왔네 — 오래 기다린 끝에 하는 말"
+  },
+  {
+   "id": "santai aja",
+   "ko": "괜찮아, 신경 쓰지 마 — 아무렇지 않은 척할 때도 쓰는 말"
+  },
+  {
+   "id": "Jujur ya",
+   "ko": "솔직히 말하면 — 속마음을 털어놓기 전에"
+  },
+  {
+   "id": "telat balas",
+   "ko": "답장이 늦다 — 연락이 늦은 걸 사과할 때"
+  },
+  {
+   "id": "Siapa bilang",
+   "ko": "누가 그래 — 상대 짐작을 뒤집을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5,
+  7
+ ],
+ "kick": "안 기다렸다더니 몇 분마다 폰을 본 Raka, 그 삐짐은 밥 한 끼에 무너진다."
+}

@@ -1,0 +1,121 @@
+{
+ "id": "l2_03",
+ "level": "L2",
+ "part": "설렘",
+ "title": "오 분만 더",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia, udah jam satu, kamu belum tidur?",
+   "ko": "Nadia, 벌써 한 시야. 아직 안 자?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Belum. Gara-gara kamu, aku jadi nggak ngantuk.",
+   "ko": "아직. 너 때문에 잠이 다 깼어.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kok gara-gara aku? Aku cuman cerita soal tukang nasi goreng.",
+   "ko": "왜 나 때문이야? 난 볶음밥 아저씨 얘기밖에 안 했는데.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Justru itu, ceritamu seru banget, aku jadi lapar.",
+   "ko": "바로 그거야. 네 얘기가 너무 재밌어서 배까지 고파졌어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Ya udah, tidur yuk. Nanti dimarahi bunda kamu, lho.",
+   "ko": "그럼 이제 자자. 너희 엄마한테 혼나겠다.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Bunda udah tidur. Bahkan suara motor di luar udah nggak ada.",
+   "ko": "엄마는 벌써 주무셔. 밖에 오토바이 소리도 안 나.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Tuh kan, semua udah tidur, tinggal kita berdua.",
+   "ko": "거봐, 다들 자고 우리 둘만 남았잖아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Makanya jangan kabur dulu, temani aku lima menit lagi.",
+   "ko": "그러니까 도망가지 말고 오 분만 더 같이 있어 줘.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Lima menit kamu tadi udah jadi dua jam.",
+   "ko": "아까 네 오 분이 벌써 두 시간이 됐거든.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Habisnya kalau ngobrol sama kamu, waktu cepat banget.",
+   "ko": "너랑 얘기하면 시간이 너무 빨리 가는걸.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Oke, lima menit lagi. Habis itu beneran tidur ya.",
+   "ko": "알았어, 오 분만 더. 그다음엔 진짜 자는 거다.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Iya... tapi kamu jangan pamit duluan ya.",
+   "ko": "응... 근데 네가 먼저 잘 자라고 하지는 마.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Gara-gara kamu",
+   "ko": "너 때문에 — 탓하는 척 장난칠 때도 쓰는 말"
+  },
+  {
+   "id": "Justru itu",
+   "ko": "바로 그거야 — 상대 말이 오히려 이유라고 받아칠 때"
+  },
+  {
+   "id": "Tuh kan",
+   "ko": "거봐 — 내 말이 맞았다고 짚을 때"
+  },
+  {
+   "id": "lima menit lagi",
+   "ko": "오 분만 더 — 조금만 더 있자고 조를 때"
+  },
+  {
+   "id": "Habis itu",
+   "ko": "그다음엔 — 다음 차례를 말할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  8,
+  12
+ ],
+ "kick": "오 분이 두 시간이 됐는데도 Nadia 는 \"먼저 인사하지 마\"라며 끊기 싫은 마음을 흘린다."
+}

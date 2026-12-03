@@ -1,0 +1,121 @@
+{
+ "id": "l2_24",
+ "level": "L2",
+ "part": "다툼",
+ "title": "사진 속 그 사람",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Dimas, foto yang kamu pasang tadi itu siapa?",
+   "ko": "Dimas, 아까 올린 사진 속 그 사람 누구야?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Foto yang mana? Yang di pantai?",
+   "ko": "어떤 사진? 바닷가에서 찍은 거?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Iya. Yang senyum lebar di sebelah kamu itu.",
+   "ko": "응. 네 옆에서 활짝 웃고 있는 사람.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Oh, itu. Kenapa, kamu panas ya lihatnya?",
+   "ko": "아, 그거. 왜, 보니까 속이 타?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Nggak panas. Cuma nanya, daripada penasaran.",
+   "ko": "안 타거든. 궁금한 채로 있느니 물어보는 거야.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Jangan buru-buru cemburu dulu dong.",
+   "ko": "벌써부터 질투하지는 말고.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Siapa yang cemburu? Aku cuma nggak fokus kerja.",
+   "ko": "누가 질투한대? 일이 손에 안 잡혔을 뿐이야.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Itu sepupuku. Baru potong rambut, makanya kelihatan beda.",
+   "ko": "내 사촌이야. 머리를 잘라서 달라 보이는 거야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Sepupu? Beneran? Kok nggak pernah cerita?",
+   "ko": "사촌? 진짜? 왜 한 번도 얘기 안 했어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Pernah. Dia yang bantu aku pilih sepatu buat kamu.",
+   "ko": "했지. 네 신발 고르는 걸 도와준 애가 걔야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Sepatu buat aku? Sepatu apa?",
+   "ko": "내 신발? 무슨 신발?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Aduh, keceplosan! Awas, pura-pura kaget ya nanti.",
+   "ko": "아, 말해 버렸다! 나중에 꼭 놀란 척해야 해.",
+   "emotion": "flustered"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Foto yang mana",
+   "ko": "어떤 사진 — 여러 개 가운데 어느 것인지 물을 때"
+  },
+  {
+   "id": "daripada penasaran",
+   "ko": "궁금해하느니 — 차라리 묻겠다고 할 때"
+  },
+  {
+   "id": "Jangan buru-buru",
+   "ko": "서두르지 마 — 성급한 판단을 말릴 때"
+  },
+  {
+   "id": "Siapa yang cemburu",
+   "ko": "누가 질투한대 — 속마음을 들켜 발뺌할 때"
+  },
+  {
+   "id": "keceplosan",
+   "ko": "말이 새어 나왔다 — 비밀을 얼결에 말해 버렸을 때"
+  }
+ ],
+ "dictation": [
+  4,
+  7,
+  12
+ ],
+ "kick": "질투의 대상은 사촌이었고, 변명하다가 깜짝 선물까지 스스로 불어 버린 Dimas."
+}
