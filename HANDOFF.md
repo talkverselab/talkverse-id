@@ -6,7 +6,7 @@
 
 - 앱: `lib/core/ui_lang.dart`(목록 21개 = 한국어 + 번역 20개, 가르치는 말 id 는 빼고 vi 를 넣음) · `lib/core/tr_text.dart`(material Text 를 가리는 Text, 화면 파일 39개가 `hide Text` 로 씀) · `lib/core/l10n.dart` 의 `tr`/`trf` 도 같은 표를 봄 · `lib/screens/ui_lang_select_screen.dart`. 이 앱은 로그인 없이 시작하므로 **처음 켤 때** 고르고(embed.dart `_FirstLang`), 프로필 → 설정 「화면 언어」에서 바꿈. **번역 묶음이 있는 언어만 목록에 보임**(`UiLang.available`).
 - 번역 흐름: `tools/i18n/extract_ui.py`(문장 839 · 틀 42 → `data/i18n/ui_src.json`) → 담당이 `data/i18n/TRANSLATE_BRIEF.md` 대로 `data/i18n/out/<코드>.json`(번호순 목록, 스스로 검사 `tools/i18n/check_out.py <코드>`) → `python3 tools/i18n/merge_out.py ~/talkverse/vi/data/i18n/tr`(원문이 같은 약 220문장은 vi 번역을 씀) → `python3 tools/i18n/pack_ui.py` → `assets/data/i18n/<코드>.json`.
-- 끝난 언어 13: ja · zh-Hant · fil · km · uz · kk · mn · es · de · it · nl · hi · th. **남은 7: en · ms · my · lo · pt · fr · vi** — 하위 에이전트가 계정 사용량 한도(429)로 멈춤. 한도가 풀리면 같은 지침으로 다시 시킨다(en 먼저).
+- 끝난 언어 14: ja · zh-Hant · fil · km · uz · kk · mn · es · de · it · nl · hi · th · lo. **남은 6: en · ms · my · pt · fr · vi** — 하위 에이전트가 계정 사용량 한도(429)로 멈춤. 한도가 풀리면 같은 지침으로 다시 시킨다(en 먼저).
 - 빈 값(언어마다 100~125개)은 한글로 적은 발음 표기·개발 기록 문구 — 한국어 그대로 나온다. 「글자와 발음」 화면의 한글 독음 칸을 번역 언어에서 어떻게 보일지는 미정.
 - 서버 원고로는 아직 안 올림(`script_publish --publish` 사용자 허락 대기). 다음: ② 학습 자료 뜻풀이(영어 먼저, vi a7b98dc·45b7779).
 
