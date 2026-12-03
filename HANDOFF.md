@@ -2,6 +2,13 @@
 
 다음 세션은 이 파일 → `CLAUDE.md` → `docs/STATUS.md` 순서로 읽는다. 빌드·서명 규칙은 CLAUDE.md §1·§2(새 키스토어 금지, CI APK 만 Zealot).
 
+## 2026-12-03 — 회화 시험(OPI·OPIc) 메뉴: 규격만 받음, 만들지 않음
+- uk 전달(사용자 uk 창): 인도네시아어도 OPI 메뉴를 넣으면 일본어·중국어 프로+시험과 같은 가격(`~/talkverse/PRICING.md`). 상품 ID `lang_id_exam_1m/_3m/_1y`, 화면 이름 「프로+OPI」.
+- 잠금: OPI 메뉴는 권한 응답의 exam 값이 있어야 열림. 열람 목록에서 OPI 화면은 tier exam.
+- **넣을지·언제 넣을지는 사용자가 id 창에서 정한다 — 그 전에는 만들지 않는다.** 넣게 되면 uk 에 한 줄.
+- 음성학 자료(문법 세션): `~/talkverse/grammar-anim/phon/`(읽기만). 인도네시아어 음소 목록은 검수 전.
+- 저장소 CLAUDE.md 파일째 삭제(uk 전달): 사용자가 id 창에서 확인하면 실행. 아직 지우지 않음.
+
 ## 지금 배포된 것
 - 아래 「마지막 배포」 참고. 매번 **Zealot + TestFlight 를 함께** 올리고 둘 다 보고(사용자 지시 2026-11-07).
 - 순서: 커밋·푸시 → `gh run watch -R talkverselab/talkverse-id <id>` → `bash tools/zealot_push.sh "<한 줄>"` → `bash tools/ios_release.sh`(백그라운드, 병행 가능) → CI APK 를 `pc:D:/OneDrive/app project/talkverse-id/talkverse-id-latest.apk` + `BUILD.txt` → 잡음 되돌리기(`analysis_options.yaml`·`ios/Runner.xcodeproj/project.pbxproj`·`Runner.xcscheme`·`contents.xcworkspacedata`).
