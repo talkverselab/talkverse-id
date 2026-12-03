@@ -1,0 +1,34 @@
+{
+ "1": [
+  "Halo, {name}. Kerja di mana?",
+  "Selamat malam, {name}. Profesi apa?"
+ ],
+ "2": [
+  "Aku masih mahasiswa. Dimas sendiri?",
+  "Saya masih sekolah kuliah. Kalau Dimas?"
+ ],
+ "3": [
+  "Aku tukang foto, spesialis foto wedding.",
+  "Saya fotografer, seringnya foto pernikahan."
+ ],
+ "4": [
+  "Wih, mantap! Gimana rasanya kerja gitu?",
+  "Wah, hebat! Kerjanya kayak gimana?"
+ ],
+ "5": [
+  "Lelahnya jadi hilang pas lihat fotonya.",
+  "Rasa capeknya hilang kalau sudah lihat hasilnya."
+ ],
+ "6": [
+  "Kapan-kapan foto nikahanku, ya!",
+  "Nanti tolong fotoin pernikahan saya, ya!"
+ ],
+ "7": [
+  "Siap. Sudah punya calonnya?",
+  "Boleh banget. Calon pasangannya sudah ada?"
+ ],
+ "8": [
+  "Belum ada, itu urusan nanti.",
+  "Belum, itu nanti saya cari sendiri."
+ ]
+}

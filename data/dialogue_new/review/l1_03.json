@@ -1,0 +1,38 @@
+{
+ "1": [
+  "g",
+  "Nadia sekarang tinggal di mana?"
+ ],
+ "2": [
+  "g",
+  "Di Jakarta. Lagi di jalan nih.",
+  "자카르타요. 지금 가는 길이에요."
+ ],
+ "3": [
+  "g",
+  "Sekarang di sana jam berapa?"
+ ],
+ "4": [
+  "f",
+  "Jam tujuh malam, ini baru balik kantor.",
+  "저녁 일곱 시요, 이제 막 회사에서 돌아가는 길이에요."
+ ],
+ "5": [
+  "g",
+  "Pulang sendirian? Hati-hati ya."
+ ],
+ "6": [
+  "f",
+  "Iya, makasih ya. Eh, tunggu sebentar!"
+ ],
+ "7": [
+  "g",
+  "Ya ampun, saya kelewatan halte!",
+  "어머, 내릴 정류장을 지나쳤어요!"
+ ],
+ "8": [
+  "f",
+  "Yuk, turun dulu aja, baru nanti chat lagi.",
+  "자, 일단 내려요, 그러고 나서 다시 얘기해요."
+ ]
+}

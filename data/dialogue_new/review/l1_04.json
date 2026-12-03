@@ -1,0 +1,38 @@
+{
+ "1": [
+  "f",
+  "Selamat malam, {name}. Kerjanya apa?"
+ ],
+ "2": [
+  "f",
+  "Saya masih mahasiswa. Dimas sendiri?"
+ ],
+ "3": [
+  "g",
+  "Saya fotografer, seringnya foto pernikahan.",
+  "사진작가예요, 주로 결혼식 사진을 찍어요."
+ ],
+ "4": [
+  "f",
+  "Wah, keren! Kerjanya gimana, sih?"
+ ],
+ "5": [
+  "g",
+  "Rasa capeknya hilang kalau sudah lihat hasilnya."
+ ],
+ "6": [
+  "g",
+  "Nanti tolong fotoin pernikahan saya, ya!",
+  "나중에 제 결혼식 사진도 찍어 주세요!"
+ ],
+ "7": [
+  "g",
+  "Boleh banget. Calon pasangannya sudah ada?",
+  "당연히 되죠. 결혼할 분은 있어요?"
+ ],
+ "8": [
+  "f",
+  "Belum ada, itu saya urus nanti.",
+  "아직 없어요, 그건 제가 나중에 알아서 할게요."
+ ]
+}

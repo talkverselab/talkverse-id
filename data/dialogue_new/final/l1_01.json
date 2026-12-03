@@ -1,0 +1,101 @@
+{
+ "id": "l1_01",
+ "level": "L1",
+ "part": "첫 인사",
+ "title": "이름 뜻이 예쁘다",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Hai {name}, salam kenal ya!",
+   "ko": "안녕하세요 {name} 님, 반가워요!",
+   "emotion": "cheerful",
+   "base": "Halo {name}, salam kenal ya!",
+   "src": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Halo Ayu, senang kenalan sama Ayu juga.",
+   "ko": "안녕하세요 Ayu 님, 저도 알게 돼서 반가워요.",
+   "emotion": "polite",
+   "base": "Halo Ayu, salam kenal juga.",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Bahasa Indonesianya sudah oke banget, ya!",
+   "ko": "인도네시아어 벌써 엄청 잘하시네요!",
+   "emotion": "surprised",
+   "base": "Bahasa Indonesianya bagus banget, lho!",
+   "src": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Makasih, cuma saya masih kurang ngerti banyak hal.",
+   "ko": "고마워요, 근데 아직 모르는 게 많아요.",
+   "emotion": "shy",
+   "base": "Makasih, tapi saya belum ngerti banyak.",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Nggak apa-apa, belajarnya pelan-pelan aja ya.",
+   "ko": "괜찮아요, 천천히 배우면 돼요.",
+   "emotion": "gentle",
+   "base": "Nggak apa-apa, pelan-pelan aja ya.",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Eh iya, Ayu itu maksudnya cantik, ya?",
+   "ko": "아 맞다, Ayu 는 예쁘다는 뜻이죠?",
+   "emotion": "cheerful",
+   "base": "Oh ya, Ayu artinya cantik, kan?",
+   "src": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kok bisa langsung tahu? Saya jadi makin malu.",
+   "ko": "어떻게 바로 알았어요? 더 부끄러워지네요.",
+   "emotion": "flustered",
+   "base": "Kok langsung tahu? Saya makin malu.",
+   "src": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Ternyata isi kamusnya benar ya.",
+   "ko": "사전에 나온 게 맞았네요.",
+   "emotion": "teasing",
+   "base": "Berarti kamusnya nggak bohong.",
+   "src": "gemma"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "salam kenal",
+   "ko": "처음 뵙겠습니다, 반가워요 — 처음 인사할 때 쓰는 굳은 말"
+  },
+  {
+   "id": "Nggak apa-apa",
+   "ko": "괜찮아요 — 상대가 미안해하거나 걱정할 때"
+  },
+  {
+   "id": "pelan-pelan aja",
+   "ko": "천천히 해요 — 서두르지 말라고 다독일 때"
+  }
+ ],
+ "dictation": [
+  2,
+  5,
+  7
+ ],
+ "kick": "이름 뜻을 사전에서 찾아 온 학습자의 「사전이 거짓말은 안 했네요」 한마디에 Ayu 가 부끄러워한다"
+}

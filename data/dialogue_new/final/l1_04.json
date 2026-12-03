@@ -1,0 +1,101 @@
+{
+ "id": "l1_04",
+ "level": "L1",
+ "part": "첫 인사",
+ "title": "결혼사진 예약",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Selamat malam, {name}. Kerjanya apa?",
+   "ko": "안녕하세요, {name} 님. 무슨 일 하세요?",
+   "emotion": "polite",
+   "base": "Selamat malam, {name}. Kerja apa?",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Saya masih mahasiswa. Dimas sendiri?",
+   "ko": "저는 아직 대학생이에요. Dimas 님은요?",
+   "emotion": "polite",
+   "base": "Saya masih kuliah. Kalau Dimas?",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Saya fotografer, seringnya foto pernikahan.",
+   "ko": "사진작가예요, 주로 결혼식 사진을 찍어요.",
+   "emotion": "neutral",
+   "base": "Saya fotografer, biasanya foto pengantin.",
+   "src": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Wah, keren! Kerjanya gimana, sih?",
+   "ko": "와, 멋있다! 일은 어때요?",
+   "emotion": "excited",
+   "base": "Wah, keren! Kerjanya gimana?",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Rasa capeknya hilang kalau sudah lihat hasilnya.",
+   "ko": "결과물을 보면 피곤이 싹 사라져요.",
+   "emotion": "gentle",
+   "base": "Capeknya hilang kalau lihat hasilnya.",
+   "src": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Nanti tolong fotoin pernikahan saya, ya!",
+   "ko": "나중에 제 결혼식 사진도 찍어 주세요!",
+   "emotion": "cheerful",
+   "base": "Nanti foto nikahan saya, ya!",
+   "src": "gemma"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Boleh banget. Calon pasangannya sudah ada?",
+   "ko": "당연히 되죠. 결혼할 분은 있어요?",
+   "emotion": "teasing",
+   "base": "Boleh. Calonnya sudah ada?",
+   "src": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Belum ada, itu saya urus nanti.",
+   "ko": "아직 없어요, 그건 제가 나중에 알아서 할게요.",
+   "emotion": "amused",
+   "base": "Belum, itu saya urus nanti.",
+   "src": "gemma_fixed"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Wah, keren!",
+   "ko": "와, 멋있다! — 상대의 일이나 물건에 감탄할 때"
+  },
+  {
+   "id": "Kerjanya gimana?",
+   "ko": "일은 어때요? — 상대의 일이 할 만한지 물을 때"
+  },
+  {
+   "id": "saya urus nanti",
+   "ko": "그건 제가 나중에 알아서 할게요 — 당장은 미뤄 두겠다고 할 때"
+  }
+ ],
+ "dictation": [
+  4,
+  5,
+  8
+ ],
+ "kick": "결혼사진부터 예약해 놓고 정작 결혼할 사람은 「나중에 알아서」 구하겠다고 한다"
+}

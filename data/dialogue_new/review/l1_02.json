@@ -1,0 +1,41 @@
+{
+ "1": [
+  "g",
+  "{name}, apa alasan belajar bahasa Indonesia?",
+  "{name} 님, 인도네시아어를 배우는 이유가 뭐예요?"
+ ],
+ "2": [
+  "g",
+  "Soalnya saya suka sekali nasi goreng.",
+  "나시고렝을 정말 좋아하거든요."
+ ],
+ "3": [
+  "f",
+  "Serius? Itu saja tujuannya?",
+  "진짜요? 목표가 그게 다예요?"
+ ],
+ "4": [
+  "f",
+  "Betul, mau coba pesan sendiri saat liburan nanti.",
+  "맞아요, 나중에 여행 가면 직접 주문해 보고 싶어서요."
+ ],
+ "5": [
+  "f",
+  "Belajarnya cepat sekali, sudah lancar begini.",
+  "진짜 빨리 배우시네요, 벌써 이렇게 술술 하시고."
+ ],
+ "6": [
+  "f",
+  "Enggak kok, saya malah masih sering salah.",
+  "아니에요, 오히려 아직 자주 틀려요."
+ ],
+ "7": [
+  "f",
+  "Iya sih, soalnya tadi saya dipanggil Ibu.",
+  "그렇긴 해요, 아까 저를 「아주머니」라고 부르셨거든요."
+ ],
+ "8": [
+  "g",
+  "Aduh, maaf ya, Pak Raka!"
+ ]
+}

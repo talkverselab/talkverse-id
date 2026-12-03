@@ -13,6 +13,14 @@
 - **서버 원고**: `python3 tools/script_publish.py --publish`(R2 `script/id`, rev 를 올림).
 - **공개 저장소**: 자막·말뭉치 제공처, 책 이름·쪽수, 드라마·영화 제목, 저작권 있는 원문을 코드·에셋·문서·파일명·화면 문구 어디에도 남기지 않는다. 문장은 자체 제작, 통계만 쓴다.
 
+## 2026-12-03 — 새 회화 126편 밑글 + 젬마 바꿔 말하기(진행 중, 저장만)
+- uk 전달(사용자 uk·th 창): 모자란 회화는 Claude 가 밑글을 쓰고 → GB10 젬마(`gemma4:31b-it-qat`)가 줄마다 바꿔 말한 문장 2개 → Claude 검토 → **본문은 젬마 문장**(조금 고침 가능, 버릴 변형은 Claude 가 살려 확정하고 다시 보내지 않음, 쓸 변형이 없는 줄만 밑글) → **저장소에 커밋만**. 앱 자료·서버 원고·리뷰 페이지·음성에는 넣지 않는다(쓰임새는 사용자가 다음에 정함).
+- 자리: `data/dialogue_new/ep/`(밑글 126편: L1 44 · L2 39 · L3 43) · `para/`(젬마 답 그대로) · `review/`(줄마다 [출처 g·f·b, 본문, 한국어]) · `final/`(확정본, 줄마다 `src`·`base`) · `coverage.json`.
+- 도구 `tools/dialogue/`: `check_new_id.py`(밑글 검사) · `paraphrase_id.py --wait`(한 편씩 젬마, 멈춤 = `data/dialogue_new/PAUSE`) · `build_final_id.py`(검토 결정 → 확정본) · `coverage_new_id.py --missing`(기본형으로 구간 커버률, `~/.venvs/id-corpus/bin/python`).
+- 밑글 기준 커버률: L0 100 · L1 98.1 · L2 99.8 · L3 100%(안 나온 낱말 si·nya·dah·meni·pa·ra). 확정본으로 다시 세어야 함 — 젬마가 구간 낱말을 바꾸면 그 변형을 고쳐 낱말을 되살린다.
+- **젬마 차례**: 12-03 uk 가 줄을 세움(vi → 소수언어 → th → ja → ko → zh → **id**). `PAUSE` 를 만들어 멈춰 둠 — uk 「젬마 시작」을 받으면 `rm data/dialogue_new/PAUSE` 후 `nohup python3 tools/dialogue/paraphrase_id.py --wait >> data/dialogue_new/para.log &`. 한 편 8~9분, 다 받으면 uk 에 「젬마 끝」.
+- 끝나면: 확정본 커버률을 다시 세고 진행률 아티팩트(`tools/review/progress_id.py` 의 NEW·커버률 표)를 고쳐 같은 주소에 올림 → uk 에 「구간별 커버률 · 편 수 · 아티팩트 주소」.
+
 ## 2026-12-03 — 회화 프롬프트를 섀도잉 기준으로 처음부터 새로 씀
 - 전자책 세션 전달(사용자 지시): 섀도잉 학습서의 구성·방식(듣기 → 읽기 → 보며 따라 말하기 → 안 보고 따라 말하기 → 녹음)을 기준으로 대화 프롬프트를 새로 쓴다. 옛 프롬프트는 지움. 책 본문은 싣지 않는다(참고 자료 위치는 세션 메모리).
 - 새 것: `tools/dialogue/prompt_rules_id.md`(방 규칙) · `tools/dialogue/episodes_id.json`(110편: L1 40 · L2 30 · L3 40) · `tools/dialogue/make_prompts_id.py` → `data/review/prompts/<편id>.md` · `data/freq/level_words_id.json`. 설명 `docs/DIALOGUE.md` §9.

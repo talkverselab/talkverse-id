@@ -1,0 +1,101 @@
+{
+ "id": "l1_03",
+ "level": "L1",
+ "part": "첫 인사",
+ "title": "지금 몇 시예요",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Nadia sekarang tinggal di mana?",
+   "ko": "Nadia 님은 지금 어디 살아요?",
+   "emotion": "polite",
+   "base": "Nadia tinggal di mana sekarang?",
+   "src": "gemma"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Di Jakarta. Lagi di jalan nih.",
+   "ko": "자카르타요. 지금 가는 길이에요.",
+   "emotion": "cheerful",
+   "base": "Di Jakarta. Ini lagi di jalan.",
+   "src": "gemma"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Sekarang di sana jam berapa?",
+   "ko": "거기는 지금 몇 시예요?",
+   "emotion": "neutral",
+   "base": "Di sana jam berapa sekarang?",
+   "src": "gemma"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Jam tujuh malam, ini baru balik kantor.",
+   "ko": "저녁 일곱 시요, 이제 막 회사에서 돌아가는 길이에요.",
+   "emotion": "neutral",
+   "base": "Jam tujuh malam, baru balik kerja.",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Pulang sendirian? Hati-hati ya.",
+   "ko": "혼자 가는 거예요? 조심해서 가요.",
+   "emotion": "worried",
+   "base": "Pulangnya sendiri? Hati-hati ya.",
+   "src": "gemma"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Iya, makasih ya. Eh, tunggu sebentar!",
+   "ko": "네, 고마워요. 어, 잠깐만요!",
+   "emotion": "surprised",
+   "base": "Iya, makasih. Eh, tunggu sebentar!",
+   "src": "gemma_fixed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Ya ampun, saya kelewatan halte!",
+   "ko": "어머, 내릴 정류장을 지나쳤어요!",
+   "emotion": "flustered",
+   "base": "Aduh, halte saya kelewatan!",
+   "src": "gemma"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Yuk, turun dulu aja, baru nanti chat lagi.",
+   "ko": "자, 일단 내려요, 그러고 나서 다시 얘기해요.",
+   "emotion": "teasing",
+   "base": "Yuk, turun dulu, baru chat lagi.",
+   "src": "gemma_fixed"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "lagi di jalan",
+   "ko": "가는 길이에요, 이동 중이에요 — 지금 밖에서 움직이고 있다고 할 때"
+  },
+  {
+   "id": "Hati-hati ya",
+   "ko": "조심해서 가요 — 헤어지거나 길 가는 사람에게 하는 인사"
+  },
+  {
+   "id": "tunggu sebentar",
+   "ko": "잠깐만요 — 말을 끊고 잠시 기다려 달라고 할 때"
+  }
+ ],
+ "dictation": [
+  2,
+  4,
+  7
+ ],
+ "kick": "채팅에 빠져 있던 Nadia 가 내릴 정류장을 지나쳐 버린다"
+}
