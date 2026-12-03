@@ -375,8 +375,14 @@ class CurriculumService {
 
   List<Dialogue> levelList([String? level]) {
     final st = stageOf(level);
-    return st == null ? const [] : [for (final id in st.ids) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    return st == null ? const [] : [for (final id in st.ids) DialogueService.instance.byId(id)].whereType<Dialogue>().where(canOpen).toList();
   }
+
+  /// 지금 열 수 있는 편인가 — 이용권이 없으면 free 가 붙은 편만. 단계 완료·코스 고르기·연습·시험은 열 수 있는 편만으로 센다(12-03 uk).
+  static bool canOpen(Dialogue d) => Entitlement.premium || d.free;
+
+  /// 코스에 든 편 가운데 지금 열 수 있는 편.
+  List<Dialogue> openOf(Iterable<String> ids) => [for (final id in ids) DialogueService.instance.byId(id)].whereType<Dialogue>().where(canOpen).toList();
 
   /// 오답 보기를 뽑을 편들 — 그 편이 든 단계(없으면 같은 회화 레벨).
   List<Dialogue> poolFor(Dialogue d) {

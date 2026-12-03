@@ -63,6 +63,16 @@ void main() {
     expect(find.byKey(const ValueKey('lock-paywall')), findsOneWidget);
   });
 
+  test('단계의 편은 열 수 있는 것만 센다 — 이용권이 있으면 전편', () async {
+    await Entitlement.set(false);
+    Purchase.owned.value = const {};
+    expect(CurriculumService.canOpen(_d('R1', free: true)), isTrue);
+    expect(CurriculumService.canOpen(_d('R1')), isFalse);
+    Purchase.owned.value = {'lang_id_life': 0};
+    expect(CurriculumService.canOpen(_d('R1')), isTrue);
+    Purchase.owned.value = const {};
+  });
+
   test('잠금 경계 — free 붙은 편만 열림(단계와 무관)·이용권 있으면 열림', () async {
     await Entitlement.set(false);
     Purchase.owned.value = const {};
