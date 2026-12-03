@@ -1,0 +1,121 @@
+{
+ "id": "l2_34",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "지갑 도둑은 누구",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Lihat berita ini, ada pencuri motor yang ditangkap warga.",
+   "ko": "이 뉴스 봐, 오토바이 도둑이 주민들한테 잡혔대.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Korbannya gimana? Kondisinya baik-baik aja?",
+   "ko": "피해자는 어때? 상태는 괜찮대?",
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Aman. Pencurinya nggak bawa senjata, cuma kunci palsu.",
+   "ko": "괜찮대. 도둑이 무기는 없었고 가짜 열쇠만 갖고 있었어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Syukurlah. Dia pasti dihukum, masuk penjara.",
+   "ko": "다행이다. 분명 벌받고 감옥에 가겠네.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Ada saksinya juga, tukang bakso yang lagi lewat.",
+   "ko": "목격자도 있어, 지나가던 박소 장수.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Habis ini jangan berita perang lagi ya, aku capek.",
+   "ko": "이거 끝나면 전쟁 뉴스는 그만 보자, 나 지쳤어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Jangan sembarangan ganti saluran, aku lagi serius nonton!",
+   "ko": "채널 함부로 돌리지 마, 나 지금 진지하게 보는 중이야!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Kamu serius banget, kayak mau diserang pencuri.",
+   "ko": "너 너무 진지해, 도둑한테 습격당할 사람처럼.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kemarin dompetku hilang, kayaknya dicuri. Maka dari itu aku waspada.",
+   "ko": "어제 내 지갑이 없어졌어, 도둑맞은 것 같아. 그래서 조심하는 거야.",
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Dompet hitam? Itu ada di tasku dari kemarin.",
+   "ko": "검은 지갑? 그거 어제부터 내 가방에 있는데.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Hah? Jadi pencurinya kamu? Aku terkejut, sumpah!",
+   "ko": "뭐? 그럼 도둑이 너야? 나 진짜 깜짝 놀랐어!",
+   "emotion": "shout"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Kamu sendiri yang titip, Pak Saksi!",
+   "ko": "네가 직접 맡겼잖아, 목격자 양반!",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "baik-baik aja",
+   "ko": "괜찮다·무사하다 — 누군가의 안부나 상태를 물을 때"
+  },
+  {
+   "id": "Syukurlah",
+   "ko": "다행이다 — 나쁜 일이 아니어서 마음이 놓일 때"
+  },
+  {
+   "id": "Jangan sembarangan",
+   "ko": "함부로 ~하지 마 — 멋대로 하는 걸 막을 때"
+  },
+  {
+   "id": "Maka dari itu",
+   "ko": "그래서·그런 까닭에 — 앞에 말한 이유를 받아 결론을 말할 때"
+  },
+  {
+   "id": "Kamu sendiri yang titip",
+   "ko": "네가 직접 맡겼잖아 — 상대가 자기가 한 일을 잊었을 때"
+  }
+ ],
+ "dictation": [
+  2,
+  7,
+  9
+ ],
+ "kick": "도둑맞았다던 지갑은 Raka 가 직접 A 가방에 맡겨 둔 것이었다."
+}

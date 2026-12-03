@@ -1,0 +1,121 @@
+{
+ "id": "l2_36",
+ "level": "L2",
+ "part": "가까워짐",
+ "title": "줄다리기 주장",
+ "b": "Dimas",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Merdeka! Ayo, lomba tarik tambang segera mulai.",
+   "ko": "독립 만세! 가자, 줄다리기 시합 곧 시작해.",
+   "emotion": "shout"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Wah, rakyat satu kampung turun semua ya?",
+   "ko": "와, 온 동네 백성이 다 나온 거야?",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya. Para bapak main bola pakai sarung di sana.",
+   "ko": "응. 아저씨들은 저기서 사롱 입고 공을 차.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Lucu! Terus siapa yang pimpin tim tarik tambang kita?",
+   "ko": "웃기다! 그럼 우리 줄다리기 팀은 누가 이끌어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Aku kaptennya. Kamu berdiri di belakangku, tarik yang kuat.",
+   "ko": "내가 주장이야. 넌 내 뒤에 서서 세게 당겨.",
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Siap, Kapten! Tapi aku hormat dulu ke bendera.",
+   "ko": "알겠습니다, 주장님! 그런데 국기에 경례부터 할게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Bagus. Zaman dulu kakekku ikut membela negara ini.",
+   "ko": "좋아. 옛날에 우리 할아버지가 이 나라를 지키는 데 함께하셨어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Pantas kamu bangga banget sama bangsa kamu.",
+   "ko": "어쩐지 너는 너희 민족을 엄청 자랑스러워하더라.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Kini giliran kita. Kalau menang, hadiahnya kerupuk satu kaleng.",
+   "ko": "이제 우리 차례야. 이기면 상품이 크루푹 한 통이야.",
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Kalau kalah? Aku nggak mau jatuh di lumpur.",
+   "ko": "지면? 난 진흙에 넘어지기 싫은데.",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Kalau kalah, kita jatuh bareng. Udah jatuh, kotor pula.",
+   "ko": "지면 같이 넘어지는 거지. 넘어지는 데다 더러워지기까지 하고.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Jatuh bareng kamu? Boleh juga, Kapten.",
+   "ko": "너랑 같이 넘어진다고? 그것도 괜찮네, 주장님.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Siap, Kapten",
+   "ko": "알겠습니다, 주장님 — 시키는 대로 하겠다고 장난스럽게 답할 때"
+  },
+  {
+   "id": "Zaman dulu",
+   "ko": "옛날에 — 옛 시절 얘기를 꺼낼 때"
+  },
+  {
+   "id": "Kini giliran kita",
+   "ko": "이제 우리 차례야 — 차례가 왔을 때"
+  },
+  {
+   "id": "Udah jatuh, kotor pula",
+   "ko": "넘어진 데다 더러워지기까지 — 안 좋은 일이 겹칠 때 \"~한 데다 ~까지\""
+  },
+  {
+   "id": "Boleh juga",
+   "ko": "그것도 괜찮네 — 뜻밖의 제안이 마음에 들 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  11
+ ],
+ "kick": "지면 진흙에 같이 넘어진다는 말에, 그것도 괜찮다고 받아치는 A."
+}

@@ -1,0 +1,121 @@
+{
+ "id": "l2_31",
+ "level": "L2",
+ "part": "가족",
+ "title": "새 손주 후보",
+ "b": "Ayu",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Tiap hari raya, semua saudaraku kumpul di rumah Eyang.",
+   "ko": "명절마다 우리 친척이 다 할머니 댁에 모여.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Ramai banget! Yang duduk di kursi itu kakek kamu?",
+   "ko": "엄청 북적이네! 저 의자에 앉으신 분이 너희 할아버지야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya, itu Kakek. Cucunya dua puluh orang, lho.",
+   "ko": "응, 할아버지셔. 손주가 스무 명이나 돼.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dua puluh? Terus yang pakai baju hijau siapa?",
+   "ko": "스무 명? 그럼 초록 옷 입으신 분은 누구야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Itu Bibi Rina, adik Mami yang lahir di Solo.",
+   "ko": "저분은 Rina 이모, 솔로에서 태어난 엄마 동생이야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Kamu panggil ibumu Mami? Kukira Mak atau Ibu.",
+   "ko": "너 엄마를 마미라고 불러? 막이나 이부일 줄 알았는데.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mami sama Papi. Kalau Mak Ijah itu yang masak opor.",
+   "ko": "마미랑 파피야. Mak Ijah 는 오포르 끓여 주시는 분이고.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Terus anak kecil yang dari tadi lihat aku?",
+   "ko": "그럼 아까부터 나를 쳐다보는 꼬마는?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Itu putri bungsu Bibi. Sini, Dik, kenalan dulu!",
+   "ko": "이모네 막내딸이야. 이리 와, 얘, 인사부터 해!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Halo, Dik. Aku {name}, sahabatnya Kak Ayu.",
+   "ko": "안녕, 얘. 난 {name}, Ayu 언니랑 친한 친구야.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Sahabat? Tadi Eyang tanya, itu calon cucu baru ya?",
+   "ko": "친구? 아까 할머니가 물으시던데, 저 애가 새 손주 될 사람이냐고.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Aduh, terus kamu jawab apa?",
+   "ko": "헉, 그래서 넌 뭐라고 했어?",
+   "emotion": "flustered"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "kumpul di rumah Eyang",
+   "ko": "할머니(할아버지) 댁에 모이다 — 명절에 온 가족이 모인다고 할 때"
+  },
+  {
+   "id": "Kukira",
+   "ko": "~인 줄 알았는데 — 내 짐작과 달랐을 때"
+  },
+  {
+   "id": "Sini, Dik",
+   "ko": "이리 와, 얘 — 어린 동생뻘을 부를 때"
+  },
+  {
+   "id": "kenalan dulu",
+   "ko": "인사부터 하자 — 처음 보는 사람끼리 소개시킬 때"
+  },
+  {
+   "id": "terus kamu jawab apa",
+   "ko": "그래서 넌 뭐라고 했어 — 뒷얘기가 궁금해 캐물을 때"
+  }
+ ],
+ "dictation": [
+  1,
+  6,
+  11
+ ],
+ "kick": "「친구」라고 소개했는데, 할머니는 벌써 새 손주 후보로 보고 계셨다."
+}

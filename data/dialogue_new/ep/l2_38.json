@@ -1,0 +1,121 @@
+{
+ "id": "l2_38",
+ "level": "L2",
+ "part": "멀리서",
+ "title": "길이 막혀도 네 생각",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Halo, aku baru pulang salat Jumat. Kamu lagi apa?",
+   "ko": "여보세요, 나 금요 예배 마치고 막 왔어. 넌 뭐 해?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Baru selesai kelas. Tadi khotbahnya tentang apa?",
+   "ko": "수업이 막 끝났어. 오늘 설교는 무슨 내용이었어?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Tentang ikhlas. Katanya ilmu tanpa hati itu percuma.",
+   "ko": "진심으로 받아들이는 마음에 대해서. 마음 없는 지식은 소용없대.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Dalam banget. Kamu lagi mengalami sesuatu ya?",
+   "ko": "깊다. 너 요즘 무슨 일 겪고 있구나?",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Bisnis kopiku rugi. Rasanya nggak sesuai harapan.",
+   "ko": "내 커피 사업이 손해를 봤어. 기대한 대로 안 되네.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Aduh. Ikhlas itu nggak mudah, tapi kamu pasti bisa.",
+   "ko": "저런. 받아들이는 게 쉽진 않지만 넌 꼭 할 수 있어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Makanya tadi aku berdoa, ya Tuhan Yang Maha Tahu, kepada-Mu aku berserah.",
+   "ko": "그래서 아까 기도했어. 모든 걸 아시는 신이시여, 당신께 다 맡깁니다, 하고.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Bagus. Di agama mana pun, mengeluh terus cuma buang waktu.",
+   "ko": "잘했어. 어느 종교에서든 계속 불평만 하는 건 시간 낭비지.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Tadi juga aku hampir marah. Ada motor nggak mau minggir.",
+   "ko": "아까도 화낼 뻔했어. 어떤 오토바이가 안 비켜 주더라고.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Terus? Jangan bilang kamu pukul orangnya.",
+   "ko": "그래서? 설마 그 사람을 때린 건 아니지.",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Nggak lah, dosa. Aku malah senyum karena ingat kamu.",
+   "ko": "아니지, 그건 죄야. 오히려 네 생각이 나서 웃었어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Ingat aku pas macet? Romantis juga kamu.",
+   "ko": "길 막힐 때 내 생각을 해? 너 은근 로맨틱하다.",
+   "emotion": "teasing"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Kamu lagi apa",
+   "ko": "뭐 하고 있어 — 전화·채팅 첫 안부"
+  },
+  {
+   "id": "nggak sesuai harapan",
+   "ko": "기대한 대로 안 되다 — 결과가 기대에 못 미칠 때"
+  },
+  {
+   "id": "kamu pasti bisa",
+   "ko": "넌 꼭 할 수 있어 — 힘든 사람을 북돋울 때"
+  },
+  {
+   "id": "cuma buang waktu",
+   "ko": "시간 낭비일 뿐이야 — 해 봐야 소용없는 일을 두고 할 때"
+  },
+  {
+   "id": "Jangan bilang",
+   "ko": "설마 ~한 건 아니지 — 나쁜 짐작이 맞을까 걱정될 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  11
+ ],
+ "kick": "길 막혀 화날 뻔한 순간에도 A 생각에 웃었다는 Raka."
+}

@@ -1,0 +1,85 @@
+{
+ "id": "l1_44",
+ "level": "L1",
+ "part": "가족",
+ "title": "과일 가게 부자 삼촌",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Omku jualan buah, sekarang dia kaya banget.",
+   "ko": "우리 삼촌 과일 파는데, 지금 엄청 부자야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Serius? Hidupnya pasti bagai tuan besar ya.",
+   "ko": "진짜? 완전 대감님처럼 살겠네.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Iya, pembelinya laki-laki, perempuan, semua antre panjang.",
+   "ko": "응, 손님이 남자 여자 할 것 없이 다 줄을 길게 서.",
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Rahasianya apa sih? Buahnya manis banget?",
+   "ko": "비결이 뭔데? 과일이 엄청 달아?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Pokoknya dia tahan berdiri dari subuh.",
+   "ko": "아무튼 새벽부터 서서 버티는 거야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Hebat. Aku nggak tahan bangun pagi.",
+   "ko": "대단하다. 난 일찍 일어나는 거 못 견뎌.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Mari, Kak, mari! Gitu teriaknya tiap hari.",
+   "ko": "어서 오세요, 어서! 매일 그렇게 외치셔.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Besok aku beli, asal kamu temani.",
+   "ko": "내일 사러 갈게, 네가 같이 가 준다면.",
+   "emotion": "shy"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Pokoknya",
+   "ko": "아무튼·요컨대 — 긴 설명을 줄이고 핵심만 말할 때"
+  },
+  {
+   "id": "Aku nggak tahan",
+   "ko": "난 못 견뎌 — 힘들어서 못 버틴다고 할 때"
+  },
+  {
+   "id": "asal kamu temani",
+   "ko": "네가 같이 가 준다면 — 조건을 달아 슬쩍 부탁할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  5,
+  8
+ ],
+ "kick": "부자 삼촌 비결을 듣다가, 과일 사러 가는 길을 데이트로 바꿔 버리는 A."
+}

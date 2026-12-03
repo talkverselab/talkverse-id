@@ -1,0 +1,121 @@
+{
+ "id": "l2_33",
+ "level": "L2",
+ "part": "설렘",
+ "title": "고백 소문의 주인공",
+ "b": "Nadia",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Eh, ada gosip! Temanku mau nembak orang di pesta nanti.",
+   "ko": "야, 소문 하나 있어! 내 친구가 이따 파티에서 누구한테 고백한대.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Serius? Temanmu itu cewek atau cowok?",
+   "ko": "진짜? 그 친구 여자애야 남자애야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Cewek. Dulu gadis pemalu, sekarang nekat banget.",
+   "ko": "여자애. 옛날엔 수줍은 소녀였는데 지금은 완전 겁이 없어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Biasanya kan wanita yang ditembak pria. Dia suka siapa?",
+   "ko": "보통은 남자가 여자한테 고백하잖아. 누굴 좋아하는데?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Rahasia. Yang jelas bukan cowok ganteng di kantornya.",
+   "ko": "비밀. 확실한 건 회사의 그 잘생긴 남자는 아니야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Terus kenapa kalian bahas ini sampai malam?",
+   "ko": "근데 왜 너희는 그 얘기를 밤까지 해?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Soalnya dia takut. Kata temannya, tenang, Bro, elu pasti diterima!",
+   "ko": "걔가 겁내서 그래. 친구가 그랬대, 진정해, 야, 넌 무조건 받아 줄 거야!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Dia udah undang orang itu ke pestanya?",
+   "ko": "걔는 그 사람을 파티에 초대했대?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Udah. Mereka juga saling kirim pesan tiap malam.",
+   "ko": "응. 둘이 밤마다 서로 문자도 주고받아.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Tunggu. Kamu juga undang aku dan kirim pesan tiap malam.",
+   "ko": "잠깐. 너도 나를 초대했고 밤마다 문자 보내잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Aduh, ketahuan. Padahal aku udah habis duit buat baju baru.",
+   "ko": "아, 들켰다. 새 옷 사느라 돈도 다 썼는데.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Pakai aja bajunya. Aku pasti datang.",
+   "ko": "그 옷 그냥 입고 와. 나 꼭 갈게.",
+   "emotion": "gentle"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "ada gosip",
+   "ko": "소문 하나 있어 — 남 얘기를 꺼낼 때 첫마디"
+  },
+  {
+   "id": "Yang jelas",
+   "ko": "확실한 건 — 다는 못 밝혀도 한 가지는 분명히 할 때"
+  },
+  {
+   "id": "elu pasti diterima",
+   "ko": "넌 무조건 받아 줄 거야 — 고백을 앞둔 친구를 북돋울 때(자카르타 구어)"
+  },
+  {
+   "id": "Aduh, ketahuan",
+   "ko": "아, 들켰다 — 숨기던 게 드러났을 때"
+  },
+  {
+   "id": "Aku pasti datang",
+   "ko": "나 꼭 갈게 — 초대에 확실히 답할 때"
+  }
+ ],
+ "dictation": [
+  1,
+  7,
+  11
+ ],
+ "kick": "「친구 얘기」라던 고백 소문의 주인공이 Nadia 자신, 상대는 바로 A."
+}

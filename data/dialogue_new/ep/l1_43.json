@@ -1,0 +1,85 @@
+{
+ "id": "l1_43",
+ "level": "L1",
+ "part": "가족",
+ "title": "삼촌의 새 차",
+ "b": "Raka",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Grup keluargaku ramai banget pagi ini.",
+   "ko": "우리 가족 단체방이 오늘 아침 엄청 시끄러워.",
+   "emotion": "amused"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Kenapa? Papa kamu kirim foto lagi?",
+   "ko": "왜? 너희 아빠가 또 사진 보내셨어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Bukan. Om aku beli mobil baru!",
+   "ko": "아니. 우리 삼촌이 새 차를 샀어!",
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Wah, sungguh? Abang kamu pasti mau pinjam.",
+   "ko": "와, 정말? 너희 형이 분명 빌리고 싶어 하겠다.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Iya! Aku juga tulis, ajak aku, Bang!",
+   "ko": "맞아! 나도 썼어, 나도 데려가, 형!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Terus Papa jawab apa di grup?",
+   "ko": "그래서 아빠는 방에서 뭐라고 하셨어?",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Tuhan memberi rezeki, Nak, bukan mobil gratis.",
+   "ko": "하느님은 복을 주시는 거란다 얘야, 공짜 차가 아니라.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Yah, berarti kita jalan kaki lagi!",
+   "ko": "에이, 그럼 우리 또 걸어야겠네!",
+   "emotion": "tsukkomi"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "Wah, sungguh?",
+   "ko": "와, 정말? — 놀라운 소식에 되물을 때"
+  },
+  {
+   "id": "ajak aku",
+   "ko": "나도 데려가 — 같이 끼워 달라고 할 때"
+  },
+  {
+   "id": "jalan kaki lagi",
+   "ko": "또 걸어가다 — 탈것이 없어 또 걷게 됐을 때"
+  }
+ ],
+ "dictation": [
+  3,
+  4,
+  7
+ ],
+ "kick": "삼촌 새 차를 노리던 형제에게 아빠가 날린 한마디, 「공짜 차는 없단다」."
+}

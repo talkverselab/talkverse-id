@@ -1,0 +1,41 @@
+{
+ "episodes": 126,
+ "bands": [
+  {
+   "level": "L0",
+   "words": 128,
+   "met": 128,
+   "pct": 100.0,
+   "missing": []
+  },
+  {
+   "level": "L1",
+   "words": 262,
+   "met": 257,
+   "pct": 98.1,
+   "missing": [
+    "si",
+    "nya",
+    "dah",
+    "meni",
+    "pa"
+   ]
+  },
+  {
+   "level": "L2",
+   "words": 485,
+   "met": 484,
+   "pct": 99.8,
+   "missing": [
+    "ra"
+   ]
+  },
+  {
+   "level": "L3",
+   "words": 187,
+   "met": 187,
+   "pct": 100.0,
+   "missing": []
+  }
+ ]
+}

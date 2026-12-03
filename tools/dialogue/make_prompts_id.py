@@ -27,7 +27,8 @@ def main():
     got = written(); text = ' '.join(got.values())
     left = [w for w in WORDS if w[1] not in text]
     todo = [e for e in EPS if e['id'] not in got and (not sys.argv[1:] or e['id'] in sys.argv[1:])]
-    rest = [e for e in EPS if e['id'] not in got]
+    todo = [e for e in todo if 'words' not in e and not os.path.exists(f"{R}/data/dialogue_new/ep/{e['id']}.json")]   # 낱말을 손으로 정한 보충 편·이미 밑글이 있는 편은 요청문을 다시 만들지 않는다
+    rest = [e for e in EPS if e['id'] not in got and 'words' not in e]
     os.makedirs(OUT, exist_ok=True)
     pool = {}; carry = []
     for lv in ('L1', 'L2', 'L3'):
