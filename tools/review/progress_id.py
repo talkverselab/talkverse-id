@@ -158,6 +158,34 @@ rrow = (f'<tr><th><span class="dot c0"></span>L0</th><td class="m">{meter(len(l0
 review = f'''<section><h2>새 회화 리뷰 진행</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 수 / 목표</th><th>사용자 리뷰 마침</th><th>앱에 넣음</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>{rrow}</tbody></table></div>
 <p class="mut" style="margin-top:10px">새 회화는 밑글 126편을 다 썼고(12-03), 바꿔 말하기 검토까지 마쳐 확정한 것은 5편입니다. 나머지는 차례를 기다리는 중이고, 다 확정하면 구간별 커버률과 리뷰 페이지를 여기에 넣습니다. 앱과 음성에는 아직 넣지 않았습니다. 옛 회화 {neps}편의 리뷰 페이지는 <a href="{OLD_REVIEW}">talkverse.uk/talkverse/review/id</a> 입니다(새 레벨 기준 전의 것).</p></section>'''
+# 지금 상태(사용자 12-03 「진행률 아티팩트 모두 업데이트」) — 수치는 손으로 적는다. 바뀌면 여기를 고친다.
+STATUS = [
+    ('회화', '앱에 든 것 75편(L0 14 · 그 뒤 61) · 옛 이야기 2편', '새로 쓴 밑글 126편 가운데 바꿔쓰기 모델·검수 모델을 거쳐 확정한 것 5편. 나머지는 차례를 기다립니다. 사용자 리뷰 전이라 앱과 음성에는 아직 없습니다.'),
+    ('무료 범위', '무료 40편 · 이용권 35편', 'L0는 전부(14편), 그 뒤는 단계마다 절반 또는 5편씩(15 · 5 · 5 · 1편) 무료입니다. 무료 사용자의 단계 완료와 시험은 열 수 있는 편만으로 셉니다. 옛 이야기 2편(80줄)은 정해질 때까지 무료입니다.'),
+    ('화면 목록', '100개 화면 — 무료 60 · 이용권 40', '열람 기록과 환불 기준에 쓰는 화면 목록입니다.'),
+    ('화면 언어 — 문구', '한국어 + 번역 20개 언어', '화면 문구 881개(문장 839 · 틀 42). 언어마다 문장 712~742개와 틀 27개를 옮겼고, 나머지(한글로 적은 발음 표기 등)는 한국어로 나옵니다. 처음 켤 때 고르고 프로필에서 바꿉니다.'),
+    ('화면 언어 — 뜻풀이', '영어 끝 · 19개 언어 대기', '회화 뜻·낱말 뜻·문법 설명 4,184문장. 영어는 전부 옮겼습니다. 다른 언어는 화면 문구만 번역돼 있고 뜻풀이는 한국어입니다.'),
+    ('음성 — 녹음', '회화 643줄 · L0 문장 200개(남·여)', '앱에 든 회화 75편의 말하는 줄은 전부 남·여 녹음이 있습니다(녹음 파일 1,686개). 빠진 3줄은 이모지·음성메시지 표시 줄입니다.'),
+    ('음성 — 기기 음성', '언어감각 예문 100문장 · 옛 이야기 80줄', '녹음 없이 기기 음성으로 읽습니다. 녹음으로 바꿀지는 정해지지 않았습니다.'),
+    ('음성 — 대기', '새 회화 확정 5편', '사용자 리뷰가 끝난 편부터 만듭니다.'),
+    ('낱말 그림', '있음 1,939장', '절벽 낱말 1,983개 가운데 그림이 있는 것 916개, 없는 것 1,067개(기능어 포함). 낱말 그림 작업은 멈춰 있습니다.'),
+    ('장면 그림', '있음 30편 · 없음 45편', '서버에 220장이 있고, 앱에 든 75편 가운데 그림이 붙는 것은 30편입니다. 없는 45편은 L0 14편과 뒤 단계 31편입니다. 장면 그림 작업은 멈춰 있습니다.'),
+    ('마지막 빌드', '안드로이드 빌드 55(12월 3일)', '화면 언어 고르기 · 영어 뜻풀이 · 편마다 정한 무료 범위 · L0 통합이 들어 있습니다. iOS는 올리지 않았습니다.'),
+]
+TODO = [
+    '서버 원고 올리기 허락 — 무료 편 표시와 번역 묶음을 빌드 없이 고치려면 필요합니다.',
+    '번역 언어에서 한글 독음을 숨길지, 로마자 표기로 바꿀지.',
+    'L0 과정을 12문장 묶음·지도 핀 방식으로 다시 만들지.',
+    '회화 앞 「새 단어」·「문법 한 장」, 달성률 탭·배지, 부록, 말하기 시험 메뉴를 넣을지와 순서.',
+    '한국이 드러나는 대사를 고칠지 — 공개 회화 3편, 언어감각 예문 2문장, 옛 이야기 10곳(고치면 음성도 다시).',
+    '옛 이야기 2편을 무료로 둘지, 이용권으로 돌릴지.',
+    '언어감각 예문 100문장을 녹음으로 바꿀지.',
+    'iOS도 같이 올릴지.',
+]
+srow = ''.join(f'<tr><th style="text-align:left;white-space:nowrap">{a}</th><td style="text-align:left;white-space:nowrap"><b>{b}</b></td><td class="tx">{c}</td></tr>' for a, b, c in STATUS)
+status = f'''<section><h2>지금 상태</h2>
+<div class="tw"><table><thead><tr><th style="text-align:left">항목</th><th style="text-align:left">지금</th><th style="text-align:left">설명</th></tr></thead><tbody>{srow}</tbody></table></div>
+<h2 style="margin-top:22px">사용자가 정할 것</h2><ol class="mut" style="margin:8px 0 0 18px;line-height:1.7">{''.join(f'<li>{t}</li>' for t in TODO)}</ol></section>'''
 page = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>인도네시아어 절벽구간과 진행률</title>
 {style}</head><body><main>
@@ -166,6 +194,7 @@ page = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{"".join(drow(l) for l in LV)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 {neps}편을 새 구간으로 나눠 본 것입니다(앱에는 아직 반영 전). 옛 회화는 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두고, 쓸 만한 편만 L1~L3에 남깁니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화는 아직 쓰지 않았습니다. 인도네시아어는 방언판이 없어 마지막 칸에 음성을 적었습니다.</p></section>
+{status}
 {review}
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{"".join(wrow(l) for l in LV)}</tbody></table></div>
