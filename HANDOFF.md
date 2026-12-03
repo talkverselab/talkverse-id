@@ -2,6 +2,11 @@
 
 다음 세션은 이 파일 → `CLAUDE.md` → `docs/STATUS.md` 순서로 읽는다. 빌드·서명 규칙은 CLAUDE.md §1·§2(새 키스토어 금지, CI APK 만 Zealot).
 
+## 2026-12-03 — L0 200문장 녹음 끝
+- `PREFIX=l0_ TTS_TRIES=2 zsh tools/tts/dawn_id.sh`(편 `l0_day01`~`10`, 편은 `python3 tools/tts/l0_ep.py` 로 만듦). 남·여 400줄 전부 서버에 올림, 군말로 뺀 줄 0.
+- 받아쓰기 미달 2조각(가장 나은 판 올림): `l0_day03` 4번 「Enggak, ah.」 남·여 — 짧은 구어라 받아쓰기가 약함. 들어 보고 이상하면 문장을 바꾸거나 그 줄만 다시.
+- L0 문장을 고치면 `l0_ep.py` → 그 날 편을 `~/tts_work/id/done.txt` 에서 지우고 다시 돌린다(3090 순서는 uk 신호).
+
 ## 2026-12-03 — 회화 시험(OPI·OPIc) 메뉴: 규격만 받음, 만들지 않음
 - uk 전달(사용자 uk 창): 인도네시아어도 OPI 메뉴를 넣으면 일본어·중국어 프로+시험과 같은 가격(`~/talkverse/PRICING.md`). 상품 ID `lang_id_exam_1m/_3m/_1y`, 화면 이름 「프로+OPI」.
 - 잠금: OPI 메뉴는 권한 응답의 exam 값이 있어야 열림. 열람 목록에서 OPI 화면은 tier exam.
