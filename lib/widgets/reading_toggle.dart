@@ -34,7 +34,7 @@ class ReadingToggle extends StatelessWidget {
               border: Border.all(color: on ? AppColors.ai : AppColors.muted),
               borderRadius: BorderRadius.circular(6),
             ),
-            child: Text('독', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: on ? AppColors.washi : AppColors.muted)),
+            child: Text(UiLang.code == 'ko' ? '독' : 'Aa', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: on ? AppColors.washi : AppColors.muted)),
           ),
         ),
       );

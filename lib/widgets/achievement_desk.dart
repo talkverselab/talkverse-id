@@ -96,7 +96,7 @@ class _WeekDots extends StatelessWidget {
   const _WeekDots({required this.a});
   @override
   Widget build(BuildContext context) {
-    const names = ['월', '화', '수', '목', '금', '토', '일'];
+    final names = UiLang.weekdays;
     final week = a.week();
     return _card(
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -120,7 +120,7 @@ class _WeekDots extends StatelessWidget {
                       borderRadius: BorderRadius.circular(10),
                     ),
                     child: Column(mainAxisSize: MainAxisSize.min, children: [
-                      Text(tr(names[day.weekday - 1]), style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: fg)),
+                      Text(names[day.weekday - 1], style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: fg)),
                       Text('${day.day}', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: fg)),
                     ]),
                   );

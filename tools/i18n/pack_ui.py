@@ -21,10 +21,12 @@ def main():
     src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
     S, T = set(src['s']), set(src['t'])
     out_dir = ROOT / 'assets/data/i18n'
+    FIX = json.loads((ROOT / 'data/i18n/fix.json').read_text(encoding='utf-8'))
     out_dir.mkdir(parents=True, exist_ok=True)
     for p in sorted(glob.glob(str(ROOT / 'data/i18n/tr/*.json'))):
         code = Path(p).stem
         d = json.loads(Path(p).read_text(encoding='utf-8'))
+        d.setdefault('s', {}).update(FIX.get(code, {}))
         s = {k: v for k, v in d.get('s', {}).items() if k in S and v and not HAN.search(v) and v != k and sorted(re.findall(r'\{\d+\}', k)) == sorted(re.findall(r'\{\d+\}', v))}
         t, bad = [], 0
         for k, v in d.get('t', {}).items():

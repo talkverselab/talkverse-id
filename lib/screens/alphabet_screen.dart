@@ -42,7 +42,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
         actions: [
           IconButton(
             tooltip: '한글 표기',
-            icon: Text('가', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: _showRd ? AppColors.beni : AppColors.sumiLight)),
+            icon: Text(UiLang.code == 'ko' ? '가' : 'Aa', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: _showRd ? AppColors.beni : AppColors.sumiLight)),
             onPressed: () => setState(() => _showRd = !_showRd),
           ),
         ],
