@@ -1,0 +1,2004 @@
+{
+ "4": {
+  "ko": "1개월",
+  "쓰임": [
+   "paywall_screen.dart: (false, 1) => tr('1개월'),"
+  ]
+ },
+ "6": {
+  "ko": "1년",
+  "쓰임": [
+   "paywall_screen.dart: (false, 12) => tr('1년'),",
+   "paywall_screen.dart: : trf('{0}마다 자동 갱신 · 언제든 해지', [p.months == 12 ? tr('1년') : trf('{0}개월', [p.months])]);"
+  ]
+ },
+ "7": {
+  "ko": "1단계",
+  "쓰임": [
+   "loanword_screen.dart: ButtonSegment(value: 1, label: Text(tr('1단계'))),"
+  ]
+ },
+ "9": {
+  "ko": "2단계",
+  "쓰임": [
+   "loanword_screen.dart: ButtonSegment(value: 2, label: Text(tr('2단계'))),"
+  ]
+ },
+ "11": {
+  "ko": "3개월",
+  "쓰임": [
+   "paywall_screen.dart: (false, 3) => tr('3개월'),"
+  ]
+ },
+ "59": {
+  "ko": "{0}턴",
+  "쓰임": [
+   "dialogue_screen.dart: Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.isla",
+   "dialogue_screen.dart: trailing: dialogueLocked(d) ? const LockIcon() : Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fo",
+   "custom_script_screen.dart: '${d != null ? ' · ${trf('{0}턴', [d.turns.length])}' : ''}'"
+  ]
+ },
+ "60": {
+  "ko": "{0}편",
+  "쓰임": [
+   "dialogue_screen.dart: Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),",
+   "dialogue_screen.dart: subtitle: Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),",
+   "curriculum_screen.dart: for (final n in options) ChoiceChip(label: Text(trf('{0}편', [n])), selected: count == n, onSelected: (_) => on"
+  ]
+ },
+ "62": {
+  "ko": "{0}회",
+  "쓰임": [
+   "sense_course_screen.dart: child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),",
+   "sense_course_screen.dart: title: Text('${_data == null ? senseLabel('${lv['id']}') : sensePos(_data!, lv)} · ${isRef ? tr('참고') : trf('{"
+  ]
+ },
+ "63": {
+  "ko": "~도",
+  "쓰임": [
+   "인도네시아어 juga 의 뜻"
+  ]
+ },
+ "64": {
+  "ko": "~에서",
+  "쓰임": [
+   "인도네시아어 dari 의 뜻"
+  ]
+ },
+ "92": {
+  "ko": "가",
+  "쓰임": [
+   "alphabet_screen.dart: icon: Text(UiLang.code == 'ko' ? '가' : 'Aa', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color"
+  ]
+ },
+ "93": {
+  "ko": "가게",
+  "쓰임": [
+   "인도네시아어 toko 의 뜻"
+  ]
+ },
+ "95": {
+  "ko": "간헐천",
+  "쓰임": [
+   "인도네시아어 geiser 의 뜻"
+  ]
+ },
+ "96": {
+  "ko": "감사",
+  "쓰임": [
+   "인도네시아어 syukur 의 뜻"
+  ]
+ },
+ "104": {
+  "ko": "게이스르",
+  "쓰임": [
+   "인도네시아어 geiser 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "112": {
+  "ko": "계속하기",
+  "쓰임": [
+   "curriculum_screen.dart: OutlinedButton(onPressed: () => setState(() => _confirmNew = false), child: Text(tr('계속하기'))),"
+  ]
+ },
+ "113": {
+  "ko": "계정",
+  "쓰임": [
+   "profile_screen.dart: const _SectionTitle('계정'),"
+  ]
+ },
+ "116": {
+  "ko": "고",
+  "쓰임": [
+   "vowel_compare_chart.dart: _text(canvas, '고', Offset(-24, -5), 9);"
+  ]
+ },
+ "117": {
+  "ko": "고급",
+  "쓰임": [
+   "dialogue_service.dart: static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};"
+  ]
+ },
+ "119": {
+  "ko": "관용구",
+  "쓰임": [
+   "variants_screen.dart: 'idiom': '관용구',"
+  ]
+ },
+ "125": {
+  "ko": "굴라",
+  "쓰임": [
+   "인도네시아어 gula 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "131": {
+  "ko": "금",
+  "쓰임": [
+   "요일 줄임일 수 있으나 요일은 따로 처리함 — 아래 쓰임을 따른다"
+  ]
+ },
+ "133": {
+  "ko": "기기",
+  "쓰임": [
+   "인도네시아어 gigi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "135": {
+  "ko": "기쁘다",
+  "쓰임": [
+   "인도네시아어 senang 의 뜻"
+  ]
+ },
+ "136": {
+  "ko": "기초",
+  "쓰임": [
+   "main_screen.dart: _LessonItem('기초', '알파벳과 발음', '모음·자음·겹글자·끝소리 · 탭하면 IPA·입모양·한국어 비교', Icons.abc, AppColors.beni, (_) => const Alp",
+   "main_screen.dart: _LessonItem('기초', 'L0 자주 쓰는 문장', '정말 많이 쓰는 문장 200개 · 하루 20문장 · 누적 복습', Icons.record_voice_over_outlined, AppCo",
+   "main_screen.dart: _LessonItem('기초', '어근 core', 'kata dasar → 파생어 가족', Icons.spa_outlined, AppColors.sogan, (_) => const RootsScr"
+  ]
+ },
+ "137": {
+  "ko": "길",
+  "쓰임": [
+   "인도네시아어 jalan 의 뜻"
+  ]
+ },
+ "140": {
+  "ko": "까리",
+  "쓰임": [
+   "인도네시아어 qari 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "141": {
+  "ko": "까무",
+  "쓰임": [
+   "인도네시아어 kamu 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "142": {
+  "ko": "까야",
+  "쓰임": [
+   "인도네시아어 kaya 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "143": {
+  "ko": "까완",
+  "쓰임": [
+   "인도네시아어 kawan 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "144": {
+  "ko": "깔라우",
+  "쓰임": [
+   "인도네시아어 kalau 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "145": {
+  "ko": "꼬삐",
+  "쓰임": [
+   "인도네시아어 kopi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "146": {
+  "ko": "꼬치",
+  "쓰임": [
+   "인도네시아어 sate 의 뜻"
+  ]
+ },
+ "147": {
+  "ko": "꾸르안",
+  "쓰임": [
+   "인도네시아어 Quran 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "148": {
+  "ko": "끄찔",
+  "쓰임": [
+   "인도네시아어 kecil 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "149": {
+  "ko": "끝",
+  "쓰임": [
+   "인도네시아어 akhir 의 뜻"
+  ]
+ },
+ "160": {
+  "ko": "끼따",
+  "쓰임": [
+   "인도네시아어 kita 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "161": {
+  "ko": "나",
+  "쓰임": [
+   "인도네시아어 saya 의 뜻"
+  ]
+ },
+ "162": {
+  "ko": "나가기",
+  "쓰임": [
+   "loanword_quiz_screen.dart: FilledButton(onPressed: () => Navigator.of(context).maybePop(), style: FilledButton.styleFrom(backgroundColor:"
+  ]
+ },
+ "163": {
+  "ko": "나마",
+  "쓰임": [
+   "인도네시아어 nama 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "165": {
+  "ko": "나시",
+  "쓰임": [
+   "인도네시아어 nasi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "166": {
+  "ko": "나중에",
+  "쓰임": [
+   "learner_setup_dialog.dart: TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('나중에'))),"
+  ]
+ },
+ "168": {
+  "ko": "날",
+  "쓰임": [
+   "인도네시아어 hari 의 뜻"
+  ]
+ },
+ "169": {
+  "ko": "남",
+  "쓰임": [
+   "learner_setup_dialog.dart: segments: [ButtonSegment(value: 'male', label: Text(tr('남'))), ButtonSegment(value: 'female', label: Text(tr('"
+  ]
+ },
+ "171": {
+  "ko": "낭송자",
+  "쓰임": [
+   "인도네시아어 qari 의 뜻"
+  ]
+ },
+ "179": {
+  "ko": "냐니",
+  "쓰임": [
+   "인도네시아어 nyanyi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "180": {
+  "ko": "너",
+  "쓰임": [
+   "인도네시아어 kamu 의 뜻"
+  ]
+ },
+ "181": {
+  "ko": "네",
+  "쓰임": [
+   "인도네시아어 ya 의 뜻"
+  ]
+ },
+ "183": {
+  "ko": "네이버",
+  "쓰임": [
+   "login_screen.dart: String _name(String p) => switch (p) { 'google' => 'Google', 'naver' => '네이버', 'kakao' => '카카오', 'apple' => 'A"
+  ]
+ },
+ "186": {
+  "ko": "넷",
+  "쓰임": [
+   "인도네시아어 empat 의 뜻"
+  ]
+ },
+ "188": {
+  "ko": "노래하다",
+  "쓰임": [
+   "인도네시아어 nyanyi 의 뜻"
+  ]
+ },
+ "189": {
+  "ko": "높다",
+  "쓰임": [
+   "인도네시아어 tinggi 의 뜻"
+  ]
+ },
+ "192": {
+  "ko": "눈",
+  "쓰임": [
+   "인도네시아어 mata 의 뜻"
+  ]
+ },
+ "197": {
+  "ko": "다땅",
+  "쓰임": [
+   "인도네시아어 datang 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "200": {
+  "ko": "다리",
+  "쓰임": [
+   "인도네시아어 dari 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "201": {
+  "ko": "다빳",
+  "쓰임": [
+   "인도네시아어 dapat 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "202": {
+  "ko": "다섯",
+  "쓰임": [
+   "인도네시아어 lima 의 뜻"
+  ]
+ },
+ "203": {
+  "ko": "다시",
+  "쓰임": [
+   "flashcard_screen.dart: Expanded(child: _gradeBtn('다시', AppColors.merah, () => _grade(0))),"
+  ]
+ },
+ "208": {
+  "ko": "다음",
+  "쓰임": [
+   "sense_course_screen.dart: Text(tr('다음'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.ai)),",
+   "l0_course_screen.dart: Text(tr('다음'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.ai)),",
+   "curriculum_screen.dart: child: Text(_i + 1 >= qs.length ? tr('결과 보기') : tr('다음')),"
+  ]
+ },
+ "209": {
+  "ko": "다음 →",
+  "쓰임": [
+   "loanword_quiz_screen.dart: child: Text(tr('다음 →')),"
+  ]
+ },
+ "214": {
+  "ko": "단어",
+  "쓰임": [
+   "main_screen.dart: _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: 'Frekuensi', seal: 'TOP', color: AppColors.laut, build",
+   "main_screen.dart: _LessonItem('단어', '외국어에서 온 말', 'kata serapan · 철자 규칙 · 3단계 · 퀴즈 복습', Icons.translate, AppColors.laut, (_) => c",
+   "main_screen.dart: _LessonItem('단어', '절벽 단어 L0~L3', '빈도 2,000 · 20어 단원 · 회화 단어 포함', Icons.format_list_numbered, AppColors.laut, ("
+  ]
+ },
+ "215": {
+  "ko": "단어 뜻",
+  "쓰임": [
+   "dialogue_card_screen.dart: _section('단어 뜻'),",
+   "episode_play_pane.dart: chip('단어 뜻', showGloss, onGloss),"
+  ]
+ },
+ "218": {
+  "ko": "닫기",
+  "쓰임": [
+   "paywall_screen.dart: OutlinedButton(onPressed: () => Navigator.maybePop(context), child: Text(tr('닫기'))),",
+   "sense_course_screen.dart: child: Text(isRef ? tr('닫기') : (last ? tr('마침') : tr('마침 · 다음 회'))),",
+   "custom_script_screen.dart: : IconButton(tooltip: tr('닫기'), icon: const Icon(Icons.close, size: 18, color: AppColors.muted), onPressed: on"
+  ]
+ },
+ "219": {
+  "ko": "닫기 ▴",
+  "쓰임": [
+   "memo_toggle.dart: _open ? '닫기 ▴' : '▾',"
+  ]
+ },
+ "221": {
+  "ko": "대기 중",
+  "쓰임": [
+   "custom_script_screen.dart: _ => (tr('대기 중'), AppColors.kinDeep),"
+  ]
+ },
+ "222": {
+  "ko": "대답",
+  "쓰임": [
+   "인도네시아어 jawab 의 뜻"
+  ]
+ },
+ "223": {
+  "ko": "대명사",
+  "쓰임": [
+   "variants_screen.dart: 'pronoun': '대명사',"
+  ]
+ },
+ "228": {
+  "ko": "덥다",
+  "쓰임": [
+   "인도네시아어 panas 의 뜻"
+  ]
+ },
+ "229": {
+  "ko": "도착하다",
+  "쓰임": [
+   "인도네시아어 sampai 의 뜻"
+  ]
+ },
+ "230": {
+  "ko": "독",
+  "쓰임": [
+   "reading_toggle.dart: child: Text(UiLang.code == 'ko' ? '독' : 'Aa', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, colo"
+  ]
+ },
+ "231": {
+  "ko": "독음",
+  "쓰임": [
+   "episode_play_pane.dart: if (hasRd) chip('독음', showRd, onRd),"
+  ]
+ },
+ "241": {
+  "ko": "두아",
+  "쓰임": [
+   "인도네시아어 dua 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "242": {
+  "ko": "둘",
+  "쓰임": [
+   "인도네시아어 dua 의 뜻"
+  ]
+ },
+ "244": {
+  "ko": "듣기",
+  "쓰임": [
+   "sense_course_screen.dart: tooltip: tr('듣기'),",
+   "sense_course_screen.dart: tooltip: tr('듣기'),",
+   "dialogue_card_screen.dart: _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.sumi, filled: true, onTap: () => speakTurn(d, t)"
+  ]
+ },
+ "245": {
+  "ko": "따냐",
+  "쓰임": [
+   "인도네시아어 tanya 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "246": {
+  "ko": "딱시",
+  "쓰임": [
+   "인도네시아어 taksi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "247": {
+  "ko": "또",
+  "쓰임": [
+   "인도네시아어 lagi 의 뜻"
+  ]
+ },
+ "248": {
+  "ko": "또꼬",
+  "쓰임": [
+   "인도네시아어 toko 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "249": {
+  "ko": "똑똑하다",
+  "쓰임": [
+   "인도네시아어 pintar 의 뜻"
+  ]
+ },
+ "250": {
+  "ko": "뜨리마",
+  "쓰임": [
+   "인도네시아어 terima 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "251": {
+  "ko": "뜻 보기",
+  "쓰임": [
+   "curriculum_screen.dart: TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기')"
+  ]
+ },
+ "255": {
+  "ko": "띠닥",
+  "쓰임": [
+   "인도네시아어 tidak 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "256": {
+  "ko": "띵갈",
+  "쓰임": [
+   "인도네시아어 tinggal 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "257": {
+  "ko": "띵기",
+  "쓰임": [
+   "인도네시아어 tinggi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "258": {
+  "ko": "라기",
+  "쓰임": [
+   "인도네시아어 lagi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "259": {
+  "ko": "라마이",
+  "쓰임": [
+   "인도네시아어 ramai 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "261": {
+  "ko": "라이선스",
+  "쓰임": [
+   "profile_screen.dart: title: const Text('라이선스', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.kayu)),"
+  ]
+ },
+ "262": {
+  "ko": "레벨",
+  "쓰임": [
+   "custom_script_screen.dart: _step(3, tr('레벨')),"
+  ]
+ },
+ "264": {
+  "ko": "로그아웃",
+  "쓰임": [
+   "profile_screen.dart: title: const Text('로그아웃'),"
+  ]
+ },
+ "265": {
+  "ko": "로그인",
+  "쓰임": [
+   "profile_screen.dart: title: const Text('로그인', style: TextStyle(fontWeight: FontWeight.w700)),",
+   "login_screen.dart: appBar: AppBar(title: Text('로그인')),",
+   "login_screen.dart: FilledButton(onPressed: busy != null ? null : _goEmail, child: Text('로그인')),"
+  ]
+ },
+ "273": {
+  "ko": "루마흐",
+  "쓰임": [
+   "인도네시아어 rumah 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "274": {
+  "ko": "룸뿟",
+  "쓰임": [
+   "인도네시아어 rumput 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "276": {
+  "ko": "리마",
+  "쓰임": [
+   "인도네시아어 lima 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "277": {
+  "ko": "마깐",
+  "쓰임": [
+   "인도네시아어 makan 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "278": {
+  "ko": "마따",
+  "쓰임": [
+   "인도네시아어 mata 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "279": {
+  "ko": "마삭",
+  "쓰임": [
+   "인도네시아어 masak 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "280": {
+  "ko": "마샤라깟",
+  "쓰임": [
+   "인도네시아어 masyarakat 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "281": {
+  "ko": "마시다",
+  "쓰임": [
+   "인도네시아어 minum 의 뜻"
+  ]
+ },
+ "282": {
+  "ko": "마아프",
+  "쓰임": [
+   "인도네시아어 maaf 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "283": {
+  "ko": "마침",
+  "쓰임": [
+   "sense_course_screen.dart: child: Text(isRef ? tr('닫기') : (last ? tr('마침') : tr('마침 · 다음 회'))),",
+   "curriculum_screen.dart: child: Text(tr('마침')),"
+  ]
+ },
+ "285": {
+  "ko": "마할",
+  "쓰임": [
+   "인도네시아어 mahal 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "287": {
+  "ko": "만약",
+  "쓰임": [
+   "인도네시아어 kalau 의 뜻"
+  ]
+ },
+ "289": {
+  "ko": "많다",
+  "쓰임": [
+   "인도네시아어 banyak 의 뜻"
+  ]
+ },
+ "290": {
+  "ko": "말람",
+  "쓰임": [
+   "인도네시아어 malam 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "291": {
+  "ko": "말레이어",
+  "쓰임": [
+   "constants.dart: ms('ms', '말레이어', 'Bahasa Melayu', 'ms-MY');"
+  ]
+ },
+ "294": {
+  "ko": "맛있다",
+  "쓰임": [
+   "인도네시아어 enak 의 뜻"
+  ]
+ },
+ "295": {
+  "ko": "망가",
+  "쓰임": [
+   "인도네시아어 mangga 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "296": {
+  "ko": "망고",
+  "쓰임": [
+   "인도네시아어 mangga 의 뜻"
+  ]
+ },
+ "297": {
+  "ko": "맞았어요",
+  "쓰임": [
+   "dialogue_card_screen.dart: _Btn(icon: Icons.check, label: tr('맞았어요'), color: AppColors.beni, filled: true, onTap: () => _mark(true)),"
+  ]
+ },
+ "300": {
+  "ko": "먹다",
+  "쓰임": [
+   "인도네시아어 makan 의 뜻"
+  ]
+ },
+ "301": {
+  "ko": "멈추기",
+  "쓰임": [
+   "curriculum_screen.dart: label: Text(_playing == null ? tr('전체 듣기') : tr('멈추기')),"
+  ]
+ },
+ "302": {
+  "ko": "메모",
+  "쓰임": [
+   "progress_screen.dart: Expanded(child: _Stat('메모', _memos, null, AppColors.laut)),",
+   "memo_toggle.dart: hasMemo ? '메모 있음' : '메모',"
+  ]
+ },
+ "305": {
+  "ko": "메자",
+  "쓰임": [
+   "인도네시아어 meja 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "308": {
+  "ko": "모래",
+  "쓰임": [
+   "인도네시아어 pasir 의 뜻"
+  ]
+ },
+ "314": {
+  "ko": "목",
+  "쓰임": [
+   "요일 줄임일 수 있으나 요일은 따로 처리함 — 아래 쓰임을 따른다"
+  ]
+ },
+ "319": {
+  "ko": "무라흐",
+  "쓰임": [
+   "인도네시아어 murah 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "321": {
+  "ko": "무엇",
+  "쓰임": [
+   "인도네시아어 apa 의 뜻"
+  ]
+ },
+ "322": {
+  "ko": "문법",
+  "쓰임": [
+   "main_screen.dart: _LessonItem('문법', '언어감각 익히기', '급마다 영상 → 외울 대화 10줄 + 참고', Icons.psychology_outlined, AppColors.ai, (_) => const",
+   "main_screen.dart: _LessonItem('문법', '접사 체계', 'meN- / ber- / di- / ter- / -kan / -i / -an / ke-an', Icons.account_tree_outlined, "
+  ]
+ },
+ "324": {
+  "ko": "문화",
+  "쓰임": [
+   "dialogue_service.dart: 'culture': '문화',"
+  ]
+ },
+ "325": {
+  "ko": "묻다",
+  "쓰임": [
+   "인도네시아어 tanya 의 뜻"
+  ]
+ },
+ "326": {
+  "ko": "미눔",
+  "쓰임": [
+   "인도네시아어 minum 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "327": {
+  "ko": "미안",
+  "쓰임": [
+   "인도네시아어 maaf 의 뜻"
+  ]
+ },
+ "330": {
+  "ko": "바냑",
+  "쓰임": [
+   "인도네시아어 banyak 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "331": {
+  "ko": "바루",
+  "쓰임": [
+   "인도네시아어 baru 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "332": {
+  "ko": "바익",
+  "쓰임": [
+   "인도네시아어 baik 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "333": {
+  "ko": "받다",
+  "쓰임": [
+   "인도네시아어 terima 의 뜻"
+  ]
+ },
+ "341": {
+  "ko": "밤",
+  "쓰임": [
+   "인도네시아어 malam 의 뜻"
+  ]
+ },
+ "342": {
+  "ko": "밥",
+  "쓰임": [
+   "인도네시아어 nasi 의 뜻"
+  ]
+ },
+ "343": {
+  "ko": "방운",
+  "쓰임": [
+   "인도네시아어 bangun 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "344": {
+  "ko": "번역",
+  "쓰임": [
+   "dialogue_card_screen.dart: _section('번역'),"
+  ]
+ },
+ "350": {
+  "ko": "보유 중",
+  "쓰임": [
+   "profile_screen.dart: subtitle: Text(Entitlement.premium ? '보유 중' : '1개월·3개월·1년·평생 · 구매 또는 이전 구매 복원',"
+  ]
+ },
+ "353": {
+  "ko": "복습",
+  "쓰임": [
+   "flashcard_screen.dart: return Scaffold(appBar: AppBar(title: const Text('복습')), body: const Center(child: CircularProgressIndicator()",
+   "flashcard_screen.dart: appBar: AppBar(title: const Text('복습')),",
+   "main_screen.dart: _MenuItem(icon: Icons.style_rounded, label: '복습', sub: 'Flashcard', seal: 'ULG', color: AppColors.emasDeep, bu"
+  ]
+ },
+ "362": {
+  "ko": "부까",
+  "쓰임": [
+   "인도네시아어 buka 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "363": {
+  "ko": "부꾸",
+  "쓰임": [
+   "인도네시아어 buku 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "364": {
+  "ko": "부유하다",
+  "쓰임": [
+   "인도네시아어 kaya 의 뜻"
+  ]
+ },
+ "365": {
+  "ko": "분명하다",
+  "쓰임": [
+   "인도네시아어 jelas 의 뜻"
+  ]
+ },
+ "366": {
+  "ko": "분해기",
+  "쓰임": [
+   "affix_screen.dart: title: '분해기',"
+  ]
+ },
+ "367": {
+  "ko": "붐비다",
+  "쓰임": [
+   "인도네시아어 ramai 의 뜻"
+  ]
+ },
+ "368": {
+  "ko": "브사르",
+  "쓰임": [
+   "인도네시아어 besar 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "370": {
+  "ko": "비밀번호",
+  "쓰임": [
+   "login_screen.dart: TextField(controller: pwCtl, obscureText: true, decoration: InputDecoration(hintText: '비밀번호'), onSubmitted: (_"
+  ]
+ },
+ "371": {
+  "ko": "비싸다",
+  "쓰임": [
+   "인도네시아어 mahal 의 뜻"
+  ]
+ },
+ "372": {
+  "ko": "비자",
+  "쓰임": [
+   "인도네시아어 visa 의 뜻"
+  ]
+ },
+ "376": {
+  "ko": "빠기",
+  "쓰임": [
+   "인도네시아어 pagi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "377": {
+  "ko": "빠나스",
+  "쓰임": [
+   "인도네시아어 panas 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "378": {
+  "ko": "빠사르",
+  "쓰임": [
+   "인도네시아어 pasar 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "379": {
+  "ko": "빠시르",
+  "쓰임": [
+   "인도네시아어 pasir 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "380": {
+  "ko": "빤따이",
+  "쓰임": [
+   "인도네시아어 pantai 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "381": {
+  "ko": "뽄독",
+  "쓰임": [
+   "인도네시아어 pondok 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "382": {
+  "ko": "뿔라우",
+  "쓰임": [
+   "인도네시아어 pulau 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "383": {
+  "ko": "삔따르",
+  "쓰임": [
+   "인도네시아어 pintar 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "384": {
+  "ko": "사떼",
+  "쓰임": [
+   "인도네시아어 sate 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "385": {
+  "ko": "사뚜",
+  "쓰임": [
+   "인도네시아어 satu 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "386": {
+  "ko": "사람",
+  "쓰임": [
+   "인도네시아어 orang 의 뜻"
+  ]
+ },
+ "387": {
+  "ko": "사랑",
+  "쓰임": [
+   "인도네시아어 cinta 의 뜻",
+   "dialogue_service.dart: 'love': '사랑',"
+  ]
+ },
+ "389": {
+  "ko": "사실",
+  "쓰임": [
+   "인도네시아어 fakta 의 뜻"
+  ]
+ },
+ "390": {
+  "ko": "사야",
+  "쓰임": [
+   "인도네시아어 saya 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "392": {
+  "ko": "사진",
+  "쓰임": [
+   "인도네시아어 foto 의 뜻"
+  ]
+ },
+ "393": {
+  "ko": "사회",
+  "쓰임": [
+   "인도네시아어 masyarakat 의 뜻"
+  ]
+ },
+ "394": {
+  "ko": "삭제",
+  "쓰임": [
+   "profile_screen.dart: TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('삭제', style: TextStyle(color: Colors.red"
+  ]
+ },
+ "396": {
+  "ko": "산들산들",
+  "쓰임": [
+   "인도네시아어 sepoi 의 뜻"
+  ]
+ },
+ "397": {
+  "ko": "살다",
+  "쓰임": [
+   "인도네시아어 hidup 의 뜻"
+  ]
+ },
+ "399": {
+  "ko": "삼빠이",
+  "쓰임": [
+   "인도네시아어 sampai 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "404": {
+  "ko": "새 코스",
+  "쓰임": [
+   "curriculum_screen.dart: TextButton(onPressed: () => setState(() => _confirmNew = true), child: Text(tr('새 코스'))),"
+  ]
+ },
+ "406": {
+  "ko": "새로고침",
+  "쓰임": [
+   "custom_script_screen.dart: TextButton.icon(onPressed: onRefresh, icon: const Icon(Icons.refresh, size: 16), label: Text(tr('새로고침'), style"
+  ]
+ },
+ "407": {
+  "ko": "새롭다",
+  "쓰임": [
+   "인도네시아어 baru 의 뜻"
+  ]
+ },
+ "408": {
+  "ko": "생활",
+  "쓰임": [
+   "dialogue_service.dart: 'life': '생활',"
+  ]
+ },
+ "411": {
+  "ko": "서바이벌",
+  "쓰임": [
+   "dialogue_service.dart: 'survival': '서바이벌',"
+  ]
+ },
+ "412": {
+  "ko": "설정",
+  "쓰임": [
+   "profile_screen.dart: const _SectionTitle('설정'),"
+  ]
+ },
+ "413": {
+  "ko": "설치",
+  "쓰임": [
+   "update_screen.dart: return _Button(label: '설치', color: cs.primary, onTap: _install);"
+  ]
+ },
+ "414": {
+  "ko": "설탕",
+  "쓰임": [
+   "인도네시아어 gula 의 뜻"
+  ]
+ },
+ "415": {
+  "ko": "섬",
+  "쓰임": [
+   "인도네시아어 pulau 의 뜻"
+  ]
+ },
+ "417": {
+  "ko": "성별",
+  "쓰임": [
+   "profile_screen.dart: title: const Text('성별', style: TextStyle(fontWeight: FontWeight.w700)),"
+  ]
+ },
+ "419": {
+  "ko": "세기",
+  "쓰임": [
+   "인도네시아어 abad 의 뜻"
+  ]
+ },
+ "420": {
+  "ko": "세논",
+  "쓰임": [
+   "인도네시아어 xenon 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "423": {
+  "ko": "속도",
+  "쓰임": [
+   "episode_play_pane.dart: Text(tr('속도'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),"
+  ]
+ },
+ "424": {
+  "ko": "수",
+  "쓰임": [
+   "요일 줄임일 수 있으나 요일은 따로 처리함 — 아래 쓰임을 따른다"
+  ]
+ },
+ "425": {
+  "ko": "수다흐",
+  "쓰임": [
+   "인도네시아어 sudah 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "426": {
+  "ko": "수랏",
+  "쓰임": [
+   "인도네시아어 surat 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "427": {
+  "ko": "수르페이",
+  "쓰임": [
+   "인도네시아어 survei 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "428": {
+  "ko": "슈꾸르",
+  "쓰임": [
+   "인도네시아어 syukur 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "430": {
+  "ko": "스낭",
+  "쓰임": [
+   "인도네시아어 senang 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "431": {
+  "ko": "스뽀이",
+  "쓰임": [
+   "인도네시아어 sepoi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "432": {
+  "ko": "스뿔루흐",
+  "쓰임": [
+   "인도네시아어 sepuluh 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "437": {
+  "ko": "시",
+  "쓰임": [
+   "인도네시아어 jam 의 뜻"
+  ]
+ },
+ "438": {
+  "ko": "시간",
+  "쓰임": [
+   "인도네시아어 waktu 의 뜻"
+  ]
+ },
+ "439": {
+  "ko": "시니",
+  "쓰임": [
+   "인도네시아어 sini 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "440": {
+  "ko": "시대",
+  "쓰임": [
+   "인도네시아어 zaman 의 뜻"
+  ]
+ },
+ "441": {
+  "ko": "시압",
+  "쓰임": [
+   "인도네시아어 siap 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "442": {
+  "ko": "시장",
+  "쓰임": [
+   "인도네시아어 pasar 의 뜻"
+  ]
+ },
+ "445": {
+  "ko": "실패",
+  "쓰임": [
+   "custom_script_screen.dart: 'failed' => (tr('실패'), AppColors.beni),"
+  ]
+ },
+ "446": {
+  "ko": "싸다",
+  "쓰임": [
+   "인도네시아어 murah 의 뜻"
+  ]
+ },
+ "447": {
+  "ko": "쓰는 중",
+  "쓰임": [
+   "custom_script_screen.dart: 'writing' => (tr('쓰는 중'), AppColors.ai),"
+  ]
+ },
+ "449": {
+  "ko": "아낙",
+  "쓰임": [
+   "인도네시아어 anak 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "450": {
+  "ko": "아니다",
+  "쓰임": [
+   "인도네시아어 tidak 의 뜻"
+  ]
+ },
+ "451": {
+  "ko": "아다",
+  "쓰임": [
+   "인도네시아어 ada 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "452": {
+  "ko": "아밧",
+  "쓰임": [
+   "인도네시아어 abad 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "453": {
+  "ko": "아빠",
+  "쓰임": [
+   "인도네시아어 apa 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "455": {
+  "ko": "아이",
+  "쓰임": [
+   "인도네시아어 anak 의 뜻"
+  ]
+ },
+ "458": {
+  "ko": "아침",
+  "쓰임": [
+   "인도네시아어 pagi 의 뜻"
+  ]
+ },
+ "459": {
+  "ko": "아히르",
+  "쓰임": [
+   "인도네시아어 akhir 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "461": {
+  "ko": "알아요",
+  "쓰임": [
+   "l0_course_screen.dart: child: Text(tr('알아요'), style: const TextStyle(fontWeight: FontWeight.w800)),"
+  ]
+ },
+ "463": {
+  "ko": "암보이",
+  "쓰임": [
+   "인도네시아어 amboi 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "464": {
+  "ko": "앱 버전",
+  "쓰임": [
+   "profile_screen.dart: _infoTile(Icons.info_outline, '앱 버전', '0.1.0 · scaffold'),"
+  ]
+ },
+ "465": {
+  "ko": "앱 소개",
+  "쓰임": [
+   "profile_screen.dart: title: const Text('앱 소개', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.kayu)),",
+   "about_screen.dart: Text('앱 소개', style: TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),",
+   "main_screen.dart: '앱 소개',"
+  ]
+ },
+ "467": {
+  "ko": "야",
+  "쓰임": [
+   "인도네시아어 ya 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "472": {
+  "ko": "어근",
+  "쓰임": [
+   "progress_screen.dart: Expanded(child: _Stat('어근', _rootsKnown, _rootsTotal, AppColors.sogan)),",
+   "main_screen.dart: _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: 'Kata dasar', seal: '√', color: AppColors.sogan,"
+  ]
+ },
+ "479": {
+  "ko": "어려움",
+  "쓰임": [
+   "flashcard_screen.dart: Expanded(child: _gradeBtn('어려움', AppColors.emasDeep, () => _grade(1))),"
+  ]
+ },
+ "480": {
+  "ko": "어머나",
+  "쓰임": [
+   "인도네시아어 amboi 의 뜻"
+  ]
+ },
+ "481": {
+  "ko": "어휘",
+  "쓰임": [
+   "variants_screen.dart: 'vocab': '어휘',"
+  ]
+ },
+ "487": {
+  "ko": "얻다",
+  "쓰임": [
+   "인도네시아어 dapat 의 뜻"
+  ]
+ },
+ "490": {
+  "ko": "에낙",
+  "쓰임": [
+   "인도네시아어 enak 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "492": {
+  "ko": "여",
+  "쓰임": [
+   "learner_setup_dialog.dart: segments: [ButtonSegment(value: 'male', label: Text(tr('남'))), ButtonSegment(value: 'female', label: Text(tr('"
+  ]
+ },
+ "493": {
+  "ko": "여기",
+  "쓰임": [
+   "인도네시아어 sini 의 뜻"
+  ]
+ },
+ "496": {
+  "ko": "여행",
+  "쓰임": [
+   "dialogue_service.dart: 'travel': '여행',"
+  ]
+ },
+ "498": {
+  "ko": "연습",
+  "쓰임": [
+   "curriculum_screen.dart: if (c.practiced.contains(d.id)) const Icon(Icons.check_circle, color: AppColors.matcha) else _pill(tr('연습'), A"
+  ]
+ },
+ "501": {
+  "ko": "열",
+  "쓰임": [
+   "인도네시아어 sepuluh 의 뜻"
+  ]
+ },
+ "502": {
+  "ko": "열다",
+  "쓰임": [
+   "인도네시아어 buka 의 뜻"
+  ]
+ },
+ "503": {
+  "ko": "영상",
+  "쓰임": [
+   "인도네시아어 video 의 뜻"
+  ]
+ },
+ "511": {
+  "ko": "예외",
+  "쓰임": [
+   "loanword_screen.dart: child: Text(tr('예외'), style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: AppColors.ben"
+  ]
+ },
+ "522": {
+  "ko": "오다",
+  "쓰임": [
+   "인도네시아어 datang 의 뜻"
+  ]
+ },
+ "523": {
+  "ko": "오두막",
+  "쓰임": [
+   "인도네시아어 pondok 의 뜻"
+  ]
+ },
+ "524": {
+  "ko": "오랑",
+  "쓰임": [
+   "인도네시아어 orang 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "530": {
+  "ko": "와룽",
+  "쓰임": [
+   "인도네시아어 warung 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "531": {
+  "ko": "왁뚜",
+  "쓰임": [
+   "인도네시아어 waktu 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "532": {
+  "ko": "완성",
+  "쓰임": [
+   "custom_script_screen.dart: 'ready' => (tr('완성'), AppColors.matcha),"
+  ]
+ },
+ "533": {
+  "ko": "왕초보",
+  "쓰임": [
+   "dialogue_service.dart: static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};"
+  ]
+ },
+ "539": {
+  "ko": "요리하다",
+  "쓰임": [
+   "인도네시아어 masak 의 뜻"
+  ]
+ },
+ "541": {
+  "ko": "우리",
+  "쓰임": [
+   "인도네시아어 kita 의 뜻"
+  ]
+ },
+ "543": {
+  "ko": "월",
+  "쓰임": [
+   "요일 줄임일 수 있으나 요일은 따로 처리함 — 아래 쓰임을 따른다"
+  ]
+ },
+ "550": {
+  "ko": "음빳",
+  "쓰임": [
+   "인도네시아어 empat 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "551": {
+  "ko": "응안뚝",
+  "쓰임": [
+   "인도네시아어 ngantuk 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "552": {
+  "ko": "이",
+  "쓰임": [
+   "인도네시아어 gigi 의 뜻"
+  ]
+ },
+ "558": {
+  "ko": "이것",
+  "쓰임": [
+   "인도네시아어 ini 의 뜻"
+  ]
+ },
+ "559": {
+  "ko": "이니",
+  "쓰임": [
+   "인도네시아어 ini 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "560": {
+  "ko": "이름",
+  "쓰임": [
+   "인도네시아어 nama 의 뜻",
+   "profile_screen.dart: title: const Text('이름', style: TextStyle(fontWeight: FontWeight.w700)),",
+   "profile_screen.dart: title: const Text('이름'),"
+  ]
+ },
+ "563": {
+  "ko": "이메일",
+  "쓰임": [
+   "login_screen.dart: TextField(controller: emailCtl, keyboardType: TextInputType.emailAddress, autocorrect: false, decoration: Inpu"
+  ]
+ },
+ "566": {
+  "ko": "이미",
+  "쓰임": [
+   "인도네시아어 sudah 의 뜻"
+  ]
+ },
+ "574": {
+  "ko": "이야기",
+  "쓰임": [
+   "dialogue_service.dart: static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};"
+  ]
+ },
+ "577": {
+  "ko": "이용권",
+  "쓰임": [
+   "profile_screen.dart: title: const Text('이용권', style: TextStyle(fontWeight: FontWeight.w700)),"
+  ]
+ },
+ "583": {
+  "ko": "이용약관",
+  "쓰임": [
+   "profile_screen.dart: title: const Text('이용약관', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.kayu)),",
+   "legal_links.dart: TextButton(onPressed: () => Legal.open(Legal.terms), child: Text(tr('이용약관'), style: link)),"
+  ]
+ },
+ "588": {
+  "ko": "이진",
+  "쓰임": [
+   "인도네시아어 izin 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "599": {
+  "ko": "일",
+  "쓰임": [
+   "요일 줄임일 수 있으나 요일은 따로 처리함 — 아래 쓰임을 따른다",
+   "dialogue_service.dart: 'work': '일',"
+  ]
+ },
+ "601": {
+  "ko": "일시정지",
+  "쓰임": [
+   "episode_play_pane.dart: Text(playing ? tr('일시정지') : tr('재생'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color:"
+  ]
+ },
+ "602": {
+  "ko": "일어나다",
+  "쓰임": [
+   "인도네시아어 bangun 의 뜻"
+  ]
+ },
+ "610": {
+  "ko": "있다",
+  "쓰임": [
+   "인도네시아어 ada 의 뜻"
+  ]
+ },
+ "611": {
+  "ko": "자막",
+  "쓰임": [
+   "episode_play_pane.dart: Text(tr('자막'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),"
+  ]
+ },
+ "612": {
+  "ko": "자만",
+  "쓰임": [
+   "인도네시아어 zaman 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "613": {
+  "ko": "자왑",
+  "쓰임": [
+   "인도네시아어 jawab 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "615": {
+  "ko": "작다",
+  "쓰임": [
+   "인도네시아어 kecil 의 뜻"
+  ]
+ },
+ "617": {
+  "ko": "잘란",
+  "쓰임": [
+   "인도네시아어 jalan 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "618": {
+  "ko": "잘함",
+  "쓰임": [
+   "flashcard_screen.dart: Expanded(child: _gradeBtn('잘함', AppColors.laut, () => _grade(2))),"
+  ]
+ },
+ "619": {
+  "ko": "잠",
+  "쓰임": [
+   "인도네시아어 jam 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "621": {
+  "ko": "재생",
+  "쓰임": [
+   "episode_play_pane.dart: Text(playing ? tr('일시정지') : tr('재생'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color:"
+  ]
+ },
+ "622": {
+  "ko": "저",
+  "쓰임": [
+   "vowel_compare_chart.dart: _text(canvas, '저', Offset(-24, size.height - 10), 9);"
+  ]
+ },
+ "623": {
+  "ko": "저작권",
+  "쓰임": [
+   "profile_screen.dart: _infoTile(Icons.copyright, '저작권', '${AppInfo.appName} · ${AppInfo.year}'),"
+  ]
+ },
+ "624": {
+  "ko": "저장",
+  "쓰임": [
+   "profile_screen.dart: TextButton(onPressed: () => Navigator.pop(ctx, c.text), child: const Text('저장')),",
+   "learner_setup_dialog.dart: child: Text(tr('저장')),"
+  ]
+ },
+ "625": {
+  "ko": "전설",
+  "쓰임": [
+   "vowel_compare_chart.dart: _text(canvas, '전설', Offset(_map(0, 0, size).dx - 2, -18), 9);"
+  ]
+ },
+ "627": {
+  "ko": "전체",
+  "쓰임": [
+   "loanword_screen.dart: ButtonSegment(value: 3, label: Text(tr('전체'))),",
+   "roots_screen.dart: label: const Text('전체'),",
+   "word_freq_screen.dart: 'ALL': _Region('전체', AppColors.sumi),"
+  ]
+ },
+ "639": {
+  "ko": "접사",
+  "쓰임": [
+   "main_screen.dart: _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: 'Afiks meN-/ber-/-kan', seal: 'AFX', color: AppColo"
+  ]
+ },
+ "647": {
+  "ko": "정보",
+  "쓰임": [
+   "profile_screen.dart: const _SectionTitle('정보'),"
+  ]
+ },
+ "648": {
+  "ko": "제논",
+  "쓰임": [
+   "인도네시아어 xenon 의 뜻"
+  ]
+ },
+ "650": {
+  "ko": "조사",
+  "쓰임": [
+   "인도네시아어 survei 의 뜻"
+  ]
+ },
+ "652": {
+  "ko": "졸리다",
+  "쓰임": [
+   "인도네시아어 ngantuk 의 뜻"
+  ]
+ },
+ "656": {
+  "ko": "좋다",
+  "쓰임": [
+   "인도네시아어 baik 의 뜻"
+  ]
+ },
+ "657": {
+  "ko": "주가",
+  "쓰임": [
+   "인도네시아어 juga 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "658": {
+  "ko": "주알",
+  "쓰임": [
+   "인도네시아어 jual 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "661": {
+  "ko": "준비되다",
+  "쓰임": [
+   "인도네시아어 siap 의 뜻"
+  ]
+ },
+ "662": {
+  "ko": "중",
+  "쓰임": [
+   "vowel_compare_chart.dart: _text(canvas, '중', Offset(-24, size.height / 2 - 5), 9);"
+  ]
+ },
+ "664": {
+  "ko": "중급",
+  "쓰임": [
+   "dialogue_service.dart: static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};"
+  ]
+ },
+ "665": {
+  "ko": "중설",
+  "쓰임": [
+   "vowel_compare_chart.dart: _text(canvas, '중설', Offset(_map(0.5, 0, size).dx - 10, -18), 9);"
+  ]
+ },
+ "666": {
+  "ko": "중첩",
+  "쓰임": [
+   "word_freq_screen.dart: child: Text(w.word == 'RED' ? '중첩' : w.word, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800,"
+  ]
+ },
+ "667": {
+  "ko": "즐라스",
+  "쓰임": [
+   "인도네시아어 jelas 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "673": {
+  "ko": "진행",
+  "쓰임": [
+   "progress_screen.dart: appBar: AppBar(title: const Text('진행')),",
+   "main_screen.dart: NavigationDestination(icon: Icon(Icons.bar_chart_outlined), selectedIcon: Icon(Icons.bar_chart), label: '진행'),"
+  ]
+ },
+ "674": {
+  "ko": "집",
+  "쓰임": [
+   "인도네시아어 rumah 의 뜻"
+  ]
+ },
+ "676": {
+  "ko": "짜리",
+  "쓰임": [
+   "인도네시아어 cari 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "677": {
+  "ko": "쭈꿉",
+  "쓰임": [
+   "인도네시아어 cukup 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "678": {
+  "ko": "찐따",
+  "쓰임": [
+   "인도네시아어 cinta 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "679": {
+  "ko": "참고",
+  "쓰임": [
+   "sense_course_screen.dart: child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),",
+   "sense_course_screen.dart: title: Text('${_data == null ? senseLabel('${lv['id']}') : sensePos(_data!, lv)} · ${isRef ? tr('참고') : trf('{",
+   "main_screen.dart: _LessonItem('참고', '인니어 ↔ 말레이어', '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsS"
+  ]
+ },
+ "680": {
+  "ko": "찾다",
+  "쓰임": [
+   "인도네시아어 cari 의 뜻"
+  ]
+ },
+ "681": {
+  "ko": "책",
+  "쓰임": [
+   "인도네시아어 buku 의 뜻"
+  ]
+ },
+ "682": {
+  "ko": "책상",
+  "쓰임": [
+   "인도네시아어 meja 의 뜻"
+  ]
+ },
+ "685": {
+  "ko": "철자",
+  "쓰임": [
+   "variants_screen.dart: 'spelling': '철자',"
+  ]
+ },
+ "692": {
+  "ko": "초록",
+  "쓰임": [
+   "인도네시아어 hijau 의 뜻"
+  ]
+ },
+ "693": {
+  "ko": "초보",
+  "쓰임": [
+   "dialogue_service.dart: static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};"
+  ]
+ },
+ "694": {
+  "ko": "최상급",
+  "쓰임": [
+   "dialogue_service.dart: static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};"
+  ]
+ },
+ "697": {
+  "ko": "추천",
+  "쓰임": [
+   "curriculum_screen.dart: if (_svc.stageLocked(lv)) const LockIcon() else if (_st.level == null && lv == lowest) _pill(tr('추천'), AppColo"
+  ]
+ },
+ "700": {
+  "ko": "충분하다",
+  "쓰임": [
+   "인도네시아어 cukup 의 뜻"
+  ]
+ },
+ "701": {
+  "ko": "취소",
+  "쓰임": [
+   "profile_screen.dart: TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('취소')),",
+   "profile_screen.dart: TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('취소')),"
+  ]
+ },
+ "702": {
+  "ko": "친구",
+  "쓰임": [
+   "인도네시아어 kawan 의 뜻",
+   "dialogue_service.dart: 'friends': '친구',"
+  ]
+ },
+ "706": {
+  "ko": "카카오",
+  "쓰임": [
+   "login_screen.dart: String _name(String p) => switch (p) { 'google' => 'Google', 'naver' => '네이버', 'kakao' => '카카오', 'apple' => 'A"
+  ]
+ },
+ "708": {
+  "ko": "커피",
+  "쓰임": [
+   "인도네시아어 kopi 의 뜻"
+  ]
+ },
+ "712": {
+  "ko": "쿠란",
+  "쓰임": [
+   "인도네시아어 Quran 의 뜻"
+  ]
+ },
+ "713": {
+  "ko": "퀴즈",
+  "쓰임": [
+   "loanword_screen.dart: label: Text(tr('퀴즈')),"
+  ]
+ },
+ "715": {
+  "ko": "크다",
+  "쓰임": [
+   "인도네시아어 besar 의 뜻"
+  ]
+ },
+ "718": {
+  "ko": "택시",
+  "쓰임": [
+   "인도네시아어 taksi 의 뜻"
+  ]
+ },
+ "722": {
+  "ko": "토",
+  "쓰임": [
+   "요일 줄임일 수 있으나 요일은 따로 처리함 — 아래 쓰임을 따른다"
+  ]
+ },
+ "725": {
+  "ko": "통과",
+  "쓰임": [
+   "curriculum_screen.dart: if (passed.contains(d.id)) _pill(tr('통과'), AppColors.matcha),"
+  ]
+ },
+ "726": {
+  "ko": "특별한",
+  "쓰임": [
+   "인도네시아어 khusus 의 뜻"
+  ]
+ },
+ "727": {
+  "ko": "틀렸어요",
+  "쓰임": [
+   "dialogue_card_screen.dart: _Btn(icon: Icons.close, label: tr('틀렸어요'), color: AppColors.beni, filled: true, onTap: () => _mark(false)),"
+  ]
+ },
+ "733": {
+  "ko": "팍따",
+  "쓰임": [
+   "인도네시아어 fakta 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "734": {
+  "ko": "팔다",
+  "쓰임": [
+   "인도네시아어 jual 의 뜻"
+  ]
+ },
+ "737": {
+  "ko": "편지",
+  "쓰임": [
+   "인도네시아어 surat 의 뜻"
+  ]
+ },
+ "739": {
+  "ko": "포또",
+  "쓰임": [
+   "인도네시아어 foto 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "741": {
+  "ko": "풀",
+  "쓰임": [
+   "인도네시아어 rumput 의 뜻"
+  ]
+ },
+ "743": {
+  "ko": "프로필",
+  "쓰임": [
+   "profile_screen.dart: appBar: AppBar(title: const Text('프로필')),",
+   "main_screen.dart: NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: '프로필'),"
+  ]
+ },
+ "744": {
+  "ko": "피데오",
+  "쓰임": [
+   "인도네시아어 video 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "745": {
+  "ko": "피사",
+  "쓰임": [
+   "인도네시아어 visa 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "747": {
+  "ko": "하나",
+  "쓰임": [
+   "인도네시아어 satu 의 뜻"
+  ]
+ },
+ "749": {
+  "ko": "하리",
+  "쓰임": [
+   "인도네시아어 hari 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "750": {
+  "ko": "하비스",
+  "쓰임": [
+   "인도네시아어 habis 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "751": {
+  "ko": "학습",
+  "쓰임": [
+   "main_screen.dart: NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: '학습'),",
+   "main_screen.dart: appBar: AppBar(title: const Text('학습')),"
+  ]
+ },
+ "752": {
+  "ko": "학습자",
+  "쓰임": [
+   "profile_screen.dart: Text('학습자',",
+   "profile_screen.dart: const _SectionTitle('학습자'),"
+  ]
+ },
+ "754": {
+  "ko": "학업",
+  "쓰임": [
+   "dialogue_service.dart: 'study': '학업',"
+  ]
+ },
+ "759": {
+  "ko": "한국어",
+  "쓰임": [
+   "vowel_compare_chart.dart: Row(children: [_dot(AppColors.beni, '인도네시아어'), const SizedBox(width: 12), _dot(AppColors.ai, '한국어')]),",
+   "episode_play_pane.dart: chip('한국어', showKo, onKo),"
+  ]
+ },
+ "773": {
+  "ko": "해변",
+  "쓰임": [
+   "인도네시아어 pantai 의 뜻"
+  ]
+ },
+ "775": {
+  "ko": "허가",
+  "쓰임": [
+   "인도네시아어 izin 의 뜻"
+  ]
+ },
+ "805": {
+  "ko": "홈",
+  "쓰임": [
+   "main_screen.dart: NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: '홈'),"
+  ]
+ },
+ "806": {
+  "ko": "화",
+  "쓰임": [
+   "요일 줄임일 수 있으나 요일은 따로 처리함 — 아래 쓰임을 따른다"
+  ]
+ },
+ "808": {
+  "ko": "확인",
+  "쓰임": [
+   "curriculum_screen.dart: actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('확인')))],"
+  ]
+ },
+ "810": {
+  "ko": "확인 중",
+  "쓰임": [
+   "update_service.dart: _currentVersion.isEmpty ? '확인 중' : '$_currentVersion · 빌드 $_currentBuild';"
+  ]
+ },
+ "816": {
+  "ko": "회화",
+  "쓰임": [
+   "dialogue_screen.dart: title: Text(tr('회화'), style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 16)",
+   "word_freq_screen.dart: 'C': _Region('회화', AppColors.ai),",
+   "word_freq_screen.dart: child: Text(isConv ? '회화' : cliffLabel(first.region), style: const TextStyle(color: AppColors.washi, fontSize:"
+  ]
+ },
+ "824": {
+  "ko": "회화 턴",
+  "쓰임": [
+   "progress_screen.dart: Expanded(child: _Stat('회화 턴', _turnsLearned, _turnsTotal, AppColors.merah)),"
+  ]
+ },
+ "827": {
+  "ko": "후설",
+  "쓰임": [
+   "vowel_compare_chart.dart: _text(canvas, '후설', Offset(size.width - 22, -18), 9);"
+  ]
+ },
+ "828": {
+  "ko": "후수스",
+  "쓰임": [
+   "인도네시아어 khusus 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "830": {
+  "ko": "히둡",
+  "쓰임": [
+   "인도네시아어 hidup 의 소리를 한글로 적은 것 → \"\""
+  ]
+ },
+ "831": {
+  "ko": "히자우",
+  "쓰임": [
+   "인도네시아어 hijau 의 소리를 한글로 적은 것 → \"\""
+  ]
+ }
+}

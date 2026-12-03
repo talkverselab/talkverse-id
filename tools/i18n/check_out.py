@@ -4,9 +4,10 @@ import json, re, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
 code = sys.argv[1]
-src = json.loads((R / 'data/i18n/todo' / ('vi.json' if code == 'vi' else 'common.json')).read_text(encoding='utf-8'))
-out = json.loads((R / f'data/i18n/out/{code}.json').read_text(encoding='utf-8'))
-PH = re.compile(r'\{[^{}]*\}'); HAN = re.compile('[가-힣]'); bad = []
+full = len(sys.argv) > 2 and sys.argv[2] == 'full'   # full = 전부 다시 옮긴 판(data/i18n/out2, 원문 todo/full.json)
+src = json.loads((R / 'data/i18n/todo' / ('full.json' if full else 'vi.json' if code == 'vi' else 'common.json')).read_text(encoding='utf-8'))
+out = json.loads((R / f'data/i18n/{"out2" if full else "out"}/{code}.json').read_text(encoding='utf-8'))
+PH = re.compile(r'\{[^{}]*\}'); HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]'); bad = []
 for k in ('s', 't'):
     if len(out.get(k, [])) != len(src[k]):
         bad.append(f'{k}: 개수 {len(out.get(k, []))} ≠ {len(src[k])}'); continue

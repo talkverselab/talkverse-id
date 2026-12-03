@@ -1,3 +1,9 @@
+## 화면 문구 전부 다시 옮기기(12-03 밤, 진행 중 — uk 전달 사용자 「메뉴전부다시」)
+- 화면 문구 881개(문장 839 · 틀 42)를 20개 언어 모두 Fable 로 다시 옮긴다. 한 번에 2개 언어. 원문 `data/i18n/todo/full.json`, 짧은 낱말 쓰임 `todo/hints.json`, 지침 `TRANSLATE_BRIEF.md`, 결과 `data/i18n/out2/<코드>.json`, 검사 `python3 tools/i18n/check_out.py <코드> full`.
+- 받은 뒤: `python3 tools/i18n/merge_full.py` → `python3 tools/i18n/pack_ui.py` → 테스트 → 커밋(빌드). `data/i18n/fix.json` 은 다시 옮긴 언어에서는 지운다(옛 오역 바로잡기라 새 번역을 덮으면 안 됨).
+- 차례: en · ja → zh-Hant · es → th · vi → ms · fil → my · km → lo · hi → uz · kk → mn · pt → de · fr → it · nl. **끝난 언어는 out2 에 파일이 있고 검사가 통과하는 것.** 한도(429)에 걸리면 한 시간 뒤 끊긴 담당에게 이어서 시킨다.
+- 뜻풀이는 그대로(나중에 Sonnet). 끝나면 uk 에 「메뉴 다시 옮김 — 881문구 × 20」.
+
 ## 글쓴이 표시(12-03 밤, uk 전달 — 사용자 「클로드로만 쓴건 표시하라고」)
 - 자료 파일 맨 위 `written_by`: c = 밑글 그대로 · cg = 밑글 + 바꿔쓰기 모델 · x = 다른 모델이 쓴 옛 회화 · h = 사람 · ? = 기록 없음. 앱은 이 칸을 읽지 않는다(화면·공개 페이지에 드러내지 않음).
 - 앱 회화 75편 x(기록 `data/review/script_meta/`) · 새 회화 확정 121편 c, 5편 cg · L0 문장 200개 c · 언어감각 예문 100문장과 옛 이야기 2편은 ?(누가 썼는지 적힌 기록이 없음 — 추측하지 않음).
