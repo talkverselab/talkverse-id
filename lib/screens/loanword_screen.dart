@@ -166,7 +166,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-          child: Text('💡 ${b.rule}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+          child: Text('💡 ${UiLang.tr(b.rule)}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
         ),
         const SizedBox(height: 8),
         for (final w in ws)

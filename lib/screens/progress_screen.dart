@@ -87,7 +87,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                                   children: [
                                     SizedBox(
                                       width: 90,
-                                      child: Text('${ep.emoji} ${ep.title}',
+                                      child: Text('${ep.emoji} ${UiLang.tr(ep.title)}',
                                           overflow: TextOverflow.ellipsis,
                                           style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700)),
                                     ),

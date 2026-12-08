@@ -81,7 +81,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     return Scaffold(
       backgroundColor: AppColors.gading,
       appBar: AppBar(
-        title: Text('${ep.level} · ${ep.emoji} ${ep.title}'),
+        title: Text('${ep.level} · ${ep.emoji} ${UiLang.tr(ep.title)}'),
         actions: [
           IconButton(
             tooltip: '한국어 뜻',
