@@ -838,7 +838,15 @@
 "👄 소리 나는 곳 · 입모양": "👄 Lieu d'articulation · forme de la bouche",
 "📍 모음 위치 — 인도네시아어 vs 한국어": "📍 Position des voyelles : indonésien vs français",
 "🔊 예시 낱말 — 누르면 듣기": "🔊 Mots d'exemple — touchez pour écouter",
-"🔥 {0}일 연속": "🔥 {0} jours d'affilée"
+"🔥 {0}일 연속": "🔥 {0} jours d'affilée",
+"{0}줄": "{0} répliques",
+"구매": "Acheter",
+"그림 {0}장 · 약 {1}MB": "{0} images · environ {1} Mo",
+"오류": "Erreur",
+"지난 시험 {0}점": "Dernier test : {0} points",
+"탭해서 변경": "Touchez pour modifier",
+"환불 규정": "Conditions de remboursement",
+"규칙 한눈에": "Règles en bref"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNuméro d'illustration : {0}",

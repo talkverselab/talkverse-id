@@ -838,7 +838,15 @@
 "👄 소리 나는 곳 · 입모양": "👄 Waar de klank ontstaat · Mondstand",
 "📍 모음 위치 — 인도네시아어 vs 한국어": "📍 Klinkerpositie — Indonesisch vs Nederlands",
 "🔊 예시 낱말 — 누르면 듣기": "🔊 Voorbeeldwoorden — tik om te luisteren",
-"🔥 {0}일 연속": "🔥 {0} dagen op rij"
+"🔥 {0}일 연속": "🔥 {0} dagen op rij",
+"{0}줄": "{0} regels",
+"구매": "Kopen",
+"그림 {0}장 · 약 {1}MB": "{0} afbeeldingen · ca. {1} MB",
+"오류": "Fout",
+"지난 시험 {0}점": "Vorige toets: {0} punten",
+"탭해서 변경": "Tik om te wijzigen",
+"환불 규정": "Terugbetalingsregels",
+"규칙 한눈에": "Regels in het kort"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBeeldnummer: {0}",

@@ -83,10 +83,17 @@ void main() {
     }
     if (find.byType(UiLangSelectScreen).evaluate().isNotEmpty) await shot(t, '01_first_uilang_ko');
     await UiLang.set('ko');
-    // 화면 언어 고르기 문은 값이 그대로면 다시 그려지지 않는다 — 앱을 한 번 내렸다 올려 홈으로 넘긴다
+    // 화면 언어 고르기 문은 값이 그대로면 다시 그려지지 않는다 — 앱을 한 번 내렸다 올린다.
+    // 다시 올리면 내려받기 화면이 또 나오므로 「나중에」를 한 번 더 눌러 홈까지 간다.
     await t.pumpWidget(const SizedBox());
     await t.pumpWidget(embedApp());
-    await wait(t, 2500);
+    for (var i = 0; i < 6 && find.byType(NavigationBar).evaluate().isEmpty && find.byType(NavigationRail).evaluate().isEmpty; i++) {
+      await wait(t, 2000);
+      final again = find.textContaining('나중에');
+      if (again.evaluate().isNotEmpty) await t.tap(again.first);
+    }
+    await wait(t, 2000);
+    if (find.byType(NavigationBar).evaluate().isEmpty && find.byType(NavigationRail).evaluate().isEmpty) print('NOTE:홈까지 못 감');
     await DialogueService.instance.ensureLoaded();
     final ds = DialogueService.instance;
     final oldEp = ds.byId('r1_friends_a1'), newEp = ds.byId('l1_01'), locked = ds.byId('r2_culture_a1');

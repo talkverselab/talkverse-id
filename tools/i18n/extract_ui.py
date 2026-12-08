@@ -90,6 +90,13 @@ def main():
                     nonlocal k; k += 1; return '{%d}' % (k - 1)
                 tpl = re.sub('\0', rep, text)
                 if HAN.search(re.sub(r'\{\d+\}', '', tpl)): T.setdefault(tpl, Path(p).name)
+    # 다른 문자열의 ${…} 안에 든 tr('…')·trf('…') 는 위 훑기가 건너뛴다 — 따로 찾아 문장으로 넣는다(12-08: 9개가 빠져 있었음)
+    inner = re.compile(r"\btrf?\(\s*'((?:[^'\\$]|\\.)*)'")
+    for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
+        for m in inner.finditer(Path(p).read_text(encoding='utf-8')):
+            k = m.group(1).replace("\\'", "'")
+            if HAN.search(k) and k not in T: S.setdefault(k, Path(p).name)
+    S = {k: v for k, v in S.items() if '[가-힣' not in k}  # 한글 정규식은 문구가 아니다
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')

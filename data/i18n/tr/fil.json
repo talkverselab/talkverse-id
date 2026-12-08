@@ -838,7 +838,15 @@
 "👄 소리 나는 곳 · 입모양": "👄 Kung saan nabubuo ang tunog · hugis ng bibig",
 "📍 모음 위치 — 인도네시아어 vs 한국어": "📍 Posisyon ng patinig — Indonesian vs Korean",
 "🔊 예시 낱말 — 누르면 듣기": "🔊 Halimbawang salita — i-tap para pakinggan",
-"🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod"
+"🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod",
+"{0}줄": "{0} linya",
+"구매": "Bumili",
+"그림 {0}장 · 약 {1}MB": "{0} larawan · mga {1}MB",
+"오류": "Error",
+"지난 시험 {0}점": "Nakaraang pagsusulit: {0} puntos",
+"탭해서 변경": "I-tap para palitan",
+"환불 규정": "Patakaran sa refund",
+"규칙 한눈에": "Mga tuntunin sa isang tingin"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero ng larawan: {0}",

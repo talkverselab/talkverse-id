@@ -838,7 +838,15 @@
 "👄 소리 나는 곳 · 입모양": "👄 Onde o som é produzido · formato da boca",
 "📍 모음 위치 — 인도네시아어 vs 한국어": "📍 Posição das vogais: indonésio vs. coreano",
 "🔊 예시 낱말 — 누르면 듣기": "🔊 Palavras de exemplo — toque para ouvir",
-"🔥 {0}일 연속": "🔥 {0} dias seguidos"
+"🔥 {0}일 연속": "🔥 {0} dias seguidos",
+"{0}줄": "{0} falas",
+"구매": "Comprar",
+"그림 {0}장 · 약 {1}MB": "{0} imagens · cerca de {1} MB",
+"오류": "Erro",
+"지난 시험 {0}점": "Última prova: {0} pontos",
+"탭해서 변경": "Toque para alterar",
+"환불 규정": "Política de reembolso",
+"규칙 한눈에": "Regras em resumo"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNº da ilustração: {0}",

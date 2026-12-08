@@ -838,7 +838,15 @@
 "👄 소리 나는 곳 · 입모양": "👄 Tovush hosil bo‘ladigan joy · og‘iz shakli",
 "📍 모음 위치 — 인도네시아어 vs 한국어": "📍 Unli o‘rni — indonez tili va koreys tili",
 "🔊 예시 낱말 — 누르면 듣기": "🔊 Namuna so‘zlar — bossangiz, tinglaysiz",
-"🔥 {0}일 연속": "🔥 Ketma-ket {0} kun"
+"🔥 {0}일 연속": "🔥 Ketma-ket {0} kun",
+"{0}줄": "{0} qator",
+"구매": "Sotib olish",
+"그림 {0}장 · 약 {1}MB": "{0} ta rasm · taxminan {1}MB",
+"오류": "Xato",
+"지난 시험 {0}점": "Oldingi imtihon: {0} ball",
+"탭해서 변경": "O‘zgartirish uchun bosing",
+"환불 규정": "Pulni qaytarish qoidalari",
+"규칙 한눈에": "Qoidalar bir nazarda"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

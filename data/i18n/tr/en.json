@@ -838,7 +838,15 @@
 "👄 소리 나는 곳 · 입모양": "👄 Where the sound is made · Mouth shape",
 "📍 모음 위치 — 인도네시아어 vs 한국어": "📍 Vowel position — Indonesian vs Korean",
 "🔊 예시 낱말 — 누르면 듣기": "🔊 Example words — tap to hear",
-"🔥 {0}일 연속": "🔥 {0}-day streak"
+"🔥 {0}일 연속": "🔥 {0}-day streak",
+"{0}줄": "{0} lines",
+"구매": "Buy",
+"그림 {0}장 · 약 {1}MB": "{0} pictures · about {1} MB",
+"오류": "Error",
+"지난 시험 {0}점": "Last test: {0} points",
+"탭해서 변경": "Tap to change",
+"환불 규정": "Refund policy",
+"규칙 한눈에": "Rules at a glance"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nDiagram number: {0}",
