@@ -274,7 +274,7 @@ class _WordTile extends StatelessWidget {
         padding: const EdgeInsets.all(6),
         child: LayoutBuilder(
           builder: (context, c) {
-            final art = (c.maxHeight * 0.42).clamp(24.0, 72.0);
+            final art = (c.maxHeight * 0.34).clamp(20.0, 72.0); // 좁은 화면에서 칸 아래로 3~5px 넘치던 것을 줄임(12-08 화면 찍기에서 발견)
             return Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [

@@ -83,6 +83,9 @@ void main() {
     }
     if (find.byType(UiLangSelectScreen).evaluate().isNotEmpty) await shot(t, '01_first_uilang_ko');
     await UiLang.set('ko');
+    // 화면 언어 고르기 문은 값이 그대로면 다시 그려지지 않는다 — 앱을 한 번 내렸다 올려 홈으로 넘긴다
+    await t.pumpWidget(const SizedBox());
+    await t.pumpWidget(embedApp());
     await wait(t, 2500);
     await DialogueService.instance.ensureLoaded();
     final ds = DialogueService.instance;
@@ -130,7 +133,14 @@ void main() {
     await open(t, '25_curriculum_ko', () => const CurriculumScreen());
     await open(t, '26_about_ko', () => const AboutScreen());
     await open(t, '27_uilang_ko', () => const UiLangSelectScreen());
-    await open(t, '28_paywall_ko', () => const PaywallScreen());
+    try {
+      PaywallScreen.show(nav(t).overlay!.context); // 앱에서처럼 아래에서 올라오는 창으로 연다
+      await shot(t, '28_paywall_ko');
+      nav(t).popUntil((r) => r.isFirst);
+      await wait(t, 600);
+    } catch (e) {
+      print('NOTE:28_paywall_ko 실패 $e');
+    }
     if (locked != null) await open(t, '29_locked_ko', () => DialogueScreen(dialogue: locked));
     await open(t, '30_login_ko', () => const LoginScreen());
 
@@ -142,7 +152,14 @@ void main() {
     if (oldEp != null) await open(t, '33_dialogue_old_en', () => DialogueScreen(dialogue: oldEp));
     if (newEp != null) await open(t, '34_dialogue_new_en', () => DialogueScreen(dialogue: newEp));
     await open(t, '35_words_en', () => const WordFreqScreen());
-    await open(t, '36_paywall_en', () => const PaywallScreen());
+    try {
+      PaywallScreen.show(nav(t).overlay!.context); // 앱에서처럼 아래에서 올라오는 창으로 연다
+      await shot(t, '36_paywall_en');
+      nav(t).popUntil((r) => r.isFirst);
+      await wait(t, 600);
+    } catch (e) {
+      print('NOTE:36_paywall_en 실패 $e');
+    }
     if (locked != null) await open(t, '37_locked_en', () => DialogueScreen(dialogue: locked));
     await open(t, '38_l0_day1_en', () => const L0DayScreen(day: 1));
     await UiLang.set('ko');
