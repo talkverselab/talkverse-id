@@ -1,3 +1,11 @@
+## 12-08 한 일과 남은 일(uk 공지 12-04·12-08)
+- **공용 메뉴 번역표 적용 끝**(5a17115 · a7a8b51): `python3 tools/i18n/apply_menu.py --write` → `pack_ui.py`. 기록 `~/talkverse/MENU_DONE.tsv`.
+- **뜻풀이 번역 20개 언어 끝**(Sonnet 담당, 한 번에 2개): 언어마다 6,673문장, 검사 20묶음 통과. 원어민 검수는 없음 — 라오어 문법 설명 줄은 직역투라고 담당이 알림. 새 회화 2,489문장은 `content_chunks/dialogues_5..10.json`. 지침 `data/i18n/TRANSLATE_CONTENT_BRIEF.md`(11·12번 추가).
+- **빌드 60(92bc759) https://apps.talkverse.uk/0wFAp/1042**, PC 백업 끝. `BUILD_DONE.tsv`·`TR_DONE.tsv` 에 적고 uk 에 알림. 평생 이용권 값 65,000원(정가 92,900원)으로 바꿈.
+- **서버 원고 rev 15**(10fac66): 화면 문구 20개 + 뜻풀이 20개 전부. **서버 올리기는 이제 묻지 않고 한다**(12-08 사용자 「서버올리는건 무조건 허용」) — 위 12-03 「한 번 것」 문장은 옛 기록.
+- **리뷰 점검표** `~/talkverse/READY/id.md` 씀.
+- **화면 찍기**: `integration_test/review_shots_test.dart`(한국어 02~30 · 영어 31~38). 시뮬레이터는 줄 서기 — `~/talkverse/READY/shots/wait_turn.sh id`(잡으면 종료 0) → `python3 tools/pane_shots.py <UDID> <폴더> integration_test/review_shots_test.dart` → 시뮬레이터 끄고 `wait_turn.sh id done`. 결과는 `~/talkverse/READY/shots/id/` 에 `NN_<화면>_<언어>.jpg`(긴 변 1600 이하) · `sheet_N.jpg` · `README.md`, 커밋하지 않음. 이 폴더가 없으면 아직 못 찍은 것.
+
 ## 세션 닫음(12-03 밤, 허브 전달) — 다음 세션이 할 일
 1. **서버 원고**: 사용자 허락(「서버 당연히 올려야지」)으로 `python3 tools/script_publish.py --publish` 를 돌렸다(바뀜 78 · 새로 147: 새 회화 126편, 무료 표시, 글쓴이 표시, 화면 문구 묶음 20개, 영어 뜻풀이). 끝났는지는 `git log -1 -- assets/data/script_rev.json` 과 `curl -s https://auth.talkverse.uk/art/script/id/index.json | head -c 200` 의 rev 로 확인 — → **끝남: 서버 rev 13, 커밋함.** 이 허락은 이 한 번 것 — 다음에 올릴 때는 다시 묻는다.
 2. **화면 문구 다시 옮기기**(멈춤 중): en · ja 끝, 나머지 18개 언어는 Fable 한도(12-08 09:00)가 풀리고 사용자가 다시 시작하라고 하면 zh-Hant · es 부터(아래 「화면 문구 전부 다시 옮기기」).
