@@ -1,3 +1,8 @@
+## 12-10 화면 찍기·uk 리뷰 1차(빌드 61~66)
+- 화면 39장 `~/talkverse/READY/shots/id/`(README·sheet_1~4), uk 리뷰 `REVIEW.md` 9가지 모두 고침(81dbfb6, 빌드 65). 찍으며 더 찾아 고친 것: 단어 칸·진행 카드 넘침, 빠졌던 화면 문구 8개, 편 제목·힌트 번역, 언어 바꾸면 내려받기 화면 재등장(SyncScreen.passed), 아래 탭 이름 번역·「1 day」(빌드 66 https://apps.talkverse.uk/0wFAp/1212). 서버 rev 18.
+- 찍기 도구: `pane_shots.py` 는 `--display=1`(iPhone Duo 화면 둘). 시트 만들기 = 스크래치 `mk_shots.py`(PIL 은 `~/.venvs/img/bin/python`).
+- 남은 것: 탭 이름·「1 day」 실제 화면 확인 컷(다음 찍기), iOS TestFlight 는 빌드 61 이후 안 올림.
+
 ## 12-08 한 일과 남은 일(uk 공지 12-04·12-08)
 - **공용 메뉴 번역표 적용 끝**(5a17115 · a7a8b51): `python3 tools/i18n/apply_menu.py --write` → `pack_ui.py`. 기록 `~/talkverse/MENU_DONE.tsv`.
 - **뜻풀이 번역 20개 언어 끝**(Sonnet 담당, 한 번에 2개): 언어마다 6,673문장, 검사 20묶음 통과. 원어민 검수는 없음 — 라오어 문법 설명 줄은 직역투라고 담당이 알림. 새 회화 2,489문장은 `content_chunks/dialogues_5..10.json`. 지침 `data/i18n/TRANSLATE_CONTENT_BRIEF.md`(11·12번 추가).
