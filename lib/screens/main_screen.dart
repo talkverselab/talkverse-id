@@ -35,11 +35,12 @@ class _MainScreenState extends State<MainScreen> {
 
   static const List<Widget> _screens = [HomeScreen(), LearnScreen(), ProgressScreen(), ProfileScreen()];
 
-  static const List<NavigationDestination> _tabs = [
-    NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: '홈'),
-    NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: '학습'),
-    NavigationDestination(icon: Icon(Icons.bar_chart_outlined), selectedIcon: Icon(Icons.bar_chart), label: '진행'),
-    NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: '프로필'),
+  // 탭 이름은 화면 언어로 — const 로 두면 번역 없이 한국어로 나왔다(12-10 영어 화면 찍기에서 발견)
+  static List<NavigationDestination> get _tabs => [
+    NavigationDestination(icon: const Icon(Icons.home_outlined), selectedIcon: const Icon(Icons.home), label: UiLang.tr('홈')),
+    NavigationDestination(icon: const Icon(Icons.menu_book_outlined), selectedIcon: const Icon(Icons.menu_book), label: UiLang.tr('학습')),
+    NavigationDestination(icon: const Icon(Icons.bar_chart_outlined), selectedIcon: const Icon(Icons.bar_chart), label: UiLang.tr('진행')),
+    NavigationDestination(icon: const Icon(Icons.person_outline), selectedIcon: const Icon(Icons.person), label: UiLang.tr('프로필')),
   ];
 
   final _pane = GlobalKey<NavigatorState>();
