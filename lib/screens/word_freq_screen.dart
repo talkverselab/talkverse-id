@@ -107,7 +107,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           children: [
             Text('절벽 단어', style: TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
             SizedBox(height: 2),
-            Text('회화 빈도 2,000위 · 20어 단원 · 탭하면 발음', style: TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
+            Text('빈도 2,000위 · 20어 단원 · 탭하면 발음', style: TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
           ],
         ),
       ),

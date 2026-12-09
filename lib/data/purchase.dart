@@ -60,6 +60,19 @@ class Purchase {
     return owned.value.entries.any((e) => (e.key.startsWith('lang_${code}_') || e.key.startsWith('all_')) && (e.value == 0 || e.value > now));
   }
 
+  /// 스토어 상품 다시 불러오기 — 이용권 창의 「다시 시도」(uk 리뷰 12-10). 불러오는 동안은 「연결하는 중」으로 보인다.
+  static Future<void> requery() async {
+    if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return;
+    queried.value = false;
+    try {
+      if (await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) {
+        final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 15));
+        products.value = {for (final d in r.productDetails) d.id: d};
+      }
+    } catch (_) {}
+    queried.value = true;
+  }
+
   static Future<void> configure(String code, List<Plan> list) async {
     lang = code;
     plans = list;

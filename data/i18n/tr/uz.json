@@ -846,7 +846,17 @@
 "지난 시험 {0}점": "Oldingi imtihon: {0} ball",
 "탭해서 변경": "O‘zgartirish uchun bosing",
 "환불 규정": "Pulni qaytarish qoidalari",
-"규칙 한눈에": "Qoidalar bir nazarda"
+"규칙 한눈에": "Qoidalar bir nazarda",
+"{0}단계": "{0}-bosqich",
+"다시 시도": "Qayta urinish",
+"스텔라": "Stella",
+"알렉스": "Aleks",
+"빌드 {0}": "Build {0}",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Daraja — chastota tartibida jamlab borilganda 60%·70%·80% ga ilk bor yetadigan o‘rin L0·L1·L2 ning oxiri hisoblanadi. 80% dan tashqarisi — L3. Bu nisbat Talkverse’dagi barcha tillar uchun umumiy mezon.",
+"매달 자동 갱신 · 언제든 해지": "Har oy avtomatik yangilanadi · Istalgan vaqtda bekor qiling",
+"3개월마다 자동 갱신 · 언제든 해지": "Har 3 oyda avtomatik yangilanadi · Istalgan vaqtda bekor qiling",
+"매년 자동 갱신 · 언제든 해지": "Har yili avtomatik yangilanadi · Istalgan vaqtda bekor qiling",
+"빈도 2,000위 · 20어 단원 · 탭하면 발음": "Chastota bo‘yicha dastlabki 2 000 · 20 so‘zlik bo‘limlar · eshitish uchun bosing"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

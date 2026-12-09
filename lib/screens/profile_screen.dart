@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import 'package:package_info_plus/package_info_plus.dart';
+import '../core/l10n.dart';
 import '../embed.dart' show switchLanguage;
 import '../widgets/legal_links.dart';
 
@@ -26,6 +28,16 @@ class ProfileScreen extends StatefulWidget {
 }
 
 class _ProfileScreenState extends State<ProfileScreen> {
+  String _version = '';
+
+  @override
+  void initState() {
+    super.initState();
+    PackageInfo.fromPlatform().then((i) {
+      if (mounted) setState(() => _version = '${i.version} · ${trf('빌드 {0}', [i.buildNumber])}');
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -85,7 +97,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ListTile(
                     leading: _leadIcon(Icons.badge_outlined),
                     title: const Text('이름', style: TextStyle(fontWeight: FontWeight.w700)),
-                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '정하지 않음 — 회화에서 「${LearnerPrefs.displayName}」로 보여요',
+                    subtitle: Text(name.isNotEmpty ? '$name — 회화 속 「나」로 나와요' : '정하지 않음 — 회화에서 「${LearnerPrefs.koName(LearnerPrefs.displayName)}」로 보여요',
                         style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
                     trailing: const Icon(Icons.edit_outlined, color: AppColors.merah, size: 18),
                     onTap: () => _editName(context),
@@ -216,7 +228,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   onTap: () => showLicensePage(context: context, applicationName: AppInfo.appName),
                 ),
                 Container(height: 0.5, color: AppColors.emas.withValues(alpha: 0.3)),
-                _infoTile(Icons.info_outline, '앱 버전', '0.1.0 · scaffold'),
+                _infoTile(Icons.info_outline, '앱 버전', _version), // 개발용 「scaffold」 대신 실제 버전·빌드 번호(uk 리뷰 12-10)
                 Container(height: 0.5, color: AppColors.emas.withValues(alpha: 0.3)),
                 _infoTile(Icons.copyright, '저작권', '${AppInfo.appName} · ${AppInfo.year}'),
               ],

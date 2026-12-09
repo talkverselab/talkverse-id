@@ -52,7 +52,12 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   String _terms(Plan p) => p.lifetime
       ? tr('한 번 결제 · 자동 갱신 없음')
-      : trf('{0}마다 자동 갱신 · 언제든 해지', [p.months == 12 ? tr('1년') : trf('{0}개월', [p.months])]);
+      : switch (p.months) {
+          1 => tr('매달 자동 갱신 · 언제든 해지'),
+          3 => tr('3개월마다 자동 갱신 · 언제든 해지'),
+          12 => tr('매년 자동 갱신 · 언제든 해지'),
+          _ => trf('{0}마다 자동 갱신 · 언제든 해지', [trf('{0}개월', [p.months])]),
+        }; // 「every 1 months」 같은 숫자 틀 대신 기간마다 한 문장(uk 리뷰 12-10)
 
   @override
   Widget build(BuildContext context) {
@@ -89,7 +94,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     const SizedBox(height: 10),
                     Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), key: const ValueKey('paywall-nostore'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
                     const SizedBox(height: 6),
-                    OutlinedButton(onPressed: () => Navigator.maybePop(context), child: Text(tr('닫기'))),
+                    Row(children: [
+                      Expanded(child: FilledButton(onPressed: Purchase.requery, child: Text(tr('다시 시도')))),
+                      const SizedBox(width: 8),
+                      Expanded(child: OutlinedButton(onPressed: () => Navigator.maybePop(context), child: Text(tr('닫기')))),
+                    ]),
                   ],
                   const SizedBox(height: 10),
                   Text(tr('인도네시아어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),

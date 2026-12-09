@@ -846,7 +846,17 @@
 "지난 시험 {0}점": "Nakaraang pagsusulit: {0} puntos",
 "탭해서 변경": "I-tap para palitan",
 "환불 규정": "Patakaran sa refund",
-"규칙 한눈에": "Mga tuntunin sa isang tingin"
+"규칙 한눈에": "Mga tuntunin sa isang tingin",
+"{0}단계": "Hakbang {0}",
+"다시 시도": "Subukang muli",
+"스텔라": "Stella",
+"알렉스": "Alex",
+"빌드 {0}": "Build {0}",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Mga level — kapag pinagsama-sama ayon sa dalas, ang ranggong unang umaabot sa 60%·70%·80% ang dulo ng L0·L1·L2. L3 ang lampas sa 80%. Ang mga bahagdang ito ay pamantayang pareho sa lahat ng wika ng Talkverse.",
+"매달 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew buwan-buwan · Kanselahin anumang oras",
+"3개월마다 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew kada 3 buwan · Kanselahin anumang oras",
+"매년 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew taon-taon · Kanselahin anumang oras",
+"빈도 2,000위 · 20어 단원 · 탭하면 발음": "Nangungunang 2,000 ayon sa dalas · unit na 20 salita · i-tap para pakinggan"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero ng larawan: {0}",

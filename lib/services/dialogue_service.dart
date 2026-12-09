@@ -113,8 +113,8 @@ class Dialogue {
   /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 Alex·Stella).
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
-    if (raw.contains('{name}')) return LearnerPrefs.displayName;
-    return raw.replaceAll(RegExp(r'[{}]'), '');
+    if (raw.contains('{name}')) return LearnerPrefs.koName(LearnerPrefs.displayName);
+    return LearnerPrefs.koName(raw.replaceAll(RegExp(r'[{}]'), ''));
   }
 
   /// 목소리 성별 — 지금 회화는 화자 이름·성별이 정해진 이야기(A Mark 남 · B Sari 여)라 데이터의 성별을 따른다.

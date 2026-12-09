@@ -846,7 +846,17 @@
 "지난 시험 {0}점": "Último examen: {0} puntos",
 "탭해서 변경": "Toca para cambiar",
 "환불 규정": "Política de reembolso",
-"규칙 한눈에": "Reglas de un vistazo"
+"규칙 한눈에": "Reglas de un vistazo",
+"{0}단계": "Etapa {0}",
+"다시 시도": "Reintentar",
+"스텔라": "Stella",
+"알렉스": "Alex",
+"빌드 {0}": "Compilación {0}",
+"구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 비율은 Talkverse 모든 언어 공통 기준입니다.": "Niveles — al acumular por orden de frecuencia, el puesto donde se alcanza por primera vez el 60% · 70% · 80% marca el final de L0 · L1 · L2. Lo que queda fuera del 80% es L3. Esta proporción es el criterio común de todos los idiomas de Talkverse.",
+"매달 자동 갱신 · 언제든 해지": "Se renueva cada mes · Cancela cuando quieras",
+"3개월마다 자동 갱신 · 언제든 해지": "Se renueva cada 3 meses · Cancela cuando quieras",
+"매년 자동 갱신 · 언제든 해지": "Se renueva cada año · Cancela cuando quieras",
+"빈도 2,000위 · 20어 단원 · 탭하면 발음": "Las 2.000 más frecuentes · unidades de 20 palabras · toca para oír"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNúmero de ilustración: {0}",

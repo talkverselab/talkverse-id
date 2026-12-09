@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../core/l10n.dart';
 
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
@@ -61,7 +62,7 @@ class _RootsScreenState extends State<RootsScreen> {
                 for (final p in phases) ...[
                   const SizedBox(width: 6),
                   ChoiceChip(
-                    label: Text('Phase $p'),
+                    label: Text(trf('{0}단계', [p])),
                     selected: _phase == p,
                     onSelected: (_) => setState(() => _phase = p),
                   ),
