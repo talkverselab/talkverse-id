@@ -12,6 +12,9 @@ class SyncScreen extends StatefulWidget {
   final Widget next;
   const SyncScreen({super.key, required this.next});
 
+  /// 이번 실행에서 이미 지나갔는지 — 화면 언어를 바꾸면 앱을 처음부터 다시 그리는데, 그때 내려받기 화면이 또 나오지 않게(12-10 화면 찍기에서 발견).
+  static bool passed = false;
+
   @override
   State<SyncScreen> createState() => _SyncScreenState();
 }
@@ -29,6 +32,7 @@ class _SyncScreenState extends State<SyncScreen> {
 
   void _go() {
     _left = true;
+    SyncScreen.passed = true;
     Navigator.of(context).pushReplacement(PageRouteBuilder(
       pageBuilder: (_, _, _) => widget.next,
       transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),

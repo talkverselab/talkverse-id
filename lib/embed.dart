@@ -102,7 +102,7 @@ class IndoUniverseApp extends StatelessWidget {
         theme: AppTheme.light(),
         darkTheme: AppTheme.dark(),
         themeMode: ThemeMode.light,
-        home: syncFirst ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
+        home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );
   }
