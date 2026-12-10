@@ -1,3 +1,11 @@
+## ★ 세션 닫음(12-10, uk 전달 — 사용자 「화면 리뷰가 끝난 세션은 일단 닫기」) — 지금 상태
+- **화면 리뷰 통과**(uk 2차, `~/talkverse/READY/shots/id/REVIEW.md`). 화면 39장·README·sheet_1~4 는 `READY/shots/id/`. 점검표 `READY/id.md`.
+- **최종 빌드 66**(ccf9a85) https://apps.talkverse.uk/0wFAp/1212 — PC 백업 `D:\OneDrive\app project\talkverse-id\` 끝, `BUILD_DONE.tsv` 기록. **iOS(TestFlight)는 빌드 61 이후 안 올림** — 다시 열면 먼저 올릴지 확인(메모리 「iOS·안드 함께 배포」).
+- **서버 원고 rev 18**(화면 문구 20개 + 뜻풀이 20개 전부). 서버 올리기는 묻지 않고 한다(12-08 사용자).
+- **번역**: 화면 문구 872문장·틀 42 × 20언어(빈 것은 디버그 줄·한글 독음·한국어 전용 이름뿐), 뜻풀이 6,673문장 × 20언어. 원어민 검수 없음(라오어 문법 설명은 직역투라고 담당이 알림).
+- **남은 작은 것**: ① 커밋 안 된 파일 8개(`analysis_options.yaml`·`android/gradle.properties`·`ios/Flutter/*.xcconfig`·장면 그림 프롬프트 4개)는 이 세션 전부터 있던 것 — 손대지 않음. ② 새 회화 126편 음성(`~/talkverse/train/moss_pending/id.tsv`)·장면 그림·커리큘럼 단계 넣기는 그대로 대기. ③ 이용권 값은 스토어 연결 전이라 화면에서 「—」.
+- **다시 열면**: `~/logs/rc/start_id_lab.sh`. 먼저 `~/talkverse/CHANGES.md`·`NOTICES.md` → 이 파일. 빌드 산출물(`build/`·`.dart_tool/`)은 닫으며 지웠으니 처음에 `flutter pub get`. 시뮬레이터는 줄 서기(`~/talkverse/READY/shots/wait_turn.sh id`, 끝나면 `… id done`), 찍기 도구는 `--display=1`, 영어 홈 한 장은 `integration_test/en_home_shot_test.dart`.
+
 ## 12-10 화면 찍기·uk 리뷰 1차(빌드 61~66)
 - 화면 39장 `~/talkverse/READY/shots/id/`(README·sheet_1~4), uk 리뷰 `REVIEW.md` 9가지 모두 고침(81dbfb6, 빌드 65). 찍으며 더 찾아 고친 것: 단어 칸·진행 카드 넘침, 빠졌던 화면 문구 8개, 편 제목·힌트 번역, 언어 바꾸면 내려받기 화면 재등장(SyncScreen.passed), 아래 탭 이름 번역·「1 day」(빌드 66 https://apps.talkverse.uk/0wFAp/1212). 서버 rev 18.
 - 찍기 도구: `pane_shots.py` 는 `--display=1`(iPhone Duo 화면 둘). 시트 만들기 = 스크래치 `mk_shots.py`(PIL 은 `~/.venvs/img/bin/python`).
