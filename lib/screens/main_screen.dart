@@ -286,9 +286,13 @@ class _MenuTile extends StatelessWidget {
             children: [
               Icon(item.icon, size: 34, color: item.color), // 시안 02-1: 도장 대신 아이콘
               const SizedBox(height: 8),
-              Text(
-                item.label,
-                style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.kayu),
+              FittedBox( // 긴 낱말은 끊지 말고 글자를 줄인다(NOTICES 12-10 00:40)
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  item.label,
+                  maxLines: 1,
+                  style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.kayu),
+                ),
               ),
               const SizedBox(height: 2),
               Text(

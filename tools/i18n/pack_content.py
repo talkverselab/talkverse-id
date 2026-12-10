@@ -35,9 +35,12 @@ def main():
             if len(out) != len(src): print(d.name, c.stem, '개수가 달라 건너뜀'); todo += len(src); continue
             for row, tr in zip(src, out):
                 ko = row['ko']
-                if ko in ui: continue
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
+                if ko in ui:
+                    # 화면 문구와 같은 한국어 뜻(시·저·금·독 …)은 「낱말|뜻」 열쇠로 — 앱 UiLang.gloss 가 먼저 본다(NOTICES 12-09 05:20)
+                    if row.get('id') and ' ' not in row['id'].strip(): s[f"{row['id'].strip()}|{ko}"] = tr
+                    continue
                 if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
                 if '{name}' in ko:
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])

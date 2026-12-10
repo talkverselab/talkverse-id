@@ -287,7 +287,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
                       const SizedBox(height: 18),
                       Text(it.id, textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: AppColors.ai)),
                       const SizedBox(height: 6),
-                      Text(it.rd, textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, color: AppColors.muted)),
+                      if (UiLang.code == 'ko') Text(it.rd, textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, color: AppColors.muted)),
                     ] else ...[
                       const SizedBox(height: 18),
                       Text(tr('눌러서 뒤집기'), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
@@ -360,7 +360,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(items[n].id, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                      Text(items[n].rd, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+                      if (UiLang.code == 'ko') Text(items[n].rd, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
                       const SizedBox(height: 2),
                       Text(items[n].ko, style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
                     ]),

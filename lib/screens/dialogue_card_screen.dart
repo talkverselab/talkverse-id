@@ -162,7 +162,7 @@ class _CardText extends StatelessWidget {
                 AffixText(LearnerPrefs.fill(t.tl), fontSize: 24, fontWeight: FontWeight.w900, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p)),
                 ValueListenableBuilder<bool>(
                   valueListenable: LearnerPrefs.reading,
-                  builder: (_, on, _) => on && t.rd.isNotEmpty ? Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.muted)) : const SizedBox.shrink(),
+                  builder: (_, on, _) => on && t.rd.isNotEmpty && UiLang.code == 'ko' ? Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.muted)) : const SizedBox.shrink(),
                 ),
                 // 시안 02-3: 단어 뜻(gloss `kata=뜻`) 줄 목록 → 번역 → 메모 상자
                 if (_glossRows(t.gloss).isNotEmpty) ...[

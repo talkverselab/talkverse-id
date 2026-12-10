@@ -24,6 +24,7 @@ class PaywallScreen extends StatefulWidget {
 
   static Future<void> show(BuildContext context) {
     Purchase.status.value = null;
+    if (Purchase.products.value.isEmpty) Purchase.requery(); // 창을 열 때 상품이 없으면 그때 받기(NOTICES 12-10 04:30)
     return showModalBottomSheet(
       context: context,
       isScrollControlled: true,

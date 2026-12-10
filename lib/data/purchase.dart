@@ -61,8 +61,10 @@ class Purchase {
   }
 
   /// 스토어 상품 다시 불러오기 — 이용권 창의 「다시 시도」(uk 리뷰 12-10). 불러오는 동안은 「연결하는 중」으로 보인다.
+  static bool _busy = false; // 겹쳐 받기 막기
   static Future<void> requery() async {
-    if (kIsWeb || !(Platform.isIOS || Platform.isAndroid)) return;
+    if (kIsWeb || !(Platform.isIOS || Platform.isAndroid) || _busy) return;
+    _busy = true;
     queried.value = false;
     try {
       if (await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) {
@@ -70,6 +72,7 @@ class Purchase {
         products.value = {for (final d in r.productDetails) d.id: d};
       }
     } catch (_) {}
+    _busy = false;
     queried.value = true;
   }
 

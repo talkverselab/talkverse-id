@@ -84,7 +84,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                   Text(s.name, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: color)),
                   const SizedBox(height: 4),
                   Text('IPA [${s.ipa}]', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
-                  Text('한글 표기 ${s.rd}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                  if (UiLang.code == 'ko') Text('한글 표기 ${s.rd}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                 ]),
               ),
               IconButton(iconSize: 44, color: color, tooltip: '다시 듣기', icon: const Icon(Icons.play_circle_fill), onPressed: _say),
@@ -126,6 +126,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
               ],
             ],
             const SizedBox(height: 14),
+            if (UiLang.code == 'ko') // 한국어 소리 비교(한글 표기)는 한국어 화면만
             _section('🇰🇷 한국어와 비교', '비슷한 소리: ${s.korSim}\n\n${s.korDiff}', color),
             const SizedBox(height: 14),
             _box(color, [
@@ -141,7 +142,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                       const SizedBox(width: 8),
                       Text(w, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                       const SizedBox(width: 8),
-                      Text(rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                      if (UiLang.code == 'ko') Text(rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)), // 한글 독음은 한국어 화면만(번역하면 낱말 뜻으로 바뀜)
                       const Spacer(),
                       Flexible(child: Text(ko, textAlign: TextAlign.right, style: const TextStyle(fontSize: 13, color: AppColors.sumi))),
                     ]),

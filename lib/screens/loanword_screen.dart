@@ -68,7 +68,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
   void _quiz() {
     final words = [
       for (final b in _branches)
-        for (final w in _visible(b)) LQWord(w.id, w.en, w.ko),
+        for (final w in _visible(b)) LQWord(w.id, w.en, glossTr(w.id, w.ko)),
     ];
     openPane(context, (_) => LoanwordQuizScreen(words: words));
   }
@@ -185,7 +185,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
                 ),
               ],
             ]),
-            subtitle: Text('${w.en} · ${w.ko}${w.note == null ? '' : '\n${w.note}'}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.35)),
+            subtitle: Text('${w.en} · ${glossTr(w.id, w.ko)}${w.note == null ? '' : '\n${UiLang.tr(w.note!)}'}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.35)),
             trailing: const Icon(Icons.volume_up, size: 18, color: AppColors.beni),
           ),
       ],

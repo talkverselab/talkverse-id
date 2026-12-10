@@ -40,6 +40,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           Text('탭하면 발음·IPA 상세', style: TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 2)),
         ]),
         actions: [
+          if (UiLang.code == 'ko') // 한글 표기 켜고 끄기는 한국어 화면만
           IconButton(
             tooltip: '한글 표기',
             icon: Text(UiLang.code == 'ko' ? '가' : 'Aa', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 17, color: _showRd ? AppColors.beni : AppColors.sumiLight)),
@@ -95,7 +96,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           padding: const EdgeInsets.all(4),
           child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
             FittedBox(child: Text(s.unit, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: AppColors.sumi, height: 1.1))),
-            if (_showRd) FittedBox(child: Text(s.rd, style: TextStyle(fontSize: 11, color: color, fontWeight: FontWeight.w700))),
+            if (_showRd && UiLang.code == 'ko') FittedBox(child: Text(s.rd, style: TextStyle(fontSize: 11, color: color, fontWeight: FontWeight.w700))),
             Text('[${s.ipa}]', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
           ]),
         ),

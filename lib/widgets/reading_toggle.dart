@@ -20,7 +20,8 @@ class ReadingToggle extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) => ValueListenableBuilder<bool>(
+  // 한글 독음은 한국어 화면에서만 보이므로 단추도 한국어 화면만(12-10)
+  Widget build(BuildContext context) => UiLang.code != 'ko' ? const SizedBox.shrink() : ValueListenableBuilder<bool>(
         valueListenable: LearnerPrefs.reading,
         builder: (context, on, _) => IconButton(
           tooltip: on ? '독음 끄기' : '독음 보기',

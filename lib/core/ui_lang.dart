@@ -225,6 +225,8 @@ class UiLang {
   }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
+  static String? gloss(String key) => _s[key];
+
   static String tr(String ko) {
     if (code == 'ko' || ko.isEmpty || !_hangul.hasMatch(ko)) return ko;
     final hit = _s[ko];
@@ -247,6 +249,12 @@ class UiLang {
     if (_memo.length > 4000) _memo.clear();
     return _memo[ko] = out;
   }
+}
+
+/// 낱말 뜻 — 화면 문구와 한국어가 같은 뜻(시=시간/시(詩) 등)은 「낱말|뜻」 열쇠를 먼저 본다.
+String glossTr(String word, String ko) {
+  if (UiLang.code == 'ko' || ko.isEmpty) return ko;
+  return UiLang.gloss('$word|$ko') ?? UiLang.tr(ko);
 }
 
 extension UiLangString on String {
