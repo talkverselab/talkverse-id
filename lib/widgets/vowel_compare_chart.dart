@@ -23,9 +23,10 @@ class VowelCompareChart extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 6),
-        Row(children: [_dot(AppColors.beni, '인도네시아어'), const SizedBox(width: 12), _dot(AppColors.ai, '한국어')]),
+        // 한국어 모음 점·범례·설명은 한국어 화면에서만(uk 12-10 영어 화면 확인)
+        if (UiLang.code == 'ko') Row(children: [_dot(AppColors.beni, '인도네시아어'), const SizedBox(width: 12), _dot(AppColors.ai, '한국어')]),
         const SizedBox(height: 4),
-        Text(data.note, style: const TextStyle(fontSize: 11.5, color: AppColors.sumi, height: 1.45)),
+        if (UiLang.code == 'ko') Text(data.note, style: const TextStyle(fontSize: 11.5, color: AppColors.sumi, height: 1.45)),
       ],
     );
   }
@@ -63,21 +64,23 @@ class _TrapezoidPainter extends CustomPainter {
       canvas.drawLine(_map(0, y, size), _map(1, y, size), grid);
     }
     canvas.drawLine(_map(0.5, 0, size), _map(0.5, 1, size), grid);
-    _text(canvas, '전설', Offset(_map(0, 0, size).dx - 2, -18), 9);
-    _text(canvas, '중설', Offset(_map(0.5, 0, size).dx - 10, -18), 9);
-    _text(canvas, '후설', Offset(size.width - 22, -18), 9);
-    _text(canvas, '고', Offset(-24, -5), 9);
-    _text(canvas, '중', Offset(-24, size.height / 2 - 5), 9);
-    _text(canvas, '저', Offset(-24, size.height - 10), 9);
+    final ko = UiLang.code == 'ko';
+    _text(canvas, UiLang.tr('전설'), Offset(_map(0, 0, size).dx - 2, -18), 9);
+    _text(canvas, UiLang.tr('중설'), Offset(_map(0.5, 0, size).dx - 10, -18), 9);
+    _text(canvas, UiLang.tr('후설'), Offset(size.width - 22, -18), 9);
+    // 혀 높이 — 한 글자 「고·중·저」는 낱말 뜻(저=나)과 겹치므로 다른 화면 언어에서는 따로 열쇠로
+    _text(canvas, ko ? '고' : UiLang.tr('고(혀 높이)'), Offset(-24, -5), 9);
+    _text(canvas, ko ? '중' : UiLang.tr('중(혀 높이)'), Offset(-24, size.height / 2 - 5), 9);
+    _text(canvas, ko ? '저' : UiLang.tr('저(혀 높이)'), Offset(-24, size.height - 10), 9);
 
     final id = _map(data.id.x, data.id.y, size);
     final dash = Paint()
       ..color = AppColors.sumiLight.withValues(alpha: 0.6)
       ..strokeWidth = 1;
-    for (final k in data.ko) {
+    for (final k in ko ? data.ko : const <VowelPoint>[]) {
       _dashed(canvas, id, _map(k.x, k.y, size), dash);
     }
-    for (final k in data.ko) {
+    for (final k in ko ? data.ko : const <VowelPoint>[]) {
       final p = _map(k.x, k.y, size);
       canvas.drawCircle(p, 5, Paint()..color = AppColors.ai);
       _label(canvas, size, p, '${k.label} [${k.ipa}]', AppColors.ai);

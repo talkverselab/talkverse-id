@@ -137,7 +137,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in SenseCourse.levels(d)) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${sensePos(d, lv)}  ${lv['title']}',
+        child: Text('${sensePos(d, lv)}  ${UiLang.tr('${lv['title']}')}', // 머리를 붙여 그리면 번역을 못 찾는다(uk 12-10 영어 화면)
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -487,7 +487,11 @@ class _ServerLessonVideoState extends State<ServerLessonVideo> {
   Widget build(BuildContext context) {
     final url = _url;
     if (url == null) return const SizedBox.shrink();
-    return Padding(padding: const EdgeInsets.only(bottom: 12), child: LessonVideo(url: url));
+    return Padding(padding: const EdgeInsets.only(bottom: 12), child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      LessonVideo(url: url),
+      // 영상은 한국어판뿐 — 다른 화면 언어에서는 한 줄로 알린다(uk 12-10, it 본보기)
+      if (UiLang.code != 'ko') Padding(padding: const EdgeInsets.only(top: 4), child: Text(UiLang.tr('영상은 한국어로 나옵니다'), style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight))),
+    ]));
   }
 }
 

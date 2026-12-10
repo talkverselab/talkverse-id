@@ -150,7 +150,7 @@ class _AffixTile extends StatelessWidget {
               dense: true,
               contentPadding: EdgeInsets.zero,
               title: AffixText(e['word'] as String, fontSize: 16),
-              subtitle: Text('${e['root'] ?? ''}  →  ${e['ko'] ?? ''}',
+              subtitle: Text('${e['root'] ?? ''}  →  ${glossTr('${e['word'] ?? ''}', '${e['ko'] ?? ''}')}', // 붙인 문장은 번역을 못 찾는다(uk 12-10)
                   style: const TextStyle(fontSize: 12)),
               trailing: IconButton(
                 icon: const Icon(Icons.volume_up, size: 18, color: AppColors.merah),

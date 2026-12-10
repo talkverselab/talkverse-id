@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../core/l10n.dart';
 
 import '../core/theme.dart';
 import '../data/db/app_database.dart';
@@ -65,7 +66,7 @@ class WordAnalysisSheet extends StatelessWidget {
           ]),
           if (root != null) ...[
             const SizedBox(height: 6),
-            Text('어근 ${root!.root}${root!.meaningKo != null ? ' · ${root!.meaningKo}' : ''}',
+            Text('${trf('어근 {0}', [root!.root])}${root!.meaningKo != null ? ' · ${glossTr(root!.root, root!.meaningKo!)}' : ''}',
                 style: const TextStyle(fontSize: 12, color: AppColors.muted)),
             const SizedBox(height: 10),
             const Text('어근 가족', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: AppColors.muted)),

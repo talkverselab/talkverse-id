@@ -861,7 +861,11 @@
 "인사·자기소개·아주 쉬운 일상": "Salomlashish · O‘zini tanishtirish · Juda oson kundalik hayot",
 "장보기·길 묻기·약속": "Xarid qilish · Yo‘l so‘rash · Uchrashuv belgilash",
 "여행·일·감정 표현": "Sayohat · Ish · His-tuyg‘ularni bildirish",
-"의견·설명·긴 대화": "Fikr · Tushuntirish · Uzun suhbat"
+"의견·설명·긴 대화": "Fikr · Tushuntirish · Uzun suhbat",
+"영상은 한국어로 나옵니다": "Video koreys tilida",
+"고(혀 높이)": "Yuqori",
+"중(혀 높이)": "O'rta",
+"저(혀 높이)": "Quyi"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

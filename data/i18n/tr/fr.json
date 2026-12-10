@@ -861,7 +861,11 @@
 "인사·자기소개·아주 쉬운 일상": "Salutations · Se présenter · Vie quotidienne très simple",
 "장보기·길 묻기·약속": "Courses · Demander son chemin · Rendez-vous",
 "여행·일·감정 표현": "Voyage · Travail · Exprimer ses émotions",
-"의견·설명·긴 대화": "Opinions · Explications · Longues conversations"
+"의견·설명·긴 대화": "Opinions · Explications · Longues conversations",
+"영상은 한국어로 나옵니다": "La vidéo est en coréen",
+"고(혀 높이)": "Haute",
+"중(혀 높이)": "Moy.",
+"저(혀 높이)": "Basse"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNuméro d'illustration : {0}",

@@ -90,7 +90,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
               IconButton(iconSize: 44, color: color, tooltip: '다시 듣기', icon: const Icon(Icons.play_circle_fill), onPressed: _say),
             ]),
             const SizedBox(height: 20),
-            _section('👄 소리 나는 곳 · 입모양', s.place + (s.nums.isEmpty ? '' : '\n\n그림 번호: ${s.nums.map((n) => '$n ${placeNames[n]}').join(' · ')}'), color),
+            _section('👄 소리 나는 곳 · 입모양', UiLang.tr(s.place) + (s.nums.isEmpty ? '' : UiLang.tr('\n\n그림 번호: ${s.nums.map((n) => '$n ${UiLang.tr(placeNames[n] ?? '')}').join(' · ')}')), color), // 붙인 문장은 통째로 번역을 못 찾는다(uk 12-10)
             if (s.chart != null) ...[
               const SizedBox(height: 14),
               _box(color, [
