@@ -144,7 +144,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                       const SizedBox(width: 8),
                       if (UiLang.code == 'ko') Text(rd, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)), // 한글 독음은 한국어 화면만(번역하면 낱말 뜻으로 바뀜)
                       const Spacer(),
-                      Flexible(child: Text(ko, textAlign: TextAlign.right, style: const TextStyle(fontSize: 13, color: AppColors.sumi))),
+                      Flexible(child: Text(glossTr(w, ko), textAlign: TextAlign.right, style: const TextStyle(fontSize: 13, color: AppColors.sumi))),
                     ]),
                   ),
                 ),

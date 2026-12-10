@@ -96,6 +96,12 @@ def main():
         for m in inner.finditer(Path(p).read_text(encoding='utf-8')):
             k = m.group(1).replace("\\'", "'")
             if HAN.search(k) and k not in T: S.setdefault(k, Path(p).name)
+    # 커리큘럼 단계 제목·설명(assets/curriculum_*.json) — 코드 밖 파일이라 따로(NOTICES 12-10 10:55)
+    for p in sorted(glob.glob(str(ROOT / 'assets/curriculum_*.json'))):
+        for st in json.loads(Path(p).read_text(encoding='utf-8')).get('stages', []):
+            for k in ('title', 'desc'):
+                v = st.get(k)
+                if isinstance(v, str) and HAN.search(v) and not re.fullmatch(r'\d+단계', v): S.setdefault(v, Path(p).name)
     S = {k: v for k, v in S.items() if '[가-힣' not in k}  # 한글 정규식은 문구가 아니다
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)

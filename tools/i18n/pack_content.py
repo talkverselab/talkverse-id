@@ -46,6 +46,8 @@ def main():
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
                     s[ko] = tr
+        for k, v in json.loads((ROOT / 'data/i18n/gloss_extra.json').read_text(encoding='utf-8')).get(d.name, {}).items():
+            s.setdefault(k, v)  # 뜻풀이 원본에 없는 낱말|뜻(발음 예시 jam·xenon 등)
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · 아직 안 온 묶음 {todo}문장 · {f.stat().st_size // 1024}KB')

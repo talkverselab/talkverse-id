@@ -1,0 +1,103 @@
+{
+ "_": "낱말|뜻 열쇠 덧붙임 — 발음 화면 예시 낱말처럼 뜻풀이 원본에 없는 낱말(12-10). pack_content.py 가 얹는다.",
+ "kk": {
+  "jam|시": "сағат",
+  "xenon|제논": "ксенон",
+  "saya|나": "мен"
+ },
+ "nl": {
+  "jam|시": "uur",
+  "xenon|제논": "xenon",
+  "saya|나": "ik"
+ },
+ "ms": {
+  "jam|시": "jam",
+  "xenon|제논": "xenon",
+  "saya|나": "saya"
+ },
+ "ja": {
+  "jam|시": "時間、時",
+  "xenon|제논": "キセノン",
+  "saya|나": "私"
+ },
+ "de": {
+  "jam|시": "Stunde, Uhr",
+  "xenon|제논": "Xenon",
+  "saya|나": "ich"
+ },
+ "fil": {
+  "jam|시": "oras, alas-",
+  "xenon|제논": "xenon",
+  "saya|나": "ako"
+ },
+ "pt": {
+  "jam|시": "hora, horas",
+  "xenon|제논": "xenônio",
+  "saya|나": "eu"
+ },
+ "en": {
+  "jam|시": "hour, o'clock",
+  "xenon|제논": "xenon",
+  "saya|나": "I · me"
+ },
+ "my": {
+  "jam|시": "နာရီ",
+  "xenon|제논": "ဇီနွန်",
+  "saya|나": "ငါ"
+ },
+ "km": {
+  "jam|시": "ម៉ោង",
+  "xenon|제논": "ស៊ីណុង",
+  "saya|나": "ខ្ញុំ"
+ },
+ "it": {
+  "jam|시": "ora, ore",
+  "xenon|제논": "xeno",
+  "saya|나": "io"
+ },
+ "fr": {
+  "jam|시": "heure",
+  "xenon|제논": "xénon",
+  "saya|나": "je · moi"
+ },
+ "hi": {
+  "jam|시": "घंटा, बजे",
+  "xenon|제논": "ज़ेनॉन",
+  "saya|나": "मैं"
+ },
+ "mn": {
+  "jam|시": "цаг",
+  "xenon|제논": "ксенон",
+  "saya|나": "би"
+ },
+ "vi": {
+  "jam|시": "giờ",
+  "xenon|제논": "xenon",
+  "saya|나": "tôi"
+ },
+ "lo": {
+  "jam|시": "ຊົ່ວໂມງ, ໂມງ",
+  "xenon|제논": "ຊີນອນ",
+  "saya|나": "ຂ້ອຍ"
+ },
+ "uz": {
+  "jam|시": "soat",
+  "xenon|제논": "ksenon",
+  "saya|나": "men"
+ },
+ "th": {
+  "jam|시": "ชั่วโมง, นาฬิกา",
+  "xenon|제논": "ซีนอน",
+  "saya|나": "ฉัน"
+ },
+ "es": {
+  "jam|시": "hora, en punto",
+  "xenon|제논": "xenón",
+  "saya|나": "yo"
+ },
+ "zh-Hant": {
+  "jam|시": "小時、點鐘",
+  "xenon|제논": "氙",
+  "saya|나": "我"
+ }
+}
