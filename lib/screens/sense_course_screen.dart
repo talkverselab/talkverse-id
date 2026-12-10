@@ -178,8 +178,12 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                 child: Row(children: [
                   SizedBox(
                     width: 44,
-                    child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    child: FittedBox( // 영어 「Session 1」·「Reference」가 44폭에서 두 줄로 끊겼다(12-10 영어 화면)
+                      fit: BoxFit.scaleDown,
+                      alignment: Alignment.centerLeft,
+                      child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]), maxLines: 1,
+                          style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    ),
                   ),
                   Expanded(
                     child: Text(ls['title'] as String,
@@ -269,7 +273,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${_data == null ? senseLabel('${lv['id']}') : sensePos(_data!, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${_data == null ? senseLabel('${lv['id']}') : sensePos(_data!, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${UiLang.tr('${ls['title']}')}', overflow: TextOverflow.ellipsis),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
