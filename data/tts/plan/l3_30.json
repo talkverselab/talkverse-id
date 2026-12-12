@@ -1,0 +1,136 @@
+{
+ "ep": "l3_30",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nadia, celana ini bagus nggak di aku?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Bagus banget, kakimu jadi kelihatan panjang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Tapi harganya bikin stres, empat ratus ribu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Mahal sih, tapi kamu udah tiga kali balik ke sini."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Kalau robek-robek begini, cocok nggak buat kuliah?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Cocok aja, cuma jangan dipakai ke rumahku."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kenapa nggak boleh?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Umiku galak banget soal celana robek, bisa dijahit paksa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, beli nggak, ya? Aku bingung banget."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Ya udah, taruh dulu, kita makan aja."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Iya deh, mungkin memang bukan jodohku."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Eh, tunggu, mbak kasirnya itu kakak kandungku, lho."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Hah? Terus kenapa baru bilang sekarang?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Diskon karyawan lima puluh persen, tapi cuma buat yang yakin."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Aku yakin! Dari tadi aku yakin banget!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tadi katanya bukan jodoh."
+    ]
+   ]
+  }
+ }
+}

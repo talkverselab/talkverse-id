@@ -1,0 +1,104 @@
+{
+ "ep": "l2_18",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "{name}, aku mau ngomong sesuatu, tapi sulit."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Ngomong aja. Aku dengerin kok."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, kamu udah makan? Tadi aku masak ikan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Raka, itu bukan hal yang mau kamu omongin kan?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Iya sih. Bentar, aku ambil napas dulu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Semangat! Aku nggak akan paksa kamu kok."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Oke. Jadi gini... eh, nasinya tadi juga enak, lho."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Raka! Kalau gitu aku cabut ya, ngantuk nih."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Jangan! Oke, oke. Aku kangen kamu, tiap hari."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Cuma itu? Dari tadi muter-muter cuma buat itu?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Belum selesai. Aku suka sama kamu, {name}."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Akhirnya... Aku menang taruhan sama diriku sendiri."
+    ]
+   ]
+  }
+ }
+}

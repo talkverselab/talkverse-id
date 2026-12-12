@@ -1,0 +1,136 @@
+{
+ "ep": "l3_43",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Santai aja. Keluargaku keluarga Islam biasa, semua ramah kok."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Aku deg-degan. Aku panggil orang tuamu apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Panggil Abi sama Ummi aja, kayak aku."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Abi dan Ummi. Kukira kamu bilang bokap sama nyokap."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Itu kalau sama teman. Di rumah, bokap gue jadi Abi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Rumahnya adem ya. Halamannya lapang banget."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Abi suka tanaman. Dulu beliau kerja di kapal, jadi kangen tanah."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Kerja di kapal? Jadi kapten?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Bukan, jaga bar jus di kapal pesiar. Makanya jusnya enak."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Keren. Terus Ummi gimana, katanya habis operasi?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Udah sehat. Sebulan ini aku yang rawat Ummi di rumah."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Pantas di telepon Ummi bilang, putranya baik dan tampan."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Itu Ummi doang yang bilang. Ni, minum dulu jusnya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Makasih. Eh, bapak yang pakai peci itu siapa?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Itu Ustaz Hasan, guru ngaji adikku. Tuh, adikku berangkat sambil dadah ke kamu."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "flustered",
+     "Dadah, Dik! Lho, kok dia panggil aku kakak ipar?"
+    ]
+   ]
+  }
+ }
+}

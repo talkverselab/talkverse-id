@@ -1,0 +1,128 @@
+{
+ "ep": "l3_32",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bu, taplak meja batik ini berapa harganya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Yang gede seratus lima puluh ribu, Kak."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Wah, mahal, Bu. Bisa kurang nggak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Ini batik tulis, Kak, bukan cetakan pabrik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Sembilan puluh ribu, ya, Bu? Saya masih pelajar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Aduh, belum balik modal itu, Kak."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Seratus ribu deh, Bu, saya nggak nawar lagi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Kakak ini pembeli pertama yang datang hari ini, lho."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Terus, Bu? Jadi nggak boleh, ya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Justru itu, buat penglaris Ibu kasih delapan puluh ribu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kok malah lebih murah dari tawaran saya?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Kakak nawarnya sopan, Ibu jadi senang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Kalau begitu saya ambil dua, Bu, satu buat teman."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Nah, intinya memang itu, Kak."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Wah, ternyata saya yang kena jurus Ibu."
+    ]
+   ]
+  }
+ }
+}

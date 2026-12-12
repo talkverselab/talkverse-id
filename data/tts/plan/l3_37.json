@@ -1,0 +1,128 @@
+{
+ "ep": "l3_37",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Pak, kok dari tadi nggak gerak sama sekali?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Macet total, Kak, lampu merah di depan lama banget."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, saya ada wawancara kerja setengah jam lagi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenang, Kak, saya tahu jalan tikus di ujung sana."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Aman nggak, Pak? Gangnya kelihatan sempit banget."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Aman, pegangan yang kuat aja, ya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Pak, pelan-pelan! Itu ada gerobak bakso!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan teriak di kuping saya, Kak, kaget saya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, Pak, jantung saya hampir copot tadi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, sudah keluar gang. Cepat, kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, Pak, ini kan lampu merah yang tadi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul, tapi sekarang kita di barisan paling depan."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jadi kita muter-muter cuma buat maju lima meter?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Lima meter itu berharga, Kak, kalau jam segini."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Ya sudah, begitu hijau langsung gas, Pak!"
+    ]
+   ]
+  }
+ }
+}

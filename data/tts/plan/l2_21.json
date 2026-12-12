@@ -1,0 +1,104 @@
+{
+ "ep": "l2_21",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Selamat pagi, Ayu. Eh... tidurnya nyenyak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Pagi. Kok kaku banget sih, kayak ngomong sama nenek."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Habisnya aku bingung, sekarang manggil kamu apa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ya Ayu aja. Selain itu mau manggil apa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Sayang? Aduh, nggak jadi, aku malu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Tuh kan, aku jadi ikut malu. Kamu sehat kan?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sehat. Cuma semalam nggak bisa tidur."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sama. Aku guling-guling kayak bayi sampai subuh."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Seumur hidup, baru kali ini aku kalah sama deg-degan."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Eh, tadi aku lewat toko bunga, ingat kamu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kok ingat aku? Aku kan bukan bunga."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Soalnya sejak kemarin, semua yang indah ngingetin kamu."
+    ]
+   ]
+  }
+ }
+}

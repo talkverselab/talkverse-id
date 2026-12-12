@@ -1,0 +1,136 @@
+{
+ "ep": "l3_16",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Ayu, Sabtu ini kamu ada acara nggak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sabtu? Siangnya aku antar bahan masakan ke rumah nenek. Kenapa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada film baru, ceritanya tentang chef muda. Katanya bagus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Oh, film yang itu. Kamu mau ngajak aku nonton?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Iya, kalau kamu mau. Aku yang beli tiketnya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Aduh, sayang banget. Kayaknya nggak bisa, deh."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Oh, gitu. Ya sudah, nggak apa-apa, kok."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Soalnya aku sudah beli tiketnya. Dua."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Dua? Kamu mau nonton sama siapa?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Sama kamu, lah. Aku baru mau ngajak, eh, keduluan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Ya ampun, Ayu. Aku sudah lemas duluan tadi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Maaf, maaf. Habis mukamu lucu banget pas tegang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Jahat. Jadi Sabtu jam berapa? Kita naik taksi aja, ya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Jam tujuh. Nanti aku kirim alamat rumah nenek, jemput di sana."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Siap. Sekalian aku kenalan sama nenekmu, ya."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, tapi siap-siap disuruh makan tiga piring."
+    ]
+   ]
+  }
+ }
+}

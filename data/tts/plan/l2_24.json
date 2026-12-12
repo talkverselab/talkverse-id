@@ -1,0 +1,104 @@
+{
+ "ep": "l2_24",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Dimas, foto yang kamu pasang tadi itu siapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Foto yang mana? Yang di pantai?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Iya. Yang senyum lebar di sebelah kamu itu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Oh, itu. Kenapa, kamu panas ya lihatnya?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Nggak panas. Cuma nanya, daripada penasaran."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Jangan buru-buru cemburu dulu dong."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Siapa yang cemburu? Aku cuma nggak fokus kerja."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Itu sepupuku. Baru potong rambut, makanya kelihatan beda."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sepupu? Beneran? Kok nggak pernah cerita?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Pernah. Dia yang bantu aku pilih sepatu buat kamu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Sepatu buat aku? Sepatu apa?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, keceplosan! Awas, pura-pura kaget ya nanti."
+    ]
+   ]
+  }
+ }
+}

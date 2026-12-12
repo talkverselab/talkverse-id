@@ -1,0 +1,104 @@
+{
+ "ep": "l2_33",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Eh, ada gosip! Temanku mau nembak orang di pesta nanti."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Temanmu itu cewek atau cowok?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Cewek. Dulu gadis pemalu, sekarang nekat banget."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Biasanya kan wanita yang ditembak pria. Dia suka siapa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Rahasia. Yang jelas bukan cowok ganteng di kantornya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Terus kenapa kalian bahas ini sampai malam?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Soalnya dia takut. Kata temannya, tenang, Bro, elu pasti diterima!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Dia udah undang orang itu ke pestanya?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Udah. Mereka juga saling kirim pesan tiap malam."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu. Kamu juga undang aku dan kirim pesan tiap malam."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, ketahuan. Padahal aku udah habis duit buat baju baru."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Pakai aja bajunya. Aku pasti datang."
+    ]
+   ]
+  }
+ }
+}

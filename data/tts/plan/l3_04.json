@@ -1,0 +1,136 @@
+{
+ "ep": "l3_04",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Dimas? Ya ampun, ini beneran kamu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "{name}! Sudah berapa tahun ya kita nggak ketemu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Lama banget. Eh, kulitmu kok jadi gelap begini?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku sekarang tinggal di daerah pantai, tiap hari kena matahari."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Di pantai? Kerja apa kamu di sana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Coba tebak. Dulu aku paling lemah di pelajaran apa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Olahraga. Lari satu putaran aja kamu sudah pucat."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, sekarang aku jadi pelatih selancar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Serius? Kamu yang dulu takut air itu?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Serius. Aku kerja sambil belajar, pelan-pelan akhirnya bisa."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Gila, keren banget. Kedengarannya asyik hidupmu sekarang."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Asyik, sih. Tapi ada satu yang belum tercapai."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Apa itu? Punya sekolah selancar sendiri?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Ngajarin kamu berenang. Kamu dulu juga takut air, kan?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "flustered",
+     "Waduh, masih ingat aja kamu."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "gentle",
+     "Mana mungkin aku lupa."
+    ]
+   ]
+  }
+ }
+}

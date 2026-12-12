@@ -1,0 +1,136 @@
+{
+ "ep": "l3_08",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Halo, Ayu. Lagi ngapain? Aku bosan banget, nih."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Halo, {name}. Bentar, aku lagi ngos-ngosan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Ngos-ngosan? Kamu lagi olahraga? Tumben banget."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku lagi tanding futsal ama anak-anak panti."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Panti? Sejak kapan kamu main ke panti asuhan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Tiap Sabtu aku ngajar di sini. Murid-muridku lucu banget."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wah, aku baru tahu. Terus, siapa yang menang?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan tanya. Lima kosong, sisa waktu tinggal tiga menit."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Lima kosong? Kamu kalah ama anak SD?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mereka larinya cepat banget, aku ditabrak terus dari tadi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kasihan. Mau aku bantu? Aku lagi nggak ada kerjaan."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Mau banget. Sini, kami butuh kiper satu lagi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Oke, aku jalan sekarang. Dua puluh menit sampai."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Sekalian beli es krim, ya. Aku kalah taruhan."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Es krimnya berapa bungkus, Bu Guru?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Cuma tiga puluh dua bungkus, kok."
+    ]
+   ]
+  }
+ }
+}

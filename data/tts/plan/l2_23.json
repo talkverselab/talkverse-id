@@ -1,0 +1,104 @@
+{
+ "ep": "l2_23",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Nadia, maaf banget. Aku beneran lupa tadi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Aku nunggu sejam, sampai langit gelap."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Aku salah. Rencananya aku tulis, tapi lupa lihat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Aku bukan marah. Aku khawatir, kamu nggak bisa dihubungi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Ponselku mati. Isi pesanmu baru kubaca barusan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Terus sekarang gimana? Mau alasan apa lagi?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Nggak ada alasan lagi. Kamu boleh pegang omonganku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Kemarin juga gitu, dan sukses bikin aku nunggu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Kali ini beda. Kamu itu yang utama buat aku."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm... Sementara ini aku belum maafin ya."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Terus aku harus gimana biar dimaafin?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Telepon aku tiap malam. Seminggu, jangan lupa lagi."
+    ]
+   ]
+  }
+ }
+}

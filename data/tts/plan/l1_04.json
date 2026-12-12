@@ -1,0 +1,72 @@
+{
+ "ep": "l1_04",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat malam, {name}. Kerjanya apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Saya masih mahasiswa. Dimas sendiri?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Saya fotografer, seringnya foto pernikahan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Wah, keren! Kerjanya gimana, sih?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Rasa capeknya hilang kalau sudah lihat hasilnya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Nanti tolong fotoin pernikahan saya, ya!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Boleh banget. Calon pasangannya sudah ada?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Belum ada, itu saya urus nanti."
+    ]
+   ]
+  }
+ }
+}

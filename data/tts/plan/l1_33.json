@@ -1,0 +1,72 @@
+{
+ "ep": "l1_33",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Permisi, guru! Ajarin salam bahasamu, dong."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Boleh. Dengar pesan suaraku ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Udah. Susah! Berapa kali harus latihan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Sepuluh kali. Coba bicara pelan-pelan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Nih, aku yakin ini udah benar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Hmm, itu artinya aku lapar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Nggak salah juga, aku emang lapar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ya udah, makan dulu sana."
+    ]
+   ]
+  }
+ }
+}

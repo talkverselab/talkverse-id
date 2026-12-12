@@ -1,0 +1,72 @@
+{
+ "ep": "l1_13",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Dimas, aku nggak bisa tidur."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Kamu kurang olahraga, mungkin."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Mungkin. Udah coba dengar lagu juga."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Terus tetap nggak ngantuk?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Iya, mataku tetap segar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ya udah, aku cerita soal kerjaanku deh."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Baru dengar itu, aku langsung ngantuk."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Jahat! Tapi berhasil, kan?"
+    ]
+   ]
+  }
+ }
+}

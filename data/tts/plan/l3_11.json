@@ -1,0 +1,136 @@
+{
+ "ep": "l3_11",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Dimas, senyum-senyum sendiri lihat langit. Lagi jatuh cinta, ya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Apaan, sih. Langitnya emang lagi bagus."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Alah, alasan. Itu celana baru juga, kan? Rapi banget."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ini dipilihin dia. Katanya celanaku yang lama kayak karung."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Cie, sudah diatur-atur pacar. Sudah dikenalin ke nyokap belum?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Sudah, minggu lalu. Dan sekarang aku nyesel."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Lho, kenapa? Nyokapmu nggak suka?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Kebalikannya. Nyokap terlalu suka, aku jadi kalah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Kalah gimana maksudnya, Dimas?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Dia dikasih gelang emas, katanya buat kenang-kenangan."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Wah, mantap. Terus kamu dikasih apa?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Aku? Aku disuruh cuci piring."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Kasihan banget. Posisimu sudah digeser, tuh."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "annoyed",
+     "Kemarin nyokap telepon, yang ditanya malah dia, bukan aku."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Sabar, ya. Anak kandung emang kalah sama calon menantu."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sudah, jangan nambah-nambahin luka, deh."
+    ]
+   ]
+  }
+ }
+}

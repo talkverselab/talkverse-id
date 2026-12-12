@@ -1,0 +1,72 @@
+{
+ "ep": "l1_10",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Raka, akhir pekan kemarin ngapain aja?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku bantu keluarga masak rendang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, kamu bisa masak? Susah nggak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Susah banget. Punyaku terlalu asin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Terus, tetap dimakan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Nggak. Akhirnya kami pesan ayam goreng."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Jadi kamu bantu apa, dong?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Bantu habisin ayamnya."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_09",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Filmnya hebat ya! Aku sampai nangis tadi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Jujur, aku bingung sama ceritanya dari awal."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Bingung? Kamu nggak ngerti bahasanya ya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Bukan. Aku lebih sering lihat sebelah daripada layar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Sebelah kamu kan aku. Emang ada apa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Kamu nangisnya manis, aku jadi nggak fokus."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ih, bodoh! Aku benci mukaku kalau nangis."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Nggak kok. Eh, popcorn tadi kamu yang bayar ya?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Iya, jadi kamu punya utang sama aku."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Oke, ntar aku traktir makan. Mau di mana?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Nggak usah. Bayarnya mesti nonton lagi minggu depan."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Wah, utang kayak gini aku suka."
+    ]
+   ]
+  }
+ }
+}

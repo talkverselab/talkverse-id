@@ -1,0 +1,104 @@
+{
+ "ep": "l2_26",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}, kamu masih marah sama aku?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Menurut kamu sendiri gimana, Raka?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Aku tahu aku salah. Aku emang nggak sempurna."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Kemarin kamu tega banget ngomong gitu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Maaf. Semalam aku kayak hantu, mondar-mandir nggak tidur."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Aku juga. Tapi aku malas lihat muka kamu dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Yah, berarti aku harus pindah dari depan pintumu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Hah? Jangan bercanda! Coba aku periksa dulu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Aku bawa martabak. Sama kunci kamu yang ketinggalan."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Kunciku? Pantas dari tadi aku cari-cari!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Bukain dong. Di luar ada anjing galak, nih."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Masuk cepat! Tapi martabaknya masuk duluan ya."
+    ]
+   ]
+  }
+ }
+}

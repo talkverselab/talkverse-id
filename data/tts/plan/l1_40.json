@@ -1,0 +1,72 @@
+{
+ "ep": "l1_40",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Ayu, aku udah ngantuk, nih."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Sama. Besok pagi kita lanjut ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Oke. Selamat tidur, mimpi indah."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Eh, ngomong-ngomong, tadi kamu makan apa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lho, katanya mau tidur?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Belum sempat tanya tadi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Nasi goreng. Udah, jangan baca chat lagi!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Iya, iya. Eh, satu lagi!"
+    ]
+   ]
+  }
+ }
+}

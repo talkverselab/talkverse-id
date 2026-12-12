@@ -1,0 +1,136 @@
+{
+ "ep": "l3_12",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ayu, tolongin aku, dong. Ini darurat banget."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Kenapa? Mukamu seram banget, kayak habis lihat hantu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Kartu ATM-ku ketelan mesin, dompetku kosong."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, kasihan. Terus kamu butuh berapa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Seratus ribu aja, besok langsung aku balikin."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm, seratus ribu. Bunganya berapa persen, nih?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ya ampun, Ayu. Tega banget kamu sama teman sendiri."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Bercanda. Tapi biar sah, kita foto dulu buat bukti."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Iya, iya, terserah kamu. Kamu penyelamatku, pasti masuk surga."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Amin. Bentar, aku ambil dompet dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Makasih banget, ya. Aku belum makan dari pagi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, tunggu. Kok dompetku isinya cuma dua puluh ribu?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Hah? Jangan bilang kamu juga lagi bokek."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Sebenarnya, tadi aku juga mau pinjam ke kamu."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Ya sudah, dua puluh ribu cukup buat mi ayam semangkuk."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Semangkuk berdua. Sah, ya?"
+    ]
+   ]
+  }
+ }
+}

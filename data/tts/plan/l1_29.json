@@ -1,0 +1,72 @@
+{
+ "ep": "l1_29",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, fotonya bagus. Kelihatan bahagia banget."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Makasih! Itu di kamar baruku."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Kamarnya rapi ya, aku iri."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Soalnya cuma rapi di foto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Maksudnya? Aslinya berantakan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Semua barang kudorong ke belakang kamera."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Pantas, tumpukan bajunya kelihatan di cermin."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh! Fotonya bakal kuhapus sekarang!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_14",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, Sabtu aku mau ajak kamu nonton film."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Boleh! Paling enak jam berapa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Jam sepuluh aja, gimana?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Oke, jam sepuluh pagi ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Pagi? Maksudku jam sepuluh malam."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Malam banget! Aku udah ngantuk."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Ya udah, jam tujuh. Gitu aja?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, gitu dong!"
+    ]
+   ]
+  }
+ }
+}

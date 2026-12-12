@@ -1,0 +1,104 @@
+{
+ "ep": "l2_34",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Lihat berita ini, ada pencuri motor yang ditangkap warga."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Korbannya gimana? Kondisinya baik-baik aja?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Aman. Pencurinya nggak bawa senjata, cuma kunci palsu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Syukurlah. Dia pasti dihukum, masuk penjara."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ada saksinya juga, tukang bakso yang lagi lewat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Habis ini jangan berita perang lagi ya, aku capek."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan sembarangan ganti saluran, aku lagi serius nonton!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Kamu serius banget, kayak mau diserang pencuri."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Kemarin dompetku hilang, kayaknya dicuri. Maka dari itu aku waspada."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Dompet hitam? Itu ada di tasku dari kemarin."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Hah? Jadi pencurinya kamu? Aku terkejut, sumpah!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kamu sendiri yang titip, Pak Saksi!"
+    ]
+   ]
+  }
+ }
+}

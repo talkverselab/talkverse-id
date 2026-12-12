@@ -1,0 +1,104 @@
+{
+ "ep": "l2_10",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Raka, payungnya kecil banget, bahu kamu basah tuh."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Nggak apa-apa, aku mah udah biasa kehujanan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Nggak adil dong, masa aku doang yang kering."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ya udah, sini lebih dekat, jangan malu-malu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Aduh, anginnya kencang, pohon aja sampai goyang!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Pegang payungnya! Kita neduh dulu di pintu toko itu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Hitung sampai tiga ya, terus kita lari."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Satu, dua... eh, kok kamu lari duluan? Jahat!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Habisnya kamu lambat! Aduh, kita basah semua."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Hujan gini, satu payung... kata orang ini jodoh, lho."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kata siapa? Kamu ngarang ya?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Kata aku sendiri, barusan aja."
+    ]
+   ]
+  }
+ }
+}

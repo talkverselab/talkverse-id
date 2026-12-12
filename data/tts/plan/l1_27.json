@@ -1,0 +1,72 @@
+{
+ "ep": "l1_27",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Raka, itu makan di mana? Enak kayaknya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Di warung bakso dekat rumahku."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Mahal nggak? Uangku lagi tipis."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Tenang, buat kamu gratis."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Gratis? Kok bisa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Itu usaha keluargaku sendiri."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Wah! Mulai sekarang kupanggil Bos Bakso."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Siap. Bos lagi cuci mangkuk, nih."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_15",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dimas, dari tadi pakai earphone. Lagi dengerin apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Ada, deh. Kamu pasti nggak bakal nyangka."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Pasti musik rock yang teriak-teriak itu, kan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Salah besar. Nih, dengerin sendiri."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, ini kan dangdut lawas? Serius kamu?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Serius. Ini lagu kesukaan budeku dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Bude yang sering kamu ceritain itu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Iya. Dulu tiap diajak belanja ke pasar, bude selalu nyanyi lagu ini."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Pantas kamu hafal banget. Jadi kangen, ya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Banget. Kasetnya masih aku simpan, itu harta karunku."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Dimas, matamu merah. Kamu nangis, ya?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Nggak, ini kelilipan. Sudah, giliran kamu, dengerin apa?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Jangan ketawa. Sebenarnya aku juga suka dangdut."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Nah, kan! Ayo, nyanyi bareng bagian ini."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Oke, tapi jangan protes kalau suaraku pecah."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenang, suaraku lebih parah."
+    ]
+   ]
+  }
+ }
+}

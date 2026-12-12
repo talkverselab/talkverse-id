@@ -1,0 +1,72 @@
+{
+ "ep": "l1_30",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "Ayu, videonya lucu banget! Perutku sakit."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Kan! Yang jatuh di kolam itu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Iya! Siapa sih orang itu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm, coba lihat bajunya baik-baik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu. Itu kamu sendiri?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Iya. Sepatuku sampai sekarang belum kembali."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Kamu berani banget kirim ke aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Makanya, jaga rahasia ini ya."
+    ]
+   ]
+  }
+ }
+}

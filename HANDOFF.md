@@ -281,3 +281,4 @@
 - 이용권 잠금(PAYWALL_SPEC): 회화 R2+·커리큘럼 2단계+·언어감각 2급+ 자물쇠 → 결제(`lib/widgets/lock.dart`). 가격은 스토어 값만. 저장 `id_entitlement_v1`·`all_entitlement_v1`. **CLAUDE.md 의 「아무것도 잠그지 않는다」 줄은 사용자 확인 뒤 고칠 것.**
 - 음성: 11-25 예약 지움, MOSS 미지원이라 뒤 순서 — uk 「id 지금 시작」 뒤 `tools/tts/dawn_id.sh`(빈 판정 = 낮은 값 3번 + PC 작업 파일 5분 정지). qa 캐시 키 = 파일 내용+대사.
 - **단독 iOS(TestFlight) 빌드 멈춤**(uk 11-23, M6 디스크 — 통합 앱으로 출시). Android CI·Zealot 만. 마지막: Zealot 빌드 42(80efb59), TestFlight 2611231333.
+- 12-12 13:06 (문법 세션) 새 회화 126편 음성: 2060 VoxCPM2 + 후처리 2단계 시작(~/tts_work/id/run_1212, 로그 run.log, 멈춤 PAUSE). 진행기는 TTS_ENGINE=vox·TTS_EPS 로도 돎, 직업 호칭 7개 목소리는 make_plan.py NAMED(성별 임의).

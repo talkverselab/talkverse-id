@@ -1,0 +1,136 @@
+{
+ "ep": "l3_13",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Raka, kardus ini berat banget. Isinya apa, sih?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Sori, sori. Itu buku semua. Pelan-pelan aja angkatnya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Katanya barangmu dikit. Ini sudah kardus kedua belas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tinggal dikit lagi, kok. Nanti aku traktir es teh."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Es teh doang? Minimal sama bakso, dong."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Oke, bakso juga. Yang penting kamu jangan kabur."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mau kabur gimana, pulangnya aja aku butuh tumpangan kamu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Nah, makanya. Eh, kardus yang itu jangan dibuka, ya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa? Wah, aku jadi penasaran. Aku buka, ya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "Jangan, {name}! Itu barang pribadi!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, ini kan komikku yang hilang tiga tahun lalu?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, itu, aku cuma pinjam. Lupa balikin aja."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Tiga tahun, Raka. Dasar pengkhianat."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, maaf. Baksonya aku tambah jadi dua mangkuk, deh."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Tiga mangkuk, plus es teh yang segar."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Siap, Bos. Komiknya boleh aku pinjam lagi?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_36",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Merdeka! Ayo, lomba tarik tambang segera mulai."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Wah, rakyat satu kampung turun semua ya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Iya. Para bapak main bola pakai sarung di sana."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Lucu! Terus siapa yang pimpin tim tarik tambang kita?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Aku kaptennya. Kamu berdiri di belakangku, tarik yang kuat."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Siap, Kapten! Tapi aku hormat dulu ke bendera."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Bagus. Zaman dulu kakekku ikut membela negara ini."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Pantas kamu bangga banget sama bangsa kamu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Kini giliran kita. Kalau menang, hadiahnya kerupuk satu kaleng."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Kalau kalah? Aku nggak mau jatuh di lumpur."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau kalah, kita jatuh bareng. Udah jatuh, kotor pula."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Jatuh bareng kamu? Boleh juga, Kapten."
+    ]
+   ]
+  }
+ }
+}

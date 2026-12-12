@@ -1,0 +1,136 @@
+{
+ "ep": "l3_14",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, lihat, nih. Jadwal liburan kita sudah aku bikin."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, rapi banget. Tunggu, bangun jam lima pagi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Iya, dong. Kita harus manfaatin waktu sebaik mungkin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nadia, ini liburan, bukan latihan tentara."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Jangan protes. Jam enam sarapan, jam tujuh sudah di pantai."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Siap, Komandan. Terus, payung ini buat apa? Kan lagi musim kemarau."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Sedia payung sebelum hujan. Kamu kan gampang sakit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Perhatian banget. Eh, ini apa? Jam lima sore, acara pribadi?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, itu. Itu nggak usah dibaca dulu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Acara pribadi siapa? Kamu mau ketemu orang di sana?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Bukan. Itu acara kita berdua."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Kita berdua? Emang mau ngapain?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Lihat matahari terbenam. Nggak boleh ada yang main HP."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Oh. Kalau yang itu, aku nggak akan protes."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Bagus. Tapi tetap bangun jam lima, ya."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Demi yang jam lima sore, siap, Komandan."
+    ]
+   ]
+  }
+ }
+}

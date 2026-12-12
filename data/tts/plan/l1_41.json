@@ -1,0 +1,72 @@
+{
+ "ep": "l1_41",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat siang, saya ingin mengubah pesanan saya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Baik, Kak. Apakah Anda ingin mengubah alamatnya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Betul. Bagaimana caranya, jika boleh tahu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Mohon tunggu, saya sedang memeriksa pesanan Anda."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Itu adalah hadiah, mohon kirim kepada ibu saya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Maaf, paket Anda sedang diantar kurir sekarang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Aduh! Diantar ke alamat yang mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ke alamat ibu Anda, Kak."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_26",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Ayu, foto pantainya bagus banget!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Makasih! Lautnya biru banget, kan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Iya. Kamu lagi liburan di sana?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Nggak. Itu foto tahun lalu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, sekarang kamu di mana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Di kamar. Kipas angin pun mati."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Mau aku telepon biar nggak bosan?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Terserah, tapi aku belum mandi."
+    ]
+   ]
+  }
+ }
+}

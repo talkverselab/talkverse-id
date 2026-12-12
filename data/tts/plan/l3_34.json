@@ -1,0 +1,128 @@
+{
+ "ep": "l3_34",
+ "cast": {
+  "B": "busri"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bu Sri, di sekitar sini ada tempat makan enak nggak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Ada, {name}. Kamu sukanya makanan yang kayak gimana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Yang berkuah, Bu, saya bosan makan mi instan terus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Kasihan, nasib anak kos memang begitu, ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Makanya, Bu, saya butuh rekomendasi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada soto ayam, cita rasanya nggak ada lawan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wah, saya jadi penasaran. Tempatnya jauh, Bu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Dekat banget, jalan kaki satu menit juga sampai."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Kok saya nggak pernah lihat warungnya, ya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Memang nggak ada papan namanya, tapi usianya sudah tiga puluh tahun."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Harganya mahal nggak, Bu?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Gratis, asal habis makan piringnya dicuci sendiri."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Gratis? Tunggu, itu warung siapa, Bu?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Dapur Ibu sendiri, sotonya baru matang."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Bu Sri, saya ambil piring sekarang juga!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_07",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, Nadia! Tidurnya nyenyak semalam?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi! Nyenyak banget, kayak bayi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Hari ini ada acara apa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ada rapat besar jam sembilan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, di sana kan sudah jam sembilan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Ya ampun, aku masih di kasur!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tuh kan, kamu selalu begini."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Udahlah, aku lari dulu ya!"
+    ]
+   ]
+  }
+ }
+}

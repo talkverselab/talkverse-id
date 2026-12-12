@@ -1,0 +1,72 @@
+{
+ "ep": "l1_32",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nadia, kangen itu artinya apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Artinya rindu. Dapat kata itu dari mana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Dari chat kamu yang kemarin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ya Allah, itu salah kirim!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Emang harusnya buat siapa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Buat kucingku. Eh, maksudku temanku!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Aman, chatnya udah kusimpan, kok."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Jangan disimpan! Hapus sekarang!"
+    ]
+   ]
+  }
+ }
+}

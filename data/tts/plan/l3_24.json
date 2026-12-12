@@ -1,0 +1,136 @@
+{
+ "ep": "l3_24",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permisi, Mbak, saya anak baru, duduknya di sini."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Oh, {name}, ya? Selamat datang, silakan duduk."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Terima kasih, Mbak, mejanya rapi banget."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Itu meja bekas saya dulu, masih enak dipakai."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Terus terang, saya deg-degan banget hari ini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Santai aja, orang-orang di sini baik-baik kok."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Tapi katanya sang bos galak banget, ya, Mbak?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Oh ya? Siapa yang bilang begitu?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Satpam di bawah, katanya telat semenit langsung ditegur."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Hmm, terus penampilannya kayak gimana katanya?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Rambut pendek, pakai kacamata, suka baju biru."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Kayak saya dong, kalau begitu?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Eh… jangan-jangan Mbak ini bosnya?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Betul, selamat bergabung di tim saya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, maaf, Bu, saya nggak tahu!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Tenang, saya cuma galak sama yang telat."
+    ]
+   ]
+  }
+ }
+}

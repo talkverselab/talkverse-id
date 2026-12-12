@@ -1,0 +1,136 @@
+{
+ "ep": "l3_42",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "{name}, data klien untuk rapat siang ini sudah siap?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Sedang dalam proses, Kak. Informasi dari pihak klien belum lengkap."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Aduh. Ketua tim ingin semua data serta laporannya sebelum pukul dua."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Baik, saya segera tindak lanjuti. Siapa saja yang terlibat dalam rapat?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pihak klien, wakil direktur, serta tim layanan pelanggan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Wakil direktur juga hadir? Apakah ia sudah menerima informasinya?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Sudah. Ia justru meminta lokasi rapat dipindahkan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Dipindahkan? Lokasi barunya di mana, Kak?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Di balai warga, karena proyek ini melibatkan masyarakat sekitar."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Saya mengerti. Mohon tunggu, datanya sedang saya periksa sekali lagi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Tolong cepat ya. Klien ini sangat memperhatikan kualitas layanan kita."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Selesai, Kak. Tetapi ada satu nama yang belum saya kenal di daftar ini."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Nama siapa? Coba saya lihat daftarnya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Di sini tertulis, wakil ketua proyek adalah saya sendiri."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul. Ketua tim memilih kamu tadi pagi. Selamat!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kenapa saya orang terakhir yang tahu?"
+    ]
+   ]
+  }
+ }
+}

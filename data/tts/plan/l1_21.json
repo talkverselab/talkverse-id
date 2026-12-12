@@ -1,0 +1,72 @@
+{
+ "ep": "l1_21",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dimas lagi nonton drama apa sekarang?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Drama detektif, tentang kasus pembunuhan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Seram dong! Kamu berani nonton sendiri?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Nggak. Aku nonton sama mama."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Mamamu suka drama kayak gini?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Suka banget. Dia jauh lebih berani."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Terus kamu ngapain pas adegan seram?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Tutup mata, pegang tangan mama."
+    ]
+   ]
+  }
+ }
+}

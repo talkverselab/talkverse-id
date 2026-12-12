@@ -1,0 +1,104 @@
+{
+ "ep": "l2_08",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Gimana, pasar malamnya keren kan?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Keren banget! Tapi ramai, aku takut kita kepisah."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Makanya jalan dekat aku. Eh, bentar, awas motor!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Aduh, hampir kena. Makasih ya, Dimas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sama-sama. Kamu capek nggak? Mau duduk dulu?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Belum capek kok. Jalan sama kamu nyaman."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Nyaman? Wah, aku jadi salah tingkah nih."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Eh, satenya abis ya? Padahal aku pengin coba."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Di arah sana masih ada, yuk ke sana."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Dimas, yang kamu pegang itu tanganku, lho."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Katanya takut kepisah. Ya udah, aku pegang aja."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ya udah... jangan dilepas ya."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "ep": "l3_06",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permisi, Kak. Numpang tanya, stasiun ke arah mana, ya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Oh, stasiun. Bapak lurus aja, nanti lewat kampus, terus belok kiri."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Kira-kira jauh nggak, Kak? Saya agak buru-buru."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Jalan kaki sekitar lima belas menit, Pak."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Waduh, lima belas menit. Kereta istri saya sebentar lagi sampai."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Oh, mau jemput istri. Pantas Bapak bawa bunga."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Iya, hari ini hari khusus. Dulu kami kenalan di stasiun itu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Wah, kisahnya romantis banget, Pak."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Romantis apanya. Dulu saya salah duduk di kursi dia, terus dimarahi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, dimarahi kok malah jadi suami istri, Pak?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Ya begitulah jodoh, Kak. Aduh, saya harus cepat."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayo, Pak, saya anter aja. Saya tahu jalan pintas."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Wah, terima kasih banyak. Kakak baik sekali."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Sama-sama, Pak. Yang penting Bapak jangan salah kursi lagi."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Kali ini saya salah jalan saja cukup."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_27",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, final nanti malam kamu pegang tim mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tim merah dong, mereka jarang kalah musim ini."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ah, tim biru lebih kuat, apalagi di sisi kiri."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Tapi striker merah selalu muncul di menit akhir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Kalau biru kalah, pelatihnya pasti dipecat besok pagi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Yakin banget kamu, berani taruhan nggak?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Berani! Yang kalah traktir bakso seminggu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Seminggu penuh, ya? Jangan nyesel, lho."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Nggak bakal, aku pegang biru, kamu merah."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Oke, sepakat, kita salaman dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Kok kamu senyum-senyum sendiri sih dari tadi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Soalnya finalnya udah main semalam, itu siaran ulang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Hah? Terus siapa yang menang?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Merah, dua kosong, golnya di menit akhir."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shout",
+     "Curang kamu! Ini namanya penipuan!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Baksonya mulai besok siang, ya."
+    ]
+   ]
+  }
+ }
+}

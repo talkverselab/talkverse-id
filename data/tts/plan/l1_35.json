@@ -1,0 +1,72 @@
+{
+ "ep": "l1_35",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Raka, pesan suaramu cepat banget."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Masa? Padahal aku ngomong biasa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Suaranya juga putus-putus. Kamu di luar?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Iya, tempatnya ramai. Aku ulang ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Tolong kirim lagi, yang pelan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Udah. Sekarang kedengaran jelas?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jelas. Jadi cuma tanya lagi apa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Iya. Itu penting buatku."
+    ]
+   ]
+  }
+ }
+}

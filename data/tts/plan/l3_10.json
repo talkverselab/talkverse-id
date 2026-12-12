@@ -1,0 +1,128 @@
+{
+ "ep": "l3_10",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Nadia, jujur deh. Tipe idaman kamu kayak gimana, sih?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Kok tiba-tiba nanya begitu? Kepo banget kamu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Penasaran aja. Ayo, sebutin satu-satu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oke. Pertama, harus sayang kucing."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Kucing? Gampang itu. Terus, yang kedua?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sabar. Sabarnya kayak dokter ngadepin pasien yang rewel."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Hmm, lumayan berat. Yang ketiga apa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau ada proyek kelompok, dia nggak kabur pas susah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Waduh, syaratmu banyak juga, ya. Masih ada lagi?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Satu lagi. Tinggalnya di lantai tiga, kos warna hijau."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu. Lantai tiga, kos hijau, itu kan tempatku?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Masa, sih? Kebetulan banget, ya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Nadia, jangan bercanda. Jantungku hampir copot, nih."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Sudah, sekarang giliran kamu. Tipe kamu kayak gimana?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shy",
+     "Yang suka bikin syarat aneh-aneh."
+    ]
+   ]
+  }
+ }
+}

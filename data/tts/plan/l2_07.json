@@ -1,0 +1,104 @@
+{
+ "ep": "l2_07",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}? Wah, akhirnya kita ketemu juga ya!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Nadia! Maaf telat, tadi hujan deras banget."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak apa-apa. Aku kira kamu nggak jadi datang."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Mana mungkin! Aku udah latihan ngomong empat hari."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Latihan? Padahal di chat kamu lancar banget."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Di chat doang. Sekarang mulutku kaku banget."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Bahasa kamu bagus kok. Pintar, cepat belajarnya."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Makasih. Oh iya, ini ada hadiah kecil buat kamu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Wah, gantungan kunci! Aku simpan baik-baik ya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Syukurlah kamu suka. Aku deg-degan dari tadi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Sama. Aku malah datang sejam lebih awal."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Pantas, kopimu udah habis dua gelas!"
+    ]
+   ]
+  }
+ }
+}

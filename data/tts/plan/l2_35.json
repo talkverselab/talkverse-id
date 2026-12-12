@@ -1,0 +1,104 @@
+{
+ "ep": "l2_35",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Makasih udah hadir di pameran lukisanku ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku pasti dukung kamu. Gambar yang ini bentuknya unik."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Itu tarian dari kampungku, aku lukis pakai warna hitam aja."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Hebat. Rupanya kamu mampu bikin hitam jadi hidup."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Jangan gitu, aku malu. Habis ini band aku main."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Kamu main band juga? Aku bangga banget sama kamu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Nikmati aja musiknya, jangan lihat aku terus."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Susah. Eh, lukisan di pojok itu kok ditutup kain?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Jangan ditunjuk! Itu belum boleh dilihat siapa pun."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa? Rupa orangnya mirip seseorang ya?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Itu wajah kamu. Aku belum berani mengucapkan perasaanku."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak usah diucapkan. Lukisannya udah bicara."
+    ]
+   ]
+  }
+ }
+}

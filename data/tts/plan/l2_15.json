@@ -1,0 +1,104 @@
+{
+ "ep": "l2_15",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, ini dia. Aku taruh di sini ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Wah, kamu masak sendiri? Wanginya enak banget."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Resep mbah aku. Tapi awalnya hancur, lho."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Hancur gimana? Ini kelihatannya bagus kok."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Itu percobaan ketiga. Jariku aja sampai berdarah."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Kasihan... Sini, coba aku lihat jarinya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Udah nggak apa-apa. Cobain dulu, aku deg-degan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Hmm... Aduh, pedas! Ini sambal setan ya?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Maaf! Kepedasan ya? Bentar, aku ambilin minum!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Tapi enak kok. Asinnya tepat, aku suka."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Beneran? Aku belum pernah masak buat orang lain."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Berarti aku yang pertama? Aku habisin semua!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_04",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dimas, aku boleh tanya sesuatu nggak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Boleh dong. Asal jangan soal mantan ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bukan. Kenapa tiap pagi kamu kirim pesan ke aku?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Lho, kamu keganggu? Kalau gitu aku pamit deh."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan gitu! Aku cuma penasaran niat kamu apa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Awalnya iseng. Biasanya aku malas balas pesan orang."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Terus kenapa pesanku dibalas dalam satu menit?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Sial, ketahuan. Aku emang nungguin pesan kamu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Jadi tiap pagi kamu nunggu aku bangun?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Iya. Pagi tanpa kabar kamu rasanya kayak belum minum obat."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Aduh... Sekarang aku yang nggak bisa balas apa-apa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak usah dibalas. Besok pagi aku kirim lagi."
+    ]
+   ]
+  }
+ }
+}

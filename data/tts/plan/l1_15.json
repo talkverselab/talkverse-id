@@ -1,0 +1,72 @@
+{
+ "ep": "l1_15",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, besok malam ketemu di mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Di kafe dekat stasiun, lantai tiga."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Yang di atas toko buku itu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Iya. Kopinya paling enak sedunia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan bohong, kamu pernah ke sana?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Belum sih, cuma lihat fotonya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Kalau kopinya nggak enak, gimana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Nggak penting. Yang penting ada kamu."
+    ]
+   ]
+  }
+ }
+}

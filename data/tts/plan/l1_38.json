@@ -1,0 +1,72 @@
+{
+ "ep": "l1_38",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Dimas, hari ini aku sial banget."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Kenapa? Sini, cerita sama aku."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Busku lewat, terus aku telat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Aduh. Terus bosmu marah?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Dua kali! Aku nggak bisa jawab."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tenang, hariku lebih parah, kok."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Masa? Emang kamu kenapa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Celanaku robek, belum ganti sampai sekarang."
+    ]
+   ]
+  }
+ }
+}

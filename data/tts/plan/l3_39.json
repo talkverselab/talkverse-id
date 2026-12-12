@@ -1,0 +1,136 @@
+{
+ "ep": "l3_39",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat sore, Bu, leher saya kaku dan kepala pusing."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sudah berapa hari begitu, Kak?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Dua hari, Bu, meski sudah tidur tetap pegal."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tidurnya jam berapa biasanya, Kak?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Jam tiga pagi, Bu, saya nonton drama sambil tiduran."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Nah, itu dia penyebabnya, bukan penyakit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Tapi ada obatnya, kan, Bu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Ada koyo sama obat pegal, batasnya tiga hari saja."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Boleh digabung sama vitamin, Bu?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Boleh, tapi obat utamanya tidur sebelum jam sebelas."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, susah, Bu, dramanya lagi seru-serunya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Yang ceritanya dokter jatuh cinta sama tetangganya itu?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, Ibu nonton juga?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Makanya leher saya juga pakai koyo, nih."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau begitu koyonya dua bungkus, Bu, satu buat Ibu."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan kasih bocoran episode terakhir, ya."
+    ]
+   ]
+  }
+ }
+}

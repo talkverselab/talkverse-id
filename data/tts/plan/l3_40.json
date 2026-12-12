@@ -1,0 +1,136 @@
+{
+ "ep": "l3_40",
+ "cast": {
+  "B": "busri"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, {name}, baru pulang jam segini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, Bu Sri! Maaf, Bu, saya pelan-pelan naik tangga."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Sudah jam satu pagi, dari mana saja kamu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Lembur, Bu, terus ketinggalan bus terakhir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa nggak kasih kabar? Ibu kan khawatir."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Baterai saya habis, Bu, saya juga sebal sendiri."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Ya sudah, yang penting kamu selamat sampai rumah."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tapi Ibu sendiri kok belum tidur?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ibu… habis nonton sinetron, yang suaminya selingkuh itu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Terus yang di tangan Ibu itu martabak manis, ya?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Ssst, jangan keras-keras, dokter melarang Ibu makan manis."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Wah, jadi kita sama-sama ketahuan, nih."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Begini saja, kita damai, kamu nggak lihat apa-apa."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Damai ada syaratnya, Bu, saya lapar banget."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Pintar kamu. Ambil dua potong, lalu tidur."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Tiga, Bu, biar damainya awet."
+    ]
+   ]
+  }
+ }
+}

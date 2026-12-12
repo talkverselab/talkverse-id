@@ -1,0 +1,128 @@
+{
+ "ep": "l3_03",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, Nadia? Kok kamu ada di sini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, {name}! Aduh, jangan lihat kakiku dulu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Kenapa? Lho, hak sepatumu patah?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Iya, baru sampai mal langsung patah. Kesal banget aku."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sabar, sabar. Emang kamu mau ke mana, rapi banget?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Hari ini aku ada lamaran, satu jam lagi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Hah, lamaran? Kamu mau nikah? Kok nggak cerita-cerita?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Bukan dilamar orang, {name}. Aku melamar kerja di lantai tiga."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, kerja. Aku sudah deg-degan duluan tadi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Kok kamu yang deg-degan? Hayo, kenapa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Nggak, nggak apa-apa. Yuk, kita cari sepatu dulu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Makasih, ya. Hari ini kacau banget, untung ketemu kamu."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenang, pakai sepatu baru pasti langsung mantap."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Kalau aku diterima, kamu aku traktir, ya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Oke, asal sepatunya jangan patah lagi."
+    ]
+   ]
+  }
+ }
+}

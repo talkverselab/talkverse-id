@@ -91,7 +91,7 @@ def seg_files(ep):
 def job(ep, name, voice, emo, text, out=None):
     """조각 하나의 PC 작업. `_vox` 편은 VoxCPM2(언어 칸 없음, 참고 음성 복제), 그 밖은 MOSS."""
     j = {'out': out or f'id/{ep}/{name}', 'text': text, 'reference': f'out/ref_id/{voice}_{emo}.wav'}
-    if not ep.endswith(VOX):
+    if not ep.endswith(VOX) and os.environ.get('TTS_ENGINE') != 'vox':   # TTS_ENGINE=vox = 전편을 2060 VoxCPM2 로(12-11 사용자 문법 창)
         j['language'] = LANG
     return j
 

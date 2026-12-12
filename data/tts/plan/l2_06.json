@@ -1,0 +1,104 @@
+{
+ "ep": "l2_06",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "{name}, kamu suka orang yang macam apa sih?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Hmm, yang penting sikapnya baik sama semua orang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Cuma itu? Gampang banget dong syaratnya."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Terus yang mau jemput aku waktu hujan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Oke, jemput waktu hujan. Aku catat ya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kok dicatat? Terus, yang nggak bau rokok."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Aman, aku nggak merokok. Apa lagi?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Yang mau bawain tasku kalau lagi berat."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Angkat tas, jemput, sikap baik. Kok mirip aku ya?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ih, pede banget! Mending kamu ngaca dulu deh."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Udah. Di kaca ada manusia yang lagi suka sama kamu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Raka... kamu barusan bilang apa?"
+    ]
+   ]
+  }
+ }
+}

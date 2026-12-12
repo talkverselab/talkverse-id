@@ -1,0 +1,72 @@
+{
+ "ep": "l1_36",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Nadia, besok ujian ya? Semangat!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Makasih. Aku gugup gila, nih."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Kamu kan pintar, tentu aja lulus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Kalo gagal lagi, aku malu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Lagi? Emang udah berapa kali?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Tiga kali, gara-gara tiang kecil."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu, ini ujian apa sih?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ujian SIM motor. Kamu nggak tau?"
+    ]
+   ]
+  }
+ }
+}

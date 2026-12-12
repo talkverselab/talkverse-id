@@ -1,0 +1,136 @@
+{
+ "ep": "l3_29",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat siang, Kak, lagi cari laptop yang kayak gimana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Buat kerja sama nonton aja, Mas, yang ringan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Ada dua pilihan, masing-masing punya kelebihan sendiri."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Bedanya apa, Mas? Harganya jauh banget."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Yang mahal lebih kencang, cocok buat edit video."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Saya nggak edit video sih, cuma tugas yang menggunung."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Kalau begitu yang murah aja, Kak, toh sama-sama awet."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Tumben ada penjual nyaranin yang murah."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Saya dulu pernah ketipu, Kak, jadi nggak tega."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Wah, jujur banget. Ya udah, saya ambil yang murah."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, tunggu dulu, Kak, jangan beli hari ini."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kenapa? Saya malah diusir, nih?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Bukan, Senin depan harganya turun satu juta."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Serius? Mas nggak dimarahin bos?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Asal Senin Kakak carinya saya, bonusnya tetap masuk."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Oke, sampai ketemu Senin, Mas Jujur."
+    ]
+   ]
+  }
+ }
+}

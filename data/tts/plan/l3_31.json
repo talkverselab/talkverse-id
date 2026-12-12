@@ -1,0 +1,136 @@
+{
+ "ep": "l3_31",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permisi, Mbak, saya mau tukar ukuran baju ini."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boleh, Kak, kekecilan atau kebesaran?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Kekecilan, Mbak, napas aja susah."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Ada struknya, Kak? Syaratnya harus ada struk."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Ada, ini. Saya keliling mal dari siang sampai senja cari tokonya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Sebentar, ya, Kak, saya cek dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Tadi satpam ngelihatin saya terus, kayak lihat maling."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, Kak, tapi baju ini bukan dari toko kami."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Masa sih? Warnanya sama persis, kok."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Di struknya tertulis nama toko sebelah, Kak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, pantas dari tadi saya nggak nemu modelnya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak apa-apa, Kak, sering kok yang salah masuk."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Mbak jangan tertawa, dong, saya malu banget."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Maaf, Kak. Tapi di sini modelnya mirip dan lebih murah."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Jangan bikin saya goyah, Mbak, yang ini saja sudah mahal."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Tukar di sebelah, belanja di sini."
+    ]
+   ]
+  }
+ }
+}

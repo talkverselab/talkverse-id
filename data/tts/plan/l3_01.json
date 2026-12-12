@@ -1,0 +1,120 @@
+{
+ "ep": "l3_01",
+ "cast": {
+  "B": "busri"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, Bu Sri. Wah, rapi banget, mau ke mana, Bu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, {name}. Mau ke pasar, Ibu kan sekarang dagang kue."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Oh ya? Saya kira Ibu mau ketemu presiden."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah, kamu bisa aja. Eh, kamu lihat mangga di kebun belakang?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Lihat, Bu. Sudah kuning semua, kelihatannya manis banget."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Nah, itu. Jangan disentuh dulu, ya. Ibu larang semua anak kos."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Siap, Bu. Saya nggak berani, kok. Mau dijual, ya?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Dijual? Di pasar mangga lagi murah, rugi dong."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Terus, mangganya buat apa, Bu?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Buat kamu. Kamu kan belum pernah coba mangga dari kebun sini."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, buat saya? Aduh, saya jadi nggak enak, Bu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Nggak apa-apa. Tapi nanti kamu yang panjat pohonnya, ya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Waduh, ternyata ada maunya juga, Bu."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Namanya juga ibu kos."
+    ]
+   ]
+  }
+ }
+}

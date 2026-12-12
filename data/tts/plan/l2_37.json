@@ -1,0 +1,104 @@
+{
+ "ep": "l2_37",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Jahat banget! Raja mau bercerai dari Ratu demi kekuasaan."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Padahal Ratu lagi hamil. Aku amat benci raja ini."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Tunggu aja, nanti Ratu balas dendam pelan-pelan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan bocorin! Bukankah kamu janji nggak cerita dulu?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Dikit doang. Nanti ada perintah mengubur mayat palsu, lho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Nadia! Sekarang aku udah tahu semua ceritanya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Maaf. Tapi jiwa Raja nggak tenang, tubuhnya makin lemah, lalu…"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Cukup! Aku nonton sendiri aja di kamar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Jangan marah dong. Aku menyesal, sumpah."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Menyesal? Kamu udah nonton ini duluan tanpa aku, kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Iya, tapi aku nonton lagi biar bisa bareng kamu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ya udah. Tapi mulutmu aku kunci."
+    ]
+   ]
+  }
+ }
+}

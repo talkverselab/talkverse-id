@@ -1,0 +1,72 @@
+{
+ "ep": "l1_16",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Nadia, maaf, aku telat sepuluh menit."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak masalah. Kamu udah di mana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Baru turun bus, lalu jalan kaki."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Oke, tunggu di depan kafe ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kamu belum sampai juga?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Belum. Aku baru mau mandi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hah? Tadi kamu tulis udah berangkat!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Maksudku, hatiku udah berangkat."
+    ]
+   ]
+  }
+ }
+}

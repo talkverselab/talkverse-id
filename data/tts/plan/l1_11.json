@@ -1,0 +1,72 @@
+{
+ "ep": "l1_11",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Nadia, katanya kamu lagi sakit?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Iya, demamku naik dari semalam."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Udah minum obat? Istirahat ya."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Udah, tapi tugasku masih banyak."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Tugas nanti aja, biar cepat sembuh."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Aku senang kamu ingat aku."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Iya dong. Eh, kok masih online?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ketahuan deh. Iya, aku tidur."
+    ]
+   ]
+  }
+ }
+}

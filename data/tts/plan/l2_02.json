@@ -1,0 +1,104 @@
+{
+ "ep": "l2_02",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "{name}, aku ganggu nggak? Lagi sibuk ya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Nggak ganggu kok. Ada apa, Raka?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Sabtu ini kamu bebas nggak? Ngopi yuk."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Bebas sih. Tapi kafenya jangan yang mahal ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Tenang, aku tahu tempat rahasia, kopinya enak banget."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Tempat rahasia? Kok tiba-tiba ngajak aku sih?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Soalnya senyum baristanya mirip kamu, aku jadi ingat terus."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hah? Jadi kamu sering ke sana demi barista itu?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan gitu! Aku cuma pengin lihat senyum yang asli."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Ya udah, aku ikut. Kirim alamatnya ke nomorku ya."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Siap! Oh iya, baristanya bapak-bapak berkumis, lho."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jadi senyumku mirip bapak-bapak berkumis?"
+    ]
+   ]
+  }
+ }
+}

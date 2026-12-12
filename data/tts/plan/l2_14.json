@@ -1,0 +1,104 @@
+{
+ "ep": "l2_14",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Udah dua jam kita ngobrol, kamu nggak ngantuk?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Belum. Cerita lagi dong, waktu kamu kecil gimana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Badanku kecil, tapi jago manjat pohon, lho."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Pernah jatuh nggak?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pernah. Suatu hari aku jatuh, lukanya masih ada."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Aduh, kasihan. Aku dulu malah jago kabur dari les."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Dasar nakal! Terus ketahuan nggak?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ketahuan. Aku sembunyi di restoran paman, eh ketiduran."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Lumayan lucu juga ya, kamu waktu kecil."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Kalau dulu kita satu sekolah, kira-kira gimana ya?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Pasti aku yang tanggung jawab jagain kamu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Sekarang juga boleh kok... eh, lupain aja!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "ep": "l3_23",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, nomor satu kamu jawab apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Bumi mengelilingi matahari, jawabannya B, kan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Sama! Kalau nomor lima, yang soal tekanan udara?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku pilih C, kamu juga?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "C juga! Wah, kita kompak banget hari ini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Berarti misi lulus bareng kita berhasil, dong."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Sini, aku peluk dulu, teman seperjuanganku!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Eh, jangan senang dulu, syarat lulusnya berapa sih?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Minimal tujuh puluh, aman lah kita."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Terus esai di halaman belakang kamu tulis apa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Halaman belakang? Memangnya ada halaman belakang?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Ada, nilainya tiga puluh persen, Dimas."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "sad",
+     "Ya ampun, pantas aku selesai paling cepat."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Pelukannya aku kembalikan, ya, buat menghibur."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "sad",
+     "Peluk yang lama, aku butuh."
+    ]
+   ]
+  }
+ }
+}

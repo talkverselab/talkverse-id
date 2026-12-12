@@ -1,0 +1,104 @@
+{
+ "ep": "l2_13",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, sini! Teman-teman kampungku udah nunggu dari tadi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, aku gugup. Mereka banyak banget, lho."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Santai aja. Mereka cuma penasaran sama kamu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Emang kamu cerita apa aja ke mereka?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Cuma bilang kamu tinggi, baik, terus lucu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Tuh buktinya, pandangan mereka ke aku semua."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Biarin. Kalau mereka usil, aku lindungi kamu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Tadi temanmu tanya, di antara kita ada apa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Terus? Kamu jawab apa ke dia?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Aku bilang teman. Benar kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Itu hak kamu sih... tapi aku agak kecewa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Kecewa? Ayu, maksudnya apa, jelasin dong!"
+    ]
+   ]
+  }
+ }
+}

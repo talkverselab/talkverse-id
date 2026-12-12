@@ -1,0 +1,136 @@
+{
+ "ep": "l3_38",
+ "cast": {
+  "B": "darto"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Pak Darto, maaf mengganggu, air di kamar saya mati."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, sejak kapan, {name}?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Sejak pagi, Pak, mungkin sudah takdir saya nggak mandi hari ini."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kamar lain lancar, tampaknya cuma kamar kamu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Apa pipanya bocor, ya, Pak?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Sebentar, saya ambil kunci pipa, alat saya lengkap kok."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Maaf, ya, Pak, jadi merepotkan pagi-pagi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak apa-apa, memang sudah tugas saya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Gimana, Pak, rusaknya parah?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Hmm, keran utamanya tertutup rapat. Siapa yang tutup?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Oh… semalam saya putar, saya kira itu yang bikin berisik."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Yang berisik itu pompa, bukan keran, {name}."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, saya malu banget, Pak."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Dibanding penghuni dulu yang bakar panci, ini mah kecil."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Kalau begitu saya masih penghuni teladan, ya, Pak?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Teladan, asal jangan sentuh keran itu lagi."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "ep": "l3_22",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Nadia, kamu udah sampai bab berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Baru bab dua, soal ciri-ciri makhluk hidup."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, masih ada enam bab lagi, lho."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenang, aku rela begadang sampai pagi kok."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Lima menit lalu kamu pura-pura baca sambil merem."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan asal menuduh, itu namanya menghafal dalam hati."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ya udah, coba sebutin ciri makhluk hidup."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Bernapas, makan, terus… butuh kopi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Itu sih ciri-ciri kamu, bukan makhluk hidup."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Eh, tunggu, aku cek jadwal ujian dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa? Ruangannya pindah ke gedung baru?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Bukan, besok ternyata ujian sejarah, bukan biologi."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Serius? Jadi dari tadi kita belajar apa?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Anggap aja pemanasan, sekarang buka buku sejarah."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "annoyed",
+     "Kopinya dua gelas, ya, sekarang juga."
+    ]
+   ]
+  }
+ }
+}

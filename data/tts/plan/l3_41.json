@@ -1,0 +1,136 @@
+{
+ "ep": "l3_41",
+ "cast": {
+  "B": "darto"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Malam begini enaknya cerita seram. Mau dengar cerita dari kampung saya?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Mau, Pak! Tapi jangan terlalu seram ya, saya penakut."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Dulu di kampung ada dukun tua, namanya Mbah Karto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Dukun? Beliau bisa menyembuhkan orang sakit, Pak?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Katanya begitu. Pakde saya pernah diobati beliau waktu menderita demam lama."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Terus sembuh? Atau cuma kabar yang disebar orang kampung?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Sembuh. Tapi Emak saya bilang, itu karena Pakde rajin minum jamu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Emak Bapak pintar. Terus cerita seramnya di mana?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Kata orang, ada jin penunggu pohon beringin di tanah warisan keluarga kami."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Aduh. Wujudnya seperti apa? Bapak pernah lihat arwah atau jin itu?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Pernah dengar suaranya. Hai, engkau anak kecil, pulanglah sebelum magrib!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Seram banget! Terus Bapak lari pulang?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Lari kencang. Sampai rumah saya teriak, Kek, Nek, ada jin di pohon!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Terus kakek dan nenek Bapak bilang apa?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Nenek ketawa. Ternyata Kakek mengikat kain putih di pohon, lalu sembunyi."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jadi jinnya kakek Bapak sendiri!"
+    ]
+   ]
+  }
+ }
+}

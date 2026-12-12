@@ -1,0 +1,72 @@
+{
+ "ep": "l1_43",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "Grup keluargaku ramai banget pagi ini."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa? Papa kamu kirim foto lagi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Bukan. Om aku beli mobil baru!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, sungguh? Abang kamu pasti mau pinjam."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Iya! Aku juga tulis, ajak aku, Bang!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Terus Papa jawab apa di grup?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Tuhan memberi rezeki, Nak, bukan mobil gratis."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Yah, berarti kita jalan kaki lagi!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_01",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hai {name}, salam kenal ya!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Halo Ayu, senang kenalan sama Ayu juga."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Bahasa Indonesianya sudah oke banget, ya!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Makasih, cuma saya masih kurang ngerti banyak hal."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak apa-apa, belajarnya pelan-pelan aja ya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Eh iya, Ayu itu maksudnya cantik, ya?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Kok bisa langsung tahu? Saya jadi makin malu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ternyata isi kamusnya benar ya."
+    ]
+   ]
+  }
+ }
+}

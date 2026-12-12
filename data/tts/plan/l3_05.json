@@ -1,0 +1,136 @@
+{
+ "ep": "l3_05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permisi, Kak. Kursi ini kosong?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Kosong, silakan duduk. Baru sampai di Jogja, ya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Iya, baru tadi pagi. Kakak sudah lama di sini?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Rencananya dua hari, eh, sekarang sudah dua minggu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kok bisa selama itu, Kak?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Saya terjebak. Gudeg di sini juara, orangnya juga ramah-ramah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Wah, saya jadi takut ikut terjebak juga."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Hati-hati, ya. Besok saya baru lanjut jalan ke timur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ke timur? Sampai mana, Kak?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Naik bus pagi ke Malang, lanjut terus hingga Banyuwangi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, saya juga naik bus pagi ke Malang besok."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Serius? Berarti kita satu bus, dong."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Kayaknya iya. Eh, Kakak lagi mencatat apa dari tadi?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Nama orang yang ingin saya temui lagi. Namamu siapa?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shy",
+     "Saya {name}. Wah, saya langsung masuk catatan, nih?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Masuk, dong. Nomor satu hari ini."
+    ]
+   ]
+  }
+ }
+}

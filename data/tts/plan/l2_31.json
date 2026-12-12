@@ -1,0 +1,104 @@
+{
+ "ep": "l2_31",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Tiap hari raya, semua saudaraku kumpul di rumah Eyang."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Ramai banget! Yang duduk di kursi itu kakek kamu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Iya, itu Kakek. Cucunya dua puluh orang, lho."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Dua puluh? Terus yang pakai baju hijau siapa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Itu Bibi Rina, adik Mami yang lahir di Solo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Kamu panggil ibumu Mami? Kukira Mak atau Ibu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Mami sama Papi. Kalau Mak Ijah itu yang masak opor."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Terus anak kecil yang dari tadi lihat aku?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Itu putri bungsu Bibi. Sini, Dik, kenalan dulu!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Halo, Dik. Aku {name}, sahabatnya Kak Ayu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Sahabat? Tadi Eyang tanya, itu calon cucu baru ya?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, terus kamu jawab apa?"
+    ]
+   ]
+  }
+ }
+}

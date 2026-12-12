@@ -1,0 +1,136 @@
+{
+ "ep": "l3_17",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Tanggal merah minggu depan kita ke pantai aja, yuk."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Pantai lagi? Gunung, dong. Udaranya sejuk, pemandangannya keren."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Gunung capek, Raka. Di pantai tinggal duduk, minum kelapa muda."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Di pantai panas, pasirnya masuk ke mana-mana."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sejarah membuktikan, terakhir naik gunung kamu panik lihat kabut."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Itu bukan panik, itu waspada. Jangan emosi, dong."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Siapa yang emosi? Aku cuma bicara fakta."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oke, jujur aja. Kenapa kamu segitunya nggak mau ke gunung?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Sebenarnya, aku takut ketinggian."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, serius? Kok baru bilang sekarang?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Malu. Sekarang giliran kamu, kenapa anti banget sama pantai?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aku nggak bisa berenang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Ya ampun. Jadi dari tadi kita ribut gara-gara sama-sama takut?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Kayaknya iya. Ya sudah, kita cari danau aja."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Danau? Ada airnya, dan biasanya di gunung, Raka."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "flustered",
+     "Waduh. Di rumah aja, deh."
+    ]
+   ]
+  }
+ }
+}

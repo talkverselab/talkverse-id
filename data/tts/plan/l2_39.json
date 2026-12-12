@@ -1,0 +1,104 @@
+{
+ "ep": "l2_39",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Ini Abah, pamanku. Cium tangan dulu ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Selamat sore, Abah. Terus yang itu Teteh atau Mbok?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Teteh Maria, kakak sepupuku. Mbok itu panggilan Jawa, bukan Sunda."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, salah lagi. Kalau suaminya, aku panggil Bung?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan Bung, itu zaman dulu! Panggil aja Kang Asep."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kang Asep. Terus mengapa adikmu dipanggil Neng?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Mengapa? Kamu kayak buku pelajaran. Neng itu buat anak perempuan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Oke. Yang pakai jas putih itu Nona siapa?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Itu bukan Nona, itu dokter. Panggil Dok aja."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Susah banget, cing! Eh, cing itu boleh kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, tapi itu gaul banget. Belajar di dunia maya ya?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Iya. Biar keluargamu cepat suka sama aku."
+    ]
+   ]
+  }
+ }
+}

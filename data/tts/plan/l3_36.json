@@ -1,0 +1,128 @@
+{
+ "ep": "l3_36",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Selamat malam, Kak, mau pesan apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Nasi goreng satu, Mbak, yang paling pedas, ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Yakin, Kak? Pedasnya ada level satu sampai lima."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Level lima dong, saya kan jago makan pedas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Level satu di sini aja pakai sepuluh cabai rawit, Kak."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Sepuluh? Terus level lima berapa cabainya?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Lima puluh, Kak, itu masakan andalan warung ini."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Eh… kalau begitu level tiga aja deh."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Kemarin ada yang pesan level tiga, perutnya ribut sampai pagi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Level satu, Mbak, saya nggak mau gaya-gayaan lagi."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Sip, Kak. Minumnya es teh pakai es batu banyak?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Iya, es batunya yang banyak, buat jaga-jaga."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau habis, foto Kakak layak dipajang di dinding juara."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Level satu aja bisa masuk dinding juara?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Bisa, Kak, sampai sekarang dindingnya masih kosong."
+    ]
+   ]
+  }
+ }
+}

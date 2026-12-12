@@ -1,0 +1,136 @@
+{
+ "ep": "l3_28",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permisi, Pak, apa di sini masih ada lowongan kerja?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ada, buat paruh waktu. Kamu pernah kerja di kafe?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Belum, Pak, tapi saya rajin dan cepat belajar."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Kerjanya nggak cuma bikin kopi, toilet juga harus dibersihkan."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Nggak apa-apa, Pak, saya nggak pilih-pilih kerjaan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kalau lagi sepi, anak baru biasanya cepat bosan, lho."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Saya bisa sambil menghafal menu, Pak."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Hmm, sebenarnya saya masih agak ragu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Kasih saya coba seminggu dulu, Pak."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Sebentar, kamu lihat burung beo di pojok itu?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Iya, Pak, dari tadi dia diam aja lihat saya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Biasanya dia teriak ke semua orang asing."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Wah, berarti saya lulus wawancara sama burungnya?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Betul, dia bos yang sebenarnya di sini."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Jadi saya mulai kapan, Pak?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Besok pagi, jangan lupa bawa kacang buat bos."
+    ]
+   ]
+  }
+ }
+}

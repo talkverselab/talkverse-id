@@ -1,0 +1,104 @@
+{
+ "ep": "l2_19",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Nadia, aku... minta izin ngomong sesuatu, boleh?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Kok pakai izin segala? Ngomong aja."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Jadi, udah seminggu ini aku pusing terus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Pusing? Kamu sakit? Udah minum obat?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Bukan sakit. Pusingnya gara-gara mikirin satu orang."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Oh... Siapa orangnya? Aku kenal nggak?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Kenal banget. Aku suka... kamus. Eh, bukan kamus!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Kamus? Kamu mau pinjam kamus aku?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan! Aduh, sejuta kali latihan, tetap salah."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Pelan-pelan aja. Mau aku rekam biar nggak lupa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Jangan direkam! Aku suka kamu, Nadia. Kamu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Syukurlah... Aku kira tanda-tandanya cuma perasaanku aja."
+    ]
+   ]
+  }
+ }
+}

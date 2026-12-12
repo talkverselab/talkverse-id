@@ -1,0 +1,104 @@
+{
+ "ep": "l2_20",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "{name}, aku mau tanya, tapi jangan ketawa ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Tanya apa? Kok serius banget sih?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Kita ini sebenarnya apa sih? Teman doang?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Lho, kok tiba-tiba? Kamu lagi bercanda ya?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Nggak bercanda. Aku sampai nggak lapar mikirin ini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Kenapa nggak tanya langsung waktu ketemu kemarin?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Di hadapan kamu, aku nggak berani. Makanya lewat chat."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Terus, kalau jawabannya jelek gimana?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Nggak peduli. Yang penting aku udah tanya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Hmm... menurutku, kita udah lebih dari teman."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Sepakat! Berarti urusan ini beres ya, pacarku?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Cepat banget! Jangan-jangan besok kamu ngajak kawin."
+    ]
+   ]
+  }
+ }
+}

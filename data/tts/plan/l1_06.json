@@ -1,0 +1,72 @@
+{
+ "ep": "l1_06",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Raka, maaf ya, baru balas sekarang."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Wah, akhirnya! Tiga hari kamu diam."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Maaf, kemarin-kemarin aku nggak ada waktu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Serius? Aku kira kamu marah."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Nggak kok! Kamu nungguin aku?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Nggak juga sih, cuma berharap sedikit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Sedikit itu seberapa banyak?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Cek chat tiap lima menit."
+    ]
+   ]
+  }
+ }
+}

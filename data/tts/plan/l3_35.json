@@ -1,0 +1,136 @@
+{
+ "ep": "l3_35",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, makan siang di mana kita hari ini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Terserah kamu aja, aku ikut."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Jangan terserah dong, kemarin juga kamu bilang gitu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Ya udah, bakso di ujung jalan gimana?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Jam segini pasti ramai banget, antrenya panjang."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Kalau restoran sushi yang baru buka?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Belum gajian, dompetku lagi tipis."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Nasi padang? Murah, cepat, kenyang."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kemarin udah, masa nasi padang lagi?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Aku sampai bikin daftar, lho, semuanya kamu tolak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Habisnya aku bingung, semuanya pengin."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Oke, sekarang aku culik kamu ke tempat pilihanku."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, asal bukan mi instan di pantry."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, lihat jam deh, istirahatnya tinggal sepuluh menit."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "Ya ampun, jadi kita makan apa?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mi instan di pantry, ayo cepat."
+    ]
+   ]
+  }
+ }
+}

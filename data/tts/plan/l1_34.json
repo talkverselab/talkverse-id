@@ -1,0 +1,72 @@
+{
+ "ep": "l1_34",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, di Jakarta enaknya makan apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Banyak! Nasi uduk, ketoprak, soto Betawi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Maksudnya, yang paling kamu suka?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Nasi uduk. Aku makan tiap pagi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Tiap pagi? Nggak bosan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Nggak. Lihat fotonya aja udah lapar mata."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Coba kirim fotonya ke aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Lima menit ya, aku beli dulu."
+    ]
+   ]
+  }
+ }
+}

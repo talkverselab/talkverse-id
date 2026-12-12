@@ -1,0 +1,72 @@
+{
+ "ep": "l1_39",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Raka, apa kabar? Udah lama banget!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Baik! Kemarin aku baru mau tanya kabarmu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Serius? Di situ lagi sibuk?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Lumayan. Kamu masih belajar bahasa Indonesia?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Masih dong, tiap hari malah."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Pantas makin lancar. Gurunya siapa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Banyak. Tapi yang pertama kan kamu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, aku jadi mau traktir minum."
+    ]
+   ]
+  }
+ }
+}

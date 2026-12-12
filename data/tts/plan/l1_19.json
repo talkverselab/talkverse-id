@@ -1,0 +1,72 @@
+{
+ "ep": "l1_19",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, nanti malam bisa video call?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Bisa. Jam berapa enaknya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Jam delapan, aku baru pulang kantor."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Oke. Aku siap-siap dulu ya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Nggak usah dandan, santai aja."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Siapa yang dandan? Aku beresin kamar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Bagus, soalnya aku telepon sekarang."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Jangan! Kamarku masih berantakan!"
+    ]
+   ]
+  }
+ }
+}

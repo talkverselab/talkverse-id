@@ -1,0 +1,104 @@
+{
+ "ep": "l2_03",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Nadia, udah jam satu, kamu belum tidur?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Belum. Gara-gara kamu, aku jadi nggak ngantuk."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kok gara-gara aku? Aku cuman cerita soal tukang nasi goreng."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Justru itu, ceritamu seru banget, aku jadi lapar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Ya udah, tidur yuk. Nanti dimarahi bunda kamu, lho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bunda udah tidur. Bahkan suara motor di luar udah nggak ada."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tuh kan, semua udah tidur, tinggal kita berdua."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Makanya jangan kabur dulu, temani aku lima menit lagi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lima menit kamu tadi udah jadi dua jam."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Habisnya kalau ngobrol sama kamu, waktu cepat banget."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Oke, lima menit lagi. Habis itu beneran tidur ya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Iya... tapi kamu jangan pamit duluan ya."
+    ]
+   ]
+  }
+ }
+}

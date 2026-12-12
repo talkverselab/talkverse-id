@@ -1,0 +1,104 @@
+{
+ "ep": "l2_32",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dari sini kita belok kanan, kemudian lewat hutan kecil."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Desa kamu jauh juga ya. Di sana ada hotel?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Hotel? Nggak ada. Kamu tidur di rumah nenekku."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Waduh. Tapi alamnya indah banget, kayak di pulau lain."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Tanahnya subur. Ketika kecil, aku main di sawah itu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Lihat, ada burung putih terbang di atas sawah!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Itu burung kuntul. Kawan-kawanku dulu suka kejar mereka."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Eh, kenapa banyak orang berdiri di depan gapura?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Itu warga desa. Mereka mau lihat kamu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Lihat aku? Emangnya kamu bilang apa ke mereka?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Cuma ke Ibu. Tapi kabarnya segera sampai ke seluruh desa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kabar apa, Dimas? Jawab dulu!"
+    ]
+   ]
+  }
+ }
+}

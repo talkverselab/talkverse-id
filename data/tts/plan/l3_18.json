@@ -1,0 +1,136 @@
+{
+ "ep": "l3_18",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, Nadia? Sejak kapan kamu jadi anggota di sini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sudah tiga bulan, dong. Jangan kaget begitu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Tiga bulan? Kok aku nggak pernah lihat kamu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Ya, soalnya aku baru datang dua kali."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dua kali dalam tiga bulan? Percuma bayar mahal-mahal, dong."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Makanya sekarang aku serius. Bulan depan aku mau ke pantai."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Oh, pantas. Mau kelihatan kayak artis, ya?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Iya, dong. Fotonya harus bagus dari semua sisi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Ya sudah, ayo mulai. Lari sepuluh menit dulu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Bentar, aku foto di depan kaca dulu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nadia, kamu belum keringetan sama sekali."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Justru itu. Kalau sudah keringetan, bajuku kotor, fotonya jelek."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Jadi kamu ke sini buat olahraga atau buat foto?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Dua-duanya. Tapi fotonya dulu, olahraganya menyusul."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Menyusul kapan? Tiga bulan lagi?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Sst, senyum. Kamu ikut masuk foto, nih."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_30",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, jadi kita ketemu tanggal berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku bisa akhir bulan depan. Kamu cocok nggak?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Cocok! Hampir aja aku ada tugas ke luar kota."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Kalau repot, diundur juga nggak apa-apa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Jangan! Aku sengaja kerja keras biar dapat cuti seminggu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Seminggu? Emang kita mau ngapain aja?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Banyak. Aku udah tulis di buku catatan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sampai ditulis? Coba bacain satu aja."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Nomor satu, peluk kamu pelan-pelan di bandara."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh... Terus nomor dua apa?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Foto bareng. Kameranya udah aku beli kemarin."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Sisanya rahasia aja, biar aku kaget nanti."
+    ]
+   ]
+  }
+ }
+}

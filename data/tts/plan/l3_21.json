@@ -1,0 +1,128 @@
+{
+ "ep": "l3_21",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Raka, pelan-pelan dong, ini bukan sirkuit balap!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenang aja, aku jamin kita sampai dengan selamat."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kamu nyetir kayak lagi dikejar api, tahu nggak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ini namanya gesit, bukan ngebut."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Aku jadi curiga, kamu beneran punya SIM nggak sih?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Punya dong, baru jadi minggu lalu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Minggu lalu? Pantas gantungan di spion itu muter terus dari tadi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Sebenarnya aku buru-buru karena tokonya tutup jam lima."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Toko apa sampai harus ngebut begini?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Toko perhiasan, aku mau ambil cincin buat Sinta."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Tunggu, kamu mau melamar dia malam ini?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Iya, makanya jangan bilang siapa-siapa dulu, ya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Selamat, ya! Tapi calon pengantin harus sampai hidup-hidup."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Oke, oke, demi Sinta aku pelan-pelan."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Nah, gitu dong, Pak Sopir."
+    ]
+   ]
+  }
+ }
+}

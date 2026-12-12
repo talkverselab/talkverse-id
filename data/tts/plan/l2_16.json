@@ -1,0 +1,104 @@
+{
+ "ep": "l2_16",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Udah siap? Helmnya aku cek dulu ya."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Jujur, aku belum pernah naik motor. Takut jatuh."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Gampang kok. Duduk aja, terus pegangan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Pegangan di mana? Di belakang sini?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Di pinggang aku aja, biar aman."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, malu... Jangan ngebut, jangan lawan arah ya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tenang, ini motor, bukan pesawat. Untung jalannya sepi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, anginnya dingin banget di belakang sini!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Makanya pegangan yang erat, biar hangat."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Itu alasan kamu aja kan?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Ketahuan ya? Tapi jantungku deg-degannya parah, lho."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Kerasa kok... dari belakang sini."
+    ]
+   ]
+  }
+ }
+}

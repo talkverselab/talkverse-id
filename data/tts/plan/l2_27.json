@@ -1,0 +1,104 @@
+{
+ "ep": "l2_27",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Besok pesawatnya berangkat jam berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Dini hari. Sekitar jam empat aku harus ke bandara."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Pagi banget. Aku antar ya, jangan ditolak."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Nggak usah, kamu kan ada acara di rumah oma besok."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Acara bisa ditunda. Kota ini bakal sepi tanpa kamu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Nadia... Jangan gitu, nanti aku berat perginya."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Oh iya, aku mau titip sesuatu buat kamu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Titip apa? Koperku udah penuh, lho."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Kecil kok. Surat. Bukanya nanti di pesawat ya."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau aku buka sekarang, gimana?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Stop! Nanti aku nangis di depan kamu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Moga-moga isinya nyuruh aku cepat balik."
+    ]
+   ]
+  }
+ }
+}

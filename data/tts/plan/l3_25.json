@@ -1,0 +1,136 @@
+{
+ "ep": "l3_25",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, pulang kerja minum dulu, yuk!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, aku nggak kuat minum, segelas aja udah mabuk."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mabuk apaan, kita minum es cendol di depan kantor."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Oh, es cendol! Bilang dong dari tadi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Makanya jangan mikir yang aneh-aneh dulu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Tapi laporanku belum selesai, kamu duluan aja."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak seru sendirian, aku tunggu di parkiran sepeda."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Lima belas menit lagi aku susul, janji."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Oke, nanti kubonceng, sepedaku kuat kok."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Di sana ada makanan nggak? Perutku kosong dari siang."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada gorengan hangat, pas banget buat perut lapar."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Tumben kamu ngajak, biasanya langsung pulang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Hari ini kan genap sebulan kamu kerja di sini."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Kamu ingat? Aku sendiri aja lupa."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Ingat dong, makanya hari ini aku yang traktir."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "excited",
+     "Kalau gitu aku pesan dua gelas!"
+    ]
+   ]
+  }
+ }
+}

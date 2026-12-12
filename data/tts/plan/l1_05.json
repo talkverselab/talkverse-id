@@ -1,0 +1,72 @@
+{
+ "ep": "l1_05",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Itu kucing Kakak yang ada di foto profil?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul, namanya Mochi. Lucu, kan?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Lucu banget! Kok bisa di atas kepala?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dia nggak mau turun-turun dari sana."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Terus, kapan dia mau turunnya?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Kalau sudah dikasih makan, baru turun."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Sekarang kucingnya lagi di mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Masih di atas kepala saya, nih."
+    ]
+   ]
+  }
+ }
+}

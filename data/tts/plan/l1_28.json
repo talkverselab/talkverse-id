@@ -1,0 +1,72 @@
+{
+ "ep": "l1_28",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Selamat ulang tahun, Nadia!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Makasih! Tapi aku takut makin tua."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Tenang, kamu masih kelihatan muda."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Adikku bilang aku kayak tante-tante."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Jahat banget! Udah tiup lilin?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Udah. Kuenya adikku yang pilih."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tuh, adikmu baik juga, kan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lilinnya angka lima puluh, lho."
+    ]
+   ]
+  }
+ }
+}

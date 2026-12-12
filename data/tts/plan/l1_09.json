@@ -1,0 +1,72 @@
+{
+ "ep": "l1_09",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Dimas, udah pulang kerja belum?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Baru di kereta. Capek banget hari ini."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Kenapa? Tadi siang sibuk ya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Iya, makan siang aja nggak sempat."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Kamu butuh makan enak, tuh."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Makanya tadi aku beli martabak dua."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Loh, dua? Buat siapa satunya?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Buat aku juga. Sebentar lagi habis."
+    ]
+   ]
+  }
+ }
+}

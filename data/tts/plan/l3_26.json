@@ -1,0 +1,136 @@
+{
+ "ep": "l3_26",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, Sabtu malam kamu ada acara nggak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Kosong sih, emangnya ada apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Aku baru pindah, mau bikin syukuran kecil-kecilan."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Wah, selamat, ya! Aku bawa apa, nih?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Nggak usah repot-repot, bawa diri aja cukup."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Mana bisa, minimal aku bawa kembang buat ruang tamu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Makanannya resep ciptaanku sendiri, jangan kaget, ya."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Aduh, kamu kan musuhan sama dapur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Sekarang udah baikan kok, tenang aja."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Acaranya bubar jam berapa? Aku nggak bisa pulang malam."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Jam sembilan juga udah selesai kok."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Oke, terus alamatnya di mana?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Dari minimarket lurus aja, rumah pagar hijau nomor tujuh."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Pagar hijau nomor tujuh? Itu persis sebelah rumahku!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Jadi kita tetanggaan sekarang?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Iya, kembangnya tinggal kuoper lewat pagar."
+    ]
+   ]
+  }
+ }
+}

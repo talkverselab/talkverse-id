@@ -1,0 +1,72 @@
+{
+ "ep": "l1_03",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Nadia sekarang tinggal di mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Di Jakarta. Lagi di jalan nih."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sekarang di sana jam berapa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Jam tujuh malam, ini baru balik kantor."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Pulang sendirian? Hati-hati ya."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Iya, makasih ya. Eh, tunggu sebentar!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ya ampun, saya kelewatan halte!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Yuk, turun dulu aja, baru nanti chat lagi."
+    ]
+   ]
+  }
+ }
+}

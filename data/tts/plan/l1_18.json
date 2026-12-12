@@ -1,0 +1,72 @@
+{
+ "ep": "l1_18",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Ayu, maaf, hari ini aku nggak bisa."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kenapa? Kita kan udah janji."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Tiba-tiba ada kerjaan. Ketemu besok aja ya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Hmm, aneh. Kok aku malah lega?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Lega? Kamu nggak mau ketemu aku?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan gitu! Aku baru bangun tidur."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ya ampun. Besok jangan telat, dong."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Siap! Besok aku yang bayar."
+    ]
+   ]
+  }
+ }
+}

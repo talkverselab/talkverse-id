@@ -1,0 +1,104 @@
+{
+ "ep": "l2_05",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}, kok fotoku cuma dibaca doang?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Maaf, aku bingung mau balas apa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Bingung kenapa? Fotonya jelek ya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Bukan! Aku udah ngetik tujuh kali, terus kuhapus lagi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Tujuh kali? Emang pesannya panjang banget ya?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Entah ya... Awalnya cuma mau bilang lucu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Lucu doang? Padahal rambutku udah kuatur lama, lho."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Terus aku ngetik cantik, tapi takut kamu kaget."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan banyak alasan. Lapor yang jujur, sekarang!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Celaka... Oke. Kamu cantik banget, kayak bintang."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, gitu dong. Pesan ini aku simpan ya."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, jangan disimpan dong, aku malu!"
+    ]
+   ]
+  }
+ }
+}

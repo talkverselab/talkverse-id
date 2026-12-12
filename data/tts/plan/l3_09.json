@@ -1,0 +1,136 @@
+{
+ "ep": "l3_09",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Raka! Akhirnya muncul juga. Ke mana aja kamu tiga minggu ini?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Eh, {name}. Sori, sori. Situasinya agak rumit kemarin."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Rumit apanya? Chat nggak dibalas, media sosial juga sepi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "HP-ku jatuh ke got, mati total."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Ya ampun. Terus kenapa nggak langsung diservis?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Biaya servisnya mahal banget, aku harus nabung dulu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kan bisa pinjam HP orang, kasih kabar dikit."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Masalahnya, nomor yang aku hafal cuma satu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Nomor siapa? Nomor ibumu?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Bukan. Cuma nomor kamu, {name}."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kalau hafal, kenapa nggak telepon aku?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Walaupun hafal, aku malu. Takut kamu marah."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Ya jelas marah. Tapi lebih marah kalau kamu hilang begitu aja."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Iya, maaf. Lain kali aku lebih dewasa, deh."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Janji? Kalau hilang lagi, aku lapor polisi."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Lapor aja. Nomorku juga kamu nggak hafal, kan?"
+    ]
+   ]
+  }
+ }
+}

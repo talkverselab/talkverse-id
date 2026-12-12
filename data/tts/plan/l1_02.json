@@ -1,0 +1,72 @@
+{
+ "ep": "l1_02",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, apa alasan belajar bahasa Indonesia?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Soalnya saya suka sekali nasi goreng."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Itu saja tujuannya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Betul, mau coba pesan sendiri saat liburan nanti."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Belajarnya cepat sekali, sudah lancar begini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Enggak kok, saya malah masih sering salah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Iya sih, soalnya tadi saya dipanggil Ibu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, maaf ya, Pak Raka!"
+    ]
+   ]
+  }
+ }
+}

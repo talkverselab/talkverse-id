@@ -1,0 +1,136 @@
+{
+ "ep": "l3_33",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Pak, saya cari oleh-oleh, tapi kereta saya setengah jam lagi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Tenang, Kak, stasiunnya dekat. Buat siapa oleh-olehnya?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Buat ibu saya, Pak, yang nggak terlalu berat."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Kalau begitu selendang ini, tenunan tangan asli sini."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Bagus, Pak. Harganya masuk akal nggak, nih?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Dua ratus ribu, itu sudah harga langganan."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Saya kan baru pertama kali ke sini, Pak."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Makanya saya kasih harga langganan, biar datang lagi."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Bapak pintar banget jualannya. Ya sudah, saya ambil."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Mau dibungkus kado sekalian? Lima menit saja."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Aduh, Pak, nanti saya ketinggalan kereta."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau ketinggalan, penginapan anak saya ada di sebelah."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lho, Bapak ini banyak akal, ya!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Kafe di depan itu juga punya menantu saya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Jangan-jangan stasiunnya juga punya keluarga Bapak?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Belum, Kak, itu masih dicicil."
+    ]
+   ]
+  }
+ }
+}

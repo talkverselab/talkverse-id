@@ -1,0 +1,72 @@
+{
+ "ep": "l1_44",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Omku jualan buah, sekarang dia kaya banget."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Serius? Hidupnya pasti bagai tuan besar ya."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Iya, pembelinya laki-laki, perempuan, semua antre panjang."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Rahasianya apa sih? Buahnya manis banget?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Pokoknya dia tahan berdiri dari subuh."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Hebat. Aku nggak tahan bangun pagi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Mari, Kak, mari! Gitu teriaknya tiap hari."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Besok aku beli, asal kamu temani."
+    ]
+   ]
+  }
+ }
+}

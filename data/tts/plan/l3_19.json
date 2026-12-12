@@ -1,0 +1,136 @@
+{
+ "ep": "l3_19",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Aduh, pesananku batal lagi. Sudah tiga kali malam ini."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Makanya jangan beli terus. Sini, aku masakin aja."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Nggak usah, entar kamu repot."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Repot apanya? Nasi goreng doang, sepuluh menit jadi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Sepuluh menit? Aku masak mi instan aja lebih lama."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Itu karena kamu masaknya sambil main HP."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wah, wanginya enak banget. Ini resep dari mana?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Resep emakku. Dari kecil aku sering bantuin di dapur."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Hmm, enak banget! Aku puas, lebih enak dari yang biasa kubeli."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Nah, kan. Mau aku ajarin? Gampang, kok."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Mau. Tapi kasih contoh dulu, aku lihat dari jauh."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dari jauh gimana? Sini, potong bawangnya."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "sad",
+     "Aduh, mataku perih. Aku nangis beneran, nih."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Baru satu bawang, {name}. Masih ada sembilan lagi."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Dimas, gimana kalau kamu aja yang masak tiap hari?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Itu lamaran, bukan? Aku pikir-pikir dulu, ya."
+    ]
+   ]
+  }
+ }
+}

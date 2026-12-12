@@ -1,0 +1,72 @@
+{
+ "ep": "l1_42",
+ "cast": {
+  "B": "busri"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Anak-anak, mohon sepatu disimpan supaya teras rapi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Baik, Bu. Saya paham dan mohon maaf."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Ibu tahu bahwa kalian semua sangat sibuk."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Tetapi sepatu merah itu bukan milik saya, Bu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Namun sepatu itu selalu ada di depan kamarmu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Mohon diperiksa dahulu agar tidak salah, Bu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, maaf! Ternyata itu milik Ibu sendiri."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Pantas sepatunya cantik sekali, Bu!"
+    ]
+   ]
+  }
+ }
+}

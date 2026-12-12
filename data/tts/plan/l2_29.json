@@ -1,0 +1,104 @@
+{
+ "ep": "l2_29",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ayu, kok diam aja? Flunya belum sembuh?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Bukan. Aku lagi perhatiin muka kamu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Kenapa? Ada yang aneh di mukaku?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Nggak. Lewat layar beda ya sama aslinya."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ya iyalah. Udah tiga bulan kita nggak ketemu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Tadi aku dengar musik yang biasa kita putar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Terus? Kamu jadi ingat aku?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Baru sadar, aku... kangen banget sama kamu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, aku kaget. Kamu nggak pernah bilang gitu."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Nggak kusangka aku bisa ngomong gini."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Bilang sekali lagi dong, mau aku rekam."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Nggak mau! Sekali aja udah bikin mukaku panas."
+    ]
+   ]
+  }
+ }
+}

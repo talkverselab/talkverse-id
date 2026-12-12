@@ -1,0 +1,72 @@
+{
+ "ep": "l1_22",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name} paling suka makanan apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Sate ayam. Aku cinta banget!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kalau yang nggak bisa dimakan?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Yang pedas. Aku nggak kuat."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Masa? Sambal biasa aja nggak bisa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nggak bisa. Mulutku langsung kebakaran."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Mulai latihan dari sekarang, yuk."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Boleh, tapi kamu siapin susu ya."
+    ]
+   ]
+  }
+ }
+}

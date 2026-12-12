@@ -1,0 +1,128 @@
+{
+ "ep": "l3_07",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, sini dulu. Aku mau kenalin kamu ke temanku."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Teman yang mana? Yang pakai baju putih itu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Iya, itu. Dia teman spesial, orangnya baik banget."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Teman spesial? Wah, calon Nyonya Raka, nih?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Hus, bukan. Teman dari kecil. Dia suster di klinik dekat sini."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Suster? Klinik yang di sebelah apotek itu?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Iya. Kok mukamu tiba-tiba pucat begitu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Minggu lalu aku disuntik di sana, dan aku teriak kencang banget."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Tunggu, tunggu. Jadi pasien yang teriak itu kamu?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Lho, dia cerita ke kamu? Aduh, malu banget aku."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Cerita, dong. Katanya satu klinik sampai kaget."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Aku pulang aja, deh. Bilang aja aku sakit perut."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Eh, jangan. Santai dikit, makanannya juga gratis."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "worried",
+     "Oke, tapi jangan sebut-sebut soal suntik, ya."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Telat. Dia sudah lihat kamu, tuh."
+    ]
+   ]
+  }
+ }
+}

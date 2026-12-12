@@ -1,0 +1,104 @@
+{
+ "ep": "l2_25",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ayu, tunggu! Jangan jalan cepat-cepat dong."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Kamu sendiri yang bilang aku lambat tadi."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Itu bercanda! Otakku emang suka telat mikir."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Bercandanya buruk. Aku lagi lelah, tahu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Maaf. Kamu habis rapat delapan jam ya tadi?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Iya. Terus pacarku bilang aku lambat. Lengkap deh."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Aku salah. Sini, tasnya aku yang bawa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Nggak usah kejar-kejar aku. Aku bisa sendiri."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Aku bakal kejar terus, sampai kamu senyum."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Gombal. Usahamu gagal, aku masih kesal."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kalau es krim cokelat, masih gagal juga?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Dua mangkuk ya. Baru aku pikir-pikir lagi."
+    ]
+   ]
+  }
+ }
+}

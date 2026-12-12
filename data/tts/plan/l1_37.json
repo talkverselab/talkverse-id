@@ -1,0 +1,72 @@
+{
+ "ep": "l1_37",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, aku diterima kerja! Nggak percaya!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Wah, selamat ya! Hebat banget!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Semalam aku sampai nggak bisa tidur."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Terus, mulai kerjanya kapan?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Senin depan. Tapi aku panik, nih."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Panik kenapa? Ini kan kabar bagus."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Bajuku yang rapi cuma piyama."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Yuk ketemu, kita main ke mal."
+    ]
+   ]
+  }
+ }
+}

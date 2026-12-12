@@ -1,0 +1,72 @@
+{
+ "ep": "l1_25",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dimas paling mau jalan-jalan ke mana?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Ke pantai yang sepi, bikin hati tenang."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kamu sering ke pantai, ya?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Jarang. Perlu cuti, perlu uang juga."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Sama. Aku juga pengin lihat laut."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Kalau gitu, kita pergi bareng aja."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Boleh! Tabunganmu udah cukup?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Cukup buat beli es kelapa."
+    ]
+   ]
+  }
+ }
+}

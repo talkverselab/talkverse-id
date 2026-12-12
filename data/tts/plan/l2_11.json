@@ -1,0 +1,104 @@
+{
+ "ep": "l2_11",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "{name}, udah sampai rumah belum?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Udah, baru aja. Kamu sendiri gimana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Aku juga udah. Baru mau mandi nih."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Eh, makasih ya bonekanya. Lucu banget."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sama-sama. Tadi wajah kamu merah banget waktu nerima."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Itu gara-gara panas, seribu persen bukan gara-gara kamu!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Iya deh, percaya. Aku mandi duluan ya."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Oke. Eh, Nadia, tadi itu... aku senang banget."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Aku juga. Pantas dari tadi aku senyum-senyum sendiri."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Aku doain malam ini kamu mimpi indah."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Kalau kamu ada di mimpinya, pasti indah."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, sekarang wajahku merah beneran."
+    ]
+   ]
+  }
+ }
+}

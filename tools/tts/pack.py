@@ -29,7 +29,7 @@ def run(*a):
 
 
 def build(wav, ep, num, tag, n, out, tmp, post=0):
-    sr = '48000' if post and ep.endswith(L.VOX) else '24000'   # VoxCPM2 는 48kHz 로 나온다 — 후처리판은 내리지 않는다
+    sr = '48000' if post and (ep.endswith(L.VOX) or os.environ.get('TTS_ENGINE') == 'vox') else '24000'   # VoxCPM2 는 48kHz 로 나온다 — 후처리판은 내리지 않는다
     parts = []
     for i in range(n):
         o = f'{tmp}/{ep}_{num}_{i}_{tag}_{sr}.wav'
@@ -92,7 +92,7 @@ def main():
                 if x.returncode:
                     sys.exit('D1 실패 ' + ep + x.stderr[-400:] + x.stdout[-300:])
         M = json.load(open(mf, encoding='utf-8')) if os.path.exists(mf) else {}
-        M[oe] = [{k: v for k, v in r.items() if k not in ('f', 'text', 'reading', 'rd', 'ko')} for r in rows]
+        M[oe] = [{**{k: v for k, v in r.items() if k not in ('f', 'text', 'reading', 'rd', 'ko')}, **({'engine': 'vox', 'post': PP} if os.environ.get('TTS_ENGINE') == 'vox' else {})} for r in rows]   # VoxCPM2 판은 엔진·후처리 단계를 적는다(12-11 사용자)
         json.dump(M, open(mf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
         print(oe, len(rows), '줄', sum(r['ms'] for r in rows) // 1000, '초', '올림' if UP else '안 올림', flush=True)
 

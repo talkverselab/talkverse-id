@@ -1,0 +1,120 @@
+{
+ "ep": "l3_02",
+ "cast": {
+  "B": "darto"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, Pak Darto. Lagi jalan pagi, ya, Pak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Pagi, {name}. Iya, biasa, sepuluh ribu langkah sehari."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Pantas Bapak jalannya tegap, kayak jenderal."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ah, jenderal pensiun mungkin. Eh, semalam lampu depan rumah kamu nyala nggak?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Nggak, Pak. Gelap banget, saya sampai pakai senter HP."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sama. Nanti saya lapor Pak RT, biar cepat diperbaiki."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Makasih, Pak. Omong-omong, Bapak beli kue? Tumben, Pak."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Sst, pelan-pelan. Ini buat istri saya."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Wah, ada acara apa, Pak?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Hari ini ulang tahun pernikahan kami. Sudah empat puluh tahun."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Empat puluh tahun? Hebat. Tiap tahun Bapak beli kue?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Tiap tahun. Dulu pernah lupa sekali, nyawa saya hampir melayang."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Wah, romantis juga ya, Bapak ini."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Bukan romantis, {name}. Takut."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_12",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu, lagi makan siang apa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Cuma kopi. Dompetku ketinggalan di rumah."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kok bisa lupa dompet?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Tadi pagi buru-buru. Kamu makan apa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Mi goreng. Rasanya enak banget."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jangan cerita, aku makin lapar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Eh, akhirnya temanku traktir bakso!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Besok lupa dompet lagi aja."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_20",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ayu, HP-ku isinya game doang. Ada aplikasi yang berguna nggak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Banyak. Tanya aja, aku kan ahli soal beginian."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Aku sering nyasar kalau naik transportasi umum."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Pakai yang ikonnya biru ini. Jadwal bus sama kereta ada semua."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Wah, mantap. Kalau buat ngatur uang jajan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ada juga. Tiap belanja kamu catat, nanti kelihatan borosnya di mana."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Hmm, yang itu kayaknya aku belum siap lihat."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Harus berani, dong. Sini, aku pasangin sekalian."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Eh, tunggu, jangan buka HP-ku dulu!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shout",
+     "Astagfirullah, {name}. Waktu layar kamu sebelas jam sehari?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Itu, anu, kemarin kan hari libur."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ini rata-rata seminggu. Semua aplikasi kamu buka, kecuali aplikasi belajar."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, ketahuan. Jangan bilang siapa-siapa, ya."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Oke, satu aplikasi lagi. Ini buat ngunci HP kamu."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "Dikunci berapa lama? Satu jam?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Sampai kamu hafal jadwal bus."
+    ]
+   ]
+  }
+ }
+}

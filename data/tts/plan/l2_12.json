@@ -1,0 +1,104 @@
+{
+ "ep": "l2_12",
+ "cast": {
+  "B": "dimas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, {name}? Kok kamu bisa sampai kemari?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Katanya kamu sakit. Ini aku bawain bubur ayam."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh, repot-repot. Padahal aku nggak apa-apa kok."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Jangan sok kuat. Demam dibiarin itu bahaya, lho."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Cuma demam dikit. Masuk dulu, ruang tamunya berantakan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Biarin. Kamu pakai baju tipis gitu, pantas sakit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Kamu beli bubur di mana? Wangi banget."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Di pasar dekat sini. Antrenya panjang, lho."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Kamu antre demi aku? Kepalaku yang berat langsung enteng."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Itu efek bubur, bukan efek aku."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Justru efek kamu. Buburnya aja belum aku makan."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ya udah, makan dulu... aku temani."
+    ]
+   ]
+  }
+ }
+}

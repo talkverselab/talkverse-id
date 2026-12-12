@@ -1,0 +1,72 @@
+{
+ "ep": "l1_31",
+ "cast": {
+  "B": "raka"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Raka, tolong cek kalimatku, nih."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Boleh. Kalimatnya tentang apa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Tentang pagiku. Aku bangun rumah tiap pagi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Hebat! Tiap pagi bikin rumah baru?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Hah? Maksudku bangun tidur di rumah."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Oh, harusnya bangun di rumah."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Aduh, malu banget aku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Padahal rumahnya mau kubeli, sih."
+    ]
+   ]
+  }
+ }
+}
