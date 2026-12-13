@@ -1,0 +1,491 @@
+{
+ "id": "tv_02",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "시간 필수 회화 · 오 분만 더!",
+ "emoji": "⏰",
+ "scene": "저녁 약속 장소. 아유가 오기로 한 시간이 한참 지났다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ayu",
+  "C": "Dimas"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know time: jam, lewat, kurang, setengah",
+ "series": "토크버스 필수 회화",
+ "written_by": "x",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "id": "Jam berapa sekarang?",
+   "rd": "잠 브라빠 스까랑?",
+   "ko": "지금 몇 시예요?",
+   "note": "jam berapa = 몇 시",
+   "emotion": "bored",
+   "tags": [],
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Jam tujuh lewat lima belas.",
+   "rd": "잠 뚜주흐 르왓 리마 블라스.",
+   "ko": "7시 15분이에요.",
+   "note": "lewat = (몇 분) 지나서",
+   "emotion": "neutral",
+   "tags": [],
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "lewat",
+     "lewat",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "id": "Ayu bilang dia datang jam tujuh.",
+   "rd": "아유 빌랑 디아 다땅 잠 뚜주흐.",
+   "ko": "아유가 7시에 온다고 했는데.",
+   "note": "",
+   "emotion": "annoyed",
+   "tags": [],
+   "lemmas": [
+    [
+     "bilang",
+     "bilang",
+     ""
+    ],
+    [
+     "datang",
+     "datang",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Saya telepon dia. Halo, Ayu? Kamu di mana?",
+   "rd": "사야 뗄레뽄 디아. 할로, 아유? 까무 디 마나?",
+   "ko": "제가 전화해 볼게요. 여보세요, 아유? 어디야?",
+   "note": "",
+   "emotion": "neutral",
+   "tags": [],
+   "lemmas": [
+    [
+     "telepon",
+     "telepon",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Lima menit lagi! Aku sudah dekat.",
+   "rd": "리마 므닛 라기! 아꾸 수다흐 드깟.",
+   "ko": "5분만! 거의 다 왔어.",
+   "note": "menit = 분, lagi = 더",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": [
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "dekat",
+     "dekat",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "id": "Sekarang sudah jam setengah delapan.",
+   "rd": "스까랑 수다흐 잠 스뜽아흐 들라빤.",
+   "ko": "벌써 7시 반이에요.",
+   "note": "setengah delapan = 8시의 반 전 = 7시 30분",
+   "emotion": "annoyed",
+   "tags": [],
+   "lemmas": [
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "setengah",
+     "tengah",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Setengah delapan? Jam delapan lewat tiga puluh?",
+   "rd": "스뜽아흐 들라빤? 잠 들라빤 르왓 띠가 뿔루흐?",
+   "ko": "「8의 반」이요? 8시 30분이요?",
+   "note": "",
+   "emotion": "confused",
+   "tags": [],
+   "lemmas": [
+    [
+     "Setengah",
+     "tengah",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "lewat",
+     "lewat",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "id": "Bukan. Setengah delapan itu jam tujuh tiga puluh.",
+   "rd": "부깐. 스뜽아흐 들라빤 이뚜 잠 뚜주흐 띠가 뿔루흐.",
+   "ko": "아니요. 「8의 반」은 7시 30분이에요.",
+   "note": "setengah + 다음 시 = 그 앞 시 30분",
+   "emotion": "patient",
+   "tags": [],
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Ayu, sekarang jam berapa di sana?",
+   "rd": "아유, 스까랑 잠 브라빠 디 사나?",
+   "ko": "아유, 거기는 지금 몇 시야?",
+   "note": "",
+   "emotion": "sarcastic",
+   "tags": [],
+   "lemmas": [
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Jam delapan kurang lima!",
+   "rd": "잠 들라빤 꾸랑 리마!",
+   "ko": "8시 5분 전!",
+   "note": "kurang = (몇 분) 전",
+   "emotion": "flustered",
+   "tags": [],
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "kurang",
+     "kurang",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "id": "Jam delapan kurang lima. Lima menit lagi jam delapan.",
+   "rd": "잠 들라빤 꾸랑 리마. 리마 므닛 라기 잠 들라빤.",
+   "ko": "8시 5분 전. 5분 뒤면 8시예요.",
+   "note": "",
+   "emotion": "annoyed",
+   "tags": [],
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "kurang",
+     "kurang",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Tenang! Lima menit lagi aku sampai.",
+   "rd": "뜨낭! 리마 므닛 라기 아꾸 삼빠이.",
+   "ko": "진정해! 5분 뒤에 도착해.",
+   "note": "sampai = 도착하다",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "Lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Ayu, sebenarnya kamu di mana?",
+   "rd": "아유, 스브나르냐 까무 디 마나?",
+   "ko": "아유, 너 사실 어디야?",
+   "note": "sebenarnya = 사실은",
+   "emotion": "suspicious",
+   "tags": [],
+   "lemmas": [
+    [
+     "sebenarnya",
+     "benar",
+     ""
+    ],
+    [
+     "mana",
+     "mana",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Di kamar. Aku baru bangun.",
+   "rd": "디 까마르. 아꾸 바루 방운.",
+   "ko": "방이야. 방금 일어났어.",
+   "note": "baru = 방금, bangun = 일어나다",
+   "emotion": "sheepish",
+   "tags": [
+    "twist"
+   ],
+   "lemmas": [
+    [
+     "kamar",
+     "kamar",
+     ""
+    ],
+    [
+     "baru",
+     "baru",
+     ""
+    ],
+    [
+     "bangun",
+     "bangun",
+     ""
+    ]
+   ]
+  }
+ ]
+}

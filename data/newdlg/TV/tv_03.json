@@ -1,0 +1,186 @@
+{
+ "id": "tv_03",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "요일 필수 회화 · 금요일에 봐!",
+ "emoji": "📅",
+ "scene": "회사 앞. 라카와 풋살 할 날을 잡는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know days: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu",
+ "series": "토크버스 필수 회화",
+ "written_by": "x",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Kapan kita main futsal?",
+   "rd": "까빤 끼따 마인 풋살?",
+   "ko": "우리 언제 풋살 해?",
+   "note": "kapan = 언제",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Hari Senin?",
+   "rd": "하리 스닌?",
+   "ko": "월요일?",
+   "note": "hari Senin = 월요일",
+   "emotion": "neutral",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Hari Senin aku kerja sampai malam.",
+   "rd": "하리 스닌 아꾸 끄르자 삼빠이 말람.",
+   "ko": "월요일은 밤까지 일해.",
+   "note": "",
+   "emotion": "apologetic",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Hari Selasa?",
+   "rd": "하리 슬라사?",
+   "ko": "화요일은?",
+   "note": "Selasa = 화요일",
+   "emotion": "neutral",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Selasa aku les gitar.",
+   "rd": "슬라사 아꾸 르스 기따르.",
+   "ko": "화요일은 기타 레슨.",
+   "note": "les = 과외·레슨",
+   "emotion": "neutral",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Rabu? Kamis?",
+   "rd": "라부? 까미스?",
+   "ko": "수요일? 목요일?",
+   "note": "Rabu = 수요일, Kamis = 목요일",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Rabu aku lembur. Kamis ada arisan kantor.",
+   "rd": "라부 아꾸 름부르. 까미스 아다 아리산 깐또르.",
+   "ko": "수요일은 야근. 목요일은 회사 계모임.",
+   "note": "arisan = 돌아가며 목돈을 타는 모임",
+   "emotion": "tired",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Wah, sibuk sekali. Jumat?",
+   "rd": "와, 시북 스깔리. 주맛?",
+   "ko": "와, 엄청 바쁘네. 금요일은?",
+   "note": "Jumat = 금요일",
+   "emotion": "surprised",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Jumat bisa! Jam tujuh malam.",
+   "rd": "주맛 비사! 잠 뚜주흐 말람.",
+   "ko": "금요일 돼! 저녁 7시.",
+   "note": "bisa = 되다·할 수 있다",
+   "emotion": "happy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Oke, hari Jumat. Jangan lupa, ya!",
+   "rd": "오께, 하리 주맛. 장안 루빠, 야!",
+   "ko": "좋아, 금요일. 잊지 마!",
+   "note": "jangan lupa = 잊지 마",
+   "emotion": "happy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Tidak akan. Sampai hari Jumat!",
+   "rd": "띠닥 아깐. 삼빠이 하리 주맛!",
+   "ko": "안 잊어. 금요일에 봐!",
+   "note": "sampai … = …에 보자",
+   "emotion": "confident",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Halo, Raka! Kamu di mana? Sudah jam tujuh!",
+   "rd": "할로, 라까! 까무 디 마나? 수다흐 잠 뚜주흐!",
+   "ko": "여보세요, 라카! 어디야? 벌써 7시야!",
+   "note": "",
+   "emotion": "annoyed",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Di rumah. Hari ini hari Kamis, kan?",
+   "rd": "디 루마흐. 하리 이니 하리 까미스, 깐?",
+   "ko": "집이지. 오늘 목요일 아니야?",
+   "note": "hari ini = 오늘",
+   "emotion": "confused",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Hari ini Jumat! Kamis itu kemarin, arisan kantormu.",
+   "rd": "하리 이니 주맛! 까미스 이뚜 끄마린, 아리산 깐또르무.",
+   "ko": "오늘 금요일이야! 목요일은 어제, 너희 회사 계모임이었잖아.",
+   "note": "kemarin = 어제",
+   "emotion": "deadpan",
+   "tags": [
+    "twist"
+   ],
+   "lemmas": []
+  }
+ ]
+}

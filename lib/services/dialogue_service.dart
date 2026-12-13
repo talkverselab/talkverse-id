@@ -85,6 +85,10 @@ class Dialogue {
 
   /// 이용권 없이 열리는 편(편 파일의 `free`) — L0 전부 · L1 절반 · L2~L4 다섯 편씩. 서버 원고로 바꿀 수 있다(12-03).
   final bool free;
+  /// 묶음 이름(편 파일의 `series`, 서버 원고) — 값이 있으면 「토크버스 필수 회화」로 회화 목록 맨 위 줄에 「★ 필수」 뱃지와 함께(uk 12-14).
+  /// 편 id 를 코드에 박지 않는다 — 서버 원고에서 태그를 달거나 빼면 빌드 없이 바뀐다.
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -98,6 +102,7 @@ class Dialogue {
     required this.turns,
     this.art,
     this.free = false,
+    this.series = '',
   });
 
   /// 화면에 보일 턴: 생성 음성이 있으면 그 음성이 읽는 본문(학습자 성별판, 이름이 들어간 글) — 듣는 말과 글이 같아야 한다.
@@ -243,6 +248,7 @@ class DialogueService {
           id: m['id'] as String,
           region: m['region'] as String? ?? 'R1',
           free: m['free'] == true,
+          series: m['series'] as String? ?? '',
           island: m['island'] as String? ?? 'life',
           title: m['title'] as String? ?? '',
           emoji: m['emoji'] as String? ?? '💬',
@@ -278,6 +284,9 @@ class DialogueService {
     final has = _all.where((d) => d.region == region).map((d) => d.island).toSet();
     return islands.where(has.contains).toList();
   }
+
+  /// 「토크버스 필수 회화」 편 — 편 id 순.
+  List<Dialogue> get essentials => _all.where((d) => d.essential).toList()..sort((a, b) => a.id.compareTo(b.id));
 
   int count(String region) => _all.where((d) => d.region == region).length;
 }

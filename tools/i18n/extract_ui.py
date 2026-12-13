@@ -109,6 +109,10 @@ def main():
             for it in json.loads(f.read_text(encoding='utf-8')).get(key, []):
                 v = it.get(field)
                 if isinstance(v, str) and HAN.search(v): S.setdefault(v, f.name)
+    # 「토크버스 필수 회화」 편 제목(회화 목록 맨 위 줄, uk 12-14) — series 가 달린 편 파일
+    for p in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
+        ep = json.loads(Path(p).read_text(encoding='utf-8'))
+        if ep.get('series') and HAN.search(ep.get('title', '')): S.setdefault(ep['title'], Path(p).name)
     S = {k: v for k, v in S.items() if '[가-힣' not in k}  # 한글 정규식은 문구가 아니다
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
