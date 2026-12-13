@@ -5,6 +5,7 @@ import 'screens/sense_course_screen.dart';
 
 import 'core/constants.dart';
 import 'core/embed_env.dart';
+import 'core/platform.dart';
 import 'core/theme.dart';
 import 'core/ui_lang.dart';
 import 'screens/ui_lang_select_screen.dart';
@@ -77,7 +78,12 @@ Future<void> embedInit({bool standalone = false}) async {
   // 그림(단어 그림·장면 컷)·회화 음성 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final view = WidgetsBinding.instance.platformDispatcher.views.first;
   final large = view.physicalSize.shortestSide / view.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: large, female: LearnerPrefs.isFemale);
+  // 그림 목록 확인은 10초까지만 — 느린 망·오류로 시작 화면에 멈추지 않게(외부 리뷰 12-13, kk 앱 방식)
+  try {
+    _syncFirst = await ContentSync.instance.init(large: large, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 10));
+  } catch (_) {
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 → 설정 맨 위에 「다른 언어 배우기」.
@@ -102,6 +108,7 @@ class IndoUniverseApp extends StatelessWidget {
         theme: AppTheme.light(),
         darkTheme: AppTheme.dark(),
         themeMode: ThemeMode.light,
+        builder: (c, child) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink()), // 듀오 옆 상태 표시줄·경첩 비키기(외부 리뷰 12-13)
         home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );

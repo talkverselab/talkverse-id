@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:indo_universe/screens/curriculum_screen.dart';
 import 'package:indo_universe/data/entitlement.dart';
 import 'package:indo_universe/data/purchase.dart';
@@ -30,9 +31,15 @@ void main() {
       t.view.physicalSize = Size(w, 1800);
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
+      // 스토어 가격을 받은 상품만 보인다(외부 리뷰 12-13) — 시험용 가격
+      Purchase.products.value = {
+        for (final p in Purchase.plans) p.id: ProductDetails(id: p.id, title: p.id, description: '', price: 'Rp${p.krw}', rawPrice: p.krw.toDouble(), currencyCode: 'IDR'),
+      };
+      addTearDown(() => Purchase.products.value = const {});
       await t.pumpWidget(const MaterialApp(home: Scaffold(body: PaywallScreen())));
       await t.pump();
       expect(t.takeException(), isNull);
+      expect(find.byIcon(Icons.close), findsOneWidget); // 닫기 X
       for (final v in ['1개월', '3개월', '1년', '평생 이용권(서비스 운영 기간 동안)', '종합 패키지 1년 — 모든 언어']) {
         expect(find.text(v), findsOneWidget, reason: v);
       }
@@ -54,6 +61,8 @@ void main() {
     await t.pump();
     expect(find.byKey(const ValueKey('paywall-nostore')), findsOneWidget);
     expect(find.text('닫기'), findsOneWidget);
+    expect(find.text('1개월'), findsNothing); // 가격 없는 상품·빈 묶음 제목·구매 단추는 숨김
+    expect(find.text('이용권을 골라 주세요'), findsNothing);
   });
 
   testWidgets('정규과정에서 연 편도 free 가 없으면 자물쇠 안내', (t) async {

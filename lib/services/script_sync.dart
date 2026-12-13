@@ -89,13 +89,19 @@ class ScriptSync {
     }
   }
 
+  /// 받은 파일 자리 — 이름에 판(해시)을 붙인다. 새 판을 받는 동안 옛 판 파일을 덮지 않아, 도중에 앱이 꺼져도
+  /// state.json(옛 목록)과 파일이 어긋나지 않는다(외부 리뷰 12-13). 해시 없는 옛 이름은 읽기만 한다.
+  File _file(String rel, String? hash) => File('${_dir!.path}/files/$rel${hash == null ? '' : '.$hash'}');
+
   /// 원고 한 파일 — 덮어쓴 것이 있으면 그것, 없으면 앱 안 것. [rel] = `assets/data/` 아래 경로.
   Future<String> load(String rel) async {
     await init();
     if (_over.containsKey(rel) && _dir != null) {
-      try {
-        return await File('${_dir!.path}/files/$rel').readAsString();
-      } catch (_) {}
+      for (final f in [_file(rel, _over[rel]), _file(rel, null)]) {
+        try {
+          return await f.readAsString();
+        } catch (_) {}
+      }
     }
     return utf8.decode((await rootBundle.load(assetPath('assets/data/$rel'))).buffer.asUint8List());
   }
@@ -125,7 +131,7 @@ class ScriptSync {
       final need = <MapEntry<String, String>>[];
       for (final e in files.entries) {
         if (_base[e.key] == e.value) continue; // 앱 안 것과 같다
-        if (_over[e.key] == e.value && await File('${_dir!.path}/files/${e.key}').exists()) {
+        if (_over[e.key] == e.value && (await _file(e.key, e.value).exists() || await _file(e.key, null).exists())) {
           over[e.key] = e.value; // 이미 받은 판
         } else {
           need.add(e);
@@ -135,7 +141,7 @@ class ScriptSync {
         final text = await (_fetch ?? _get)('$root/${e.key}?v=${e.value}');
         if (text == null || !sha1.convert(utf8.encode(text)).toString().startsWith(e.value)) return false;
         json.decode(text);
-        final f = File('${_dir!.path}/files/${e.key}');
+        final f = _file(e.key, e.value);
         await f.parent.create(recursive: true);
         final tmp = File('${f.path}.tmp');
         await tmp.writeAsString(text, flush: true);
@@ -152,10 +158,13 @@ class ScriptSync {
       }
       final removed = {for (final p in _base.keys) if (!files.containsKey(p)) p};
       await File('${_dir!.path}/state.json').writeAsString(json.encode({'rev': r, 'files': over, 'removed': removed.toList()}), flush: true);
-      for (final p in _over.keys.where((p) => !over.containsKey(p))) {
-        try {
-          await File('${_dir!.path}/files/$p').delete();
-        } catch (_) {}
+      // 목록을 바꾼 뒤에 옛 판 파일을 지운다
+      for (final p in _over.keys.where((p) => over[p] != _over[p])) {
+        for (final f in [_file(p, _over[p]), if (_file(p, null).existsSync() && !over.containsKey(p)) _file(p, null)]) {
+          try {
+            await f.delete();
+          } catch (_) {}
+        }
       }
       rev = r;
       _over = over;

@@ -102,6 +102,13 @@ def main():
             for k in ('title', 'desc'):
                 v = st.get(k)
                 if isinstance(v, str) and HAN.search(v) and not re.fullmatch(r'\d+단계', v): S.setdefault(v, Path(p).name)
+    # L0 동네 지도 장소 이름·상황 묶음 제목(외부 리뷰 12-13 L0 지도) — 코드 밖 파일
+    for rel, key, field in (('assets/data/map_places.json', 'places', 'name'), ('assets/data/sentences/id_l0_bundles.json', 'sets', 'title')):
+        f = ROOT / rel
+        if f.exists():
+            for it in json.loads(f.read_text(encoding='utf-8')).get(key, []):
+                v = it.get(field)
+                if isinstance(v, str) and HAN.search(v): S.setdefault(v, f.name)
     S = {k: v for k, v in S.items() if '[가-힣' not in k}  # 한글 정규식은 문구가 아니다
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)

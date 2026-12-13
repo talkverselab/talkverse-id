@@ -1083,52 +1083,87 @@
   {
    "page": "l0/day1",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 1일차"
+   "title": "L0 자주 쓰는 문장 1. 첫 인사"
   },
   {
    "page": "l0/day2",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 2일차"
+   "title": "L0 자주 쓰는 문장 2. 고마워요·미안해요"
   },
   {
    "page": "l0/day3",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 3일차"
+   "title": "L0 자주 쓰는 문장 3. 짧은 대답"
   },
   {
    "page": "l0/day4",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 4일차"
+   "title": "L0 자주 쓰는 문장 4. 이게 뭐예요?"
   },
   {
    "page": "l0/day5",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 5일차"
+   "title": "L0 자주 쓰는 문장 5. 밥 먹었어요?"
   },
   {
    "page": "l0/day6",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 6일차"
+   "title": "L0 자주 쓰는 문장 6. 저를 소개해요"
   },
   {
    "page": "l0/day7",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 7일차"
+   "title": "L0 자주 쓰는 문장 7. 가게에서"
   },
   {
    "page": "l0/day8",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 8일차"
+   "title": "L0 자주 쓰는 문장 8. 식당에서"
   },
   {
    "page": "l0/day9",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 9일차"
+   "title": "L0 자주 쓰는 문장 9. 우리 가족"
   },
   {
    "page": "l0/day10",
    "tier": "free",
-   "title": "L0 자주 쓰는 문장 10일차"
+   "title": "L0 자주 쓰는 문장 10. 부탁해요"
+  },
+  {
+   "page": "l0/day11",
+   "tier": "free",
+   "title": "L0 자주 쓰는 문장 11. 지금 어디야?"
+  },
+  {
+   "page": "l0/day12",
+   "tier": "free",
+   "title": "L0 자주 쓰는 문장 12. 어디로 갈까?"
+  },
+  {
+   "page": "l0/day13",
+   "tier": "free",
+   "title": "L0 자주 쓰는 문장 13. 친구와 수다"
+  },
+  {
+   "page": "l0/day14",
+   "tier": "free",
+   "title": "L0 자주 쓰는 문장 14. 그때와 지금"
+  },
+  {
+   "page": "l0/day15",
+   "tier": "free",
+   "title": "L0 자주 쓰는 문장 15. 내 생각"
+  },
+  {
+   "page": "l0/day16",
+   "tier": "free",
+   "title": "L0 자주 쓰는 문장 16. 괜찮아, 걱정 마"
+  },
+  {
+   "page": "l0/day17",
+   "tier": "free",
+   "title": "L0 자주 쓰는 문장 17. 마음을 전하는 말"
   }
  ]
 }

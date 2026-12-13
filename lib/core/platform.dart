@@ -11,3 +11,45 @@ double bottomInset(BuildContext context) => MediaQuery.paddingOf(context).bottom
 /// 두 화면(왼쪽 목록 | 오른쪽 내용) 기준 — 가로 720 이상: 아이패드(세로·가로)·안드로이드 태블릿·폴드 펼침. 일본어앱·한자유니버스와 같은 기준.
 const wideMin = 720.0;
 bool isWide(BuildContext context) => MediaQuery.sizeOf(context).width >= wideMin;
+
+/// 두 화면·접는 기기(듀오 등) 가림 비키기 — 앱 틀 한 곳(embed.dart MaterialApp builder)에서(외부 리뷰 12-13, ko core/platform.dart 와 같음).
+/// - 좌우 시스템 여백(듀오의 옆 상태 표시줄 MediaQuery.padding.right=84 등): 그만큼 비키고 그 자리는 흰색. 안쪽 SafeArea 가 두 번 더하지 않게 MediaQuery 에서 뺀다.
+/// - 가운데를 가르는 경첩·접힘: 한쪽 화면에만 그린다(DisplayFeatureSubScreen).
+/// - 가장자리에 붙은 가림: 그 깊이만큼 안쪽 여백.
+Widget avoidDisplayFeatures(BuildContext context, Widget child) {
+  final mq = MediaQuery.of(context);
+  if (mq.padding.left > 0 || mq.padding.right > 0) {
+    child = ColoredBox(
+      color: const Color(0xFFFFFFFF),
+      child: Padding(
+        padding: EdgeInsets.only(left: mq.padding.left, right: mq.padding.right),
+        child: MediaQuery.removePadding(context: context, removeLeft: true, removeRight: true, child: child),
+      ),
+    );
+  }
+  final feats = mq.displayFeatures.where((f) => !f.bounds.isEmpty).toList();
+  if (feats.isEmpty) return child;
+  final size = mq.size;
+  double l = 0, t = 0, r = 0, b = 0;
+  var splits = false;
+  for (final f in feats) {
+    final x = f.bounds;
+    final edge = x.left <= 0 || x.top <= 0 || x.right >= size.width || x.bottom >= size.height;
+    final spansV = x.top <= 0 && x.bottom >= size.height;
+    final spansH = x.left <= 0 && x.right >= size.width;
+    if ((spansV && x.left > 0 && x.right < size.width) || (spansH && x.top > 0 && x.bottom < size.height)) {
+      splits = true;
+    } else if (edge) {
+      if (x.left <= 0 && !spansH) l = l > x.right ? l : x.right;
+      if (x.right >= size.width && !spansH) r = r > size.width - x.left ? r : size.width - x.left;
+      if (x.top <= 0 && !spansV) t = t > x.bottom ? t : x.bottom;
+      if (x.bottom >= size.height && !spansV) b = b > size.height - x.top ? b : size.height - x.top;
+    }
+  }
+  final p = mq.padding;
+  final extra = EdgeInsets.fromLTRB((l - p.left).clamp(0, double.infinity), (t - p.top).clamp(0, double.infinity),
+      (r - p.right).clamp(0, double.infinity), (b - p.bottom).clamp(0, double.infinity));
+  Widget out = extra == EdgeInsets.zero ? child : Padding(padding: extra, child: child);
+  if (splits) out = DisplayFeatureSubScreen(child: out);
+  return out;
+}

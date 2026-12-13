@@ -37,6 +37,7 @@ dependencies:
   sign_in_with_apple: ^8.2.0
   crypto: ^3.0.8
   in_app_purchase: ^3.3.1
+  in_app_purchase_android: ^0.5.5 # 구독 바꿀 때 기존 구독 넘기기(외부 리뷰 12-13)
   url_launcher: ^6.3.3
   in_app_purchase_storekit: ^0.4.16
   video_player: ^2.14.1 # 언어감각 회차 영상(서버에서 바로 재생, 일본어앱과 같은 판)
@@ -98,6 +99,8 @@ flutter:
     - assets/data/grammar/affixes.json
     - assets/data/grammar/sense_course.json
     - assets/data/sentences/id_l0_sentences.json
+    - assets/data/sentences/id_l0_bundles.json
+    - assets/data/map_places.json
     - assets/data/vocab/loanwords.json
     - assets/data/roots/kata_dasar_core.json
     - assets/data/roots/kata_conv.json
