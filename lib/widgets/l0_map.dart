@@ -33,8 +33,8 @@ class L0Place {
   static Future<List<L0Place>> load() => _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
 }
 
-/// L0 상황 지도 — 코드로 그린 동네(_TownPainter) 위에 장소 핀. 핀을 누르면 [onTap].
-/// 인도네시아 그림 지도(서버 art/map/id/l0_town.jpg)는 12-13 확인 때 학교 지붕에 깃발이 있어 넣지 않았다(uk 가 다시 그리면 ko 처럼 그림 + ix·iy 로 바꾼다).
+/// L0 상황 지도 — 인도네시아 동네 그림(서버 art/map/id/l0_town.jpg 를 앱에 넣음, 12-13 깃발 지운 판) 위에 장소 핀(ix·iy). 핀을 누르면 [onTap].
+/// 그림을 못 읽으면 코드로 그린 동네(_TownPainter).
 /// 핀 44pt 이상, 이름표는 한 줄(넘치면 글자를 줄임)이고 이름표 칸은 이웃 핀·이름표와 겹치지 않는 폭까지만(vi 7df0bf1f).
 /// 지도는 3:2 가 기본이고, 좁은 화면에서는 위아래 핀(학교·공원)이 겹치지 않을 만큼 높이를 늘린다.
 class L0PlaceMap extends StatelessWidget {
@@ -55,16 +55,16 @@ class L0PlaceMap extends StatelessWidget {
         var h = w / 1.5;
         for (final a in places) {
           for (final b in places) {
-            final dy = (a.y - b.y).abs();
-            if (dy > 0.001 && (a.x - b.x).abs() * w < pin) h = math.max(h, (itemH + 2) / dy);
+            final dy = (a.iy - b.iy).abs();
+            if (dy > 0.001 && (a.ix - b.ix).abs() * w < pin) h = math.max(h, (itemH + 2) / dy);
           }
         }
         // 맨 아래 장소의 이름표가 지도 안에 들어오게
-        final maxY = places.fold<double>(0, (m, p) => math.max(m, p.y));
+        final maxY = places.fold<double>(0, (m, p) => math.max(m, p.iy));
         if (maxY < 1) h = math.max(h, (itemH - pin / 2 + 2) / (1 - maxY));
 
-        double cx(L0Place p) => p.x * w;
-        double top(L0Place p) => (p.y * h - pin / 2).clamp(0.0, math.max(0.0, h - itemH));
+        double cx(L0Place p) => p.ix * w;
+        double top(L0Place p) => (p.iy * h - pin / 2).clamp(0.0, math.max(0.0, h - itemH));
         // 이름표 칸 폭: 세로로 겹치는 이웃이 있으면 그 이웃까지 거리 안으로
         double slot(L0Place p) {
           var s = pin * 2.6;
@@ -83,7 +83,8 @@ class L0PlaceMap extends StatelessWidget {
           clipBehavior: Clip.antiAlias,
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.line)),
           child: Stack(children: [
-            const Positioned.fill(child: CustomPaint(painter: _TownPainter())),
+            // 그림은 3:2 — 좁은 화면에서 핀이 겹치지 않게 지도를 높이면 그만큼 세로로 늘려 핀 자리(ix·iy)와 맞춘다
+            Positioned.fill(child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.fill, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter()))),
             for (final p in places)
               Builder(builder: (_) {
                 final s = slot(p);
