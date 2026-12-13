@@ -17,10 +17,19 @@ void main() {
     UiLang.setForTest('en', const {'{0}편 남음': '{0} episodes left'});
     expect(trf('{0}편 남음', [3]), '3 episodes left');
   });
+  test('화살표는 RTL 화면에서 ←', () {
+    UiLang.setForTest('ar', const {});
+    expect(arrowFwd, '←');
+    UiLang.setForTest('en', const {});
+    expect(arrowFwd, '→');
+  });
   test('가르치는 말(인도네시아어)은 목록에 없고 베트남어가 있다', () {
     final codes = [for (final l in UiLang.langs) l.$1];
     expect(codes.contains('id'), isFalse);
     expect(codes.contains('vi'), isTrue);
-    expect(codes.length, 21);
+    expect(codes.length, 29);
+    expect(codes.sublist(21), ['zh-Hans', 'ru', 'tr', 'pl', 'hu', 'el', 'ar', 'fa']);
+    expect(codes.first, 'ko');
+    expect([for (final c in codes) if (UiLang.isRtl(c)) c], ['ar', 'fa']);
   });
 }
