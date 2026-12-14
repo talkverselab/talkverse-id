@@ -16,7 +16,7 @@ void main() {
   test('series 가 빠진 서버 판이면 필수 줄에서 빠진다', () async {
     SharedPreferences.setMockInitialValues({});
     final base = json.decode(File('assets/data/script_rev.json').readAsStringSync()) as Map<String, dynamic>;
-    const rel = 'dialogues/R1/life/tv_01.json';
+    const rel = 'dialogues/R1/friends/tv_01.json';
     final ep = json.decode(File('assets/data/$rel').readAsStringSync()) as Map<String, dynamic>..remove('series');
     final body = json.encode(ep);
     final files = Map<String, dynamic>.from(base['files'] as Map)..[rel] = sha(body);
@@ -32,6 +32,6 @@ void main() {
     await svc.ensureLoaded();
     expect(svc.essentials.map((d) => d.id), ['tv_02', 'tv_03', 'tv_04', 'tv_05']);
     expect(svc.byId('tv_01')!.essential, isFalse);
-    expect(svc.list(region: 'R1', island: 'life').any((d) => d.id == 'tv_01'), isTrue);
+    expect(svc.list(region: 'R1', island: 'friends').any((d) => d.id == 'tv_01'), isTrue);
   });
 }

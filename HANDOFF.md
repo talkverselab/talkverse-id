@@ -1,6 +1,6 @@
-## ★ 12-14 토크버스 필수 회화 5편 — 빌드 74(671acc6) https://apps.talkverse.uk/0wFAp/1446, 서버 rev 24, PC 백업 끝
-- 지시 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md`. 원고 `tools/newdlg_tv_id.py`(밑글 `data/newdlg/TV/tv_0N.json`) → 앱 편 `assets/data/dialogues/R1/{life,friends,survival}/tv_0N.json`(`series: 토크버스 필수 회화`, 무료) → `add_lemmas.py`.
-  ① 숫자 · 번호 좀 주세요(카페, 112 농담) ② 시간 · 오 분만 더!(setengah delapan·kurang) ③ 요일 · 금요일에 봐!(풋살·arisan) ④ 돈 · 이십오 루피아?(시장 ribu 생략) ⑤ 큰 숫자 · 일 년에 이천사백만?(kos 1년 선불·juta·miliar). 편당 14줄, 끝줄 반전.
+## ★ 12-14 토크버스 필수 회화 5편 — 빌드 74(671acc6) https://apps.talkverse.uk/0wFAp/1446, 원고는 Fable 재작성판 서버 rev 25, PC 백업 끝
+- 지시 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md` + NOTICES 12-14 11:00(원고는 Fable 하위 에이전트, 세션은 Opus). 원고 `tools/newdlg_tv_id.py`(EPS = Fable 작성) → 밑글 `data/newdlg/TV/tv_0N.json` · 앱 편 `assets/data/dialogues/R1/{friends,survival,life}/tv_0N.json`(`series: 토크버스 필수 회화`, 무료) → `add_lemmas.py`.
+  ① 숫자 · 내 폰 어디 갔지? ② 시간 · 여덟 시의 반? ③ 요일 · 운동은 무슨 요일에? ④ 돈 · 오백 루피아는 어디에? ⑤ 큰 숫자 · 방이 왜 이렇게 싸요? 편당 14줄. 첫 Opus 판(빌드 74 안 원고)은 서버 rev 25 가 덮음. Fable 은 원고를 다 쓴 뒤 한도에 걸림(12-19 13:00 풀림) — 고칠 일이 생기면 그 뒤 Fable 로.
 - 앱: `Dialogue.series`·`essential`, `DialogueService.essentials`(id 순) → 회화 홈 오늘의 컷 아래 「⭐ 토크버스 필수 회화」 줄·「★ 필수 n」 뱃지, 주제 줄·목록에서는 뺌. 시험 `test/essential_series_test.dart`(서버 판에서 series 빼면 내려감).
 - **검수 못 함**: M4 에 제미나이 크롬 없음(9226·9227 꺼짐·로그아웃). 프롬프트는 `data/newdlg/TV/gemini_prompt_20261214.txt`(본보기 형식으로 다듬어 쓸 것). 검수는 Opus 하위 에이전트로(사용자 12-14). **그림 요청서는 검수 뒤** 씀(`~/talkverse/READY/id_tv_scene_request_20261214.md` 아직 없음).
 - 번역 남음: 5편 제목·장면·뜻(사용자 12-14 번역 멈춤). 뱃지 두 문구만 vi 묶음 복사(vi 화면 언어 값은 vi 묶음에 없어 한국어로 나옴).
