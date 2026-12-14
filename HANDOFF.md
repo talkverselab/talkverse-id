@@ -1,3 +1,12 @@
+## ★ 12-14 토크버스 필수 회화 5편 — 빌드 74(671acc6) https://apps.talkverse.uk/0wFAp/1446, 서버 rev 24, PC 백업 끝
+- 지시 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md`. 원고 `tools/newdlg_tv_id.py`(밑글 `data/newdlg/TV/tv_0N.json`) → 앱 편 `assets/data/dialogues/R1/{life,friends,survival}/tv_0N.json`(`series: 토크버스 필수 회화`, 무료) → `add_lemmas.py`.
+  ① 숫자 · 번호 좀 주세요(카페, 112 농담) ② 시간 · 오 분만 더!(setengah delapan·kurang) ③ 요일 · 금요일에 봐!(풋살·arisan) ④ 돈 · 이십오 루피아?(시장 ribu 생략) ⑤ 큰 숫자 · 일 년에 이천사백만?(kos 1년 선불·juta·miliar). 편당 14줄, 끝줄 반전.
+- 앱: `Dialogue.series`·`essential`, `DialogueService.essentials`(id 순) → 회화 홈 오늘의 컷 아래 「⭐ 토크버스 필수 회화」 줄·「★ 필수 n」 뱃지, 주제 줄·목록에서는 뺌. 시험 `test/essential_series_test.dart`(서버 판에서 series 빼면 내려감).
+- **검수 못 함**: M4 에 제미나이 크롬 없음(9226·9227 꺼짐·로그아웃). 프롬프트는 `data/newdlg/TV/gemini_prompt_20261214.txt`(본보기 형식으로 다듬어 쓸 것). 검수는 Opus 하위 에이전트로(사용자 12-14). **그림 요청서는 검수 뒤** 씀(`~/talkverse/READY/id_tv_scene_request_20261214.md` 아직 없음).
+- 번역 남음: 5편 제목·장면·뜻(사용자 12-14 번역 멈춤). 뱃지 두 문구만 vi 묶음 복사(vi 화면 언어 값은 vi 묶음에 없어 한국어로 나옴).
+- `tools/check_dialogues.py` 는 tv_ 편에 턴 수 14(짧은 편 기준 6~8)·몇 줄 9단어 넘음을 띄움 — 필수 회화 규격(14줄)이라 그대로.
+- 화면 컷 `~/talkverse/READY/shots/id/tv_essential/`. `tools/pane_shots.py` 는 Flutter 3.50 때문에 `flutter test -d` 로 바꿈, 시뮬레이터는 TV-iPhone.
+
 ## ★ 12-13 외부 앱 리뷰 수정 + L0 동네 지도 — 최종 빌드 73(329540c) https://apps.talkverse.uk/0wFAp/1404 (72 = b156b0f), 서버 rev 22, PC 백업 끝
 - 빌드 73: uk 가 서버 그림을 다시 그림(학교 깃발 지움·초록 십자) → 그 그림을 `assets/images/map/l0_town.jpg` 로 넣고 핀을 ix·iy 에. 아래 「그림 지도(깃발)」 남김은 풀림.
 - 지시 `RELAY_from_uk_20261213.md`(리뷰 `~/talkverse/READY/app_review_26_20261213.md` 3·4·5장 id 줄, high·mid).
