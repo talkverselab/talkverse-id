@@ -37,7 +37,11 @@ def reading(s):
 # 회화 감정 열(대사 규칙 28종) → 음성 감정(voices.json 16종). 2026-11-22 — 새 45편·R1 은 대사 규칙 목록으로 적혀 있다.
 TTS_EMO = {'happy': 'cheerful', 'proud': 'cheerful', 'shocked': 'surprised', 'confused': 'surprised', 'laughing': 'amused',
            'angry': 'shout', 'panicked': 'flustered', 'embarrassed': 'flustered', 'nervous': 'worried', 'tired': 'sad',
-           'warm': 'gentle', 'moved': 'gentle', 'relieved': 'gentle', 'serious': 'stiff', 'curious': 'neutral'}
+           'warm': 'gentle', 'moved': 'gentle', 'relieved': 'gentle', 'serious': 'stiff', 'curious': 'neutral',
+           # 12-21 필수 회화 tv_01~05(Fable 판)의 감정 — 문법 세션
+           'calm': 'gentle', 'impatient': 'annoyed', 'deadpan': 'stiff', 'cold': 'stiff', 'confident': 'cheerful', 'exasperated': 'annoyed',
+           'patient': 'gentle', 'apologetic': 'worried', 'sarcastic': 'teasing', 'innocent': 'shy', 'lazy': 'neutral', 'hopeful': 'gentle',
+           'doubtful': 'worried', 'honest': 'neutral', 'friendly': 'cheerful', 'thinking': 'neutral', 'amazed': 'surprised', 'suspicious': 'stiff'}
 
 
 def seg(e, s):

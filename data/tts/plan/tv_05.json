@@ -1,0 +1,120 @@
+{
+ "ep": "tv_05",
+ "cast": {
+  "B": "busri"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Bu Sri, kamar kos di atas masih kosong?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Masih. Sewanya satu juta sebulan."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Satu juta? Seribu ribu, ya, Bu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Betul. Seribu ribu itu satu juta."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Listrik dan air sudah termasuk?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Belum. Listrik seratus lima puluh ribu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Jadi satu juta seratus lima puluh ribu?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Pintar! Kalau bayar setahun, sepuluh juta saja."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Sepuluh juta… Kalau seribu juta, namanya apa?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Satu miliar. Itu harga rumah ini, Nak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Wah, satu miliar! Saya sewa kamar saja, Bu."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Bagus. Besok sudah bisa masuk."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Tapi kenapa kamarnya murah, Bu?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Tetangga sebelah pelihara ayam. Seribu ekor."
+    ]
+   ]
+  }
+ }
+}

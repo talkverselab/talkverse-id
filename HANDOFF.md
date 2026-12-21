@@ -1,4 +1,5 @@
 ## ★ 12-14 토크버스 필수 회화 5편 — 빌드 74(671acc6) https://apps.talkverse.uk/0wFAp/1446, 원고는 Fable 재작성판 서버 rev 25, PC 백업 끝
+- **12-21 필수 회화 5편 음성 올림(문법 세션, 2060 VoxCPM2·후처리 2단계)**: tv_01~05 각 28줄(105조각), `~/tts_work/id/run_1221/`. 마지막 받아쓰기 미달 3조각은 가장 나은 판(tv_02 8턴 「Delapan tiga puluh itu setengah sembilan.」 0.71 — 들어 볼 것, tv_05 7턴 남·여 0.55 는 받아쓰기가 1150000 으로 적어 생긴 거짓 미달로 보임). `qa.py` 에 받아쓰기 숫자 → 읽기 후보 비교 추가(그 전엔 숫자 줄이 군말로 판정돼 빠질 뻔함), `make_plan.py` 에 감정 18개 대응 추가. 원고를 고치면 그 편 음성 다시.
 - 지시 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md` + NOTICES 12-14 11:00(원고는 Fable 하위 에이전트, 세션은 Opus). 원고 `tools/newdlg_tv_id.py`(EPS = Fable 작성) → 밑글 `data/newdlg/TV/tv_0N.json` · 앱 편 `assets/data/dialogues/R1/{friends,survival,life}/tv_0N.json`(`series: 토크버스 필수 회화`, 무료) → `add_lemmas.py`.
   ① 숫자 · 내 폰 어디 갔지? ② 시간 · 여덟 시의 반? ③ 요일 · 운동은 무슨 요일에? ④ 돈 · 오백 루피아는 어디에? ⑤ 큰 숫자 · 방이 왜 이렇게 싸요? 편당 14줄. 첫 Opus 판(빌드 74 안 원고)은 서버 rev 25 가 덮음. Fable 은 원고를 다 쓴 뒤 한도에 걸림(12-19 13:00 풀림) — 고칠 일이 생기면 그 뒤 Fable 로.
 - 앱: `Dialogue.series`·`essential`, `DialogueService.essentials`(id 순) → 회화 홈 오늘의 컷 아래 「⭐ 토크버스 필수 회화」 줄·「★ 필수 n」 뱃지, 주제 줄·목록에서는 뺌. 시험 `test/essential_series_test.dart`(서버 판에서 series 빼면 내려감).

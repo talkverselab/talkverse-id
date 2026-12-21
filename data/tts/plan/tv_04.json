@@ -1,0 +1,120 @@
+{
+ "ep": "tv_04",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Permisi, Mbak. Air mineral ini berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Lima ribu rupiah, Kak."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Kalau roti ini berapa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Sembilan ribu lima ratus."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Lima ribu, sembilan ribu lima ratus… Semuanya berapa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Semuanya empat belas ribu lima ratus, Kak."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Ini uangnya. Dua puluh ribu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Ada uang lima ratus, Kak?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Maaf, tidak ada uang kecil."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Tidak apa-apa. Ini kembaliannya, lima ribu."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Lima ribu? Lima ratusnya mana, Mbak?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Ini, Kak. Dua permen. Uang kecilnya habis."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Oke. Besok saya bayar pakai permen juga, ya?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Boleh, Kak. Air mineralnya dua puluh permen."
+    ]
+   ]
+  }
+ }
+}
