@@ -1,0 +1,201 @@
+{
+ "id": "tv_06",
+ "free": true,
+ "island": "work",
+ "kind": "short",
+ "title": "호칭 필수 회화 · 저분은 Mas 가 아니야",
+ "emoji": "🙋",
+ "scene": "첫 출근 날 사무실. 동료 라카가 누구를 어떻게 부르는지 알려 주고, 나는 커피 내리는 사람에게 바로 써 본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka",
+  "C": "Pak Budi"
+ },
+ "register": "casual",
+ "twist": 13,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know address terms: Pak, Bu, Mas, Mbak, Kak, panggil",
+ "series": "토크버스 필수 회화",
+ "written_by": "x",
+ "draft": true,
+ "topic": "호칭 (Pak·Bu·Mas·Mbak·Kak)",
+ "why": "인도네시아어는 「너·당신」 대신 호칭으로 사람을 부르기 때문에, 첫날부터 누구를 뭐라고 부를지에서 막힌다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, itu siapa? Aku panggil apa?",
+   "rd": "라까, 이뚜 시아빠? 아꾸 빵길 아빠?",
+   "ko": "라카, 저분 누구야? 뭐라고 불러야 해?",
+   "note": "panggil = 부르다. 인도네시아어는 「당신」 대신 호칭으로 부른다",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Itu Bu Rina. Perempuan yang lebih tua, panggil \"Bu\".",
+   "rd": "이뚜 부 리나. 쁘름뿌안 양 르비흐 뚜아, 빵길 \"부\".",
+   "ko": "저분은 리나 씨. 나이가 위인 여자는 「Bu」라고 불러.",
+   "note": "Bu = 손위 여성(Ibu 의 준말). 이름 앞에 붙인다: Bu Rina",
+   "emotion": "friendly",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Kalau laki-laki yang lebih tua?",
+   "rd": "깔라우 라끼-라끼 양 르비흐 뚜아?",
+   "ko": "나이가 위인 남자는?",
+   "note": "laki-laki = 남자, perempuan = 여자, lebih tua = 나이가 더 많은",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Panggil \"Pak\". Pak Joko, Pak Budi.",
+   "rd": "빵길 \"빡\". 빡 조꼬, 빡 부디.",
+   "ko": "「Pak」이라고 불러. 조코 씨, 부디 씨.",
+   "note": "Pak = 손위 남성(Bapak 의 준말)",
+   "emotion": "neutral",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Kalau masih muda?",
+   "rd": "깔라우 마시흐 무다?",
+   "ko": "아직 젊으면?",
+   "note": "muda = 젊다",
+   "emotion": "curious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Laki-laki muda, \"Mas\". Perempuan muda, \"Mbak\".",
+   "rd": "라끼-라끼 무다, \"마스\". 쁘름뿌안 무다, \"음박\".",
+   "ko": "젊은 남자는 「Mas」, 젊은 여자는 「Mbak」.",
+   "note": "Mas·Mbak = 젊은 남성·여성. 자바 말에서 왔고 자카르타에서도 널리 쓴다",
+   "emotion": "patient",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Pak, Bu, Mas, Mbak… Kalau aku bingung?",
+   "rd": "빡, 부, 마스, 음박… 깔라우 아꾸 빙웅?",
+   "ko": "Pak, Bu, Mas, Mbak… 헷갈리면 어떡해?",
+   "note": "bingung = 헷갈리다",
+   "emotion": "worried",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Panggil \"Kak\" saja. \"Kak\" itu aman.",
+   "rd": "빵길 \"깍\" 사자. \"깍\" 이뚜 아만.",
+   "ko": "그냥 「Kak」이라고 해. 「Kak」은 안전해.",
+   "note": "Kak = 남녀 가리지 않고 쓰는 호칭(Kakak 의 준말). aman = 안전하다",
+   "emotion": "reassuring",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Oke! Eh, itu masih muda. Berarti \"Mas\", ya? Pagi, Mas! Kopinya wangi banget.",
+   "rd": "오께! 에, 이뚜 마시흐 무다. 브라르띠 \"마스\", 야? 빠기, 마스! 꼬삐냐 왕이 방읏.",
+   "ko": "좋아! 어, 저분은 젊네. 그럼 「Mas」지? 안녕하세요! 커피 향이 엄청 좋네요.",
+   "note": "berarti = 그렇다면, wangi = 향이 좋다",
+   "emotion": "confident",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "id": "Pagi. Mau kopi juga? Ini.",
+   "rd": "빠기. 마우 꼬삐 주가? 이니.",
+   "ko": "안녕하세요. 커피 드릴까요? 여기요.",
+   "note": "mau … juga? = …도 드릴까요?",
+   "emotion": "friendly",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Makasih, Mas! Masnya baik banget.",
+   "rd": "마까시흐, 마스! 마스냐 바익 방읏.",
+   "ko": "고마워요! 정말 친절하시네요.",
+   "note": "makasih = terima kasih 의 구어. Masnya = 「당신」 자리에 호칭을 쓴 것",
+   "emotion": "happy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "id": "Sama-sama. Saya ke ruang rapat dulu, ya.",
+   "rd": "사마-사마. 사야 끄 루앙 라빳 둘루, 야.",
+   "ko": "별말씀을요. 저는 먼저 회의실에 갈게요.",
+   "note": "sama-sama = 천만에요, ruang rapat = 회의실",
+   "emotion": "calm",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Itu bukan \"Mas\"! Itu Pak Budi, bos kita!",
+   "rd": "이뚜 부깐 \"마스\"! 이뚜 빡 부디, 보스 끼따!",
+   "ko": "저분은 「Mas」가 아니야! 부디 씨, 우리 사장님이야!",
+   "note": "bos = 상사·사장. 윗사람에게는 젊어 보여도 Pak·Bu",
+   "emotion": "panicked",
+   "tags": [
+    "twist"
+   ],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "Hah?! Maaf, Pak Budi!",
+   "rd": "하?! 마아프, 빡 부디!",
+   "ko": "네?! 죄송합니다, 사장님!",
+   "note": "",
+   "emotion": "shocked",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "id": "Tidak apa-apa. Panggil \"Mas\" saja. Saya senang kelihatan muda.",
+   "rd": "띠닥 아빠-아빠. 빵길 \"마스\" 사자. 사야 스낭 끌리하딴 무다.",
+   "ko": "괜찮아요. 그냥 「Mas」라고 불러요. 젊어 보여서 기분 좋네요.",
+   "note": "kelihatan muda = 젊어 보이다",
+   "emotion": "amused",
+   "tags": [],
+   "lemmas": []
+  }
+ ]
+}

@@ -1,3 +1,10 @@
+## ★ 12-21 필수 회화 6~10편 초안 + 아티팩트 (uk 전달 `READY/RELAY_tv_from_ko_20261221.md`)
+- **새 초안 5편(Fable 하위 에이전트 작성)**: `data/newdlg/TV/tv_06~10.json`(`draft: true`·`topic`·`why`) — ⑥ 호칭(Pak·Bu·Mas·Mbak·Kak) ⑦ 때(sudah·belum·lagi·akan) ⑧ 부정(bukan·tidak·jangan) ⑨ 우리(kita·kami, 설렘 편) ⑩ 가족과 나이(kakak·adik). **앱 편(assets)·`newdlg_tv_id.py` EPS 에는 넣지 않음** — 서버·빌드에 실리지 않는다. 사용자가 말하면 EPS 로 옮기고 그때 독음 바로잡기 4개(tempenya 뗌뻬냐·video 비데오·film 필름·beda 베다, `rd()` 가 틀리게 냄)를 넣을 것.
+- 기존 1~5편 고칠 곳 메모 `data/newdlg/TV/notes_tv01_05_20261221.md`(다시 쓰지 않음; tv_03 이 가장 모자람 — 「Hari ini hari apa?」·kemarin·besok·lusa 없음).
+- 아티팩트 「인도네시아어 필수 회화」 https://claude.ai/artifact/D6bdozU5XMFFNpZBREoSCh (10편, 한 화면 한 편, 채팅형). 다시 만들 때는 편 JSON 에서 HTML 을 뽑으면 됨(만든 스크립트는 세션 임시 폴더라 남지 않음).
+- **검수 못 함**(M4 제미나이 창 없음). 확신 덜한 줄: tv_07 3·4·6·9줄, tv_06 9·15줄, tv_08 13줄, tv_09 5줄. 서버 올림·빌드·번역·음성·그림 요청은 사용자가 말할 때까지 안 함. 하위 에이전트는 전부 Fable(12-21 사용자).
+- iOS 시뮬레이터는 M4 에서만(`~/bin/sim-m4`, 12-21) — 다음 화면 컷 때 `tools/pane_shots.py` 를 거기에 맞출 것.
+
 ## ★ 12-14 토크버스 필수 회화 5편 — 빌드 74(671acc6) https://apps.talkverse.uk/0wFAp/1446, 원고는 Fable 재작성판 서버 rev 25, PC 백업 끝
 - **12-21 필수 회화 5편 음성 올림(문법 세션, 2060 VoxCPM2·후처리 2단계)**: tv_01~05 각 28줄(105조각), `~/tts_work/id/run_1221/`. 마지막 받아쓰기 미달 3조각은 가장 나은 판(tv_02 8턴 「Delapan tiga puluh itu setengah sembilan.」 0.71 — 들어 볼 것, tv_05 7턴 남·여 0.55 는 받아쓰기가 1150000 으로 적어 생긴 거짓 미달로 보임). `qa.py` 에 받아쓰기 숫자 → 읽기 후보 비교 추가(그 전엔 숫자 줄이 군말로 판정돼 빠질 뻔함), `make_plan.py` 에 감정 18개 대응 추가. 원고를 고치면 그 편 음성 다시.
 - 지시 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md` + NOTICES 12-14 11:00(원고는 Fable 하위 에이전트, 세션은 Opus). 원고 `tools/newdlg_tv_id.py`(EPS = Fable 작성) → 밑글 `data/newdlg/TV/tv_0N.json` · 앱 편 `assets/data/dialogues/R1/{friends,survival,life}/tv_0N.json`(`series: 토크버스 필수 회화`, 무료) → `add_lemmas.py`.
