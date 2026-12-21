@@ -108,7 +108,11 @@ class IndoUniverseApp extends StatelessWidget {
         theme: AppTheme.light(),
         darkTheme: AppTheme.dark(),
         themeMode: ThemeMode.light,
-        builder: (c, child) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink()), // 듀오 옆 상태 표시줄·경첩 비키기(외부 리뷰 12-13)
+        // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+        builder: (c, child) => Directionality(
+          textDirection: UiLang.isRtl(lang) ? TextDirection.rtl : TextDirection.ltr,
+          child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 옆 상태 표시줄·경첩 비키기(외부 리뷰 12-13)
+        ),
         home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: _FirstLang()) : const _FirstLang(),
       ),
     );

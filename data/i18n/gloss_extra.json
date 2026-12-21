@@ -99,5 +99,45 @@
   "jam|시": "小時、點鐘",
   "xenon|제논": "氙",
   "saya|나": "我"
+ },
+ "zh-Hans": {
+  "jam|시": "小时，点钟",
+  "saya|나": "我",
+  "xenon|제논": "氙"
+ },
+ "ru": {
+  "jam|시": "час (время)",
+  "saya|나": "я · меня",
+  "xenon|제논": "ксенон"
+ },
+ "tr": {
+  "jam|시": "saat",
+  "saya|나": "ben",
+  "xenon|제논": "ksenon"
+ },
+ "pl": {
+  "jam|시": "godzina",
+  "saya|나": "ja · mnie",
+  "xenon|제논": "ksenon"
+ },
+ "hu": {
+  "jam|시": "óra (időpont)",
+  "saya|나": "én, engem",
+  "xenon|제논": "xenon"
+ },
+ "el": {
+  "jam|시": "ώρα",
+  "saya|나": "εγώ",
+  "xenon|제논": "ξένον"
+ },
+ "ar": {
+  "jam|시": "ساعة",
+  "saya|나": "أنا",
+  "xenon|제논": "زينون"
+ },
+ "fa": {
+  "jam|시": "ساعت",
+  "saya|나": "من",
+  "xenon|제논": "زنون"
  }
 }
