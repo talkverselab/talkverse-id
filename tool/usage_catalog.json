@@ -271,6 +271,21 @@
    "title": "음성 메시지"
   },
   {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "숫자 필수 회화 · 내 폰 어디 갔지?"
+  },
+  {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "시간 필수 회화 · 여덟 시의 반?"
+  },
+  {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "요일 필수 회화 · 운동은 무슨 요일에?"
+  },
+  {
    "page": "l1_41",
    "tier": "pro",
    "title": "이미 엄마 집으로"
@@ -314,6 +329,11 @@
    "page": "r1_life_a5",
    "tier": "pro",
    "title": "아저씨 아니에요"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "큰 숫자 필수 회화 · 방이 왜 이렇게 싸요?"
   },
   {
    "page": "r1_love_a1",
@@ -399,6 +419,11 @@
    "page": "r1_survival_s3",
    "tier": "free",
    "title": "잘못 탔어요"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "돈 필수 회화 · 오백 루피아는 어디에?"
   },
   {
    "page": "r1_travel_a1",

@@ -1,0 +1,120 @@
+{
+ "ep": "tv_01",
+ "cast": {
+  "B": "nadia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Nadia, HP aku hilang!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Tenang. Aku telepon, ya. Nomor kamu berapa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Nol delapan satu dua…"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Nol, delapan, satu, dua. Terus?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Tiga empat lima enam."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tiga, empat, lima, enam. Wah, gampang banget!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Tujuh delapan sembilan nol."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Tujuh, delapan, sembilan… tujuh?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Bukan tujuh. Nol! Sembilan, nol."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Oke. Sembilan, nol. Dua belas angka, ya?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Iya, dua belas angka. Cepat telepon!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Sebentar… Nah, sudah nyambung!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Lho, kok ada yang bunyi?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Bunyinya dari saku kamu."
+    ]
+   ]
+  }
+ }
+}

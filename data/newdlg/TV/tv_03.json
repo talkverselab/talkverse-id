@@ -1,0 +1,186 @@
+{
+ "id": "tv_03",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "요일 필수 회화 · 운동은 무슨 요일에?",
+ "emoji": "📅",
+ "scene": "퇴근길 회사 앞. 라카와 같이 운동할 요일을 정한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raka"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know days: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu",
+ "series": "토크버스 필수 회화",
+ "written_by": "x",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "id": "Raka, ayo olahraga! Hari Senin, gimana?",
+   "rd": "라까, 아요 올라흐라가! 하리 스닌, 기마나?",
+   "ko": "라카, 운동하자! 월요일 어때?",
+   "note": "hari Senin = 월요일, gimana = 어때(구어)",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "id": "Senin aku capek. Habis libur.",
+   "rd": "스닌 아꾸 짜쁙. 하비스 리부르.",
+   "ko": "월요일은 피곤해. 쉬고 난 다음 날이라.",
+   "note": "capek = 피곤하다, libur = 쉬는 날",
+   "emotion": "lazy",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "id": "Hari Selasa?",
+   "rd": "하리 슬라사?",
+   "ko": "화요일은?",
+   "note": "Selasa = 화요일",
+   "emotion": "neutral",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "id": "Selasa aku lembur.",
+   "rd": "슬라사 아꾸 름부르.",
+   "ko": "화요일은 야근이야.",
+   "note": "lembur = 야근",
+   "emotion": "tired",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "id": "Rabu? Kamis?",
+   "rd": "라부? 까미스?",
+   "ko": "수요일? 목요일?",
+   "note": "Rabu = 수요일, Kamis = 목요일",
+   "emotion": "hopeful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "id": "Rabu biasanya hujan. Kamis juga hujan.",
+   "rd": "라부 비아사냐 후잔. 까미스 주가 후잔.",
+   "ko": "수요일은 보통 비가 와. 목요일도 비 와.",
+   "note": "biasanya = 보통, hujan = 비",
+   "emotion": "serious",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "id": "Hari Jumat?",
+   "rd": "하리 주맛?",
+   "ko": "금요일은?",
+   "note": "Jumat = 금요일",
+   "emotion": "doubtful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "id": "Jumat macet banget. Aku sampai rumah malam.",
+   "rd": "주맛 마쯧 방읏. 아꾸 삼빠이 루마흐 말람.",
+   "ko": "금요일은 길이 엄청 막혀. 밤에야 집에 와.",
+   "note": "macet = 길이 막히다. 자카르타 금요일 저녁은 특히 막힌다",
+   "emotion": "tired",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "id": "Sabtu?",
+   "rd": "삽뚜?",
+   "ko": "토요일은?",
+   "note": "Sabtu = 토요일",
+   "emotion": "annoyed",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "id": "Sabtu aku tidur sampai siang.",
+   "rd": "삽뚜 아꾸 띠두르 삼빠이 시앙.",
+   "ko": "토요일은 낮까지 자.",
+   "note": "sampai siang = 낮까지",
+   "emotion": "honest",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "id": "Jadi hari Minggu? Ada Car Free Day, lho.",
+   "rd": "자디 하리 밍구? 아다 짜르 프르으 다이, 로.",
+   "ko": "그럼 일요일? 차 없는 거리도 하잖아.",
+   "note": "Minggu = 일요일. 일요일 아침에는 큰길을 막고 걷고 뛰는 Car Free Day 가 열린다",
+   "emotion": "hopeful",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "id": "Minggu pagi? Oke, aku ikut!",
+   "rd": "밍구 빠기? 오께, 아꾸 이꿋!",
+   "ko": "일요일 아침? 좋아, 나도 갈게!",
+   "note": "ikut = 같이 가다·끼다",
+   "emotion": "excited",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "id": "Serius? Kamu mau lari hari Minggu?",
+   "rd": "스리우스? 까무 마우 라리 하리 밍구?",
+   "ko": "진짜? 너 일요일에 뛰겠다고?",
+   "note": "lari = 달리다",
+   "emotion": "surprised",
+   "tags": [],
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "id": "Lari? Bukan. Di sana ada bubur ayam enak.",
+   "rd": "라리? 부깐. 디 사나 아다 부부르 아얌 에낙.",
+   "ko": "뛴다고? 아니. 거기 맛있는 닭죽이 있거든.",
+   "note": "bubur ayam = 닭죽. 아침 길거리 음식의 대표",
+   "emotion": "cheerful",
+   "tags": [
+    "twist"
+   ],
+   "lemmas": []
+  }
+ ]
+}

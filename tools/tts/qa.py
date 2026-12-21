@@ -30,14 +30,46 @@ def score(f, text):
         return 0.0, d
     if len(w) <= 4:                       # 아주 짧은 말은 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
-    g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='id', condition_on_previous_text=False)['text'])
-    HYP[f] = g
-    return difflib.SequenceMatcher(None, w, g).ratio(), d
+    raw = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='id', condition_on_previous_text=False)['text']
+    best = (-1.0, '')
+    for g in num_variants(raw):   # 받아쓰기의 숫자(0812·9.500·7:30)를 읽기 후보로 바꿔 가장 가까운 것(12-21, CHANGES 12-09 ko 본보기와 같은 방식)
+        g = norm(g); r = difflib.SequenceMatcher(None, w, g).ratio()
+        if r > best[0]:
+            best = (r, g)
+    HYP[f] = best[1]
+    return best[0], d
+
+
+def num_reads(s):
+    """숫자 덩어리 하나 → 읽기 후보(숫자 하나씩 · 수 전체 · 앞/뒤 두 자리로 나눈 시각)."""
+    from make_plan import say, ONES
+    c = {' '.join(ONES[int(x)] for x in s)}
+    if len(s) <= 6:
+        c.add(say(int(s)))
+        if len(s) in (3, 4):
+            c.add(say(int(s[:-2])) + ' ' + say(int(s[-2:])))
+    return sorted(c)
+
+
+def num_variants(raw):
+    import itertools
+    t = re.sub(r'(?<=\d)[.,:](?=\d)', '', raw)
+    parts = re.split(r'(\d+)', t)
+    nums = [i for i, x in enumerate(parts) if x.isdigit()]
+    if not nums or len(nums) > 4:
+        return [raw]
+    out = []
+    for combo in itertools.product(*[num_reads(parts[i]) for i in nums]):
+        q = list(parts)
+        for i, r in zip(nums, combo):
+            q[i] = ' ' + r + ' '
+        out.append(''.join(q))
+    return out[:256] + [raw]
 
 
 def _sig(f, text):
     import hashlib
-    return hashlib.sha1(open(f, 'rb').read() + text.encode('utf-8')).hexdigest()[:16]
+    return hashlib.sha1(open(f, 'rb').read() + text.encode('utf-8') + b'num2').hexdigest()[:16]   # num2 = 숫자 읽기 후보 판(12-21) — 옛 점수 다시 매김
 
 
 def main():

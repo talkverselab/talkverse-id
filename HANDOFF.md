@@ -1,3 +1,14 @@
+## ★ 12-14 토크버스 필수 회화 5편 — 빌드 74(671acc6) https://apps.talkverse.uk/0wFAp/1446, 원고는 Fable 재작성판 서버 rev 25, PC 백업 끝
+- **12-21 필수 회화 5편 음성 올림(문법 세션, 2060 VoxCPM2·후처리 2단계)**: tv_01~05 각 28줄(105조각), `~/tts_work/id/run_1221/`. 마지막 받아쓰기 미달 3조각은 가장 나은 판(tv_02 8턴 「Delapan tiga puluh itu setengah sembilan.」 0.71 — 들어 볼 것, tv_05 7턴 남·여 0.55 는 받아쓰기가 1150000 으로 적어 생긴 거짓 미달로 보임). `qa.py` 에 받아쓰기 숫자 → 읽기 후보 비교 추가(그 전엔 숫자 줄이 군말로 판정돼 빠질 뻔함), `make_plan.py` 에 감정 18개 대응 추가. 원고를 고치면 그 편 음성 다시.
+- 지시 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md` + NOTICES 12-14 11:00(원고는 Fable 하위 에이전트, 세션은 Opus). 원고 `tools/newdlg_tv_id.py`(EPS = Fable 작성) → 밑글 `data/newdlg/TV/tv_0N.json` · 앱 편 `assets/data/dialogues/R1/{friends,survival,life}/tv_0N.json`(`series: 토크버스 필수 회화`, 무료) → `add_lemmas.py`.
+  ① 숫자 · 내 폰 어디 갔지? ② 시간 · 여덟 시의 반? ③ 요일 · 운동은 무슨 요일에? ④ 돈 · 오백 루피아는 어디에? ⑤ 큰 숫자 · 방이 왜 이렇게 싸요? 편당 14줄. 첫 Opus 판(빌드 74 안 원고)은 서버 rev 25 가 덮음. Fable 은 원고를 다 쓴 뒤 한도에 걸림(12-19 13:00 풀림) — 고칠 일이 생기면 그 뒤 Fable 로.
+- 앱: `Dialogue.series`·`essential`, `DialogueService.essentials`(id 순) → 회화 홈 오늘의 컷 아래 「⭐ 토크버스 필수 회화」 줄·「★ 필수 n」 뱃지, 주제 줄·목록에서는 뺌. 시험 `test/essential_series_test.dart`(서버 판에서 series 빼면 내려감).
+- **빌드 멈춤(사용자 12-14 12:20, uk 전달)**: 빌드·시뮬레이터 컷은 사용자가 「빌드」라고 할 때 uk 가 차례를 정해 한 번에. 이 저장소는 푸시하면 CI(Release APK)가 돌므로 **그때까지 모든 커밋 제목에 `[skip ci]`**. 서버 원고 올림·검수·그림 요청은 계속. 빌드 74 안에 든 원고는 옛 Opus 판이고 앱이 서버 rev 25 를 받으면 Fable 판으로 바뀜 — 다음 빌드에는 Fable 판이 들어감.
+- **검수 못 함**: M4 에 제미나이 크롬 없음(9226·9227 꺼짐·로그아웃). 프롬프트는 `data/newdlg/TV/gemini_prompt_20261214.txt`(본보기 형식으로 다듬어 쓸 것). 검수는 Opus 하위 에이전트로(사용자 12-14). **그림 요청서는 검수 뒤** 씀(`~/talkverse/READY/id_tv_scene_request_20261214.md` 아직 없음).
+- 번역 남음: 5편 제목·장면·뜻(사용자 12-14 번역 멈춤). 뱃지 두 문구만 vi 묶음 복사(vi 화면 언어 값은 vi 묶음에 없어 한국어로 나옴).
+- `tools/check_dialogues.py` 는 tv_ 편에 턴 수 14(짧은 편 기준 6~8)·몇 줄 9단어 넘음을 띄움 — 필수 회화 규격(14줄)이라 그대로.
+- 화면 컷 `~/talkverse/READY/shots/id/tv_essential/`. `tools/pane_shots.py` 는 Flutter 3.50 때문에 `flutter test -d` 로 바꿈, 시뮬레이터는 TV-iPhone.
+
 ## ★ 12-13 외부 앱 리뷰 수정 + L0 동네 지도 — 최종 빌드 73(329540c) https://apps.talkverse.uk/0wFAp/1404 (72 = b156b0f), 서버 rev 22, PC 백업 끝
 - 빌드 73: uk 가 서버 그림을 다시 그림(학교 깃발 지움·초록 십자) → 그 그림을 `assets/images/map/l0_town.jpg` 로 넣고 핀을 ix·iy 에. 아래 「그림 지도(깃발)」 남김은 풀림.
 - 지시 `RELAY_from_uk_20261213.md`(리뷰 `~/talkverse/READY/app_review_26_20261213.md` 3·4·5장 id 줄, high·mid).

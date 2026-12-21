@@ -1,0 +1,120 @@
+{
+ "ep": "tv_02",
+ "cast": {
+  "B": "ayu"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ayu! Aku sudah sampai. Sekarang jam berapa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Jam delapan lewat lima belas."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Delapan lewat lima belas? Berarti aku nggak telat!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Nggak telat? Filmnya jam berapa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Jam setengah delapan. Delapan tiga puluh, kan?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Bukan! Setengah delapan itu jam tujuh tiga puluh."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Hah? Tujuh tiga puluh? Bukan delapan tiga puluh?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Delapan tiga puluh itu setengah sembilan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Aduh… Jadi aku telat empat puluh lima menit?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Iya. Aku tunggu dari jam tujuh kurang sepuluh."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Maaf! Tapi kenapa kamu nggak masuk dulu?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Masuk? Pakai apa?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Ya pakai tiket, dong."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shout",
+     "Dua tiketnya ada di kamu!"
+    ]
+   ]
+  }
+ }
+}

@@ -53,22 +53,78 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
               children: [
                 const TodayCutCard(),
                 const SizedBox(height: 10),
+                // 맨 위 줄 = 「토크버스 필수 회화」(서버 원고의 series 태그가 있는 편, uk 12-14). 아래 주제 줄에서는 뺀다.
+                if (svc.essentials.isNotEmpty) ...[
+                  _EssentialHeader(count: svc.essentials.length),
+                  for (final (i, d) in svc.essentials.indexed) _EssentialTile(no: i + 1, d: d),
+                  const SizedBox(height: 10),
+                ],
                 for (final lv in svc.regions)
-                  if (svc.count(lv) > 0) ...[
-                    _LevelHeader(lv: lv, count: svc.count(lv)),
+                  if (_regular(lv).isNotEmpty) ...[
+                    _LevelHeader(lv: lv, count: _regular(lv).length),
                     for (final isl in svc.islandsOf(lv))
-                      _IslandRow(
-                        lv: lv,
-                        island: isl,
-                        count: svc.list(region: lv, island: isl).length,
-                        onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
-                      ),
+                      if (_regular(lv, isl).isNotEmpty)
+                        _IslandRow(
+                          lv: lv,
+                          island: isl,
+                          count: _regular(lv, isl).length,
+                          onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
+                        ),
                     const SizedBox(height: 10),
                   ],
               ],
             ),
     );
   }
+}
+
+/// 주제 줄에 놓는 편 — 「토크버스 필수 회화」 편은 맨 위 줄에만.
+List<Dialogue> _regular(String region, [String? island]) =>
+    DialogueService.instance.list(region: region, island: island).where((d) => !d.essential).toList();
+
+class _EssentialHeader extends StatelessWidget {
+  final int count;
+  const _EssentialHeader({required this.count});
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.fromLTRB(4, 6, 4, 6),
+        child: Row(children: [
+          Flexible(child: Text('⭐  ${tr('토크버스 필수 회화')}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+          const SizedBox(width: 8),
+          Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+        ]),
+      );
+}
+
+class _EssentialTile extends StatelessWidget {
+  final int no;
+  final Dialogue d;
+  const _EssentialTile({required this.no, required this.d});
+  @override
+  Widget build(BuildContext context) => Container(
+        key: ValueKey('essential-${d.id}'),
+        margin: const EdgeInsets.only(bottom: 8),
+        decoration: BoxDecoration(color: AppColors.washi, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(14), boxShadow: kCardShadow),
+        child: Material(
+          color: Colors.transparent,
+          child: ListTile(
+            onTap: () => openPane(context, (_) => DialogueScreen(dialogue: d)),
+            leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
+            title: Text(tr(d.title), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 14.5, height: 1.25, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+            subtitle: Padding(
+              padding: const EdgeInsets.only(top: 4),
+              child: Row(children: [
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                  decoration: BoxDecoration(color: const Color(0xFFC44536), borderRadius: BorderRadius.circular(10)),
+                  child: Text('★ ${tr('필수')} $no', style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
+                ),
+              ]),
+            ),
+            trailing: dialogueLocked(d) ? const LockIcon() : Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+          ),
+        ),
+      );
 }
 
 /// 「오늘의 컷」 — 마지막으로 열었던 편(없으면 현재 레벨 첫 편)의 장면 컷 + 읽기 시작(시안 02 홈).
@@ -162,7 +218,7 @@ class DialogueListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final list = DialogueService.instance.list(region: region, island: island);
+    final list = _regular(region, island);
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
