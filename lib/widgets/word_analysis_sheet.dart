@@ -7,6 +7,7 @@ import '../data/db/app_database.dart';
 import '../data/repositories/root_repository.dart';
 import '../main.dart';
 import '../services/affix_util.dart';
+import '../services/dialogue_service.dart';
 import '../services/tts_service.dart';
 
 /// 「단어 분석」 시트 — Grok UXUI 시안 02-2(사용자 통과 2026-11-03, `data/review/uxui/sian_02_2.jpg`).
@@ -18,7 +19,10 @@ class WordAnalysisSheet extends StatelessWidget {
   final List<RootFamilyItem> family;
   const WordAnalysisSheet({super.key, required this.parse, required this.root, required this.family});
 
-  static Future<void> show(BuildContext context, AffixParse parse) async {
+  /// [lemmas] = 그 문장의 낱말 칩 — 있으면 칩의 어근을 그대로 쓴다(규칙 분해가 berapa → apa 처럼 딴 뜻을 보이던 문제, 12-26).
+  static Future<void> show(BuildContext context, AffixParse parse, {List<Lemma> lemmas = const []}) async {
+    final base = lemmas.where((l) => l.surface.toLowerCase() == parse.word.toLowerCase()).firstOrNull?.base;
+    if (base != null) parse = AffixUtil.parse(parse.word, root: base);
     final word = parse.word.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
     if (word.isEmpty) return;
     // 어근: 분해기가 찾은 어근 → 없으면 그 단어 자체가 어근인지

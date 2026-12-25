@@ -159,7 +159,7 @@ class _CardText extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text('$name · ${t.num}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
                 const SizedBox(height: 8),
-                AffixText(LearnerPrefs.fill(t.tl), fontSize: 24, fontWeight: FontWeight.w900, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p)),
+                AffixText(LearnerPrefs.fill(t.tl), fontSize: 24, fontWeight: FontWeight.w900, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p, lemmas: t.lemmas)),
                 ValueListenableBuilder<bool>(
                   valueListenable: LearnerPrefs.reading,
                   builder: (_, on, _) => on && t.rd.isNotEmpty && UiLang.code == 'ko' ? Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.muted)) : const SizedBox.shrink(),

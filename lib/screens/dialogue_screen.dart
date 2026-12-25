@@ -406,7 +406,7 @@ class _Bubble extends StatelessWidget {
                   InkWell(onTap: onPlayFrom, child: const Icon(Icons.play_circle_outline, size: 16, color: AppColors.ai)),
                 ]),
                 const SizedBox(height: 4),
-                AffixText(LearnerPrefs.fill(t.tl), fontSize: 17, fontWeight: FontWeight.w800, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p)),
+                AffixText(LearnerPrefs.fill(t.tl), fontSize: 17, fontWeight: FontWeight.w800, colorize: false, highlight: t.lemmaSurfaces, onWordTap: (p) => WordAnalysisSheet.show(context, p, lemmas: t.lemmas)),
                 if (t.gloss.isNotEmpty) Text(t.gloss, style: const TextStyle(fontSize: 11.5, color: AppColors.ai, fontWeight: FontWeight.w600)),
                 ValueListenableBuilder<bool>(
                   valueListenable: LearnerPrefs.reading,

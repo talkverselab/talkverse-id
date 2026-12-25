@@ -4,6 +4,8 @@
 - 번역은 한국어 뜻으로 찾으므로 풀이가 같은 낱말끼리 섞인다(배 = kapal·perut, 천 = kain·ribu …). 묶음 행에 `"key": 1` 을 주면 `낱말|뜻` 열쇠로 그 낱말에만 간다(`content_chunks/word_fix_1226*.json`). 새 뜻을 넣을 때 확인할 것. 시험 `test/word_table_test.dart`.
 - 짧은 뜻(3글자 이하) 1,160개를 20개 언어에서 Opus 5.6 으로 점검해 낱말 74개의 번역 234개를 더 고침(rev 32, `word_fix_1226c`; 빈 값 = 그 언어는 고칠 것 없음). 긴 뜻 1,154개(단어표·어근·가족·회화 낱말 + 외국어에서 온 말·접사 예시·ID↔MS 비교)도 20개 언어 점검 끝 — 낱말 156개의 번역 223개 고침(rev 34, `word_fix_1226d`). 번역 빠진 낱말 0(단어표·어근·가족 낱말·회화 낱말 2,171쌍).
 - 태국어 611줄·스페인어 1줄 번역 끝에 붙어 있던 「| 인도네시아어 원문」을 지움(rev 33). `check_content.py` 와 시험이 이제 잡는다.
+- **엉뚱한 뜻 확인(WORDCHECK2, rev 36)**: ① 낱말을 누르면 뜨는 분석 창이 칩과 다른 어근을 보이던 것(berapa → apa 등) — `WordAnalysisSheet.show(lemmas:)` 가 회화 `lemmas` 의 어근을 쓴다. 한 글자 낱말(l3_23 「B」「C」)에서 나누기가 멈추던 것도 고침(시험 `word_sheet_root_test.dart`). ② 소리 화면 예시 낱말의 뜻이 화면 문구 번역을 빌려 틀리던 것(survei → Particle 등) — `word_fix_1226e`. ③ 회화 2,286줄의 칩 점검: 어근 `SURF` 로 바로잡고 jadi·bagi·tahu 에 둘째 뜻을 더함, 칩은 18자까지 뜻을 전부 보인다. ④ kata_conv 읽기 116개를 회화 표기에 맞춤, struknya → struk, berdiri·pasangan·kebetulan 추가. 코드·단어표·어근은 다음 빌드부터.
+  남긴 것: 드문 쓰임(habis=왜냐하면, kali=혹시, suka=자주, apa=~인가요, selamat=무사한)은 칩에 기본 뜻만 나온다.
 - **이름 든 문장이 영어로 나오던 것(rev 35)**: 틀(`t`)은 먼저 맞는 것을 쓰는데 영어 뜻풀이가 앞에 실려, 영어 아닌 19개 화면 언어에서 이름 틀 53개가 영어로 나왔다. `ui_lang.dart` 가 화면 문구 → 고른 언어 → 영어 차례로 쌓게 고침(다음 빌드), 깔린 앱은 `pack_ui.py` 가 이름 틀을 화면 문구 묶음 뒤에 함께 실어 고침 — **pack_content.py 뒤에는 pack_ui.py 도 돌린다**. 시험 `ui_lang_first_run_test.dart`.
 - 회화 어근이 잘못 쪼개진 것 18곳 더 고침(terasa→asa, pencuri→cur, berantakan→beranta 등, `add_lemmas.py` `WHOLE`). 단어표의 조각 asa·meni 숨김(다음 빌드).
 - 회화 l3_14·l2_28 에서 sarapan 의 어근이 sarap 으로 잘못 쪼개진 것을 고침(`tools/add_lemmas.py` `WHOLE`). ID↔MS 비교 화면도 `glossTr` 를 씀(다음 빌드부터).

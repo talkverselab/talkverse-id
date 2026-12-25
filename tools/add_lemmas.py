@@ -26,6 +26,10 @@ NAMES = set('raka nadia dimas ayu sri budi sari mark mina rina andi joko putri d
 # 분석기가 접사를 잘못 벗겨 딴 낱말이 되는 것(ms d7a8662 와 같은 문제) — 표면형이 어근과 다를 때만 고친다
 WHOLE = {'sarap': 'sarapan', 'asa': 'rasa', 'bel': 'beli', 'cur': 'curi', 'gin': 'gini', 'ken': 'pengen', 'ketel': 'telan', 'resin': 'beres',
          'beranta': 'berantakan', 'tumpu': 'tumpuk', 'aji': 'kaji', 'masakan': 'masak', 'meni': 'nikah', 'pasu': 'pasukan', 'nal': 'kenal'}
+# 통째로 한 낱말인 것(쪼개면 문장 속 뜻과 달라진다 — 12-26 회화 2,286줄 점검) — 표면형 → 어근 칸
+SURF = {w: w for w in ('gara-gara pura-pura mondar-mandir jangan-jangan laki-laki tiba-tiba kira-kira rata-rata masing-masing ciri-ciri moga-moga ngomong-ngomong '
+                       'berdiri kebetulan pasangan').split()}
+SURF |= {'pasangannya': 'pasangan', 'struknya': 'struk', 'ketemu': 'temu', 'masakan': 'masak'}
 VAR = re.compile(r'\{[a-z_]+\}')
 WORD = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*")
 
@@ -42,6 +46,7 @@ for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
             toks = analyze(low)
             base = next((x for x in toks if not x.endswith('-') and not x.startswith('-') and x != 'RED'), low)
             if low != base: base = WHOLE.get(base, base)
+            base = SURF.get(low, base)
             if base in FUNC or len(base) < 2 or base in seen:
                 continue
             seen.add(base)

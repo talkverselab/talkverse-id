@@ -273,7 +273,7 @@
    "rank": 11,
    "pos": "v",
    "phase": 1,
-   "ko": "알다",
+   "ko": "알다·두부",
    "family": [
     {
      "word": "mengetahui",
@@ -2267,7 +2267,7 @@
    "rank": 36,
    "pos": "conj",
    "phase": 2,
-   "ko": "그래서",
+   "ko": "그래서·~이 되다",
    "family": [
     {
      "word": "menjadi",
@@ -2673,7 +2673,7 @@
    "rank": 165,
    "pos": "prep",
    "phase": 2,
-   "ko": "~에게",
+   "ko": "~에게·나누다",
    "family": [
     {
      "word": "bagian",

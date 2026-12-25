@@ -5,7 +5,7 @@
    "root": "banget",
    "pos": "adv",
    "ko": "매우·진짜",
-   "rd": "방엣"
+   "rd": "방읏"
   },
   {
    "root": "nggak",
@@ -29,7 +29,7 @@
    "root": "udah",
    "pos": "adv",
    "ko": "이미 (=sudah)",
-   "rd": "우다"
+   "rd": "우다흐"
   },
   {
    "root": "iya",
@@ -47,7 +47,7 @@
    "root": "sudah",
    "pos": "adv",
    "ko": "이미·~했다",
-   "rd": "수다"
+   "rd": "수다흐"
   },
   {
    "root": "dua",
@@ -59,7 +59,7 @@
    "root": "kopi",
    "pos": "n",
    "ko": "커피",
-   "rd": "코피"
+   "rd": "꼬삐"
   },
   {
    "root": "besok",
@@ -83,31 +83,31 @@
    "root": "bukan",
    "pos": "adv",
    "ko": "~이 아니다",
-   "rd": "부칸"
+   "rd": "부깐"
   },
   {
    "root": "tidak",
    "pos": "adv",
    "ko": "아니다·~않다",
-   "rd": "티닥"
+   "rd": "띠닥"
   },
   {
    "root": "foto",
    "pos": "n",
    "ko": "사진",
-   "rd": "포토"
+   "rd": "포또"
   },
   {
    "root": "oke",
    "pos": "int",
    "ko": "좋아·오케이",
-   "rd": "오케"
+   "rd": "오께"
   },
   {
    "root": "kenapa",
    "pos": "pron",
    "ko": "왜",
-   "rd": "크나파"
+   "rd": "끄나빠"
   },
   {
    "root": "mana",
@@ -119,7 +119,7 @@
    "root": "punya",
    "pos": "v",
    "ko": "가지다·~의 것",
-   "rd": "푸냐"
+   "rd": "뿌냐"
   },
   {
    "root": "sendiri",
@@ -131,7 +131,7 @@
    "root": "kantor",
    "pos": "n",
    "ko": "사무실",
-   "rd": "칸토르"
+   "rd": "깐또르"
   },
   {
    "root": "lima",
@@ -143,13 +143,13 @@
    "root": "kasih",
    "pos": "v",
    "ko": "주다·사랑",
-   "rd": "카시"
+   "rd": "까시흐"
   },
   {
    "root": "siapa",
    "pos": "pron",
    "ko": "누구",
-   "rd": "시아파"
+   "rd": "시아빠"
   },
   {
    "root": "dulu",
@@ -179,7 +179,7 @@
    "root": "makasih",
    "pos": "expr",
    "ko": "고마워 (=terima kasih)",
-   "rd": "마카시"
+   "rd": "마까시흐"
   },
   {
    "root": "menangis",
@@ -191,19 +191,19 @@
    "root": "sekarang",
    "pos": "adv",
    "ko": "지금",
-   "rd": "스카랑"
+   "rd": "스까랑"
   },
   {
    "root": "gitu",
    "pos": "adv",
    "ko": "그렇게 (=begitu)",
-   "rd": "기투"
+   "rd": "기뚜"
   },
   {
    "root": "kepala",
    "pos": "n",
    "ko": "머리",
-   "rd": "크팔라"
+   "rd": "끄빨라"
   },
   {
    "root": "menit",
@@ -245,19 +245,19 @@
    "root": "tak",
    "pos": "adv",
    "ko": "아니다 (=tidak)",
-   "rd": "탁"
+   "rd": "딱"
   },
   {
    "root": "rapat",
    "pos": "n",
    "ko": "회의·촘촘하다",
-   "rd": "라팟"
+   "rd": "라빳"
   },
   {
    "root": "pesan",
    "pos": "n",
    "ko": "메시지·주문하다",
-   "rd": "프산"
+   "rd": "쁘산"
   },
   {
    "root": "enak",
@@ -287,25 +287,25 @@
    "root": "kosong",
    "pos": "adj",
    "ko": "비어 있다",
-   "rd": "코종"
+   "rd": "꼬송"
   },
   {
    "root": "tiap",
    "pos": "adv",
    "ko": "매~·~마다",
-   "rd": "티압"
+   "rd": "띠압"
   },
   {
    "root": "pacar",
    "pos": "n",
    "ko": "애인",
-   "rd": "파차르"
+   "rd": "빠짜르"
   },
   {
    "root": "sekali",
    "pos": "adv",
    "ko": "매우·한 번",
-   "rd": "스칼리"
+   "rd": "스깔리"
   },
   {
    "root": "malu",
@@ -317,25 +317,25 @@
    "root": "akan",
    "pos": "part",
    "ko": "~할 것이다",
-   "rd": "아칸"
+   "rd": "아깐"
   },
   {
    "root": "sedikit",
    "pos": "adv",
    "ko": "조금",
-   "rd": "스디킷"
+   "rd": "스디낏"
   },
   {
    "root": "stasiun",
    "pos": "n",
    "ko": "역",
-   "rd": "스타시운"
+   "rd": "스따시운"
   },
   {
    "root": "pintas",
    "pos": "n",
    "ko": "지름길",
-   "rd": "핀타스"
+   "rd": "삔따스"
   },
   {
    "root": "sayang",
@@ -353,19 +353,19 @@
    "root": "tiga",
    "pos": "num",
    "ko": "셋",
-   "rd": "티가"
+   "rd": "띠가"
   },
   {
    "root": "tau",
    "pos": "v",
    "ko": "알다 (=tahu)",
-   "rd": "타우"
+   "rd": "따우"
   },
   {
    "root": "ratus",
    "pos": "num",
    "ko": "백",
-   "rd": "라투스"
+   "rd": "라뚜스"
   },
   {
    "root": "malem",
@@ -377,13 +377,13 @@
    "root": "traktir",
    "pos": "v",
    "ko": "한턱내다",
-   "rd": "트락티르"
+   "rd": "뜨락띠르"
   },
   {
    "root": "teh",
    "pos": "n",
    "ko": "차",
-   "rd": "테"
+   "rd": "떼흐"
   },
   {
    "root": "jangan",
@@ -413,7 +413,7 @@
    "root": "total",
    "pos": "n",
    "ko": "합계·완전히",
-   "rd": "토탈"
+   "rd": "또딸"
   },
   {
    "root": "doang",
@@ -431,13 +431,13 @@
    "root": "pedas",
    "pos": "adj",
    "ko": "맵다",
-   "rd": "프다스"
+   "rd": "뻬다스"
   },
   {
    "root": "usah",
    "pos": "part",
    "ko": "필요(tidak usah = ~할 필요 없다)",
-   "rd": "우사"
+   "rd": "우사흐"
   },
   {
    "root": "anak",
@@ -449,7 +449,7 @@
    "root": "tadi",
    "pos": "adv",
    "ko": "아까",
-   "rd": "타디"
+   "rd": "따디"
   },
   {
    "root": "ledak",
@@ -461,7 +461,7 @@
    "root": "keluarga",
    "pos": "n",
    "ko": "가족",
-   "rd": "클루아르가"
+   "rd": "끌루아르가"
   },
   {
    "root": "muda",
@@ -473,7 +473,7 @@
    "root": "kelapa",
    "pos": "n",
    "ko": "코코넛",
-   "rd": "클라파"
+   "rd": "끌라빠"
   },
   {
    "root": "gimana",
@@ -491,7 +491,7 @@
    "root": "tenang",
    "pos": "adj",
    "ko": "조용하다·침착하다",
-   "rd": "트낭"
+   "rd": "뜨낭"
   },
   {
    "root": "nanya",
@@ -503,49 +503,49 @@
    "root": "bikin",
    "pos": "v",
    "ko": "만들다 (=membuat)",
-   "rd": "비킨"
+   "rd": "비낀"
   },
   {
    "root": "paspor",
    "pos": "n",
    "ko": "여권",
-   "rd": "파스포르"
+   "rd": "빠스뽀르"
   },
   {
    "root": "cek",
    "pos": "v",
    "ko": "확인하다",
-   "rd": "첵"
+   "rd": "쩩"
   },
   {
    "root": "tangan",
    "pos": "n",
    "ko": "손",
-   "rd": "탕안"
+   "rd": "땅안"
   },
   {
    "root": "kali",
    "pos": "n",
    "ko": "번·곱하기",
-   "rd": "칼리"
+   "rd": "깔리"
   },
   {
    "root": "angkot",
    "pos": "n",
    "ko": "앙콧(소형 버스)",
-   "rd": "앙콧"
+   "rd": "앙꼿"
   },
   {
    "root": "terminal",
    "pos": "n",
    "ko": "터미널",
-   "rd": "테르미날"
+   "rd": "뜨르미날"
   },
   {
    "root": "rumah",
    "pos": "n",
    "ko": "집",
-   "rd": "루마"
+   "rd": "루마흐"
   },
   {
    "root": "hujan",
@@ -557,55 +557,55 @@
    "root": "masih",
    "pos": "adv",
    "ko": "아직·여전히",
-   "rd": "마시"
+   "rd": "마시흐"
   },
   {
    "root": "klien",
    "pos": "n",
    "ko": "고객",
-   "rd": "클리엔"
+   "rd": "끌리엔"
   },
   {
    "root": "lebar",
    "pos": "adj",
    "ko": "넓다",
-   "rd": "레바르"
+   "rd": "르바르"
   },
   {
    "root": "belakang",
    "pos": "n",
    "ko": "뒤",
-   "rd": "블라캉"
+   "rd": "블라깡"
   },
   {
    "root": "seleb",
    "pos": "n",
    "ko": "연예인 (=selebriti)",
-   "rd": "셀렙"
+   "rd": "슬릅"
   },
   {
    "root": "duet",
    "pos": "n",
    "ko": "듀엣",
-   "rd": "두엣"
+   "rd": "두읏"
   },
   {
    "root": "telinga",
    "pos": "n",
    "ko": "귀",
-   "rd": "틀링아"
+   "rd": "뜰링아"
   },
   {
    "root": "tetangga",
    "pos": "n",
    "ko": "이웃",
-   "rd": "트탕가"
+   "rd": "뜨땅가"
   },
   {
    "root": "ketok",
    "pos": "v",
    "ko": "똑똑 두드리다",
-   "rd": "크톡"
+   "rd": "끄똑"
   },
   {
    "root": "diam",
@@ -617,13 +617,13 @@
    "root": "kenceng",
    "pos": "adj",
    "ko": "빠르다·세다 (=kencang)",
-   "rd": "큰층"
+   "rd": "끈쯩"
   },
   {
    "root": "pasar",
    "pos": "n",
    "ko": "시장",
-   "rd": "파사르"
+   "rd": "빠사르"
   },
   {
    "root": "gak",
@@ -641,7 +641,7 @@
    "root": "enggak",
    "pos": "adv",
    "ko": "아니다 (=tidak)",
-   "rd": "응각"
+   "rd": "엥각"
   },
   {
    "root": "benar",
@@ -653,13 +653,13 @@
    "root": "sate",
    "pos": "n",
    "ko": "사떼(꼬치구이)",
-   "rd": "사테"
+   "rd": "사떼"
   },
   {
    "root": "boleh",
    "pos": "v",
    "ko": "~해도 된다",
-   "rd": "볼레"
+   "rd": "볼레흐"
   },
   {
    "root": "mulut",
@@ -683,7 +683,7 @@
    "root": "nanti",
    "pos": "adv",
    "ko": "나중에",
-   "rd": "난티"
+   "rd": "난띠"
   },
   {
    "root": "gila",
@@ -695,7 +695,7 @@
    "root": "denger",
    "pos": "v",
    "ko": "듣다 (=dengar)",
-   "rd": "등에르"
+   "rd": "등으르"
   },
   {
    "root": "bos",
@@ -707,7 +707,7 @@
    "root": "pindah",
    "pos": "v",
    "ko": "이사하다·옮기다",
-   "rd": "핀다"
+   "rd": "삔다흐"
   },
   {
    "root": "negara",
@@ -719,25 +719,25 @@
    "root": "kantong",
    "pos": "n",
    "ko": "봉지·주머니",
-   "rd": "칸통"
+   "rd": "깐똥"
   },
   {
-   "root": "struknya",
+   "root": "struk",
    "pos": "n",
    "ko": "영수증",
-   "rd": "스트룩냐"
+   "rd": "스뜨룩"
   },
   {
    "root": "promo",
    "pos": "n",
    "ko": "프로모션",
-   "rd": "프로모"
+   "rd": "쁘로모"
   },
   {
    "root": "gratis",
    "pos": "adj",
    "ko": "무료",
-   "rd": "그라티스"
+   "rd": "그라띠스"
   },
   {
    "root": "mahal",
@@ -749,13 +749,13 @@
    "root": "ikan",
    "pos": "n",
    "ko": "물고기·생선",
-   "rd": "이칸"
+   "rd": "이깐"
   },
   {
    "root": "tempe",
    "pos": "n",
    "ko": "뗌뻬",
-   "rd": "템페"
+   "rd": "뗌뻬"
   },
   {
    "root": "sayur",
@@ -767,13 +767,13 @@
    "root": "telur",
    "pos": "n",
    "ko": "계란",
-   "rd": "틀루르"
+   "rd": "뜰루르"
   },
   {
    "root": "kenyang",
    "pos": "adj",
    "ko": "배부르다",
-   "rd": "크냥"
+   "rd": "끄냥"
   },
   {
    "root": "liat",
@@ -791,19 +791,19 @@
    "root": "kemarin",
    "pos": "adv",
    "ko": "어제",
-   "rd": "크마린"
+   "rd": "끄마린"
   },
   {
    "root": "gampang",
    "pos": "adj",
    "ko": "쉽다",
-   "rd": "감팡"
+   "rd": "감빵"
   },
   {
    "root": "mata",
    "pos": "n",
    "ko": "눈",
-   "rd": "마타"
+   "rd": "마따"
   },
   {
    "root": "habis",
@@ -815,13 +815,13 @@
    "root": "senyum",
    "pos": "n",
    "ko": "미소",
-   "rd": "스뉨"
+   "rd": "스늄"
   },
   {
    "root": "kursi",
    "pos": "n",
    "ko": "의자",
-   "rd": "쿠르시"
+   "rd": "꾸르시"
   },
   {
    "root": "lumayan",
@@ -845,31 +845,31 @@
    "root": "jantung",
    "pos": "n",
    "ko": "심장",
-   "rd": "잔퉁"
+   "rd": "잔뚱"
   },
   {
    "root": "dokter",
    "pos": "n",
    "ko": "의사",
-   "rd": "독테르"
+   "rd": "독뜨르"
   },
   {
    "root": "bodoh",
    "pos": "adj",
    "ko": "멍청하다",
-   "rd": "보도"
+   "rd": "보도흐"
   },
   {
    "root": "bareng",
    "pos": "adv",
    "ko": "함께 (=bersama)",
-   "rd": "바렝"
+   "rd": "바릉"
   },
   {
    "root": "betul",
    "pos": "adj",
    "ko": "맞다·정말",
-   "rd": "브툴"
+   "rd": "브뚤"
   },
   {
    "root": "bobok",
@@ -881,19 +881,19 @@
    "root": "indah",
    "pos": "adj",
    "ko": "아름답다",
-   "rd": "인다"
+   "rd": "인다흐"
   },
   {
    "root": "sepi",
    "pos": "adj",
    "ko": "한산하다·조용하다",
-   "rd": "스피"
+   "rd": "스삐"
   },
   {
    "root": "tanpa",
    "pos": "prep",
    "ko": "~없이",
-   "rd": "탄파"
+   "rd": "딴빠"
   },
   {
    "root": "diem",
@@ -905,19 +905,19 @@
    "root": "tonton",
    "pos": "v",
    "ko": "보다·시청하다",
-   "rd": "톤톤"
+   "rd": "똔똔"
   },
   {
    "root": "kabur",
    "pos": "v",
    "ko": "도망치다",
-   "rd": "카부르"
+   "rd": "까부르"
   },
   {
    "root": "lucu",
    "pos": "adj",
    "ko": "웃기다·귀엽다",
-   "rd": "루추"
+   "rd": "루쭈"
   },
   {
    "root": "uji",
@@ -929,13 +929,13 @@
    "root": "hancur",
    "pos": "adj",
    "ko": "부서지다·망하다",
-   "rd": "한쿠르"
+   "rd": "한쭈르"
   },
   {
    "root": "pintar",
    "pos": "adj",
    "ko": "똑똑하다",
-   "rd": "핀타르"
+   "rd": "삔따르"
   },
   {
    "root": "guru",
@@ -947,7 +947,7 @@
    "root": "pribadi",
    "pos": "adj",
    "ko": "개인의",
-   "rd": "프리바디"
+   "rd": "쁘리바디"
   },
   {
    "root": "beneran",
@@ -959,13 +959,13 @@
    "root": "presentasi",
    "pos": "n",
    "ko": "발표",
-   "rd": "프레젠타시"
+   "rd": "쁘르슨따시"
   },
   {
    "root": "dosen",
    "pos": "n",
    "ko": "대학 교수",
-   "rd": "도센"
+   "rd": "도슨"
   },
   {
    "root": "manis",
@@ -977,37 +977,37 @@
    "root": "tas",
    "pos": "n",
    "ko": "가방",
-   "rd": "타스"
+   "rd": "따스"
   },
   {
    "root": "kampus",
    "pos": "n",
    "ko": "대학 캠퍼스",
-   "rd": "캄푸스"
+   "rd": "깜뿌스"
   },
   {
    "root": "henti",
    "pos": "v",
    "ko": "멈추다",
-   "rd": "헨티"
+   "rd": "흔띠"
   },
   {
    "root": "kiri",
    "pos": "n",
    "ko": "왼쪽",
-   "rd": "키리"
+   "rd": "끼리"
   },
   {
    "root": "sebentar",
    "pos": "adv",
    "ko": "잠깐",
-   "rd": "스븐타르"
+   "rd": "스븐따르"
   },
   {
    "root": "pisang",
    "pos": "n",
    "ko": "바나나",
-   "rd": "피상"
+   "rd": "삐상"
   },
   {
    "root": "deras",
@@ -1019,7 +1019,7 @@
    "root": "payung",
    "pos": "n",
    "ko": "우산",
-   "rd": "파융"
+   "rd": "빠융"
   },
   {
    "root": "jas",
@@ -1031,7 +1031,7 @@
    "root": "kayak",
    "pos": "prep",
    "ko": "~처럼 (=seperti)",
-   "rd": "카약"
+   "rd": "까약"
   },
   {
    "root": "bebek",
@@ -1043,19 +1043,19 @@
    "root": "basah",
    "pos": "adj",
    "ko": "젖다",
-   "rd": "바사"
+   "rd": "바사흐"
   },
   {
    "root": "telat",
    "pos": "adj",
    "ko": "늦다",
-   "rd": "텔랏"
+   "rd": "뜰랏"
   },
   {
    "root": "kuat",
    "pos": "adj",
    "ko": "강하다",
-   "rd": "쿠앗"
+   "rd": "꾸앗"
   },
   {
    "root": "gang",
@@ -1067,7 +1067,7 @@
    "root": "istri",
    "pos": "n",
    "ko": "아내",
-   "rd": "이스트리"
+   "rd": "이스뜨리"
   },
   {
    "root": "ember",
@@ -1079,25 +1079,25 @@
    "root": "kereta",
    "pos": "n",
    "ko": "기차",
-   "rd": "크레타"
+   "rd": "끄르따"
   },
   {
    "root": "helm",
    "pos": "n",
    "ko": "헬멧",
-   "rd": "헬름"
+   "rd": "헬므"
   },
   {
    "root": "pagi",
    "pos": "n",
    "ko": "아침",
-   "rd": "파기"
+   "rd": "빠기"
   },
   {
    "root": "teman",
    "pos": "n",
    "ko": "친구",
-   "rd": "트만"
+   "rd": "뜨만"
   },
   {
    "root": "nomor",
@@ -1115,13 +1115,13 @@
    "root": "terlalu",
    "pos": "adv",
    "ko": "너무",
-   "rd": "트를랄루"
+   "rd": "뜨르랄루"
   },
   {
    "root": "latih",
    "pos": "v",
    "ko": "연습하다",
-   "rd": "라티"
+   "rd": "라띠흐"
   },
   {
    "root": "salam",
@@ -1133,31 +1133,49 @@
    "root": "lapor",
    "pos": "v",
    "ko": "보고하다",
-   "rd": "라포르"
+   "rd": "라뽀르"
   },
   {
    "root": "tertawa",
    "pos": "v",
    "ko": "웃다",
-   "rd": "트르타와"
+   "rd": "뜨르따와"
   },
   {
    "root": "pegang",
    "pos": "v",
    "ko": "잡다",
-   "rd": "프강"
+   "rd": "쁘강"
   },
   {
    "root": "perut",
    "pos": "n",
    "ko": "배",
-   "rd": "프룻"
+   "rd": "쁘룻"
   },
   {
    "root": "meja",
    "pos": "n",
    "ko": "책상·탁자",
    "rd": "메자"
+  },
+  {
+   "root": "berdiri",
+   "pos": "v",
+   "ko": "서다",
+   "rd": "브르디리"
+  },
+  {
+   "root": "pasangan",
+   "pos": "n",
+   "ko": "커플/짝",
+   "rd": "빠상안"
+  },
+  {
+   "root": "kebetulan",
+   "pos": "n",
+   "ko": "우연·우연히",
+   "rd": "끄브뚤란"
   }
  ]
 }

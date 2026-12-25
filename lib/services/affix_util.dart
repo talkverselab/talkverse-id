@@ -84,18 +84,26 @@ class AffixUtil {
     _Suffix('i', AffixKind.i),
   ];
 
+  /// 규칙으로 쪼개면 다른 낱말이 되는 기능어 — 통째로 둔다(berapa ≠ ber-+apa, 12-26).
+  static const _whole = {'berapa', 'beberapa', 'mengapa', 'selalu', 'terlalu', 'tetapi', 'adalah', 'berangkat', 'beringin'};
+
   /// 단어 → 접사 분해. 분해 불가하면 전체를 어근으로 반환.
-  static AffixParse parse(String rawWord) {
+  /// [root] = 이미 아는 어근(회화 `lemmas`) — 그 어근이 나오는 분해만 고르고, 없으면 통째로 둔다.
+  static AffixParse parse(String rawWord, {String? root}) {
     final word = rawWord.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
     if (word.isEmpty) {
       return AffixParse(
           word: rawWord, segments: [AffixSegment(rawWord, AffixKind.root)],
           root: rawWord, rootKnown: false);
     }
+    AffixParse whole() => AffixParse(
+        word: rawWord, segments: [AffixSegment(word, AffixKind.root)], root: root ?? word, rootKnown: _knownRoots.contains(root ?? word));
+    // 한 글자(「B」「C」)는 나눌 것이 없다
+    if (word.length < 2 || root == word || (root == null && _whole.contains(word))) return whole();
     // 중첩어(kata ulang): sedikit-sedikit → 앞 요소만 분석 후 표기 유지
     if (word.contains('-')) {
       final head = word.split('-').first;
-      final p = parse(head);
+      final p = parse(head, root: root);
       return AffixParse(
           word: rawWord,
           segments: [
@@ -160,6 +168,10 @@ class AffixUtil {
       }
     }
 
+    if (root != null) {
+      candidates.removeWhere((c) => c.root != root);
+      if (candidates.isEmpty) return whole();
+    }
     // 선택: 사전 어근 우선 → 접사 수 많은 것 → 어근 길이 긴 것
     candidates.sort((a, b) {
       if (a.rootKnown != b.rootKnown) return a.rootKnown ? -1 : 1;

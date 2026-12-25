@@ -36,7 +36,7 @@ class LemmaChips extends StatelessWidget {
                 label: l.base,
                 gloss: found[l.base]?.meaningKo,
                 compact: compact,
-                onTap: found[l.base] == null ? null : () => WordAnalysisSheet.show(context, AffixUtil.parse(l.surface)),
+                onTap: found[l.base] == null ? null : () => WordAnalysisSheet.show(context, AffixUtil.parse(l.surface, root: l.base), lemmas: [l]),
               ),
             if (snap.connectionState == ConnectionState.done && found.isEmpty)
               Padding(padding: const EdgeInsets.only(top: 2), child: Text(tr('단어장에 없는 말'), style: const TextStyle(fontSize: 10, color: AppColors.muted))),
@@ -54,9 +54,10 @@ class _Chip extends StatelessWidget {
   final VoidCallback? onTap;
   const _Chip({required this.label, this.gloss, this.compact = false, this.onTap});
 
-  /// 첫 뜻만 — 먼저 화면 언어로 옮기고 자른다(한국어를 먼저 자르면 번역을 못 찾아 빈칸이 된다, 12-26).
+  /// 짧으면 전부(jadi 그래서·~이 되다 — 문장마다 다른 뜻으로 쓰인다), 길면 첫 뜻만 — 먼저 화면 언어로 옮기고 자른다(한국어를 먼저 자르면 번역을 못 찾아 빈칸이 된다, 12-26).
   static String _short(String word, String ko) {
     final s = glossTr(word, ko);
+    if (s.length <= 18) return s;
     final first = s.split(RegExp(r'[,;·・/(（]')).first.trim();
     return first.isEmpty ? s : first;
   }
