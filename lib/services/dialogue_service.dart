@@ -6,6 +6,7 @@ import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import '../core/prefs.dart';
 
 import 'content_sync.dart';
+import 'dialogue_audio.dart' show sameLine;
 import 'learner_prefs.dart';
 import 'script_sync.dart';
 
@@ -89,6 +90,12 @@ class Dialogue {
   /// 편 id 를 코드에 박지 않는다 — 서버 원고에서 태그를 달거나 빼면 빌드 없이 바뀐다.
   final String series;
   bool get essential => series.isNotEmpty;
+
+  /// 학습자 성별에 맞춰 상대역을 바꾼 판인가(편 파일의 `swap`, [applySwap]).
+  final bool swapped;
+
+  /// 음성 목록에서 이 화자의 줄을 찾을 편 id — 바꾼 상대역의 녹음은 `<편 id>_swap`(원래 상대의 목소리를 쓰지 않게).
+  String audioId(String sp) => swapped && sp != 'A' ? '${id}_swap' : id;
   const Dialogue({
     required this.id,
     required this.region,
@@ -103,12 +110,15 @@ class Dialogue {
     this.art,
     this.free = false,
     this.series = '',
+    this.swapped = false,
   });
 
-  /// 화면에 보일 턴: 생성 음성이 있으면 그 음성이 읽는 본문(학습자 성별판, 이름이 들어간 글) — 듣는 말과 글이 같아야 한다.
+  /// 화면에 보일 턴: 이름 자리가 있고 생성 음성이 있으면 그 음성이 읽는 본문(이름이 들어간 글) — 듣는 말과 글이 같아야 한다.
+  /// 원고를 고쳐 녹음과 달라진 줄은 **원고**를 보인다(옛 녹음의 글이 고친 대사를 가리지 않게, 2026-12-25). 소리는 speakTurn 이 기기 음성으로.
   DialogueTurn view(DialogueTurn t) {
-    final l = ContentSync.instance.audioIndex[id]?[t.num]?[LearnerPrefs.isFemale ? 'f' : 'm'];
-    if (l == null || l.text.isEmpty) return t;
+    if (!t.tl.contains('{')) return t;
+    final l = ContentSync.instance.audioIndex[audioId(t.speaker)]?[t.num]?[LearnerPrefs.isFemale ? 'f' : 'm'];
+    if (l == null || l.text.isEmpty || !sameLine(l.text, t.tl)) return t;
     return t.withText(tl: l.text, rd: l.rd, ko: l.ko);
   }
 
@@ -124,6 +134,23 @@ class Dialogue {
 
   /// 목소리 성별 — 지금 회화는 화자 이름·성별이 정해진 이야기(A Mark 남 · B Sari 여)라 데이터의 성별을 따른다.
   String voiceGender(String sp) => genders[sp] ?? LearnerPrefs.voiceGender(sp);
+}
+
+/// 편 파일의 `swap` 을 얹는다 — 학습자 성별이 `swap.for` 와 같으면 상대역 이름·성별과 그에 딸린 글을 바꾼 판으로(사용자 2026-12-25: 연애 상대는 학습자와 다른 성별).
+/// `{"for": "female", "speakers": {"B": "Amir"}, "genders": {"B": "male"}, "title"?, "scene"?, "turns": {"1": {"id", "rd", "ko", "note"?, "lemmas"?}}}` — 턴 번호는 그대로.
+Map<String, dynamic> applySwap(Map<String, dynamic> m, String gender) {
+  final sw = m['swap'];
+  if (sw is! Map || sw['for'] != gender) return m;
+  final turns = (sw['turns'] as Map?) ?? const {};
+  return {
+    ...m,
+    for (final k in const ['title', 'scene']) if (sw[k] is String) k: sw[k],
+    for (final k in const ['speakers', 'genders']) if (sw[k] is Map) k: {...?(m[k] as Map?), ...(sw[k] as Map)},
+    'turns': [
+      for (final t in (m['turns'] as List? ?? const [])) {...(t as Map<String, dynamic>), ...?(turns['${t['num']}'] as Map?)?.cast<String, dynamic>()},
+    ],
+    'swapped': true,
+  };
 }
 
 class DialogueService {
@@ -171,6 +198,7 @@ class DialogueService {
   Future<void> _load() async {
     _lastOpened = (await Prefs.getInstance()).getString(_prefLast);
     await _readAll();
+    LearnerPrefs.gender.addListener(() => _readAll().then((_) => revision.value++)); // 상대역이 학습자 성별을 따른다
     // 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽는다(없거나 실패하면 그대로) — 일본어앱 빌드 113·114 와 같은 방식(2026-11-18)
     ScriptSync.instance.refresh().then((changed) async {
       if (!changed) return;
@@ -241,7 +269,7 @@ class DialogueService {
     }..removeAll(sync.removed);
     for (final rel in rels.toList()..sort()) {
       try {
-        final m = json.decode(await sync.load(rel)) as Map<String, dynamic>;
+        final m = applySwap(json.decode(await sync.load(rel)) as Map<String, dynamic>, LearnerPrefs.gender.value);
         final turns = ((m['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromL1(t as Map<String, dynamic>)).toList();
         if (turns.isEmpty) continue;
         final sp = ((m['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry(k.toString(), v.toString()));
@@ -250,6 +278,7 @@ class DialogueService {
           region: m['region'] as String? ?? 'R1',
           free: m['free'] == true,
           series: m['series'] as String? ?? '',
+          swapped: m['swapped'] == true,
           island: m['island'] as String? ?? 'life',
           title: m['title'] as String? ?? '',
           emoji: m['emoji'] as String? ?? '💬',

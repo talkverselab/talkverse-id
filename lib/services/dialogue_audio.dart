@@ -26,7 +26,8 @@ class DialogueAudio {
   }
 
   /// 이름 자리가 있는 턴마다 음성이 있는가(있으면 이름을 묻지 않는다 — 음성판의 이름으로 보인다).
-  bool covers(Dialogue d) => d.turns.any((t) => line(d.id, t.num) != null) && d.turns.every((t) => !t.tl.contains('{name}') || line(d.id, t.num) != null);
+  bool covers(Dialogue d) => d.turns.any((t) => line(d.audioId(t.speaker), t.num) != null) && d.turns.every((t) => !t.tl.contains('{name}') || _fits(line(d.audioId(t.speaker), t.num), t.tl));
+  static bool _fits(AudioLine? l, String tl) => l != null && sameLine(l.text, tl);
 
   /// 음성을 끝까지 재생한다. 음성이 없거나 재생에 실패하면 false(부르는 쪽이 TTS 로 넘긴다).
   /// [tl] 을 주면 녹음의 대사(`text`)가 지금 원고와 다를 때(원고가 바뀐 줄) 녹음을 쓰지 않는다.
@@ -98,7 +99,7 @@ class DialogueAudio {
 
 /// 턴 하나 읽기: 생성 음성이 있으면 그것, 없으면 기기 음성. 끝날 때까지 기다린다.
 Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {
-  if (await DialogueAudio.instance.play(d.id, t.num, rate: rate, tl: t.tl)) return;
+  if (await DialogueAudio.instance.play(d.audioId(t.speaker), t.num, rate: rate, tl: t.tl)) return;
   final s = t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   await TtsService.instance.speakAs(s, gender: d.voiceGender(t.speaker), rate: rate * 0.45);
 }

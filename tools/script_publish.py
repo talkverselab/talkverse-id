@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 DATA = ROOT / 'assets/data'
 BASE = DATA / 'script_rev.json'
+HOLD = ROOT / 'data/review/publish_hold.txt'
 BUCKET = 'talkverse-art'
 PREFIX = 'script/id'
 
@@ -75,6 +76,13 @@ def main():
     chg = sorted(p for p in now if p in old and old[p] != now[p])
     add = sorted(p for p in now if p not in old)
     rem = sorted(p for p in old if p not in now)
+    # 다음 빌드(또는 다시 녹음)까지 서버에 올리지 않을 파일 — 깔린 앱은 녹음 때의 글을 보이므로 고친 줄이 섞이면 이야기가 어긋난다(2026-12-25). 빌드를 올린 뒤 이 목록을 비우고 다시 --publish
+    held = set(HOLD.read_text(encoding='utf-8').split()) if HOLD.exists() else set()
+    wait = [p for p in chg if p in held]
+    chg = [p for p in chg if p not in held]
+    now.update({p: old[p] for p in wait})
+    for p in wait:
+        print(f'  미룸 {p}')
     for tag, ps in (('바뀜', chg), ('새로', add), ('빠짐', rem)):
         for p in ps:
             print(f'  {tag} {p}')
