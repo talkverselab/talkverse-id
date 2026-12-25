@@ -3,6 +3,7 @@
 - 한국어 뜻 고침 13: takut·tuduh·erti·usah·sila·meni·asa·ra·kutu·nakal·kenceng·lakukan·temukan(회화 어근 목록 포함), 한글 독음 6(앱에는 안 보임). 원본 `tools/freq/gloss_id.json` 도 같이.
 - 번역은 한국어 뜻으로 찾으므로 풀이가 같은 낱말끼리 섞인다(배 = kapal·perut, 천 = kain·ribu …). 묶음 행에 `"key": 1` 을 주면 `낱말|뜻` 열쇠로 그 낱말에만 간다(`content_chunks/word_fix_1226*.json`). 새 뜻을 넣을 때 확인할 것. 시험 `test/word_table_test.dart`.
 - 짧은 뜻(3글자 이하) 1,160개를 20개 언어에서 Opus 5.6 으로 점검해 낱말 74개의 번역 234개를 더 고침(rev 32, `word_fix_1226c`; 빈 값 = 그 언어는 고칠 것 없음). 긴 뜻은 점검 안 함. 번역 빠진 낱말 0(단어표·어근·가족 낱말·회화 낱말 2,171쌍).
+- 태국어 611줄·스페인어 1줄 번역 끝에 붙어 있던 「| 인도네시아어 원문」을 지움(rev 33). `check_content.py` 와 시험이 이제 잡는다.
 - 회화 낱말 칩·단어 분석 창이 한국어를 자르거나 괄호를 붙인 뒤 번역을 찾던 것을 `glossTr` 로 고침.
 - 영어 뜻 칸은 id 자료에 없음(영어도 번역 묶음에서 나옴) → 목록의 「en 뜻 비어 있음」은 해당 없음.
 - 남김: bercinta(어근 cinta 의 가족 낱말)·bule 는 문화 점검 때 남긴 것과 함께 사용자 결정 대기.

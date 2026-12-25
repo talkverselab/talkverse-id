@@ -32,4 +32,11 @@ void main() {
       expect(s['kain|천'], isNot(s['ribu|천']), reason: name);
     }
   });
+
+  test('번역 끝에 「| 인도네시아어 원문」이 붙어 있지 않다', () {
+    for (final f in Directory('assets/data/i18n_content').listSync().whereType<File>().where((f) => f.path.endsWith('.json'))) {
+      final s = (json.decode(f.readAsStringSync()) as Map)['s'] as Map;
+      expect([for (final e in s.entries) if ('${e.value}'.contains('|') && !'${e.key}'.contains('|')) e.key], isEmpty, reason: f.path);
+    }
+  });
 }

@@ -235,7 +235,7 @@
 "i18n/zh-Hant.json": "a8c1a8607026",
 "i18n_content/de.json": "c41c4b187c46",
 "i18n_content/en.json": "0c3af0739615",
-"i18n_content/es.json": "370cc864b761",
+"i18n_content/es.json": "f291c8d31671",
 "i18n_content/fil.json": "3c625116c7c4",
 "i18n_content/fr.json": "d07d8fccf263",
 "i18n_content/hi.json": "837917c74ed5",
@@ -249,7 +249,7 @@
 "i18n_content/my.json": "efcd75c72afa",
 "i18n_content/nl.json": "a6069ce15da9",
 "i18n_content/pt.json": "a6bbb095e5fb",
-"i18n_content/th.json": "89f589cea5b1",
+"i18n_content/th.json": "178f440d88bc",
 "i18n_content/uz.json": "ea683845de31",
 "i18n_content/vi.json": "b0519e278573",
 "i18n_content/zh-Hant.json": "bfaaeab30094",
@@ -257,5 +257,5 @@
 "sentences/id_l0_bundles.json": "b0fbad55cd56",
 "sentences/id_l0_sentences.json": "3ba3f5e12857"
 },
-"rev": 32
+"rev": 33
 }

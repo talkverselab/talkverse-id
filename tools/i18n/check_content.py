@@ -15,6 +15,7 @@ else:
         if not isinstance(b, str): bad.append(f'[{i}] 문자열 아님'); continue
         if not b: continue
         if sorted(map(key, PH.findall(a['ko']))) != sorted(map(key, PH.findall(b))): bad.append(f'[{i}] 자리표 다름: {a["ko"]!r} → {b!r}')
+        if '|' in b and '|' not in a['ko']: bad.append(f'[{i}] 원문 꼬리 붙음: {b!r}')
         if HAN.search(PH.sub('', b)): bad.append(f'[{i}] 한글 남음: {b!r}')
 print('\n'.join(bad[:40]))
 print('통과' if not bad else f'어긋남 {len(bad)}', '· 빈 값', sum(1 for b in out if b == ''))
