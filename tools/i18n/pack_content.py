@@ -22,6 +22,7 @@ def ph_key(x):
 
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
+    drop = set(json.loads((ROOT / 'data/i18n/drop_ko.json').read_text(encoding='utf-8')))  # 원문에서 없앤 줄 가운데 묶음에도 남으면 안 되는 것(tv_01 옛 전화번호)
     out_dir = ROOT / 'assets/data/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_out').iterdir()):
@@ -35,6 +36,7 @@ def main():
             if len(out) != len(src): print(d.name, c.stem, '개수가 달라 건너뜀'); todo += len(src); continue
             for row, tr in zip(src, out):
                 ko = row['ko']
+                if ko in drop: continue
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 if ko in ui:
