@@ -226,7 +226,8 @@ class DialogueService {
   }
 
   /// 고정 인물(data/review/uxui/CHARACTERS.md) 목소리 성별. A = 학습자 프로필.
-  static const _voice = {'Ayu': 'female', 'Raka': 'male', 'Bu Sri': 'female', 'Pak Darto': 'male', 'Nadia': 'female', 'Dimas': 'male', 'Kasir': 'female'};
+  static const _voice = {'Ayu': 'female', 'Raka': 'male', 'Bu Sri': 'female', 'Pak Darto': 'male', 'Nadia': 'female', 'Dimas': 'male',
+    'Eka': 'male', 'Rizky': 'male', 'Pak Agus': 'male', 'Pak Yanto': 'male', 'Pak Hendra': 'male', 'Pak Wahyu': 'male', 'Pak Hadi': 'male', 'Pak Budi': 'male'};
 
   /// 새 회화(일본어앱 구조): assets/data/dialogues/R<레벨>/<주제>/<편id>.json — 2026-11-03.
   /// 편 목록 = 앱 안 편 + 서버에서 받은 새 편 − 서버 판에서 빠진 편.

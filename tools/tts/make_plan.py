@@ -9,7 +9,9 @@ import ttslib as L
 
 NAMED = {'Ayu': 'ayu', 'Raka': 'raka', 'Nadia': 'nadia', 'Dimas': 'dimas', 'Bu Sri': 'busri', 'Pak Darto': 'darto', 'Kasir': 'woman_y', 'Sopir': 'man_m', 'Petugas': 'man_m',
          # 12-12 새 회화 126편의 직업 호칭(문법 세션, 성별은 정해진 것이 없어 골고루)
-         'Turis': 'man_y', 'Bapak': 'man_m', 'Rekan kerja': 'woman_y', 'Pemilik toko': 'man_m', 'Pelayan': 'woman_y', 'Pedagang': 'woman_m', 'Apoteker': 'woman_m'}
+         'Turis': 'man_y', 'Bapak': 'man_m', 'Rekan kerja': 'woman_y', 'Pemilik toko': 'man_m', 'Pelayan': 'woman_y', 'Pedagang': 'woman_m', 'Apoteker': 'woman_m',
+         # 12-25 역할 조연에게 지은 이름 — 이미 만든 음성의 목소리 그대로
+         'Nur': 'man_m', 'Dwi': 'woman_y', 'Eka': 'man_m', 'Wulan': 'woman_y', 'Rizky': 'man_y', 'Tri': 'woman_y', 'Fitri': 'woman_y', 'Dewi': 'woman_y', 'Maya': 'woman_y', 'Intan': 'woman_y', 'Pak Wahyu': 'woman_m'}
 TITLE = (('Mbak', 'woman_y'), ('Mas', 'man_y'), ('Bu', 'woman_m'), ('Ibu', 'woman_m'), ('Pak', 'man_m'), ('Bapak', 'man_m'), ('Nenek', 'woman_o'), ('Kakek', 'man_o'))
 ONES = 'nol satu dua tiga empat lima enam tujuh delapan sembilan sepuluh sebelas'.split()
 

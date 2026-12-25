@@ -68,7 +68,7 @@ EPS = [
  ]),
  dict(id='tv_04', island='survival', emoji='💵', title='돈 필수 회화 · 오백 루피아는 어디에?',
       scene='동네 편의점 계산대. 물과 빵을 사고 거스름돈을 받는다.', goal='Must-know money: rupiah, ribu, ratus, berapa, uang, kembalian',
-      speakers={'A': '{name}', 'B': 'Kasir'}, genders={}, twist=14, register='polite',
+      speakers={'A': '{name}', 'B': 'Wulan'}, genders={}, twist=14, register='polite',
       turns=[
   ('A', 'Permisi, Mbak. Air mineral ini berapa?', '저기요. 이 생수 얼마예요?', 'polite', 'berapa = 얼마, Mbak = 젊은 여성을 부르는 말'),
   ('B', 'Lima ribu rupiah, Kak.', '5천 루피아예요.', 'friendly', 'ribu = 천, Kak = 점원이 손님을 부르는 말'),

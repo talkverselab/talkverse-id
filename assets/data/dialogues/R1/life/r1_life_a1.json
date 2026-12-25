@@ -8,7 +8,7 @@
  "scene": "편의점 계산대. 물 한 병 사러 왔는데 점원이 묻는 말에 다 「네」라고 했다",
  "speakers": {
   "A": "{name}",
-  "B": "Kasir"
+  "B": "Dwi"
  },
  "register": "polite",
  "twist": 6,

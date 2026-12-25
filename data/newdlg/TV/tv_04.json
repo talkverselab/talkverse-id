@@ -8,7 +8,7 @@
  "scene": "동네 편의점 계산대. 물과 빵을 사고 거스름돈을 받는다.",
  "speakers": {
   "A": "{name}",
-  "B": "Kasir"
+  "B": "Wulan"
  },
  "register": "polite",
  "twist": 14,

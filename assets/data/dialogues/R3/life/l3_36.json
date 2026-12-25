@@ -8,7 +8,7 @@
  "scene": "와룽에서 주문하는데 맵기를 정하는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Pelayan"
+  "B": "Dewi"
  },
  "register": "casual",
  "kick": "5단계를 외치다 1단계로 내려왔는데, 그것만 다 먹어도 아무도 못 오른 챔피언 벽에 걸린다",

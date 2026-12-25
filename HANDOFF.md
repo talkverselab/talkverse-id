@@ -1,3 +1,10 @@
+## ★ 12-25 조연 이름 — 역할로만 적힌 17편에 이름을 지음, 서버 rev 27 (빌드 없음)
+- 필수 회화 tv_04(Wulan) + 나머지 16편. **이름표만** 바꿈 — 대사·음성은 그대로. 표는 `lib/services/learner_prefs.dart` `_koNames`, 목소리는 `tools/tts/make_plan.py` `NAMED`.
+- 이름표를 화면 언어 글자로: ja·th·hi·kk·mn 은 번역 묶음(Opus 5.6), 나머지 언어는 로마자 그대로. **앱 코드가 바뀌어 다음 일괄 빌드부터 보임** — 지금 깔린 앱은 한국어 화면에서도 새 이름이 로마자(Wulan)로 나온다.
+- 전부터 대사·그림·자료와 음성의 성별이 어긋난 편(고치지 않음, 되도록 남녀 모두 쓰는 이름으로): l3_29(대사 Mas·음성 여), l3_33(대사 Pak·음성 여), l1_41(자료 여·음성 남), r1_life_a1(그림 남·음성 여), r1_survival_s2(그림 여·음성 남).
+- 새 편을 쓸 때 조연도 이름을 지어 `_koNames`·`_voice`·`NAMED` 에 넣는다(시험 `test/speaker_label_test.dart` 가 막음).
+- 되돌리기: rev 26 원고 = 커밋 b23b328.
+
 ## ★ 12-25 필수 회화 검수·번역 끝, 6~10편 서버 올림 — 서버 rev 26 (빌드 없음)
 - **검수**: 제미나이(M6 9226, `READY/gemini_turn.py`) 두 건, 프롬프트·고칠 줄 정하기는 Opus 5.6(사용자 12-25). 자료 `data/newdlg/TV/gemini_{prompt,review}_20261225_*.txt`.
 - **6~10편**: 고친 12줄(본문 6·각주 6, `review_20261225_06_10_applied.json`)을 넣고 앱 편(`assets/data/dialogues/R1/`)으로 옮겨 서버에 새로 올림. 음성·그림은 없음. **원본은 `data/newdlg/TV/tv_06~10.json`**(`newdlg_tv_id.py` 의 EPS 에는 1~5편만) — 고치면 앱 편에도 같이.

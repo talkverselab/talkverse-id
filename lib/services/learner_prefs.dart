@@ -45,11 +45,19 @@ class LearnerPrefs {
   static String get displayName => name.value.isNotEmpty ? name.value : (isFemale ? 'Stella' : 'Alex');
 
   /// 한국어 화면에 쓰는 이름 — 기본 이름·등장인물 이름은 한글로(인도네시아어 본문은 로마자 그대로, uk 리뷰 12-10).
-  static String koName(String latin) => UiLang.code == 'ko' ? (_koNames[latin] ?? latin) : latin;
+  /// 다른 화면 언어는 번역 묶음에 그 글자 표기가 있으면 그것(ja·th·hi·kk·mn), 없으면 로마자 그대로.
+  static String koName(String latin) {
+    final ko = _koNames[latin];
+    if (ko == null || UiLang.code == 'ko') return ko ?? latin;
+    return UiLang.gloss(ko) ?? latin;
+  }
   static const _koNames = {
     'Alex': '알렉스', 'Stella': '스텔라', 'Ayu': '아유', 'Dimas': '디마스', 'Nadia': '나디아', 'Raka': '라카', 'Mark': '마크', 'Sari': '사리',
-    'Bu Sri': '스리 아주머니', 'Pak Darto': '다르토 아저씨', 'Pelayan': '점원', 'Petugas': '직원', 'Sopir': '기사', 'Pedagang': '상인',
-    'Rekan kerja': '동료', 'Kasir': '계산원', 'Apoteker': '약사', 'Pemilik toko': '가게 주인', 'Turis': '관광객', 'Bapak': '아저씨',
+    'Bu Sri': '스리 아주머니', 'Pak Darto': '다르토 아저씨', 'Pak Budi': '부디 씨',
+    // 역할로만 적혀 있던 조연에게 지은 이름(사용자 12-25)
+    'Nur': '누르', 'Dwi': '드위', 'Eka': '에카', 'Wulan': '울란', 'Rizky': '리스키', 'Tri': '트리', 'Fitri': '피트리', 'Dewi': '데위', 'Maya': '마야', 'Intan': '인탄',
+    'Pak Agus': '아구스 아저씨', 'Pak Yanto': '얀토 아저씨', 'Pak Hendra': '헨드라 아저씨', 'Pak Wahyu': '와휴 아저씨', 'Pak Hadi': '하디 아저씨',
+    'Bu Lastri': '라스트리 아주머니', 'Bu Ratna': '라트나 아주머니',
   };
 
   /// 본문의 `{name}` 치환. 이름이 없으면 Alex·Stella.

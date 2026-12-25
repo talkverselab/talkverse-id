@@ -8,7 +8,7 @@
  "scene": "약국에서 증상을 말하고 약을 사는 대화",
  "speakers": {
   "A": "{name}",
-  "B": "Apoteker"
+  "B": "Bu Ratna"
  },
  "register": "casual",
  "kick": "밤샘 드라마 때문에 목이 굳었는데, 약사님도 같은 드라마를 보느라 파스를 붙이고 있었다",
