@@ -197,11 +197,13 @@ class DialogueService {
 
   Future<void> _load() async {
     _lastOpened = (await Prefs.getInstance()).getString(_prefLast);
+    await ScriptSync.instance.init();
+    final before = ScriptSync.instance.rev;
     await _readAll();
     LearnerPrefs.gender.addListener(() => _readAll().then((_) => revision.value++)); // 상대역이 학습자 성별을 따른다
     // 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽는다(없거나 실패하면 그대로) — 일본어앱 빌드 113·114 와 같은 방식(2026-11-18)
     ScriptSync.instance.refresh().then((changed) async {
-      if (!changed) return;
+      if (!changed && ScriptSync.instance.rev == before) return; // 읽는 사이에 받기가 끝났을 수도 있다
       await _readAll();
       onScriptChanged?.call(); // 문법(언어감각) 등 다른 원고 캐시도 비운다
       revision.value++;

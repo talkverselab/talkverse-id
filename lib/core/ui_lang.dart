@@ -127,20 +127,31 @@ class UiLang {
 
   static Future<void> _load() => _load0();
 
+  /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽는다.
+  static Future<void> reload() => _load0(fetch: false);
+
+  /// 지금 표가 어느 언어 것인지 — 같은 언어를 다시 읽는 동안에는 있던 표를 그대로 둔다(잠깐 한국어로 보이지 않게).
+  static String? _tableOf;
+
   /// 테스트용 — 번역 표를 바로 넣는다.
   @visibleForTesting
   static void setForTest(String c, Map<String, String> s) {
     code = c;
+    _tableOf = c;
     _s = s;
     _t = const [];
     _memo.clear();
   }
 
   static Future<void> _load0({bool fetch = true}) async {
-    _memo.clear();
-    _s = const {};
-    _t = const [];
-    if (code == 'ko') return;
+    final want = code;
+    if (_tableOf != want) {
+      _memo.clear();
+      _s = const {};
+      _t = const [];
+      _tableOf = want;
+    }
+    if (want == 'ko') return;
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
@@ -185,6 +196,8 @@ class UiLang {
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
+    if (code != want) return; // 읽는 사이에 언어를 바꿨으면 그쪽이 다시 읽는다
+    _memo.clear();
     _s = s;
     _t = t;
     if (fetch) {
