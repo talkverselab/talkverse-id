@@ -22,6 +22,15 @@ void main() {
         'files': {a: 'old-a', b: 'same-b'},
       };
 
+  test('init 을 나란히 불러도 둘 다 다 읽은 뒤에 돌아온다 — 서버 확인이 빠지지 않게', () async {
+    File('${dir.path}/state.json').writeAsStringSync(json.encode({'rev': 5, 'files': {a: 'x'}}));
+    final s = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(2));
+    s.init().ignore();
+    await s.init();
+    expect(s.rev, 5);
+    expect(s.baseRev, 2);
+  });
+
   test('서버 rev 가 크면 바뀐 파일만 받고, 빠진 편·새 편을 안다. 새 빌드(rev 같음)면 받은 것을 버린다', () async {
     final asked = <String>[];
     Future<String?> fetch(String url) async {

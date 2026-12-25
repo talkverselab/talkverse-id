@@ -2,6 +2,7 @@
 - `embedInit` 은 설정만 읽고 바로 끝난다. 낱말 저장·서버 원고(3초)와 번역·그림 목록(5초)은 `lib/embed.dart` `_startupWork` 가 시작 화면(`_Starting`) 뒤에서 함께 한다. 통합 앱도 같은 길. 시험 `test/startup_test.dart`.
 - 그림 목록이 5초를 넘기면 그 실행에서는 내려받기 화면 없이 열리고 그림은 네트워크로 보인다(다음에 켤 때 다시 확인).
 - 기기에서 걸리는 시간은 재지 않음.
+- 덧고침: 늦게 온 원고·번역은 `DialogueService.revision` 을 듣는 화면(회화 홈·편 목록·오늘의 컷·성취·커리큘럼 카드)이 바로 다시 그림. `ScriptSync.init` 은 읽는 중이면 끝나기를 기다림. 통합 앱에서 L0 지도 그림이 안 나오던 경로(`assetPath`) 고침.
 
 ## ★★ 12-25 저녁 빌드 75·서버 rev 29·필수 회화 1·8·9편 (world 계정)
 - **빌드 75**(22d5063) https://apps.talkverse.uk/0wFAp/1547 — 사용자 허락. 아이폰(TestFlight)도 같은 커밋으로 사용자 허락, 결과는 아래 줄에. **PC 백업은 아직**(PC 재개 뒤, APK 는 `~/logs/rc/id_resume_20261225/talkverse-id-75.apk`).

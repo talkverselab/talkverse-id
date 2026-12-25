@@ -93,7 +93,9 @@ Future<bool> _startupWork() async {
   Future<void> script() async {
     var late = false;
     final got = ScriptSync.instance.refresh().then((changed) async {
-      if (changed && late) await UiLang.reload();
+      if (!changed || !late) return;
+      await UiLang.reload();
+      DialogueService.instance.revision.value++; // 열려 있는 목록을 새 번역으로 다시 그린다
     }).catchError((Object _) {});
     await got.timeout(ScriptSync.startupWait, onTimeout: () {});
     late = true;

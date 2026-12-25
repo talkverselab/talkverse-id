@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:indo_universe/core/embed_env.dart';
 import 'package:indo_universe/core/prefs.dart';
 import 'package:indo_universe/screens/l0_course_screen.dart';
 import 'package:indo_universe/widgets/l0_map.dart';
@@ -180,5 +181,13 @@ void main() {
     expect(find.text('누적 복습 달성률 50%'), findsOneWidget);
     expect(find.byKey(ValueKey('l0-${second.ids.first}')), findsOneWidget);
     expect((await t.runAsync(L0Data.rates))![second.id], 50);
+  });
+
+  testWidgets('통합 앱에서는 지도 그림을 패키지 자리에서 읽는다', (t) async {
+    embedded = true;
+    addTearDown(() => embedded = false);
+    await t.pumpWidget(MaterialApp(home: Scaffold(body: L0PlaceMap(places: const [], done: const {}, total: const {}, onTap: (_) {}))));
+    final img = t.widget<Image>(find.byType(Image)).image as AssetImage;
+    expect(img.assetName, 'packages/indo_universe/assets/images/map/l0_town.jpg');
   });
 }

@@ -38,8 +38,11 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
     });
   }
 
+  // 원고가 뒤늦게 서버 판으로 바뀌면 열려 있는 채로 다시 그린다(12-25)
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _body(context));
+
+  Widget _body(BuildContext context) {
     final svc = DialogueService.instance;
     return Scaffold(
       backgroundColor: AppColors.washi,
@@ -132,8 +135,11 @@ class _EssentialTile extends StatelessWidget {
 class TodayCutCard extends StatelessWidget {
   const TodayCutCard({super.key});
 
+  // 원고가 뒤늦게 서버 판으로 바뀌면 열려 있는 채로 다시 그린다(12-25)
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _body(context));
+
+  Widget _body(BuildContext context) {
     final svc = DialogueService.instance;
     final last = svc.lastOpenedId != null ? svc.byId(svc.lastOpenedId!) : null;
     final d = last ?? (svc.all.isNotEmpty ? svc.all.first : null);
@@ -216,8 +222,11 @@ class DialogueListScreen extends StatelessWidget {
   final String island;
   const DialogueListScreen({super.key, required this.region, required this.island});
 
+  // 원고가 뒤늦게 서버 판으로 바뀌면 열려 있는 채로 다시 그린다(12-25)
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(valueListenable: DialogueService.instance.revision, builder: (context, _, _) => _body(context));
+
+  Widget _body(BuildContext context) {
     final list = _regular(region, island);
     return Scaffold(
       backgroundColor: AppColors.washi,
