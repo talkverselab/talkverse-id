@@ -73,6 +73,42 @@ void main() {
     }, http);
   });
 
+  test('받기·멈춤을 빨리 번갈아도 마지막에 누른 대로 된다', () async {
+    final http = _Blocked();
+    await HttpOverrides.runWithHttpOverrides(() async {
+      sync.setWantedForTest({for (var i = 0; i < 500; i++) 'id/512/$i.webp': '0'});
+      // 받기 → 멈춤 → 받기 → 멈춤: 두 번째 받기는 시작하지 않는다
+      final a = sync.download();
+      sync.cancel();
+      final b = sync.download();
+      sync.cancel();
+      await Future.wait([a, b]);
+      expect(http.count, lessThan(100));
+      // 받기 → 멈춤 → 받기: 두 번째가 끝까지 돌고, 앞 받기가 끝났다고 먼저 끝나지 않는다
+      http.count = 0;
+      final c = sync.download();
+      sync.cancel();
+      final d = sync.download();
+      await c;
+      expect(http.count, lessThan(100));
+      await d;
+      expect(http.count, greaterThanOrEqualTo(500));
+    }, http);
+  });
+
+  test('그림 버전은 성별과 상관없다 — 성별을 바꿔도 다시 묻지 않는다', () {
+    String body(String v) => json.encode({
+          'items': [
+            for (final g in ['m', 'f']) {'episode': 'e', 'turn': 1, 'voice': g, 'key': 'audio/id/e/01_$g.mp4?v=$v'},
+          ],
+        });
+    final m = sync.versionForTest(body('1'), female: false), f = sync.versionForTest(body('1'), female: true);
+    expect(m, f);
+    expect(m.$2, 1);
+    expect(sync.versionForTest(body('2'), female: false).$1, isNot(m.$1));
+    sync.audioIndex = {};
+  });
+
   test('내려받기 화면 문구가 20개 언어에 모두 있다', () {
     final src = File('lib/screens/sync_screen.dart').readAsStringSync();
     final keys = RegExp(r"trf?\('([^']+)'").allMatches(src).map((m) => m[1]!).toSet()..remove('인도네시아어유니버스');

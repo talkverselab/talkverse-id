@@ -59,7 +59,6 @@ class ContentSync {
   String? _wantedVersion;
   bool _large = false;
   bool _female = false;
-  bool _cancel = false;
   Map<String, Map<int, String>> sceneIndex = {}; // 편id → {컷 → 키(?v 포함)} — ArtService 가 네트워크 전에 본다
   Map<String, Map<int, Map<String, AudioLine>>> audioIndex = {}; // 편id → {턴 → {m|f → 음성}}
   String get base => _base;
@@ -128,13 +127,33 @@ class ContentSync {
       } catch (e) {
         debugPrint('ContentSync: 음성 매니페스트 없음 $e');
       }
-      final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
-      _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
+      _wantedVersion = _versionOf();
       return true;
     } catch (e) {
       debugPrint('ContentSync: 매니페스트 실패 $e');
       return false;
     }
+  }
+
+  /// 그림 버전 — 음성은 두 성별 판을 모두 넣어 센다. 다 받은 뒤 성별을 바꿔도 켤 때 다시 묻지 않게(12-25; 그 판은 주소로 바로 재생되고 설정에서 받을 수 있다).
+  String _versionOf() {
+    final keys = [
+      for (final e in _wanted.entries)
+        if (!e.key.startsWith('audio/')) '${e.key}@${e.value}',
+      for (final ep in audioIndex.values)
+        for (final t in ep.values)
+          for (final l in t.values) l.key,
+    ]..sort();
+    return sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
+  }
+
+  /// 테스트용 — 음성 목록을 넣었을 때의 (그림 버전, 받을 파일 수).
+  @visibleForTesting
+  (String, int) versionForTest(String audioBody, {required bool female}) {
+    _female = female;
+    _wanted.clear();
+    _applyAudio(audioBody);
+    return (_versionOf(), _wanted.length);
   }
 
   void _applyScene(String body) {
@@ -191,21 +210,27 @@ class ContentSync {
 
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
+  int _stops = 0; // 멈춘 횟수 — 시작할 때의 수와 달라졌으면 그 받기는 멈춘 것이다
+  int _runStops = 0; // 지금 도는 받기가 시작할 때의 [_stops]
   Future<void> download() async {
+    final asked = _stops;
     // 멈추는 중(받던 파일을 마저 끝내는 중)이면 그것이 끝난 뒤 새로 시작한다
-    if (_running != null && _cancel) await _running;
-    await (_running ??= _download().whenComplete(() => _running = null));
+    while (_running != null && _runStops != _stops) {
+      await _running;
+    }
+    if (asked != _stops) return; // 기다리는 사이에 또 멈췄다 — 시작하지 않는다(12-25)
+    _runStops = asked;
+    await (_running ??= _download(asked).whenComplete(() => _running = null));
   }
 
-  Future<void> _download() async {
-    _cancel = false;
+  Future<void> _download(int asked) async {
     final todo = _wanted.entries.where((e) => _index[e.key] != e.value).toList();
     var done = _wanted.length - todo.length;
     progress.value = SyncProgress('download', done, _wanted.length, true);
     final q = List.of(todo);
     var since = 0;
     Future<void> worker() async {
-      while (q.isNotEmpty && !_cancel) {
+      while (q.isNotEmpty && asked == _stops) {
         final e = q.removeAt(0);
         if (await _fetchFile(e.key, e.value)) {
           _index[e.key] = e.value;
@@ -230,7 +255,7 @@ class ContentSync {
     progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
   }
 
-  void cancel() => _cancel = true;
+  void cancel() => _stops++;
 
   Future<bool> _fetchFile(String key, String v) async {
     try {
