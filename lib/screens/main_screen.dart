@@ -226,12 +226,17 @@ class _MenuGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = <_MenuItem>[
+      // 학습 탭과 같은 메뉴(L0·언어감각이 홈에 없던 것을 채움, 앱 비교 12-25). 자주 쓰는 것부터.
+      _MenuItem(icon: Icons.record_voice_over_rounded, label: 'L0 자주 쓰는 문장', sub: 'Kalimat sehari-hari', seal: 'L0', color: AppColors.ai, builder: (_) => const L0CourseScreen()),
       _MenuItem(icon: Icons.chat_bubble_rounded, label: '회화', sub: 'Percakapan', seal: 'L1', color: AppColors.merah, builder: (_) => const DialogueHomeScreen()),
+      _MenuItem(icon: Icons.psychology_rounded, label: '언어감각 익히기', sub: 'Rasa bahasa', seal: 'RSA', color: AppColors.ai, builder: (_) => const SenseCourseScreen()),
+      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: 'Frekuensi', seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
       _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: 'Afiks meN-/ber-/-kan', seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
       _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: 'Kata dasar', seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
-      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: 'Frekuensi', seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
-      _MenuItem(icon: Icons.compare_arrows_rounded, label: 'ID ↔ MS', sub: '인니어·말레이어 차이', seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
+      _MenuItem(icon: Icons.abc_rounded, label: '알파벳과 발음', sub: 'Abjad', seal: 'ABC', color: AppColors.beni, builder: (_) => const AlphabetScreen()),
+      _MenuItem(icon: Icons.translate_rounded, label: '외국어에서 온 말', sub: 'Kata serapan', seal: 'SRP', color: AppColors.laut, builder: (_) => const LoanwordScreen()),
       _MenuItem(icon: Icons.style_rounded, label: '복습', sub: 'Flashcard', seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
+      _MenuItem(icon: Icons.compare_arrows_rounded, label: 'ID ↔ MS', sub: '인니어·말레이어 차이', seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
       // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(kCustomScriptLive=false, 일본어앱과 같게 2026-11-22)
       if (kCustomScriptLive) _MenuItem(icon: Icons.auto_awesome, label: 'AI 회화', sub: '맞춤 회화 만들기', seal: 'AI', color: AppColors.kinDeep, builder: (_) => const CustomScriptScreen()),
     ];

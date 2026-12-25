@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  package_info_plus: ^8.1.1
+  package_info_plus: ^10.2.2
   cupertino_icons: ^1.0.8
 
   # Audio
@@ -33,7 +33,7 @@ dependencies:
   # Talkverse ID 로그인·스토어 결제 (한자 앱과 같은 구성, 2026-11-02)
   http: ^1.6.0
   flutter_web_auth_2: ^5.1.0
-  flutter_secure_storage: ^10.3.4
+  flutter_secure_storage: ^11.2.0
   sign_in_with_apple: ^8.2.0
   crypto: ^3.0.8
   in_app_purchase: ^3.3.1
