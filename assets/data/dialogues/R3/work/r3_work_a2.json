@@ -20,8 +20,8 @@
   "work"
  ],
  "expressions": [
-  "Ada kesalahan",
-  "Segera diperbaiki",
+  "Itu kesalahan saya",
+  "Segera saya perbaiki",
   "Bertanggung jawab"
  ],
  "region": "R3",
@@ -133,7 +133,7 @@
    "id": "Itu kesalahan saya. Segera saya perbaiki.",
    "rd": "이뚜 끄살라한 사야. 스그라 사야 쁘르바이끼.",
    "ko": "제 오타예요. 바로 고치겠습니다.",
-   "note": "Ada kesalahan = 실수가 있다",
+   "note": "kesalahan = 실수",
    "emotion": "panicked",
    "tags": [],
    "lemmas": [

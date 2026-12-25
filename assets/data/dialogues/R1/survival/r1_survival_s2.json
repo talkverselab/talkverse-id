@@ -25,7 +25,7 @@
   "travel"
  ],
  "expressions": [
-  "Ada yang bisa saya bantu?",
+  "ada yang bisa dibantu?",
   "tidak ada",
   "Sudah cari?",
   "Terima kasih"
@@ -178,7 +178,7 @@
    "id": "Waduh, Kak! Paspornya di tangan Kakak!",
    "rd": "와두흐, 깍! 빠스뽀르냐 디 땅안 까깍!",
    "ko": "아이고, 손님! 여권 손에 들고 계시잖아요!",
-   "note": "Anda = 당신(정중)",
+   "note": "tangan = 손",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_3.jpg",
    "lemmas": [
@@ -229,7 +229,7 @@
    "id": "Lain kali cek tangan dulu dong.",
    "rd": "라인 깔리 쩩 땅안 둘루 동.",
    "ko": "다음엔 손부터 확인해요.",
-   "note": "dan = 그리고 · silakan = ~하세요",
+   "note": "lain kali = 다음번",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s2_4.jpg",
    "lemmas": [

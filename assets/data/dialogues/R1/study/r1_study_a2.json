@@ -38,7 +38,7 @@
    "id": "Ssst, diem. Perpus nih.",
    "rd": "쉿, 디음. 쁘르뿌스 니흐.",
    "ko": "쉿, 조용히. 도서관이잖아.",
-   "note": "perpustakaan = 도서관",
+   "note": "perpus = 도서관(perpustakaan 의 줄임말)",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a2_1.jpg",
    "lemmas": [
@@ -79,7 +79,7 @@
    "id": "Wah, kita jadi tontonan deh!",
    "rd": "와, 끼따 자디 똔또난 데흐!",
    "ko": "와, 우리가 구경거리가 됐어!",
-   "note": "lihat = 보다",
+   "note": "tontonan = 구경거리",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a2_2.jpg",
    "lemmas": [

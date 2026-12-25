@@ -24,7 +24,7 @@
  ],
  "expressions": [
   "Kamu punya pacar?",
-  "Tanya saja",
+  "Tanya aja",
   "Jangan lihat aku",
   "dari tadi"
  ],
@@ -64,7 +64,7 @@
    "id": "Nggak punya. Kenapa sih?",
    "rd": "응각 뿌냐. 끄나빠 시흐?",
    "ko": "없어. 왜?",
-   "note": "tidak = 아니다(동사·형용사 부정)",
+   "note": "nggak = 아니다(동사·형용사 부정)",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a2_1.jpg",
    "lemmas": [
@@ -92,7 +92,7 @@
    "id": "Nggak apa-apa. Tanya aja.",
    "rd": "응각 아빠-아빠. 따냐 아자.",
    "ko": "아니야. 그냥 물어본 거야.",
-   "note": "saja = 그냥·~만",
+   "note": "aja = 그냥·~만",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a2_2.jpg",
    "lemmas": [

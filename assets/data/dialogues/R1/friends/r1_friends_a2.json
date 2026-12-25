@@ -21,10 +21,10 @@
   "friends"
  ],
  "expressions": [
-  "Ayo",
+  "Yuk nyanyi",
   "lebih bagus",
   "harus diam",
-  "satu lagi"
+  "Lebih kenceng lagi!"
  ],
  "region": "R1",
  "turns": [
@@ -34,7 +34,7 @@
    "id": "Yuk nyanyi duet sama gue dong!",
    "rd": "육 냐니 두읏 사마 구에 동!",
    "ko": "자, 나랑 듀엣 노래하자!",
-   "note": "ayo = 자·하자 · dan = 그리고",
+   "note": "yuk = 자·하자 · sama = ~와",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_1.jpg",
    "lemmas": [
@@ -197,7 +197,7 @@
    "id": "Nggak bisa! Lebih kenceng lagi!",
    "rd": "응각 비사! 르비흐 끈쯩 라기!",
    "ko": "안 돼! 더 크게!",
-   "note": "bisa = 할 수 있다 · untuk = ~위해",
+   "note": "bisa = 할 수 있다",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a2_4.jpg",
    "lemmas": [

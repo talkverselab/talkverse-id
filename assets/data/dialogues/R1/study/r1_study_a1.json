@@ -24,8 +24,8 @@
  ],
  "expressions": [
   "Makasih",
-  "Aku traktir",
-  "Maksudnya",
+  "Gue traktir",
+  "Bukan kepala",
   "tanpa"
  ],
  "region": "R1",
@@ -158,7 +158,7 @@
    "id": "Kepala?! Hahaha! Kelapa dong!",
    "rd": "끄빨라?! 하하하! 끌라빠 동!",
    "ko": "머리?! 하하하! 코코넛이지!",
-   "note": "maksudnya = ~라는 뜻이지",
+   "note": "kelapa = 코코넛",
    "tags": [],
    "art": "assets/images/scenes/r1_study_a1_3.jpg",
    "lemmas": [

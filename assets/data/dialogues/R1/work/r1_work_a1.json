@@ -21,7 +21,7 @@
   "work"
  ],
  "expressions": [
-  "Selamat pagi",
+  "Jam sembilan pagi!",
   "jam sembilan",
   "Lho",
   "Nggak apa-apa"
@@ -67,7 +67,7 @@
    "id": "Siap, Pak Dimas.",
    "rd": "시압, 빡 디마스.",
    "ko": "네, 디마스 씨.",
-   "note": "Mas = (젊은 남자) ~씨·형",
+   "note": "siap = 알겠습니다·준비됐다",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a1_1.jpg",
    "lemmas": [
@@ -85,7 +85,7 @@
    "id": "Malam Pak! Saya udah siap.",
    "rd": "말람 빡! 사야 우다흐 시압.",
    "ko": "저녁이에요 디마스 씨! 준비됐어요.",
-   "note": "selamat malam = 저녁 인사",
+   "note": "malam = 저녁 인사(selamat malam 의 줄임말)",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a1_2.jpg",
    "lemmas": [

@@ -25,10 +25,10 @@
   "life"
  ],
  "expressions": [
-  "Mau pakai kantong?",
+  "Mau kantong nggak?",
   "Iya",
   "Totalnya",
-  "cuma"
+  "Air doang"
  ],
  "region": "R1",
  "turns": [
@@ -38,7 +38,7 @@
    "id": "Mau kantong nggak, Kak?",
    "rd": "마우 깐똥 응각, 깍?",
    "ko": "봉투 필요하세요?",
-   "note": "pakai = 쓰다·사용하다",
+   "note": "mau = 원하다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a1_1.jpg",
    "lemmas": [
@@ -239,7 +239,7 @@
    "id": "Kok mahal? Air doang, Kak!",
    "rd": "꼭 마할? 아이르 도앙, 깍!",
    "ko": "왜 비싸요? 생수만 샀어요!",
-   "note": "air mineral = 생수",
+   "note": "air = 물 · doang = ~만",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a1_4.jpg",
    "lemmas": [

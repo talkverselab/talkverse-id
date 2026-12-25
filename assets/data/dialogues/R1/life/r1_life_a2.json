@@ -22,8 +22,8 @@
   "life"
  ],
  "expressions": [
-  "Apa saja",
-  "Habiskan",
+  "Apa aja",
+  "Habisin dong!",
   "Kenyang",
   "Enak"
  ],
@@ -68,7 +68,7 @@
    "id": "Apa aja, Bu. Semuanya enak kok.",
    "rd": "아빠 아자, 부. 스무아냐 에낙 꼭.",
    "ko": "아무거나요, 아주머니. 다 맛있어요.",
-   "note": "apa saja = 아무거나",
+   "note": "apa aja = 아무거나",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a2_1.jpg",
    "lemmas": [
@@ -180,7 +180,7 @@
    "id": "Kamu bilang apa aja. Habisin dong!",
    "rd": "까무 빌랑 아빠 아자. 하비신 동!",
    "ko": "아무거나라며. 다 먹어요!",
-   "note": "habiskan = 다 먹다",
+   "note": "habisin = 다 먹다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a2_3.jpg",
    "lemmas": [

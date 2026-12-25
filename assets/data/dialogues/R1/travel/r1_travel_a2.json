@@ -22,8 +22,8 @@
  ],
  "expressions": [
   "Hujan",
-  "Pakai ini",
-  "Hati-hati",
+  "Ini, pakai",
+  "biasa basah",
   "Nggak usah"
  ],
  "region": "R1",
@@ -34,7 +34,7 @@
    "id": "Aduh, hujan deras banget!",
    "rd": "아두흐, 후잔 드라스 방읏!",
    "ko": "아, 비가 엄청 세게 오네!",
-   "note": "waduh = 아이고",
+   "note": "aduh = 아이고",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a2_1.jpg",
    "lemmas": [

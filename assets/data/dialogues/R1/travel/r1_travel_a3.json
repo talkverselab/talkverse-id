@@ -20,7 +20,7 @@
   "travel"
  ],
  "expressions": [
-  "terlambat",
+  "telat",
   "Pegangan",
   "jalan pintas",
   "masih ada"
@@ -33,7 +33,7 @@
    "id": "Pak, ke stasiun. Saya telat banget!",
    "rd": "빡, 끄 스따시운. 사야 뜰랏 방읏!",
    "ko": "아저씨, 역으로요. 저 엄청 늦었어요!",
-   "note": "ter- = 저절로·이미 그렇게 된",
+   "note": "telat = 늦다",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_1.jpg",
    "lemmas": [
@@ -61,7 +61,7 @@
    "id": "Siap! Pegangan kuat dong!",
    "rd": "시압! 쁘강안 꾸앗 동!",
    "ko": "알았어! 꽉 잡아!",
-   "note": "dengan = ~하게·~와",
+   "note": "pegangan = 붙잡다",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a3_1.jpg",
    "lemmas": [
@@ -84,7 +84,7 @@
    "id": "Pak, kok kita masuk gang?",
    "rd": "빡, 꼭 끼따 마숙 강?",
    "ko": "아저씨, 왜 골목으로 들어가요?",
-   "note": "kenapa = 왜",
+   "note": "kok = 왜·어째서(뜻밖일 때)",
    "tags": [],
    "lemmas": [
     [

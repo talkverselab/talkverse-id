@@ -1,9 +1,16 @@
+## 지금 (2026-12-26, lab 계정)
+- 하던 일 없음. 사용자 답 기다림: bercinta(성관계하다)를 12세 이용가에 맞춰 어근 화면에서 뺄지(답 전에는 빼지 않음).
+- 말이 있을 때만: 빌드(사용자), 437줄 재녹음(「PC 다시」 뒤, 먼저 make_plan.py 가 swap 을 읽게).
+- 다음 빌드 전까지 깔린 앱에서는 struk·berdiri·pasangan·kebetulan 칩이 뜻 없이 회색이다.
+- `claude -p` 는 `~/.claude-lab` 설정으로.
+
 ## ★ 12-26 단어표 틀린 뜻·거친 말 (서버 rev 31 는 번역만, 나머지는 다음 빌드부터)
 - 목록의 욕설(bangsat 등)·이름·조각은 11-22 에 이미 숨김 상태였음. 새로 숨김: RED(중첩 표지). 다시 보임(뜻 넣음): iblis·didik·melati·wow. DB 9.
 - 한국어 뜻 고침 13: takut·tuduh·erti·usah·sila·meni·asa·ra·kutu·nakal·kenceng·lakukan·temukan(회화 어근 목록 포함), 한글 독음 6(앱에는 안 보임). 원본 `tools/freq/gloss_id.json` 도 같이.
 - 번역은 한국어 뜻으로 찾으므로 풀이가 같은 낱말끼리 섞인다(배 = kapal·perut, 천 = kain·ribu …). 묶음 행에 `"key": 1` 을 주면 `낱말|뜻` 열쇠로 그 낱말에만 간다(`content_chunks/word_fix_1226*.json`). 새 뜻을 넣을 때 확인할 것. 시험 `test/word_table_test.dart`.
 - 짧은 뜻(3글자 이하) 1,160개를 20개 언어에서 Opus 5.6 으로 점검해 낱말 74개의 번역 234개를 더 고침(rev 32, `word_fix_1226c`; 빈 값 = 그 언어는 고칠 것 없음). 긴 뜻 1,154개(단어표·어근·가족·회화 낱말 + 외국어에서 온 말·접사 예시·ID↔MS 비교)도 20개 언어 점검 끝 — 낱말 156개의 번역 223개 고침(rev 34, `word_fix_1226d`). 번역 빠진 낱말 0(단어표·어근·가족 낱말·회화 낱말 2,171쌍).
 - 태국어 611줄·스페인어 1줄 번역 끝에 붙어 있던 「| 인도네시아어 원문」을 지움(rev 33). `check_content.py` 와 시험이 이제 잡는다.
+- **WORDCHECK2 마~자(rev 37)**: 고쳐 쓴 문장에 없는 낱말을 설명하던 메모(💡) 41개와 완주 화면의 옛 핵심 표현 38개를 지금 문장에 맞춤(`note_fix_1226`, 시험 `dialogue_expression_test.dart`). 칩 뜻 번역 빠짐 0, 뜻으로 찾는 화면은 앱에 없음.
 - **엉뚱한 뜻 확인(WORDCHECK2, rev 36)**: ① 낱말을 누르면 뜨는 분석 창이 칩과 다른 어근을 보이던 것(berapa → apa 등) — `WordAnalysisSheet.show(lemmas:)` 가 회화 `lemmas` 의 어근을 쓴다. 한 글자 낱말(l3_23 「B」「C」)에서 나누기가 멈추던 것도 고침(시험 `word_sheet_root_test.dart`). ② 소리 화면 예시 낱말의 뜻이 화면 문구 번역을 빌려 틀리던 것(survei → Particle 등) — `word_fix_1226e`. ③ 회화 2,286줄의 칩 점검: 어근 `SURF` 로 바로잡고 jadi·bagi·tahu 에 둘째 뜻을 더함, 칩은 18자까지 뜻을 전부 보인다. ④ kata_conv 읽기 116개를 회화 표기에 맞춤, struknya → struk, berdiri·pasangan·kebetulan 추가. 코드·단어표·어근은 다음 빌드부터.
   남긴 것: 드문 쓰임(habis=왜냐하면, kali=혹시, suka=자주, apa=~인가요, selamat=무사한)은 칩에 기본 뜻만 나온다.
 - **이름 든 문장이 영어로 나오던 것(rev 35)**: 틀(`t`)은 먼저 맞는 것을 쓰는데 영어 뜻풀이가 앞에 실려, 영어 아닌 19개 화면 언어에서 이름 틀 53개가 영어로 나왔다. `ui_lang.dart` 가 화면 문구 → 고른 언어 → 영어 차례로 쌓게 고침(다음 빌드), 깔린 앱은 `pack_ui.py` 가 이름 틀을 화면 문구 묶음 뒤에 함께 실어 고침 — **pack_content.py 뒤에는 pack_ui.py 도 돌린다**. 시험 `ui_lang_first_run_test.dart`.

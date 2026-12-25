@@ -24,7 +24,7 @@
  ],
  "expressions": [
   "Mau pesan apa?",
-  "pedas sedikit",
+  "Pedas atau nggak?",
   "ya",
   "Lho"
  ],
@@ -212,7 +212,7 @@
    "id": "Es teh manis tiga dong.",
    "rd": "에스 떼흐 마니스 띠가 동.",
    "ko": "달달한 아이스티 세 잔 주세요.",
-   "note": "minta = 주세요(달라고 할 때)",
+   "note": "es teh manis = 달콤한 아이스티",
    "tags": [],
    "art": "assets/images/scenes/r1_survival_s1_4.jpg",
    "lemmas": [

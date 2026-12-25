@@ -20,10 +20,10 @@
   "life"
  ],
  "expressions": [
-  "yang pedas",
-  "Terima kasih",
-  "seperti anak saya",
-  "baik sekali"
+  "Berapa harganya?",
+  "Makasih",
+  "Kayak anak sendiri",
+  "baik banget"
  ],
  "region": "R1",
  "turns": [
@@ -71,7 +71,7 @@
    "id": "Nasi goreng pedas satu, Bu.",
    "rd": "나시 고렝 뻬다스 사뚜, 부.",
    "ko": "나시고렝 매운 거 하나요, 아주머니.",
-   "note": "yang = ~한 것",
+   "note": "pedas = 맵다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a3_1.jpg",
    "lemmas": [
@@ -127,7 +127,7 @@
    "id": "Makasih, Bu. Berapa harganya?",
    "rd": "마까시흐, 부. 브라빠 하르가냐?",
    "ko": "고마워요, 아주머니. 얼마예요?",
-   "note": "terima kasih = 고맙습니다",
+   "note": "makasih = 고맙습니다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a3_2.jpg",
    "lemmas": [
@@ -155,7 +155,7 @@
    "id": "Nggak usah bayar. Kayak anak sendiri.",
    "rd": "응각 우사흐 바야르. 까약 아낙 슨디리.",
    "ko": "돈 안 내도 돼. 내 자식 같아서.",
-   "note": "seperti = ~같이 · anak = 아이·자식",
+   "note": "kayak = ~같이 · anak = 아이·자식",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a3_3.jpg",
    "lemmas": [
@@ -198,7 +198,7 @@
    "id": "Wah, Bu baik banget sih!",
    "rd": "와, 부 바익 방읏 시흐!",
    "ko": "와, 아주머니 정말 좋으시네요!",
-   "note": "baik = 좋다·착하다 · sekali = 매우",
+   "note": "baik = 좋다·착하다 · banget = 매우",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a3_3.jpg",
    "lemmas": [
@@ -221,7 +221,7 @@
    "id": "Eh, tapi kemarin belum bayar lho!",
    "rd": "에, 따삐 끄마린 블룸 바야르 로!",
    "ko": "어, 근데 어제 거는 아직 안 냈잖아!",
-   "note": "di- = ~되다(수동)",
+   "note": "belum = 아직 ~않다",
    "tags": [],
    "art": "assets/images/scenes/r1_life_a3_4.jpg",
    "lemmas": [
