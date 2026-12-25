@@ -1735,7 +1735,7 @@
    "rank": 64,
    "pos": "adj",
    "phase": 1,
-   "ko": "무서운",
+   "ko": "무서워하다·두렵다",
    "family": [
     {
      "word": "ketakutan",
@@ -2802,7 +2802,7 @@
    "rank": 223,
    "pos": "v",
    "phase": 2,
-   "ko": "하세요",
+   "ko": "하다·실행하다",
    "family": [
     {
      "word": "melakukan",
@@ -3519,7 +3519,7 @@
    "rank": 803,
    "pos": "v",
    "phase": 3,
-   "ko": "찾으세요",
+   "ko": "찾아내다",
    "family": [
     {
      "word": "menemukan",

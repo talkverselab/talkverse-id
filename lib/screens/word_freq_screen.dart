@@ -253,7 +253,7 @@ class _UnitBlock extends StatelessWidget {
   }
 }
 
-/// 네모 타일 — 순위 · 그림(있으면) · 단어 · 뜻 한 줄. 탭 = 발음(접사·중첩 표지는 소리 없음), 길게 누름 = 외움 표시.
+/// 네모 타일 — 순위 · 그림(있으면) · 단어 · 뜻 한 줄. 탭 = 발음(접사는 소리 없음), 길게 누름 = 외움 표시.
 class _WordTile extends StatelessWidget {
   final WordEntry w;
   final Color color;
@@ -296,7 +296,7 @@ class _WordTile extends StatelessWidget {
                 const SizedBox(height: 4),
                 FittedBox(
                   fit: BoxFit.scaleDown,
-                  child: Text(w.word == 'RED' ? '중첩' : w.word, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Text(w.word, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
                 if (w.ko.isNotEmpty)
                   Text(glossTr(w.word, w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center,

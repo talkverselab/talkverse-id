@@ -61,7 +61,7 @@ class WordAnalysisSheet extends StatelessWidget {
               const Text('→', style: TextStyle(fontSize: 20, color: AppColors.muted)),
             ],
             Text(word, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi)),
-            if (meaning != null && meaning.isNotEmpty) Text('($meaning)', style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
+            if (meaning != null && meaning.isNotEmpty) Text('(${glossTr(word, meaning)})', style: const TextStyle(fontSize: 14, color: AppColors.sumiLight)),
             IconButton(visualDensity: VisualDensity.compact, onPressed: () => TtsService.instance.speak(word), icon: const Icon(Icons.volume_up, size: 20, color: AppColors.beni)),
           ]),
           if (root != null) ...[
@@ -88,7 +88,7 @@ class WordAnalysisSheet extends StatelessWidget {
   String _affixLabel(AffixSegment s, int i, int n) => i == 0 ? '${s.text}-' : '-${s.text}';
 
   Widget _chip(String w, String? ko, bool on) => Tooltip(
-        message: ko ?? '',
+        message: glossTr(w, ko ?? ''),
         child: InkWell(
           onTap: () => TtsService.instance.speak(w),
           borderRadius: BorderRadius.circular(999),

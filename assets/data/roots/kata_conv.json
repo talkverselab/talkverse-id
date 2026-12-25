@@ -245,7 +245,7 @@
    "root": "tak",
    "pos": "adv",
    "ko": "아니다 (=tidak)",
-   "rd": "딱"
+   "rd": "탁"
   },
   {
    "root": "rapat",
@@ -436,7 +436,7 @@
   {
    "root": "usah",
    "pos": "part",
-   "ko": "~할 필요 없다",
+   "ko": "필요(tidak usah = ~할 필요 없다)",
    "rd": "우사"
   },
   {
@@ -569,7 +569,7 @@
    "root": "lebar",
    "pos": "adj",
    "ko": "넓다",
-   "rd": "르바르"
+   "rd": "레바르"
   },
   {
    "root": "belakang",
@@ -616,8 +616,8 @@
   {
    "root": "kenceng",
    "pos": "adj",
-   "ko": "세다 (=kencang)",
-   "rd": "켄첸"
+   "ko": "빠르다·세다 (=kencang)",
+   "rd": "큰층"
   },
   {
    "root": "pasar",
@@ -767,7 +767,7 @@
    "root": "telur",
    "pos": "n",
    "ko": "계란",
-   "rd": "트루르"
+   "rd": "틀루르"
   },
   {
    "root": "kenyang",
@@ -899,7 +899,7 @@
    "root": "diem",
    "pos": "adj",
    "ko": "조용하다 (=diam)",
-   "rd": "디엠"
+   "rd": "디음"
   },
   {
    "root": "tonton",
@@ -1049,7 +1049,7 @@
    "root": "telat",
    "pos": "adj",
    "ko": "늦다",
-   "rd": "트랏"
+   "rd": "텔랏"
   },
   {
    "root": "kuat",

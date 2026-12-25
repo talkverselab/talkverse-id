@@ -39,6 +39,9 @@ def main():
                 if ko in drop: continue
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
+                if row.get('key'):  # 한국어 풀이 하나를 낱말 둘이 쓰는 것(배 = kapal·perut) — 이 낱말에만
+                    s[f"{row['id']}|{ko}"] = tr
+                    continue
                 if ko in ui:
                     # 화면 문구와 같은 한국어 뜻(시·저·금·독 …)은 「낱말|뜻」 열쇠로 — 앱 UiLang.gloss 가 먼저 본다(NOTICES 12-09 05:20)
                     if row.get('id') and ' ' not in row['id'].strip(): s[f"{row['id'].strip()}|{ko}"] = tr

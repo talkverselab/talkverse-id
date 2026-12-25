@@ -8,7 +8,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 7,-kan,0.01383253,12.8533,R1,,사역·타동 접미사,affix
 8,ini,0.01363779,14.217,R1,,이것,root
 9,di,0.01160665,15.3777,R1,,~에(장소),root
-10,RED,0.01145476,16.5232,R1,,중첩 표지(orang-orang),redup
+10,RED,0.01145476,16.5232,R1,,중첩 표지(orang-orang),hidden
 11,kamu,0.01119559,17.6427,R1,,너,root
 12,ber-,0.01079822,18.7226,R1,,자동사·상태 접두사,affix
 13,tidak,0.01067199,19.7898,R1,,아니다·~않다,root
@@ -203,7 +203,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 202,masalah,0.00083175,66.6484,R3,,문제,root
 203,dong,0.00082563,66.731,R3,,~해 줘·~잖아(어기),root
 204,beri,0.00082447,66.8134,R3,,주다,root
-205,usah,0.00082447,66.8959,R3,,~할 필요 없다,root
+205,usah,0.00082447,66.8959,R3,,필요(tidak usah = ~할 필요 없다),root
 206,sangat,0.00081922,66.9778,R3,,매우,root
 207,tenang,0.00080552,67.0584,R3,,조용하다·침착하다,root
 208,biasa,0.00080464,67.1388,R3,,평범하다,root
@@ -217,7 +217,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 216,soal,0.00076528,67.7612,R3,,문제,root
 217,si,0.00075216,67.8364,R3,,~라는 사람,root
 218,kembali,0.00075012,67.9114,R3,,돌아오다,root
-219,takut,0.00074604,67.986,R3,,무서운,root
+219,takut,0.00074604,67.986,R3,,무서워하다·두렵다,root
 220,jika,0.00074575,68.0606,R3,,만약,root
 221,kepada,0.00074429,68.135,R3,,~에게,root
 222,kenal,0.00074138,68.2092,R3,,알다(사람을),root
@@ -260,7 +260,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 259,allah,0.00057229,70.6234,R4,,신(알라),root
 260,bagi,0.0005717,70.6805,R4,,~에게,root
 261,berapa,0.00057083,70.7376,R4,,얼마,root
-262,sila,0.00056616,70.7942,R4,,부디·~하세요,root
+262,sila,0.00056616,70.7942,R4,,부디(silakan 어근),root
 263,selesai,0.00056558,70.8508,R4,,끝나다,root
 264,nyata,0.0005615,70.9069,R4,,현실의,root
 265,tidur,0.00056004,70.9629,R4,,자다,root
@@ -282,7 +282,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 281,habis,0.00052418,71.8319,R4,,다 떨어지다·끝나다,root
 282,atas,0.00052418,71.8843,R4,,위,root
 283,jaga,0.00052039,71.9364,R4,,지키다,root
-284,erti,0.0005201,71.9884,R4,,뜻·이해하다,root
+284,erti,0.0005201,71.9884,R4,,뜻(mengerti 어근)·이해하다,root
 285,cantik,0.00051806,72.0402,R4,,예쁘다,root
 286,oleh,0.00051631,72.0918,R4,,~에 의해,root
 287,jauh,0.00051136,72.143,R4,,먼,root
@@ -375,7 +375,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 374,aneh,0.00035742,75.8708,R4,,이상하다,root
 375,air,0.00035684,75.9065,R4,,물,root
 376,teh,0.00035655,75.9421,R4,,차,root
-377,asa,0.00035597,75.9777,R4,,희망,root
+377,asa,0.00035597,75.9777,R4,,희망(문어),root
 378,astaga,0.0003548,76.0132,R4,,맙소사,root
 379,supaya,0.00035451,76.0486,R4,,~하도록,root
 380,bohong,0.00035334,76.084,R4,,거짓말하다,root
@@ -388,7 +388,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 387,sejak,0.00034022,76.3263,R4,,~부터(이래),root
 388,antar,0.00033847,76.3601,R4,,바래다주다·사이,root
 389,jual,0.00033818,76.394,R4,,팔다,root
-390,meni,0.00033731,76.4277,R4,,엄청(구어),root
+390,meni,0.00033731,76.4277,R4,,엄청(순다 구어),root
 391,tulis,0.00033556,76.4613,R4,,쓰다,root
 392,namun,0.00033177,76.4944,R4,,그러나,root
 393,jatuh,0.00032769,76.5272,R4,,떨어지다,root
@@ -502,7 +502,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 501,kira,0.00023235,79.5222,R4,,생각하다,root
 502,berat,0.00023235,79.5455,R4,,무겁다,root
 503,guna,0.00023119,79.5686,R4,,쓸모,root
-504,ra,0.00022915,79.5915,R4,,아니(구어),root
+504,ra,0.00022915,79.5915,R4,,아니(자와 구어),root
 505,tanggung,0.00022711,79.6142,R4,,책임지다,root
 506,menang,0.00022623,79.6368,R4,,이기다,root
 507,beberapa,0.00022594,79.6594,R4,,몇몇,root
@@ -1066,7 +1066,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 1065,tentara,7.726e-05,86.9773,R5,,군인,root
 1066,putra,7.726e-05,86.9851,R5,,아들,root
 1067,kubilang,7.726e-05,86.9928,R5,,내가 말했잖아,root
-1068,wow,7.697e-05,87.0005,R5,,,hidden
+1068,wow,7.697e-05,87.0005,R5,,와·우와,root
 1069,anggota,7.697e-05,87.0082,R5,,회원,root
 1070,rini,7.697e-05,87.0159,R5,,,hidden
 1071,arya,7.697e-05,87.0236,R5,,,hidden
@@ -1150,7 +1150,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 1149,jantung,7.026e-05,87.5974,R5,,심장,root
 1150,ji,7.026e-05,87.6044,R5,,,hidden
 1151,sar,6.997e-05,87.6114,R5,,,hidden
-1152,didik,6.968e-05,87.6184,R5,,,hidden
+1152,didik,6.968e-05,87.6184,R5,,교육하다·길러 내다(어근),root
 1153,damai,6.968e-05,87.6253,R5,,평화,root
 1154,kebun,6.968e-05,87.6323,R5,,정원,root
 1155,jenderal,6.968e-05,87.6393,R5,,장군,root
@@ -1207,7 +1207,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 1206,agung,6.56e-05,87.9831,R5,,,hidden
 1207,diem,6.56e-05,87.9897,R5,,조용하다 (=diam),root
 1208,tiket,6.53e-05,87.9962,R5,,표,root
-1209,melati,6.53e-05,88.0027,R5,,,hidden
+1209,melati,6.53e-05,88.0027,R5,,재스민 꽃,root
 1210,derita,6.53e-05,88.0092,R5,,고통,root
 1211,lurus,6.501e-05,88.0157,R5,,곧다,root
 1212,menemani,6.472e-05,88.0222,R5,,곁에 있어 주다,root
@@ -1270,7 +1270,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 1269,dara,6.035e-05,88.3775,R5,,,hidden
 1270,dapur,6.035e-05,88.3836,R5,,부엌,root
 1271,cemburu,6.035e-05,88.3896,R5,,질투하다,root
-1272,iblis,6.035e-05,88.3956,R5,,,hidden
+1272,iblis,6.035e-05,88.3956,R5,,악마·마귀,root
 1273,layak,6.035e-05,88.4017,R5,,자격 있다,root
 1274,ujung,6.035e-05,88.4077,R5,,끝,root
 1275,malik,6.035e-05,88.4137,R5,,,hidden
@@ -1364,7 +1364,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 1363,agen,5.539e-05,88.9194,R5,,에이전트,root
 1364,trus,5.539e-05,88.9249,R5,,그리고·계속(구어),root
 1365,melulu,5.51e-05,88.9304,R5,,줄곧,root
-1366,tuduh,5.51e-05,88.936,R5,,비난하다,root
+1366,tuduh,5.51e-05,88.936,R5,,혐의를 씌우다·탓하다,root
 1367,dewa,5.51e-05,88.9415,R5,,신,root
 1368,makam,5.51e-05,88.947,R5,,묘,root
 1369,kencan,5.51e-05,88.9525,R5,,데이트,root
@@ -1500,7 +1500,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 1499,sd,4.869e-05,89.6246,R5,,초등학교,root
 1500,astaghfirullah,4.869e-05,89.6294,R5,,맙소사(이슬람식),root
 1501,instagram,4.869e-05,89.6343,R5,,,hidden
-1502,nakal,4.84e-05,89.6391,R5,,장난꾸러기,root
+1502,nakal,4.84e-05,89.6391,R5,,장난이 심하다·말을 안 듣다,root
 1503,hajar,4.84e-05,89.644,R5,,두들겨 패다,root
 1504,wajib,4.84e-05,89.6488,R5,,의무,root
 1505,kos,4.84e-05,89.6537,R5,,하숙,root
@@ -1699,7 +1699,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 1698,sidang,4.052e-05,90.5149,R5,,재판,root
 1699,walau,4.052e-05,90.519,R5,,비록,root
 1700,peta,4.052e-05,90.5231,R5,,지도,root
-1701,kutu,4.052e-05,90.5271,R5,,이,root
+1701,kutu,4.052e-05,90.5271,R5,,이(머릿니)·벌레,root
 1702,tetep,4.052e-05,90.5312,R5,,여전히(구어),root
 1703,gie,4.052e-05,90.5352,R5,,,hidden
 1704,sepak,4.052e-05,90.5393,R5,,차다,root

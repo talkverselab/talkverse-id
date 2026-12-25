@@ -34,7 +34,7 @@ void main() {
       await settle(t);
       expect(find.text('절벽구간 단어만'), findsOneWidget);
       expect(find.text('1단원'), findsOneWidget);
-      expect(find.text('#1-20'), findsOneWidget);
+      expect(find.text('#1-21'), findsOneWidget); // 10위(중첩 표지)는 숨김
       expect(find.text('능동 동사 접두사'), findsOneWidget); // 1위 meN- 의 뜻
       await t.tap(find.textContaining('회화 단어 포함 (+'));
       await t.pump();

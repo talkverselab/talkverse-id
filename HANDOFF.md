@@ -1,3 +1,11 @@
+## ★ 12-26 단어표 틀린 뜻·거친 말 (서버 rev 31 는 번역만, 나머지는 다음 빌드부터)
+- 목록의 욕설(bangsat 등)·이름·조각은 11-22 에 이미 숨김 상태였음. 새로 숨김: RED(중첩 표지). 다시 보임(뜻 넣음): iblis·didik·melati·wow. DB 9.
+- 한국어 뜻 고침 13: takut·tuduh·erti·usah·sila·meni·asa·ra·kutu·nakal·kenceng·lakukan·temukan(회화 어근 목록 포함), 한글 독음 6(앱에는 안 보임). 원본 `tools/freq/gloss_id.json` 도 같이.
+- 번역은 한국어 뜻으로 찾으므로 풀이가 같은 낱말끼리 섞인다(배 = kapal·perut, 천 = kain·ribu …). 묶음 행에 `"key": 1` 을 주면 `낱말|뜻` 열쇠로 그 낱말에만 간다(`content_chunks/word_fix_1226*.json`). 새 뜻을 넣을 때 확인할 것. 시험 `test/word_table_test.dart`.
+- 회화 낱말 칩·단어 분석 창이 한국어를 자르거나 괄호를 붙인 뒤 번역을 찾던 것을 `glossTr` 로 고침.
+- 영어 뜻 칸은 id 자료에 없음(영어도 번역 묶음에서 나옴) → 목록의 「en 뜻 비어 있음」은 해당 없음.
+- 남김: bercinta(어근 cinta 의 가족 낱말)·bule 는 문화 점검 때 남긴 것과 함께 사용자 결정 대기.
+
 ## ★ 12-26 자료를 새로 채워도 학습 기록이 남는지 확인 (앱 코드 안 바꿈)
 - id 는 원래 지워지지 않음: 자료 번호가 올라가도 옛 회화 턴(`Turns`)은 비어 있을 때만 넣어 턴 id·`user_progress` 가 그대로다. 어근 기록은 어근 글자, 낱말 외움은 낱말 글자에 묶여 있어 순위가 바뀌어도 옮겨 붙지 않음.
 - 대신 옛 회화 L1.json 의 턴을 고쳐도 이미 깐 기기에는 안 들어간다(11-04 뒤로 턴 80개는 바뀐 적 없음). 고칠 일이 생기면 pt 의 `_snapshotProgress` 방식으로. 지키는 시험 `test/seed_progress_test.dart`.
