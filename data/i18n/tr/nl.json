@@ -919,7 +919,18 @@
 "때 필수 회화 · 과제 했어?": "Essentiële dialoog: tijd · Heb je de opdracht al af?",
 "부정 필수 회화 · 눈물이 아니야": "Essentiële dialoog: ontkenning · Dit zijn geen tranen",
 "우리 필수 회화 · kita 야 kami 야?": "Essentiële dialoog: wij · Is het kita of kami?",
-"가족과 나이 필수 회화 · 동생은 두 살": "Essentiële dialoog: familie en leeftijd · Mijn broertje is twee"
+"가족과 나이 필수 회화 · 동생은 두 살": "Essentiële dialoog: familie en leeftijd · Mijn broertje is twee",
+"그림·음성 내려받기": "Afbeeldingen en audio downloaden",
+"그림과 음성을 내려받는 중": "Afbeeldingen en audio worden gedownload",
+"그림·음성 {0}개 · 약 {1}MB": "Afbeeldingen en audio: {0} bestanden · ongeveer {1} MB",
+"{0}개를 받지 못했어요.": "{0} bestanden konden niet worden gedownload.",
+"한 번만 받아 두면 그림과 음성이 바로 나옵니다.": "Eén keer downloaden en afbeeldingen en audio openen meteen.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "We raden aan via wifi te downloaden. Kies je „Later”, dan opent de app zonder te downloaden.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Je kunt ze altijd downloaden via „Profiel · Instellingen”.",
+"지금 받기": "Nu downloaden",
+"다시 받기": "Opnieuw downloaden",
+"앱 열기": "App openen",
+"그만 받고 앱 열기": "Stoppen met downloaden en de app openen"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBeeldnummer: {0}",

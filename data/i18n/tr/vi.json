@@ -919,7 +919,18 @@
 "때 필수 회화 · 과제 했어?": "Hội thoại thiết yếu về thời gian · Làm bài tập chưa?",
 "부정 필수 회화 · 눈물이 아니야": "Hội thoại thiết yếu về phủ định · Không phải nước mắt",
 "우리 필수 회화 · kita 야 kami 야?": "Hội thoại thiết yếu về “chúng ta” · kita hay kami?",
-"가족과 나이 필수 회화 · 동생은 두 살": "Hội thoại thiết yếu về gia đình và tuổi · Em trai hai tuổi"
+"가족과 나이 필수 회화 · 동생은 두 살": "Hội thoại thiết yếu về gia đình và tuổi · Em trai hai tuổi",
+"그림·음성 내려받기": "Tải hình ảnh và âm thanh",
+"그림과 음성을 내려받는 중": "Đang tải hình ảnh và âm thanh",
+"그림·음성 {0}개 · 약 {1}MB": "Hình ảnh và âm thanh: {0} tệp · khoảng {1}MB",
+"{0}개를 받지 못했어요.": "Không tải được {0} tệp.",
+"한 번만 받아 두면 그림과 음성이 바로 나옵니다.": "Chỉ cần tải một lần, hình ảnh và âm thanh sẽ hiện ra ngay.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Nên tải qua Wi-Fi. Nếu chọn「Để sau」, ứng dụng sẽ mở mà không tải.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Bạn có thể tải bất cứ lúc nào trong「Hồ sơ · Cài đặt」.",
+"지금 받기": "Tải ngay",
+"다시 받기": "Tải lại",
+"앱 열기": "Mở ứng dụng",
+"그만 받고 앱 열기": "Dừng tải và mở ứng dụng"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nSố hình: {0}",

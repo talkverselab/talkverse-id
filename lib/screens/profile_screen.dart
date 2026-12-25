@@ -9,6 +9,7 @@ import 'about_screen.dart';
 import '../widgets/usage_rate_tile.dart';
 import 'ui_lang_select_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 
 import '../core/constants.dart';
 import '../core/pane.dart';
@@ -16,6 +17,7 @@ import '../core/theme.dart';
 import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
+import '../services/content_sync.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/indo_decor.dart';
 import '../widgets/reading_toggle.dart';
@@ -190,6 +192,23 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
             ),
           ),
+          // 「나중에」로 남은 그림·음성 이어 받기 — 다 받았으면 안 보인다(uk 12-25)
+          if (ContentSync.instance.estimate case (final n, final mb) when n > 0) ...[
+            const SizedBox(height: 8),
+            _Box(
+              child: ListTile(
+                key: const ValueKey('art-download'),
+                leading: _leadIcon(Icons.download_outlined),
+                title: const Text('그림·음성 내려받기', style: TextStyle(fontWeight: FontWeight.w700)),
+                subtitle: Text(trf('그림·음성 {0}개 · 약 {1}MB', [n, mb]), style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
+                trailing: const Icon(Icons.chevron_right, color: AppColors.merah, size: 18),
+                onTap: () async {
+                  await Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const SyncScreen()));
+                  if (mounted) setState(() {});
+                },
+              ),
+            ),
+          ],
           const SizedBox(height: 16),
           const _SectionTitle('정보'),
           const SizedBox(height: 8),

@@ -919,7 +919,18 @@
 "때 필수 회화 · 과제 했어?": "Perbualan Penting Masa · Dah siap tugasan?",
 "부정 필수 회화 · 눈물이 아니야": "Perbualan Penting Penafian · Ini bukan air mata",
 "우리 필수 회화 · kita 야 kami 야?": "Perbualan Penting Kita dan Kami · kita atau kami?",
-"가족과 나이 필수 회화 · 동생은 두 살": "Perbualan Penting Keluarga dan Umur · Adik umur dua tahun"
+"가족과 나이 필수 회화 · 동생은 두 살": "Perbualan Penting Keluarga dan Umur · Adik umur dua tahun",
+"그림·음성 내려받기": "Muat turun gambar dan audio",
+"그림과 음성을 내려받는 중": "Memuat turun gambar dan audio",
+"그림·음성 {0}개 · 약 {1}MB": "Gambar dan audio: {0} fail · kira-kira {1}MB",
+"{0}개를 받지 못했어요.": "{0} fail tidak dapat dimuat turun.",
+"한 번만 받아 두면 그림과 음성이 바로 나옵니다.": "Muat turun sekali sahaja, gambar dan audio akan dibuka serta-merta.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Disyorkan memuat turun melalui Wi-Fi. Jika memilih「Kemudian」, apl dibuka tanpa memuat turun.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Anda boleh memuat turunnya pada bila-bila masa di「Profil · Tetapan」.",
+"지금 받기": "Muat turun sekarang",
+"다시 받기": "Muat turun semula",
+"앱 열기": "Buka apl",
+"그만 받고 앱 열기": "Berhenti memuat turun dan buka apl"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNombor gambar: {0}",

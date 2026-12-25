@@ -14,4 +14,4 @@ String trf(String ko, List<Object?> args) {
   return s;
 }
 
-final _enOne = RegExp(r'(?<![\d.,/])\b1 (episode|session|day|item|sentence|word|question|line|card|lesson|pattern|example|level|root|affix|letter)s\b');
+final _enOne = RegExp(r'(?<![\d.,/])\b1 (episode|session|day|item|sentence|word|question|line|card|lesson|pattern|example|level|root|affix|letter|file)s\b');

@@ -919,7 +919,18 @@
 "때 필수 회화 · 과제 했어?": "Pflichtdialog Zeit · Aufgabe schon gemacht?",
 "부정 필수 회화 · 눈물이 아니야": "Pflichtdialog Verneinung · Das sind keine Tränen",
 "우리 필수 회화 · kita 야 kami 야?": "Pflichtdialog Wir · kita oder kami?",
-"가족과 나이 필수 회화 · 동생은 두 살": "Pflichtdialog Familie und Alter · Der kleine Bruder ist zwei"
+"가족과 나이 필수 회화 · 동생은 두 살": "Pflichtdialog Familie und Alter · Der kleine Bruder ist zwei",
+"그림·음성 내려받기": "Bilder und Audio herunterladen",
+"그림과 음성을 내려받는 중": "Bilder und Audio werden heruntergeladen",
+"그림·음성 {0}개 · 약 {1}MB": "Bilder und Audio: {0} Dateien · ca. {1} MB",
+"{0}개를 받지 못했어요.": "{0} Dateien konnten nicht heruntergeladen werden.",
+"한 번만 받아 두면 그림과 음성이 바로 나옵니다.": "Einmal herunterladen, dann sind Bilder und Audio sofort da.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wir empfehlen den Download über WLAN. Wenn du „Später“ wählst, öffnet sich die App ohne Download.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Du kannst sie jederzeit unter „Profil · Einstellungen“ herunterladen.",
+"지금 받기": "Jetzt herunterladen",
+"다시 받기": "Erneut herunterladen",
+"앱 열기": "App öffnen",
+"그만 받고 앱 열기": "Download beenden und App öffnen"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBildnummer: {0}",

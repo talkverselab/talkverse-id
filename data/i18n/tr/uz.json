@@ -919,7 +919,18 @@
 "때 필수 회화 · 과제 했어?": "Payt: muhim suhbat · Topshiriqni qildingmi?",
 "부정 필수 회화 · 눈물이 아니야": "Inkor: muhim suhbat · Bu ko'z yoshi emas",
 "우리 필수 회화 · kita 야 kami 야?": "Biz: muhim suhbat · kitami yoki kami?",
-"가족과 나이 필수 회화 · 동생은 두 살": "Oila va yosh: muhim suhbat · Ukam ikki yoshda"
+"가족과 나이 필수 회화 · 동생은 두 살": "Oila va yosh: muhim suhbat · Ukam ikki yoshda",
+"그림·음성 내려받기": "Rasm va audiolarni yuklab olish",
+"그림과 음성을 내려받는 중": "Rasm va audiolar yuklab olinmoqda",
+"그림·음성 {0}개 · 약 {1}MB": "Rasm va audio: {0} ta fayl · taxminan {1} MB",
+"{0}개를 받지 못했어요.": "{0} ta faylni yuklab bo‘lmadi.",
+"한 번만 받아 두면 그림과 음성이 바로 나옵니다.": "Bir marta yuklab olsangiz, rasm va audiolar darhol ochiladi.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi-Fi orqali yuklab olish tavsiya etiladi. «Keyinroq»ni tanlasangiz, yuklamasdan ilova ochiladi.",
+"「프로필 · 설정」에서 언제든 받을 수 있어요.": "Ularni istalgan vaqtda «Profil · Sozlamalar» bo‘limida yuklab olishingiz mumkin.",
+"지금 받기": "Hozir yuklab olish",
+"다시 받기": "Qayta yuklab olish",
+"앱 열기": "Ilovani ochish",
+"그만 받고 앱 열기": "Yuklashni to'xtatib, ilovani ochish"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

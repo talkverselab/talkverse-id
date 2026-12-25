@@ -20,6 +20,8 @@ PH = re.compile(r'\{\d+\}')
 def main():
     src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
     S, T = set(src['s']), set(src['t'])
+    # 코드에서는 빠졌지만 이미 깔린 빌드가 쓰는 문구 — 서버 묶음에서 빼면 그 빌드에 한국어가 나온다
+    S |= set(json.loads((ROOT / 'data/i18n/keep_ko.json').read_text(encoding='utf-8')))
     out_dir = ROOT / 'assets/data/i18n'
     FIX = json.loads((ROOT / 'data/i18n/fix.json').read_text(encoding='utf-8'))
     out_dir.mkdir(parents=True, exist_ok=True)

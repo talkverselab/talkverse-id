@@ -24,14 +24,14 @@ void main() {
     expect(UiLang.chosen, isFalse);
     for (final s in [
       '인도네시아어유니버스',
-      '그림 준비 중',
-      '처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.',
+      '그림·음성 내려받기',
+      '한 번만 받아 두면 그림과 음성이 바로 나옵니다.',
       '나중에 — 앱 먼저 열기(뒤에서 계속 받음)',
       '언어를 골라 주세요',
     ]) {
       expect(UiLang.tr(s), isNot(matches(RegExp('[가-힣]'))), reason: s);
     }
-    expect(trf('그림 {0}장 · 약 {1}MB', [120, 45]), isNot(matches(RegExp('[가-힣]'))));
+    expect(trf('그림·음성 {0}개 · 약 {1}MB', [120, 45]), isNot(matches(RegExp('[가-힣]'))));
   });
 
   test('고른 값이 있으면 기기 언어와 상관없이 그것을 쓴다', () async {
