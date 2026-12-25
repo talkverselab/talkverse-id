@@ -5,6 +5,7 @@
 
 검사: 원본(data/i18n/ui_src.json)에 없는 키는 버리고, 자리표가 원문과 다른 틀·한글이 남은 번역은 빼고 알린다(앱에서는 한국어로 나온다).
 묶음 형식 {"s": {한국어: 번역}, "t": [[한국어 틀, 번역 틀]]} — 틀은 긴 것부터(먼저 맞는 것을 쓴다).
+학습 자료 번역(pack_content.py)을 바꿨으면 이 도구도 다시 돌린다(이름 틀을 함께 싣는다).
 새 문구가 생기면 tools/i18n/extract_ui.py → 빠진 키만 번역(data/i18n/TRANSLATE_BRIEF.md) → tools/i18n/merge_out.py → 이 도구 → tools/script_publish.py --publish.
 """
 import glob
@@ -37,9 +38,13 @@ def main():
                 bad += 1; continue
             t.append([k, v])
         t.sort(key=lambda x: -len(PH.sub('', x[0])))
+        # 깔린 빌드(≤75)는 틀을 화면 문구 → 영어 뜻풀이 → 고른 언어 차례로 찾는다 — 이름 든 문장이 영어로 나오지 않게 고른 언어의 뜻풀이 틀을 화면 문구 뒤에 함께 싣는다(12-26)
+        cp = ROOT / f'assets/data/i18n_content/{code}.json'
+        have = {k for k, _ in t}
+        names = [e for e in json.loads(cp.read_text(encoding='utf-8'))['t'] if e[0] not in have] if cp.exists() else []
         han = sum(1 for k, v in d.get('s', {}).items() if k in S and v and HAN.search(v))
-        (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-        print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {len(t)}/{len(T)} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')
+        (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t + names}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {len(t)}/{len(T)} · 이름 틀 {len(names)} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')
 
 
 if __name__ == '__main__':

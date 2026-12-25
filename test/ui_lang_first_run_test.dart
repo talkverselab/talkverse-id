@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' show Locale;
 
@@ -47,5 +48,20 @@ void main() {
     expect(UiLang.guess(const Locale('zh', 'TW')), 'zh-Hant');
     expect(UiLang.guess(const Locale('tl', 'PH')), 'fil');
     expect(UiLang.guess(const Locale('sv', 'SE')), 'en');
+  });
+
+  test('이름이 든 문장 틀은 고른 언어로 나온다(영어 뜻풀이가 먼저 걸리지 않게)', () async {
+    List<List<String>> tpl(String c) => [
+          for (final e in (json.decode(File('assets/data/i18n_content/$c.json').readAsStringSync()) as Map)['t'] as List) [e[0] as String, e[1] as String],
+        ];
+    final wrong = <String>[];
+    for (final l in UiLang.langs.skip(1)) {
+      await UiLang.set(l.$1);
+      for (final e in tpl(l.$1)) {
+        final got = UiLang.tr(e[0].replaceAll('{0}', 'Stella'));
+        if (got != e[1].replaceAll('{0}', 'Stella')) wrong.add('${l.$1}: ${e[0]} → $got');
+      }
+    }
+    expect(wrong, isEmpty, reason: '${wrong.length}개');
   });
 }

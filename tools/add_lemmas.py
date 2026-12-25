@@ -23,7 +23,9 @@ itu ini sini situ sana begini begitu aku saya kamu kau engkau dia ia kita kami k
 dong sih kok ya yah deh kan nih tuh loh lho wah wow hah eh oh ah aduh waduh hai halo nah ayo yuk lah kah pun tah ha haha hahaha hehe ssst wkwk
 pak bu bapak ibu mas mbak kak dik om tante bang neng nya ku mu'''.split())
 NAMES = set('raka nadia dimas ayu sri budi sari mark mina rina andi joko putri dewi'.split())
-WHOLE = {'sarap': 'sarapan'}  # 분석기가 -an 을 잘못 벗겨 딴 낱말(거친 말)이 되는 것
+# 분석기가 접사를 잘못 벗겨 딴 낱말이 되는 것(ms d7a8662 와 같은 문제) — 표면형이 어근과 다를 때만 고친다
+WHOLE = {'sarap': 'sarapan', 'asa': 'rasa', 'bel': 'beli', 'cur': 'curi', 'gin': 'gini', 'ken': 'pengen', 'ketel': 'telan', 'resin': 'beres',
+         'beranta': 'berantakan', 'tumpu': 'tumpuk', 'aji': 'kaji', 'masakan': 'masak', 'meni': 'nikah', 'pasu': 'pasukan', 'nal': 'kenal'}
 VAR = re.compile(r'\{[a-z_]+\}')
 WORD = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*")
 
@@ -39,7 +41,7 @@ for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
                 continue
             toks = analyze(low)
             base = next((x for x in toks if not x.endswith('-') and not x.startswith('-') and x != 'RED'), low)
-            base = WHOLE.get(base, base)
+            if low != base: base = WHOLE.get(base, base)
             if base in FUNC or len(base) < 2 or base in seen:
                 continue
             seen.add(base)

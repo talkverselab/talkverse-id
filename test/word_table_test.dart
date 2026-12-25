@@ -14,7 +14,7 @@ void main() {
 
   test('거친 말·분석 기호는 카드에 없고, 보이는 낱말은 모두 뜻이 있다', () {
     final words = {for (final r in rows) '${r[1]}'};
-    const out = {'RED', 'bangsat', 'goblok', 'berengsek', 'sarap', 'mampus', 'banci', 'bego', 'perkosa', 'bajing', 'maria'};
+    const out = {'RED', 'bangsat', 'goblok', 'berengsek', 'sarap', 'mampus', 'banci', 'bego', 'perkosa', 'bajing', 'maria', 'asa', 'meni'};
     expect(words.intersection(out), isEmpty);
     expect([for (final r in rows) if ('${r[6]}'.trim().isEmpty) r[1]], isEmpty);
   });

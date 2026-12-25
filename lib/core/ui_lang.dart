@@ -159,6 +159,7 @@ class UiLang {
     try {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
+    final uiCount = texts.length; // 화면 문구 묶음을 읽었으면 1
     // 뜻풀이 묶음: 고른 언어 것이 아직 없으면 영어 뜻풀이라도 — 그 위에 고른 언어 것을 얹는다(앱 안·서버 원고 → 기기에 받아 둔 것)
     var content = false;
     for (final c in {'en', code}) {
@@ -175,7 +176,9 @@ class UiLang {
       } catch (_) {}
     }
     _content = content;
-    for (final text in texts) {
+    var uiT = 0; // 화면 문구 틀의 수
+    for (final (i, text) in texts.indexed) {
+      final ts = <(RegExp, String)>[];
       try {
         final j = json.decode(text) as Map<String, dynamic>;
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
@@ -192,9 +195,16 @@ class UiLang {
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          t.add((re, out));
+          ts.add((re, out));
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
+      // 문장(s)은 나중 것이 이기지만 틀(t)은 먼저 맞는 것을 쓴다 — 화면 문구 → 고른 언어 뜻풀이 → 영어 뜻풀이 차례가 되게 끼운다(12-26, 이름 든 문장이 영어로 나오던 문제)
+      if (i < uiCount) {
+        t.addAll(ts);
+        uiT = t.length;
+      } else {
+        t.insertAll(uiT, ts);
+      }
     }
     if (code != want) return; // 읽는 사이에 언어를 바꿨으면 그쪽이 다시 읽는다
     _memo.clear();
