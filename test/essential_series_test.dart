@@ -30,7 +30,7 @@ void main() {
     expect(await ScriptSync.instance.refresh(), isTrue);
     final svc = DialogueService.instance;
     await svc.ensureLoaded();
-    expect(svc.essentials.map((d) => d.id), ['tv_02', 'tv_03', 'tv_04', 'tv_05']);
+    expect(svc.essentials.map((d) => d.id), [for (var i = 2; i <= 10; i++) 'tv_${'$i'.padLeft(2, '0')}']);
     expect(svc.byId('tv_01')!.essential, isFalse);
     expect(svc.list(region: 'R1', island: 'friends').any((d) => d.id == 'tv_01'), isTrue);
   });

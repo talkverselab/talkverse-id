@@ -25,7 +25,6 @@
  "goal": "Must-know family and age: saudara, kakak, adik, laki-laki, perempuan, umur berapa, … tahun",
  "series": "토크버스 필수 회화",
  "written_by": "x",
- "draft": true,
  "topic": "가족과 나이 (kakak·adik, umur … tahun)",
  "why": "kakak·adik 은 손위·손아래만 나타내고 성별이 없어서, 「형·오빠·누나·언니」에 익숙한 한국어 화자는 laki-laki·perempuan 을 붙이는 법과 나이 묻는 법을 함께 익혀야 한다.",
  "turns": [
@@ -35,7 +34,7 @@
    "id": "Ayu, kamu punya saudara?",
    "rd": "아유, 까무 뿌냐 사우다라?",
    "ko": "아유, 너 형제 있어?",
-   "note": "punya = 가지고 있다, saudara = 형제자매",
+   "note": "punya = 가지고 있다, saudara = 형제자매(넓게는 친척도). 친형제만 콕 집으면 saudara kandung",
    "emotion": "curious",
    "tags": [],
    "lemmas": []
@@ -207,5 +206,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "reviewed": "gemini 2026-12-25"
 }

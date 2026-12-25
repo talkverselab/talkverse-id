@@ -1,0 +1,169 @@
+{
+ "edits": [
+  {
+   "ep": 6,
+   "num": 8,
+   "id": null,
+   "ko": null,
+   "note": "Kak = 남녀 가리지 않고 쓰는 호칭(Kakak 의 준말). aman = 안전하다. 단, 상사나 나이 차가 큰 윗사람에게는 Pak·Bu",
+   "why": "Kak 이 누구에게나 안전하다고 오해하지 않게 각주로 보완"
+  },
+  {
+   "ep": 6,
+   "num": 9,
+   "id": "Oke! Eh, dia masih muda. Berarti \"Mas\", ya? Pagi, Mas! Kopinya wangi banget.",
+   "ko": "좋아! 어, 저 사람은 젊네. 그럼 「Mas」지? 안녕하세요! 커피 향이 엄청 좋네요.",
+   "note": "dia = 그 사람(남녀 모두), berarti = 그렇다면, wangi = 향이 좋다",
+   "why": "소개를 묻는 문장이 아닌데 사람을 itu 로만 가리키면 어색해 dia 로 고침"
+  },
+  {
+   "ep": 7,
+   "num": 3,
+   "id": "Belum. Aku lagi ngerjain tugas kita. Kamu sudah baca tugasnya?",
+   "ko": null,
+   "note": "belum = 아직 안 했다. lagi + 동사 = …하는 중(글에서는 sedang). ngerjain tugas = 과제를 하다(구어, 글에서는 mengerjakan)",
+   "why": "과제를 한다는 뜻으로는 ngerjain tugas 가 더 자연스러움"
+  },
+  {
+   "ep": 7,
+   "num": 4,
+   "id": null,
+   "ko": null,
+   "note": "akan + 동사 = …할 것이다. 친구끼리는 akan 대신 mau 도 많이 쓴다. 안 했을 때는 tidak 이 아니라 belum(아직)이라고 답한다",
+   "why": "akan 은 이 편에서 가르치는 표현이라 남기고, 구어에서는 mau 를 많이 쓴다고 각주로 알림"
+  },
+  {
+   "ep": 7,
+   "num": 6,
+   "id": "Belum. Besok aku tulis.",
+   "ko": null,
+   "note": "besok = 내일. 이렇게 때를 나타내는 말이 있으면 akan 은 빼도 된다",
+   "why": "딱딱한 akan 반복을 줄이고, akan 을 빼도 된다는 각주를 문장으로 보여 줌"
+  },
+  {
+   "ep": 7,
+   "num": 9,
+   "id": "Deadline-nya hari ini, lho.",
+   "ko": null,
+   "note": "deadline = 마감(글에서는 batas waktu). lho = 몰랐지? 하고 알려 주는 말끝",
+   "why": "친구 사이 대화에서는 deadline 이 훨씬 흔하고 초급자에게도 쉬움"
+  },
+  {
+   "ep": 8,
+   "num": 4,
+   "id": null,
+   "ko": null,
+   "note": "tidak + 형용사·동사 = 안 …하다. 친구끼리 말할 때는 nggak 을 더 많이 쓴다",
+   "why": "본문은 기본형 tidak 으로 두고 실제 구어 사용을 각주로 분명히 함"
+  },
+  {
+   "ep": 8,
+   "num": 11,
+   "id": "Aku tidak menangis. Ini bukan air mata. Ini keringat.",
+   "ko": null,
+   "note": "menangis(울다, 구어로는 nangis)는 동사라 tidak, air mata(눈물)는 명사라 bukan. keringat = 땀",
+   "why": "tidak 과 구어 nangis 가 섞여 어색하므로 편의 기본형 tidak 에 맞춤"
+  },
+  {
+   "ep": 8,
+   "num": 13,
+   "id": "Hah? Kamu lagi apa? Jangan difoto!",
+   "ko": null,
+   "note": "foto = 사진, difoto = 사진 찍히다. Jangan difoto! = 찍지 마!",
+   "why": "「찍지 마」는 Jangan difoto! 가 자연스러움"
+  },
+  {
+   "ep": 9,
+   "num": 3,
+   "id": null,
+   "ko": null,
+   "note": "dan = …와/과. 친구끼리는 sama 도 많이 쓴다: aku sama Ayu",
+   "why": "본문은 기본형 dan 으로 두고 구어 sama 를 각주로 알림"
+  },
+  {
+   "ep": 9,
+   "num": 5,
+   "id": null,
+   "ko": null,
+   "note": "tanpa = … 없이. 셋 이상이어도 듣는 사람이 들어 있으면 kita, 빠지면 kami",
+   "why": "kita 가 둘만을 뜻한다는 오해를 막음"
+  },
+  {
+   "ep": 10,
+   "num": 1,
+   "id": null,
+   "ko": null,
+   "note": "punya = 가지고 있다, saudara = 형제자매(넓게는 친척도). 친형제만 콕 집으면 saudara kandung",
+   "why": "saudara 가 친척까지 뜻할 수 있음을 각주로 보완"
+  }
+ ],
+ "rejected": [
+  {
+   "ep": 6,
+   "num": 12,
+   "why": "ruang rapat → ruang meeting: 지금 표현이 자연스러운 표준어이고 각주도 있음"
+  },
+  {
+   "ep": 6,
+   "num": 15,
+   "why": "Mas 로 부르라는 사장이 파격적이라는 지적: 반전을 위한 설정이고 문장도 자연스러움"
+  },
+  {
+   "ep": 7,
+   "num": 1,
+   "why": "sudah → udah(편 전체): 가르치는 표현의 기본형이고 친구 사이에서도 자연스러움"
+  },
+  {
+   "ep": 7,
+   "num": 4,
+   "why": "akan 삭제: 편의 주제 표현이라 한 번은 남기고 각주로 보완"
+  },
+  {
+   "ep": 7,
+   "num": 7,
+   "why": "lagi apa → lagi ngapain: 둘 다 자연스럽고 lagi apa 가 더 쉬움"
+  },
+  {
+   "ep": 7,
+   "num": 13,
+   "why": "belum aku tulis → belum aku masukin: 이름을 안 쓴 채 보냈다는 농담이라 모순이 아니고, 11줄과의 sudah↔belum 대비도 살아 있음"
+  },
+  {
+   "ep": 8,
+   "num": 7,
+   "why": "tidak → nggak(편 전체): bukan·tidak·jangan 을 비교하는 편이라 기본형을 유지하고 4줄 각주로 보완"
+  },
+  {
+   "ep": 9,
+   "num": 1,
+   "why": "kami → aku sama Ayu: 3줄의 교정과 kita/kami 대비라는 주제가 무너짐"
+  },
+  {
+   "ep": 9,
+   "num": 5,
+   "why": "뜻풀이를 길게 늘리는 안: 초급 대사로 너무 길어 각주로 대신함"
+  },
+  {
+   "ep": 9,
+   "num": 7,
+   "why": "Kami → Kita naik motor: 듣는 사람이 빠지는 상황이라 가르치는 내용과 정면으로 어긋남"
+  },
+  {
+   "ep": 9,
+   "num": 11,
+   "why": "Bukan → Bukan gitu: 앞줄의 「너, 아유, 나?」를 부정하는 답이라 Bukan 으로 충분함"
+  },
+  {
+   "ep": 10,
+   "num": 1,
+   "why": "본문을 saudara kandung 으로 바꾸는 안: 일상 질문으로는 saudara 가 자연스럽고 쉬워 각주만 보완"
+  },
+  {
+   "ep": 10,
+   "num": 11,
+   "why": "sudah → udah: 뜻 차이가 없고 다른 편의 기본형 표기와 맞춤"
+  }
+ ],
+ "rewrite": [],
+ "summary": "다섯 편 모두 크게 새로 쓸 필요는 없고 12줄을 고쳤다. 이 중 본문 수정은 6줄(dia, ngerjain, akan 생략, deadline, tidak menangis, difoto)이고 나머지 6줄은 각주만 보완했다.\nudah·nggak 으로 모두 바꾸는 안과 9편의 kami 를 없애는 안은 기본형 학습과 편의 주제를 해쳐 받지 않았다. 반전은 모두 그대로 두었다."
+}

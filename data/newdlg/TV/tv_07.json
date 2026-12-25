@@ -25,7 +25,6 @@
  "goal": "Must-know time markers: sudah, belum, lagi (sedang), akan — the verb never changes",
  "series": "토크버스 필수 회화",
  "written_by": "x",
- "draft": true,
  "topic": "동사는 그대로, 때는 sudah·belum·lagi·akan",
  "why": "인도네시아어 동사는 과거·현재·미래에 모양이 바뀌지 않아, 한국어 화자가 「했어·하는 중·할 거야」를 어떻게 말하는지에서 꼭 막힌다.",
  "turns": [
@@ -54,10 +53,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Belum. Aku lagi bikin tugas kita. Kamu sudah baca tugasnya?",
-   "rd": "블룸. 아꾸 라기 비낀 뚜가스 끼따. 까무 수다흐 바짜 뚜가스냐?",
+   "id": "Belum. Aku lagi ngerjain tugas kita. Kamu sudah baca tugasnya?",
+   "rd": "블룸. 아꾸 라기 은그르자인 뚜가스 끼따. 까무 수다흐 바짜 뚜가스냐?",
    "ko": "아직. 나 지금 우리 과제 하는 중이야. 너 과제 읽어 봤어?",
-   "note": "belum = 아직 안 했다. lagi + 동사 = …하는 중(글에서는 sedang). bikin tugas = 과제를 하다(구어)",
+   "note": "belum = 아직 안 했다. lagi + 동사 = …하는 중(글에서는 sedang). ngerjain tugas = 과제를 하다(구어, 글에서는 mengerjakan)",
    "emotion": "busy",
    "tags": [],
    "lemmas": []
@@ -68,7 +67,7 @@
    "id": "Belum… Aku akan baca nanti malam.",
    "rd": "블룸… 아꾸 아깐 바짜 난띠 말람.",
    "ko": "아직… 이따 밤에 읽을 거야.",
-   "note": "akan + 동사 = …할 것이다. 안 했을 때는 tidak 이 아니라 belum(아직)이라고 답한다",
+   "note": "akan + 동사 = …할 것이다. 친구끼리는 akan 대신 mau 도 많이 쓴다. 안 했을 때는 tidak 이 아니라 belum(아직)이라고 답한다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": []
@@ -87,10 +86,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Belum. Aku akan tulis besok.",
-   "rd": "블룸. 아꾸 아깐 뚤리스 베속.",
+   "id": "Belum. Besok aku tulis.",
+   "rd": "블룸. 베속 아꾸 뚤리스.",
    "ko": "아직. 내일 쓸 거야.",
-   "note": "besok = 내일. 때를 나타내는 말이 있으면 akan 은 빼도 된다",
+   "note": "besok = 내일. 이렇게 때를 나타내는 말이 있으면 akan 은 빼도 된다",
    "emotion": "evasive",
    "tags": [],
    "lemmas": []
@@ -120,10 +119,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Batas waktunya hari ini, lho.",
-   "rd": "바따스 왁뚜냐 하리 이니, 로.",
+   "id": "Deadline-nya hari ini, lho.",
+   "rd": "데들라인냐 하리 이니, 로.",
    "ko": "마감이 오늘인데.",
-   "note": "batas waktu = 마감. lho = 몰랐지? 하고 알려 주는 말끝",
+   "note": "deadline = 마감(글에서는 batas waktu). lho = 몰랐지? 하고 알려 주는 말끝",
    "emotion": "serious",
    "tags": [],
    "lemmas": []
@@ -185,5 +184,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "reviewed": "gemini 2026-12-25"
 }

@@ -25,7 +25,6 @@
  "goal": "Must-know negation: bukan + noun, tidak + verb/adjective, jangan + verb",
  "series": "토크버스 필수 회화",
  "written_by": "x",
- "draft": true,
  "topic": "부정 (bukan·tidak·jangan)",
  "why": "한국어 「아니다·안·하지 마」가 인도네시아어에서는 명사 앞 bukan, 동사·형용사 앞 tidak, 금지 jangan 으로 갈려서 초급자가 가장 자주 틀린다.",
  "turns": [
@@ -68,7 +67,7 @@
    "id": "Tidak. Tempe tidak pedas.",
    "rd": "띠닥. 뗌뻬 띠닥 뻬다스.",
    "ko": "아니. 템페는 안 매워.",
-   "note": "tidak + 형용사·동사 = 안 …하다. 구어로는 nggak",
+   "note": "tidak + 형용사·동사 = 안 …하다. 친구끼리 말할 때는 nggak 을 더 많이 쓴다",
    "emotion": "calm",
    "tags": [],
    "lemmas": []
@@ -142,10 +141,10 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Aku tidak nangis. Ini bukan air mata. Ini keringat.",
-   "rd": "아꾸 띠닥 낭이스. 이니 부깐 아이르 마따. 이니 끄링앗.",
+   "id": "Aku tidak menangis. Ini bukan air mata. Ini keringat.",
+   "rd": "아꾸 띠닥 므낭이스. 이니 부깐 아이르 마따. 이니 끄링앗.",
    "ko": "나 안 울어. 이건 눈물이 아니야. 땀이야.",
-   "note": "nangis(울다)는 동사라 tidak, air mata(눈물)는 명사라 bukan. keringat = 땀",
+   "note": "menangis(울다, 구어로는 nangis)는 동사라 tidak, air mata(눈물)는 명사라 bukan. keringat = 땀",
    "emotion": "stubborn",
    "tags": [],
    "lemmas": []
@@ -164,10 +163,10 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Hah? Kamu lagi apa? Jangan foto!",
-   "rd": "하? 까무 라기 아빠? 장안 포또!",
+   "id": "Hah? Kamu lagi apa? Jangan difoto!",
+   "rd": "하? 까무 라기 아빠? 장안 디포또!",
    "ko": "뭐? 너 뭐 해? 사진 찍지 마!",
-   "note": "foto = 사진·사진을 찍다(구어)",
+   "note": "foto = 사진, difoto = 사진 찍히다. Jangan difoto! = 찍지 마!",
    "emotion": "suspicious",
    "tags": [],
    "lemmas": []
@@ -207,5 +206,6 @@
    ],
    "lemmas": []
   }
- ]
+ ],
+ "reviewed": "gemini 2026-12-25"
 }

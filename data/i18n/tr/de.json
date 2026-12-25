@@ -909,7 +909,17 @@
 "환불은 구입한 스토어의 정책에 따릅니다": "Rückerstattungen richten sich nach den Richtlinien des Stores, in dem du gekauft hast",
 "회사": "Arbeit",
 "토크버스 필수 회화": "Talkverse-Pflichtdialoge",
-"필수": "Pflicht"
+"필수": "Pflicht",
+"숫자 필수 회화 · 내 폰 어디 갔지?": "Pflichtdialog Zahlen · Wo ist mein Handy?",
+"시간 필수 회화 · 여덟 시의 반?": "Pflichtdialog Zeit · Halb acht?",
+"요일 필수 회화 · 운동은 무슨 요일에?": "Pflichtdialog Wochentage · An welchem Tag machen wir Sport?",
+"돈 필수 회화 · 오백 루피아는 어디에?": "Pflichtdialog Geld · Wo sind die 500 Rupiah?",
+"큰 숫자 필수 회화 · 방이 왜 이렇게 싸요?": "Pflichtdialog Große Zahlen · Warum ist das Zimmer so billig?",
+"호칭 필수 회화 · 저분은 Mas 가 아니야": "Pflichtdialog Anrede · Das ist kein Mas",
+"때 필수 회화 · 과제 했어?": "Pflichtdialog Zeit · Aufgabe schon gemacht?",
+"부정 필수 회화 · 눈물이 아니야": "Pflichtdialog Verneinung · Das sind keine Tränen",
+"우리 필수 회화 · kita 야 kami 야?": "Pflichtdialog Wir · kita oder kami?",
+"가족과 나이 필수 회화 · 동생은 두 살": "Pflichtdialog Familie und Alter · Der kleine Bruder ist zwei"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nBildnummer: {0}",

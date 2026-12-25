@@ -25,7 +25,6 @@
  "goal": "Must-know “we”: kita (you included) vs kami (you not included)",
  "series": "토크버스 필수 회화",
  "written_by": "x",
- "draft": true,
  "topic": "두 가지 「우리」 (kita·kami)",
  "why": "한국어 「우리」 하나가 듣는 사람을 넣는 kita 와 빼는 kami 로 나뉘어, 잘못 쓰면 상대를 끼워 주는지 빼는지가 뒤바뀐다.",
  "turns": [
@@ -57,7 +56,7 @@
    "id": "Eh… bukan \"kita\". \"Kami\". Aku dan Ayu.",
    "rd": "에… 부깐 \"끼따\". \"까미\". 아꾸 단 아유.",
    "ko": "어… 「kita」가 아니라 「kami」. 나랑 아유.",
-   "note": "",
+   "note": "dan = …와/과. 친구끼리는 sama 도 많이 쓴다: aku sama Ayu",
    "emotion": "awkward",
    "tags": [],
    "lemmas": []
@@ -79,7 +78,7 @@
    "id": "Beda. \"Kita\" itu aku dan kamu. \"Kami\" itu tanpa kamu.",
    "rd": "베다. \"끼따\" 이뚜 아꾸 단 까무. \"까미\" 이뚜 딴빠 까무.",
    "ko": "달라. 「kita」는 나와 너. 「kami」는 너를 빼고.",
-   "note": "tanpa = … 없이. 한국어 「우리」가 인도네시아어에서는 둘로 나뉜다",
+   "note": "tanpa = … 없이. 셋 이상이어도 듣는 사람이 들어 있으면 kita, 빠지면 kami",
    "emotion": "patient",
    "tags": [],
    "lemmas": []
@@ -185,5 +184,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "reviewed": "gemini 2026-12-25"
 }

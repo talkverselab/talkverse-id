@@ -1,0 +1,445 @@
+{
+ "id": "tv_07",
+ "free": true,
+ "island": "study",
+ "kind": "short",
+ "title": "때 필수 회화 · 과제 했어?",
+ "emoji": "⏳",
+ "scene": "저녁, 메신저. 같은 조 나디아가 밥 먹었냐고 묻더니 조별 과제 이야기를 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nadia"
+ },
+ "register": "casual",
+ "twist": 13,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [],
+ "region": "R1",
+ "goal": "Must-know time markers: sudah, belum, lagi (sedang), akan — the verb never changes",
+ "series": "토크버스 필수 회화",
+ "written_by": "x",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "id": "Hai! Kamu sudah makan?",
+   "rd": "하이! 까무 수다흐 마깐?",
+   "ko": "안녕! 밥 먹었어?",
+   "note": "sudah + 동사 = 이미 …했다. 동사 makan 은 모양이 바뀌지 않는다. 「Sudah makan?」은 인사처럼도 쓴다",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": [
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "id": "Sudah. Aku sudah makan nasi goreng. Kamu?",
+   "rd": "수다흐. 아꾸 수다흐 마깐 나시 고렝. 까무?",
+   "ko": "응. 나 볶음밥 먹었어. 너는?",
+   "note": "대답은 Sudah(했어) 한 마디로도 된다",
+   "emotion": "cheerful",
+   "tags": [],
+   "lemmas": [
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "makan",
+     "makan",
+     ""
+    ],
+    [
+     "nasi",
+     "nasi",
+     ""
+    ],
+    [
+     "goreng",
+     "goreng",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "id": "Belum. Aku lagi ngerjain tugas kita. Kamu sudah baca tugasnya?",
+   "rd": "블룸. 아꾸 라기 은그르자인 뚜가스 끼따. 까무 수다흐 바짜 뚜가스냐?",
+   "ko": "아직. 나 지금 우리 과제 하는 중이야. 너 과제 읽어 봤어?",
+   "note": "belum = 아직 안 했다. lagi + 동사 = …하는 중(글에서는 sedang). ngerjain tugas = 과제를 하다(구어, 글에서는 mengerjakan)",
+   "emotion": "busy",
+   "tags": [],
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "ngerjain",
+     "ngerjain",
+     ""
+    ],
+    [
+     "tugas",
+     "tugas",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "baca",
+     "baca",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "id": "Belum… Aku akan baca nanti malam.",
+   "rd": "블룸… 아꾸 아깐 바짜 난띠 말람.",
+   "ko": "아직… 이따 밤에 읽을 거야.",
+   "note": "akan + 동사 = …할 것이다. 친구끼리는 akan 대신 mau 도 많이 쓴다. 안 했을 때는 tidak 이 아니라 belum(아직)이라고 답한다",
+   "emotion": "embarrassed",
+   "tags": [],
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "akan",
+     "akan",
+     ""
+    ],
+    [
+     "baca",
+     "baca",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "id": "Sudah tulis bagian kamu?",
+   "rd": "수다흐 뚤리스 바기안 까무?",
+   "ko": "네 부분은 썼어?",
+   "note": "tulis = 쓰다, bagian = 부분",
+   "emotion": "suspicious",
+   "tags": [],
+   "lemmas": [
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "tulis",
+     "tulis",
+     ""
+    ],
+    [
+     "bagian",
+     "bagi",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "id": "Belum. Besok aku tulis.",
+   "rd": "블룸. 베속 아꾸 뚤리스.",
+   "ko": "아직. 내일 쓸 거야.",
+   "note": "besok = 내일. 이렇게 때를 나타내는 말이 있으면 akan 은 빼도 된다",
+   "emotion": "evasive",
+   "tags": [],
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "tulis",
+     "tulis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "id": "Kamu lagi apa sekarang?",
+   "rd": "까무 라기 아빠 스까랑?",
+   "ko": "너 지금 뭐 하는 중이야?",
+   "note": "lagi apa? = 뭐 하는 중이야?",
+   "emotion": "suspicious",
+   "tags": [],
+   "lemmas": [
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ],
+    [
+     "sekarang",
+     "sekarang",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "id": "Aku lagi nonton drama. Eh… lagi belajar!",
+   "rd": "아꾸 라기 논똔 드라마. 에… 라기 블라자르!",
+   "ko": "드라마 보는 중이야. 아니… 공부하는 중!",
+   "note": "nonton = (영상을) 보다, belajar = 공부하다",
+   "emotion": "flustered",
+   "tags": [],
+   "lemmas": [
+    [
+     "lagi",
+     "lagi",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "drama",
+     "drama",
+     ""
+    ],
+    [
+     "belajar",
+     "ajar",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "id": "Deadline-nya hari ini, lho.",
+   "rd": "데들라인냐 하리 이니, 로.",
+   "ko": "마감이 오늘인데.",
+   "note": "deadline = 마감(글에서는 batas waktu). lho = 몰랐지? 하고 알려 주는 말끝",
+   "emotion": "serious",
+   "tags": [],
+   "lemmas": [
+    [
+     "Deadline-nya",
+     "deadline",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "id": "Hah?! Hari ini? Aku belum tulis apa-apa!",
+   "rd": "하?! 하리 이니? 아꾸 블룸 뚤리스 아빠-아빠!",
+   "ko": "뭐?! 오늘? 나 아직 아무것도 안 썼어!",
+   "note": "belum … apa-apa = 아직 아무것도 안 …",
+   "emotion": "panicked",
+   "tags": [],
+   "lemmas": [
+    [
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "tulis",
+     "tulis",
+     ""
+    ],
+    [
+     "apa-apa",
+     "apa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "id": "Tenang. Tugasnya sudah aku kirim.",
+   "rd": "뜨낭. 뚜가스냐 수다흐 아꾸 끼림.",
+   "ko": "진정해. 과제는 내가 이미 보냈어.",
+   "note": "kirim = 보내다",
+   "emotion": "calm",
+   "tags": [],
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "kirim",
+     "kirim",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "id": "Sudah? Wah, makasih, Nadia! Kamu baik banget!",
+   "rd": "수다흐? 와, 마까시흐, 나디아! 까무 바익 방읏!",
+   "ko": "벌써? 와, 고마워, 나디아! 너 정말 착하다!",
+   "note": "",
+   "emotion": "relieved",
+   "tags": [],
+   "lemmas": [
+    [
+     "Sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "makasih",
+     "makasih",
+     ""
+    ],
+    [
+     "baik",
+     "baik",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "id": "Sama-sama. Tapi nama kamu belum aku tulis.",
+   "rd": "사마-사마. 따삐 나마 까무 블룸 아꾸 뚤리스.",
+   "ko": "천만에. 근데 네 이름은 아직 안 썼어.",
+   "note": "sudah aku kirim(이미 보냈다) ↔ belum aku tulis(아직 안 썼다)",
+   "emotion": "deadpan",
+   "tags": [
+    "twist"
+   ],
+   "lemmas": [
+    [
+     "nama",
+     "nama",
+     ""
+    ],
+    [
+     "belum",
+     "belum",
+     ""
+    ],
+    [
+     "tulis",
+     "tulis",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "id": "…Nadia, kamu mau bakso? Aku traktir!",
+   "rd": "…나디아, 까무 마우 박소? 아꾸 뜨락띠르!",
+   "ko": "…나디아, 박소 먹을래? 내가 살게!",
+   "note": "bakso = 고기 완자 국수. traktir = 한턱내다",
+   "emotion": "desperate",
+   "tags": [],
+   "lemmas": [
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "bakso",
+     "bakso",
+     ""
+    ],
+    [
+     "traktir",
+     "traktir",
+     ""
+    ]
+   ]
+  }
+ ]
+}

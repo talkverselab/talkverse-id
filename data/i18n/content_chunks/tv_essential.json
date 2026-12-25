@@ -1,0 +1,530 @@
+[
+{
+"ko": "대학 매점. 휴대폰이 안 보여서 친구 나디아가 내 번호로 전화를 걸어 준다.",
+"id": "tv_01"
+},
+{
+"ko": "나디아, 내 휴대폰이 없어졌어!",
+"id": "Nadia, HP aku hilang!"
+},
+{
+"ko": "HP(하뻬) = 휴대폰, hilang = 없어지다",
+"id": "Nadia, HP aku hilang!"
+},
+{
+"ko": "진정해. 내가 전화해 볼게. 네 번호 몇 번이야?",
+"id": "Tenang. Aku telepon, ya. Nomor kamu berapa?"
+},
+{
+"ko": "nomor … berapa? = … 번호가 몇 번이에요?",
+"id": "Tenang. Aku telepon, ya. Nomor kamu berapa?"
+},
+{
+"ko": "공, 팔, 일, 이…",
+"id": "Nol delapan satu dua…"
+},
+{
+"ko": "전화번호는 한 자리씩 읽는다. 0 = nol(kosong 이라고도 한다)",
+"id": "Nol delapan satu dua…"
+},
+{
+"ko": "공, 팔, 일, 이. 그다음은?",
+"id": "Nol, delapan, satu, dua. Terus?"
+},
+{
+"ko": "terus? = 그다음은?",
+"id": "Nol, delapan, satu, dua. Terus?"
+},
+{
+"ko": "삼, 사, 오, 육.",
+"id": "Tiga empat lima enam."
+},
+{
+"ko": "삼, 사, 오, 육. 와, 엄청 쉽네!",
+"id": "Tiga, empat, lima, enam. Wah, gampang banget!"
+},
+{
+"ko": "gampang = 쉽다, banget = 엄청(구어)",
+"id": "Tiga, empat, lima, enam. Wah, gampang banget!"
+},
+{
+"ko": "칠, 팔, 구, 공.",
+"id": "Tujuh delapan sembilan nol."
+},
+{
+"ko": "칠, 팔, 구… 칠?",
+"id": "Tujuh, delapan, sembilan… tujuh?"
+},
+{
+"ko": "칠이 아니야. 공! 구, 공.",
+"id": "Bukan tujuh. Nol! Sembilan, nol."
+},
+{
+"ko": "bukan = (그게) 아니다",
+"id": "Bukan tujuh. Nol! Sembilan, nol."
+},
+{
+"ko": "알았어. 구, 공. 열두 자리 맞지?",
+"id": "Oke. Sembilan, nol. Dua belas angka, ya?"
+},
+{
+"ko": "angka = 숫자. 휴대폰 번호는 08로 시작하고 10~13자리",
+"id": "Oke. Sembilan, nol. Dua belas angka, ya?"
+},
+{
+"ko": "응, 열두 자리. 빨리 걸어 봐!",
+"id": "Iya, dua belas angka. Cepat telepon!"
+},
+{
+"ko": "cepat = 빨리",
+"id": "Iya, dua belas angka. Cepat telepon!"
+},
+{
+"ko": "잠깐만… 자, 연결됐어!",
+"id": "Sebentar… Nah, sudah nyambung!"
+},
+{
+"ko": "nyambung = 연결되다(구어)",
+"id": "Sebentar… Nah, sudah nyambung!"
+},
+{
+"ko": "어, 왜 어디서 소리가 나지?",
+"id": "Lho, kok ada yang bunyi?"
+},
+{
+"ko": "bunyi = 소리가 나다",
+"id": "Lho, kok ada yang bunyi?"
+},
+{
+"ko": "네 주머니에서 나는데.",
+"id": "Bunyinya dari saku kamu."
+},
+{
+"ko": "saku = 주머니",
+"id": "Bunyinya dari saku kamu."
+},
+{
+"ko": "영화관 앞. 아유가 기다리고 있는데 내가 느긋하게 도착한다.",
+"id": "tv_02"
+},
+{
+"ko": "아유! 나 도착했어. 지금 몇 시야?",
+"id": "Ayu! Aku sudah sampai. Sekarang jam berapa?"
+},
+{
+"ko": "jam berapa = 몇 시",
+"id": "Ayu! Aku sudah sampai. Sekarang jam berapa?"
+},
+{
+"ko": "8시 15분.",
+"id": "Jam delapan lewat lima belas."
+},
+{
+"ko": "lewat = (몇 분) 지나서",
+"id": "Jam delapan lewat lima belas."
+},
+{
+"ko": "8시 15분? 그럼 나 안 늦었네!",
+"id": "Delapan lewat lima belas? Berarti aku nggak telat!"
+},
+{
+"ko": "telat = 늦다, nggak = tidak 의 구어",
+"id": "Delapan lewat lima belas? Berarti aku nggak telat!"
+},
+{
+"ko": "안 늦었다고? 영화가 몇 시인데?",
+"id": "Nggak telat? Filmnya jam berapa?"
+},
+{
+"ko": "「8시의 반」. 8시 30분이잖아?",
+"id": "Jam setengah delapan. Delapan tiga puluh, kan?"
+},
+{
+"ko": "아니야! 「8시의 반」은 7시 30분이야.",
+"id": "Bukan! Setengah delapan itu jam tujuh tiga puluh."
+},
+{
+"ko": "setengah delapan = 8시 되기 30분 전 = 7시 30분",
+"id": "Bukan! Setengah delapan itu jam tujuh tiga puluh."
+},
+{
+"ko": "뭐? 7시 30분? 8시 30분이 아니고?",
+"id": "Hah? Tujuh tiga puluh? Bukan delapan tiga puluh?"
+},
+{
+"ko": "8시 30분은 「9시의 반」이지.",
+"id": "Delapan tiga puluh itu setengah sembilan."
+},
+{
+"ko": "setengah sembilan = 8시 30분",
+"id": "Delapan tiga puluh itu setengah sembilan."
+},
+{
+"ko": "아이고… 그럼 나 45분 늦은 거야?",
+"id": "Aduh… Jadi aku telat empat puluh lima menit?"
+},
+{
+"ko": "menit = 분",
+"id": "Aduh… Jadi aku telat empat puluh lima menit?"
+},
+{
+"ko": "응. 난 7시 10분 전부터 기다렸어.",
+"id": "Iya. Aku tunggu dari jam tujuh kurang sepuluh."
+},
+{
+"ko": "kurang = (몇 분) 전, tujuh kurang sepuluh = 6시 50분",
+"id": "Iya. Aku tunggu dari jam tujuh kurang sepuluh."
+},
+{
+"ko": "미안! 근데 왜 먼저 안 들어갔어?",
+"id": "Maaf! Tapi kenapa kamu nggak masuk dulu?"
+},
+{
+"ko": "masuk = 들어가다, dulu = 먼저",
+"id": "Maaf! Tapi kenapa kamu nggak masuk dulu?"
+},
+{
+"ko": "들어가? 뭘로?",
+"id": "Masuk? Pakai apa?"
+},
+{
+"ko": "pakai = …(으)로·쓰다",
+"id": "Masuk? Pakai apa?"
+},
+{
+"ko": "그야 표로 들어가지.",
+"id": "Ya pakai tiket, dong."
+},
+{
+"ko": "dong = 당연하다는 느낌을 주는 말끝",
+"id": "Ya pakai tiket, dong."
+},
+{
+"ko": "표 두 장 다 너한테 있잖아!",
+"id": "Dua tiketnya ada di kamu!"
+},
+{
+"ko": "ada di kamu = 너한테 있다",
+"id": "Dua tiketnya ada di kamu!"
+},
+{
+"ko": "퇴근길 회사 앞. 라카와 같이 운동할 요일을 정한다.",
+"id": "tv_03"
+},
+{
+"ko": "라카, 운동하자! 월요일 어때?",
+"id": "Raka, ayo olahraga! Hari Senin, gimana?"
+},
+{
+"ko": "hari Senin = 월요일, gimana = 어때(구어)",
+"id": "Raka, ayo olahraga! Hari Senin, gimana?"
+},
+{
+"ko": "월요일은 피곤해. 쉬고 난 다음 날이라.",
+"id": "Senin aku capek. Habis libur."
+},
+{
+"ko": "capek = 피곤하다, libur = 쉬는 날",
+"id": "Senin aku capek. Habis libur."
+},
+{
+"ko": "화요일은?",
+"id": "Hari Selasa?"
+},
+{
+"ko": "Selasa = 화요일",
+"id": "Hari Selasa?"
+},
+{
+"ko": "화요일은 야근이야.",
+"id": "Selasa aku lembur."
+},
+{
+"ko": "수요일? 목요일?",
+"id": "Rabu? Kamis?"
+},
+{
+"ko": "Rabu = 수요일, Kamis = 목요일",
+"id": "Rabu? Kamis?"
+},
+{
+"ko": "수요일은 보통 비가 와. 목요일도 비 와.",
+"id": "Rabu biasanya hujan. Kamis juga hujan."
+},
+{
+"ko": "biasanya = 보통, hujan = 비",
+"id": "Rabu biasanya hujan. Kamis juga hujan."
+},
+{
+"ko": "금요일은?",
+"id": "Hari Jumat?"
+},
+{
+"ko": "Jumat = 금요일",
+"id": "Hari Jumat?"
+},
+{
+"ko": "금요일은 길이 엄청 막혀. 밤에야 집에 와.",
+"id": "Jumat macet banget. Aku sampai rumah malam."
+},
+{
+"ko": "macet = 길이 막히다. 자카르타 금요일 저녁은 특히 막힌다",
+"id": "Jumat macet banget. Aku sampai rumah malam."
+},
+{
+"ko": "토요일은?",
+"id": "Sabtu?"
+},
+{
+"ko": "Sabtu = 토요일",
+"id": "Sabtu?"
+},
+{
+"ko": "토요일은 낮까지 자.",
+"id": "Sabtu aku tidur sampai siang."
+},
+{
+"ko": "sampai siang = 낮까지",
+"id": "Sabtu aku tidur sampai siang."
+},
+{
+"ko": "그럼 일요일? 차 없는 거리도 하잖아.",
+"id": "Jadi hari Minggu? Ada Car Free Day, lho."
+},
+{
+"ko": "Minggu = 일요일. 일요일 아침에는 큰길을 막고 걷고 뛰는 Car Free Day 가 열린다",
+"id": "Jadi hari Minggu? Ada Car Free Day, lho."
+},
+{
+"ko": "일요일 아침? 좋아, 나도 갈게!",
+"id": "Minggu pagi? Oke, aku ikut!"
+},
+{
+"ko": "ikut = 같이 가다·끼다",
+"id": "Minggu pagi? Oke, aku ikut!"
+},
+{
+"ko": "진짜? 너 일요일에 뛰겠다고?",
+"id": "Serius? Kamu mau lari hari Minggu?"
+},
+{
+"ko": "lari = 달리다",
+"id": "Serius? Kamu mau lari hari Minggu?"
+},
+{
+"ko": "뛴다고? 아니. 거기 맛있는 닭죽이 있거든.",
+"id": "Lari? Bukan. Di sana ada bubur ayam enak."
+},
+{
+"ko": "bubur ayam = 닭죽. 아침 길거리 음식의 대표",
+"id": "Lari? Bukan. Di sana ada bubur ayam enak."
+},
+{
+"ko": "수리 아주머니 와룽. 와룽 위층 셋방(kos) 값을 묻는다.",
+"id": "tv_05"
+},
+{
+"ko": "아주머니, 위층 셋방 아직 비어 있어요?",
+"id": "Bu Sri, kamar kos di atas masih kosong?"
+},
+{
+"ko": "kos = 달세 방, kosong = 비어 있다",
+"id": "Bu Sri, kamar kos di atas masih kosong?"
+},
+{
+"ko": "비어 있어요. 세는 한 달에 100만이에요.",
+"id": "Masih. Sewanya satu juta sebulan."
+},
+{
+"ko": "juta = 백만, sewa = 세, sebulan = 한 달",
+"id": "Masih. Sewanya satu juta sebulan."
+},
+{
+"ko": "100만이요? 천이 천 개인 거죠?",
+"id": "Satu juta? Seribu ribu, ya, Bu?"
+},
+{
+"ko": "맞아요. 천이 천 개면 100만이에요.",
+"id": "Betul. Seribu ribu itu satu juta."
+},
+{
+"ko": "전기랑 수도는 포함이에요?",
+"id": "Listrik dan air sudah termasuk?"
+},
+{
+"ko": "listrik = 전기, termasuk = 포함",
+"id": "Listrik dan air sudah termasuk?"
+},
+{
+"ko": "아니요. 전기는 15만이에요.",
+"id": "Belum. Listrik seratus lima puluh ribu."
+},
+{
+"ko": "그럼 115만이에요?",
+"id": "Jadi satu juta seratus lima puluh ribu?"
+},
+{
+"ko": "큰 단위부터 차례로: 1,150,000",
+"id": "Jadi satu juta seratus lima puluh ribu?"
+},
+{
+"ko": "똑똑하네! 1년 치를 내면 1,000만만 받아요.",
+"id": "Pintar! Kalau bayar setahun, sepuluh juta saja."
+},
+{
+"ko": "setahun = 1년. 1년 치를 미리 내면 깎아 주는 집이 많다",
+"id": "Pintar! Kalau bayar setahun, sepuluh juta saja."
+},
+{
+"ko": "1,000만… 그럼 백만이 천 개면 뭐라고 해요?",
+"id": "Sepuluh juta… Kalau seribu juta, namanya apa?"
+},
+{
+"ko": "namanya apa? = 뭐라고 불러요?",
+"id": "Sepuluh juta… Kalau seribu juta, namanya apa?"
+},
+{
+"ko": "10억이지. 이 집 값이 그래요.",
+"id": "Satu miliar. Itu harga rumah ini, Nak."
+},
+{
+"ko": "miliar = 10억(1,000 juta), Nak = 어른이 젊은 사람을 부르는 말",
+"id": "Satu miliar. Itu harga rumah ini, Nak."
+},
+{
+"ko": "와, 10억! 저는 방만 빌릴게요.",
+"id": "Wah, satu miliar! Saya sewa kamar saja, Bu."
+},
+{
+"ko": "saja = …만",
+"id": "Wah, satu miliar! Saya sewa kamar saja, Bu."
+},
+{
+"ko": "잘됐네. 내일부터 들어와도 돼요.",
+"id": "Bagus. Besok sudah bisa masuk."
+},
+{
+"ko": "근데 방이 왜 싸요?",
+"id": "Tapi kenapa kamarnya murah, Bu?"
+},
+{
+"ko": "murah = 싸다, kenapa = 왜",
+"id": "Tapi kenapa kamarnya murah, Bu?"
+},
+{
+"ko": "옆집에서 닭을 키우거든. 천 마리.",
+"id": "Tetangga sebelah pelihara ayam. Seribu ekor."
+},
+{
+"ko": "ekor = 동물을 세는 말(마리), pelihara = 기르다",
+"id": "Tetangga sebelah pelihara ayam. Seribu ekor."
+},
+{
+"ko": "동네 편의점 계산대. 물과 빵을 사고 거스름돈을 받는다.",
+"id": "tv_04"
+},
+{
+"ko": "저기요. 이 생수 얼마예요?",
+"id": "Permisi, Mbak. Air mineral ini berapa?"
+},
+{
+"ko": "berapa = 얼마, Mbak = 젊은 여성을 부르는 말",
+"id": "Permisi, Mbak. Air mineral ini berapa?"
+},
+{
+"ko": "5천 루피아예요.",
+"id": "Lima ribu rupiah, Kak."
+},
+{
+"ko": "ribu = 천, Kak = 점원이 손님을 부르는 말",
+"id": "Lima ribu rupiah, Kak."
+},
+{
+"ko": "이 빵은 얼마예요?",
+"id": "Kalau roti ini berapa?"
+},
+{
+"ko": "kalau … = …은/는(요)?",
+"id": "Kalau roti ini berapa?"
+},
+{
+"ko": "9천5백이요.",
+"id": "Sembilan ribu lima ratus."
+},
+{
+"ko": "ratus = 백, lima ratus = 500",
+"id": "Sembilan ribu lima ratus."
+},
+{
+"ko": "5천, 9천5백… 다 해서 얼마예요?",
+"id": "Lima ribu, sembilan ribu lima ratus… Semuanya berapa?"
+},
+{
+"ko": "다 해서 1만 4천5백이에요.",
+"id": "Semuanya empat belas ribu lima ratus, Kak."
+},
+{
+"ko": "여기 돈이요. 2만이요.",
+"id": "Ini uangnya. Dua puluh ribu."
+},
+{
+"ko": "uang = 돈",
+"id": "Ini uangnya. Dua puluh ribu."
+},
+{
+"ko": "5백 루피아 있으세요?",
+"id": "Ada uang lima ratus, Kak?"
+},
+{
+"ko": "거스름돈을 맞추려고 잔돈을 묻는 일이 흔하다",
+"id": "Ada uang lima ratus, Kak?"
+},
+{
+"ko": "죄송해요, 잔돈이 없어요.",
+"id": "Maaf, tidak ada uang kecil."
+},
+{
+"ko": "uang kecil = 잔돈",
+"id": "Maaf, tidak ada uang kecil."
+},
+{
+"ko": "괜찮아요. 여기 거스름돈 5천이요.",
+"id": "Tidak apa-apa. Ini kembaliannya, lima ribu."
+},
+{
+"ko": "kembalian = 거스름돈",
+"id": "Tidak apa-apa. Ini kembaliannya, lima ribu."
+},
+{
+"ko": "5천이요? 5백은 어디 있어요?",
+"id": "Lima ribu? Lima ratusnya mana, Mbak?"
+},
+{
+"ko": "20,000 − 14,500 = 5,500. mana = 어디",
+"id": "Lima ribu? Lima ratusnya mana, Mbak?"
+},
+{
+"ko": "여기요. 사탕 두 개. 잔돈이 다 떨어졌어요.",
+"id": "Ini, Kak. Dua permen. Uang kecilnya habis."
+},
+{
+"ko": "permen = 사탕. 잔돈 대신 사탕을 주던 가게가 많았다",
+"id": "Ini, Kak. Dua permen. Uang kecilnya habis."
+},
+{
+"ko": "알겠어요. 내일은 저도 사탕으로 낼게요?",
+"id": "Oke. Besok saya bayar pakai permen juga, ya?"
+},
+{
+"ko": "bayar = 돈을 내다, pakai = …(으)로",
+"id": "Oke. Besok saya bayar pakai permen juga, ya?"
+},
+{
+"ko": "그러세요. 생수는 사탕 스무 개예요.",
+"id": "Boleh, Kak. Air mineralnya dua puluh permen."
+},
+{
+"ko": "사탕 2개 = 500루피아 → 5,000루피아 = 사탕 20개",
+"id": "Boleh, Kak. Air mineralnya dua puluh permen."
+}
+]

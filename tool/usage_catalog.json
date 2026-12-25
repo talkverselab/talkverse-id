@@ -286,6 +286,16 @@
    "title": "요일 필수 회화 · 운동은 무슨 요일에?"
   },
   {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "부정 필수 회화 · 눈물이 아니야"
+  },
+  {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "가족과 나이 필수 회화 · 동생은 두 살"
+  },
+  {
    "page": "l1_41",
    "tier": "pro",
    "title": "이미 엄마 집으로"
@@ -361,6 +371,11 @@
    "title": "하트 세 개"
   },
   {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "우리 필수 회화 · kita 야 kami 야?"
+  },
+  {
    "page": "l1_31",
    "tier": "pro",
    "title": "아침마다 집을 짓는다"
@@ -404,6 +419,11 @@
    "page": "r1_study_a4",
    "tier": "pro",
    "title": "발표 5분"
+  },
+  {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "때 필수 회화 · 과제 했어?"
   },
   {
    "page": "r1_survival_s1",
@@ -464,6 +484,11 @@
    "page": "r1_work_a4",
    "tier": "pro",
    "title": "사진 한 장"
+  },
+  {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "호칭 필수 회화 · 저분은 Mas 가 아니야"
   },
   {
    "page": "r2_culture_a1",

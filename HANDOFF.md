@@ -1,3 +1,11 @@
+## ★ 12-25 필수 회화 검수·번역 끝, 6~10편 서버 올림 — 서버 rev 26 (빌드 없음)
+- **검수**: 제미나이(M6 9226, `READY/gemini_turn.py`) 두 건, 프롬프트·고칠 줄 정하기는 Opus 5.6(사용자 12-25). 자료 `data/newdlg/TV/gemini_{prompt,review}_20261225_*.txt`.
+- **6~10편**: 고친 12줄(본문 6·각주 6, `review_20261225_06_10_applied.json`)을 넣고 앱 편(`assets/data/dialogues/R1/`)으로 옮겨 서버에 새로 올림. 음성·그림은 없음. **원본은 `data/newdlg/TV/tv_06~10.json`**(`newdlg_tv_id.py` 의 EPS 에는 1~5편만) — 고치면 앱 편에도 같이.
+- **1~5편 남음**: 고칠 6줄(1편 10·11·14, 2편 14, 3편 1, 5편 6)은 `review_20261225_01_05_pending.json` 에만 있고 **넣지 않았다** — 서버에 올라간 음성과 어긋나서 uk 답을 기다림(12-25 공지 ⑤). 넣을 때는 EPS 고침 → 그 줄 번역·음성 다시.
+- **번역**: 1~5편 132문장 + 6~10편 145문장 + 제목 10개 × 20개 언어(묶음 `content_chunks/tv_essential{,_2}.json`), 검사 통과. vi 의 뱃지 두 문구도 채움. 원어민 검수 없음.
+- **되돌리기**: rev 25 원고 = 커밋 7553b04 의 `assets/data`.
+- 빌드는 사용자가 「빌드」라고 할 때까지 안 함, 커밋마다 `[skip ci]`.
+
 ## ★ 12-21 필수 회화 6~10편 초안 + 아티팩트 (uk 전달 `READY/RELAY_tv_from_ko_20261221.md`)
 - **새 초안 5편(Fable 하위 에이전트 작성)**: `data/newdlg/TV/tv_06~10.json`(`draft: true`·`topic`·`why`) — ⑥ 호칭(Pak·Bu·Mas·Mbak·Kak) ⑦ 때(sudah·belum·lagi·akan) ⑧ 부정(bukan·tidak·jangan) ⑨ 우리(kita·kami, 설렘 편) ⑩ 가족과 나이(kakak·adik). **앱 편(assets)·`newdlg_tv_id.py` EPS 에는 넣지 않음** — 서버·빌드에 실리지 않는다. 사용자가 말하면 EPS 로 옮기고 그때 독음 바로잡기 4개(tempenya 뗌뻬냐·video 비데오·film 필름·beda 베다, `rd()` 가 틀리게 냄)를 넣을 것.
 - 기존 1~5편 고칠 곳 메모 `data/newdlg/TV/notes_tv01_05_20261221.md`(다시 쓰지 않음; tv_03 이 가장 모자람 — 「Hari ini hari apa?」·kemarin·besok·lusa 없음).

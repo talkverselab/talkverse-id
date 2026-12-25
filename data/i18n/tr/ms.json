@@ -909,7 +909,17 @@
 "환불은 구입한 스토어의 정책에 따릅니다": "Bayaran balik mengikut dasar kedai tempat anda membeli",
 "회사": "Tempat kerja",
 "토크버스 필수 회화": "Perbualan Penting Talkverse",
-"필수": "Wajib"
+"필수": "Wajib",
+"숫자 필수 회화 · 내 폰 어디 갔지?": "Perbualan Penting Nombor · Mana telefon aku?",
+"시간 필수 회화 · 여덟 시의 반?": "Perbualan Penting Masa · Setengah lapan?",
+"요일 필수 회화 · 운동은 무슨 요일에?": "Perbualan Penting Hari · Bersenam hari apa?",
+"돈 필수 회화 · 오백 루피아는 어디에?": "Perbualan Penting Wang · Mana lima ratus rupiah?",
+"큰 숫자 필수 회화 · 방이 왜 이렇게 싸요?": "Perbualan Penting Nombor Besar · Kenapa biliknya murah sangat?",
+"호칭 필수 회화 · 저분은 Mas 가 아니야": "Perbualan Penting Kata Panggilan · Itu bukan Mas",
+"때 필수 회화 · 과제 했어?": "Perbualan Penting Masa · Dah siap tugasan?",
+"부정 필수 회화 · 눈물이 아니야": "Perbualan Penting Penafian · Ini bukan air mata",
+"우리 필수 회화 · kita 야 kami 야?": "Perbualan Penting Kita dan Kami · kita atau kami?",
+"가족과 나이 필수 회화 · 동생은 두 살": "Perbualan Penting Keluarga dan Umur · Adik umur dua tahun"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNombor gambar: {0}",

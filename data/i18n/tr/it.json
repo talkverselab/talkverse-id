@@ -909,7 +909,17 @@
 "환불은 구입한 스토어의 정책에 따릅니다": "I rimborsi seguono la politica dello store in cui hai acquistato",
 "회사": "Lavoro",
 "토크버스 필수 회화": "Dialoghi essenziali Talkverse",
-"필수": "Obbligatorio"
+"필수": "Obbligatorio",
+"숫자 필수 회화 · 내 폰 어디 갔지?": "Dialogo essenziale sui numeri · Dov'è finito il mio telefono?",
+"시간 필수 회화 · 여덟 시의 반?": "Dialogo essenziale sull'ora · «Mezza otto»?",
+"요일 필수 회화 · 운동은 무슨 요일에?": "Dialogo essenziale sui giorni · Che giorno facciamo sport?",
+"돈 필수 회화 · 오백 루피아는 어디에?": "Dialogo essenziale sui soldi · Dove sono le cinquecento rupie?",
+"큰 숫자 필수 회화 · 방이 왜 이렇게 싸요?": "Dialogo essenziale sui grandi numeri · Perché la stanza costa così poco?",
+"호칭 필수 회화 · 저분은 Mas 가 아니야": "Dialogo essenziale sugli appellativi · Quello non è un Mas",
+"때 필수 회화 · 과제 했어?": "Dialogo essenziale sul tempo · Hai fatto il compito?",
+"부정 필수 회화 · 눈물이 아니야": "Dialogo essenziale sulla negazione · Non sono lacrime",
+"우리 필수 회화 · kita 야 kami 야?": "Dialogo essenziale sul «noi» · kita o kami?",
+"가족과 나이 필수 회화 · 동생은 두 살": "Dialogo essenziale su famiglia ed età · Il fratellino ha due anni"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nNumero immagine: {0}",

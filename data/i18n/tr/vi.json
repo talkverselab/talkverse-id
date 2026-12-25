@@ -907,7 +907,19 @@
 "카페": "Quán cà phê",
 "학교": "Trường học",
 "환불은 구입한 스토어의 정책에 따릅니다": "Hoàn tiền theo chính sách của cửa hàng nơi bạn mua",
-"회사": "Công ty"
+"회사": "Công ty",
+"숫자 필수 회화 · 내 폰 어디 갔지?": "Hội thoại thiết yếu về con số · Điện thoại của mình đâu rồi?",
+"시간 필수 회화 · 여덟 시의 반?": "Hội thoại thiết yếu về thời gian · Nửa của tám giờ?",
+"요일 필수 회화 · 운동은 무슨 요일에?": "Hội thoại thiết yếu về các ngày trong tuần · Tập thể dục vào thứ mấy?",
+"돈 필수 회화 · 오백 루피아는 어디에?": "Hội thoại thiết yếu về tiền · Năm trăm rupiah đâu rồi?",
+"큰 숫자 필수 회화 · 방이 왜 이렇게 싸요?": "Hội thoại thiết yếu về số lớn · Sao phòng rẻ thế?",
+"토크버스 필수 회화": "Hội thoại thiết yếu Talkverse",
+"필수": "Thiết yếu",
+"호칭 필수 회화 · 저분은 Mas 가 아니야": "Hội thoại thiết yếu về xưng hô · Đó không phải Mas",
+"때 필수 회화 · 과제 했어?": "Hội thoại thiết yếu về thời gian · Làm bài tập chưa?",
+"부정 필수 회화 · 눈물이 아니야": "Hội thoại thiết yếu về phủ định · Không phải nước mắt",
+"우리 필수 회화 · kita 야 kami 야?": "Hội thoại thiết yếu về “chúng ta” · kita hay kami?",
+"가족과 나이 필수 회화 · 동생은 두 살": "Hội thoại thiết yếu về gia đình và tuổi · Em trai hai tuổi"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nSố hình: {0}",

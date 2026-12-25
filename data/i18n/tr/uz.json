@@ -909,7 +909,17 @@
 "환불은 구입한 스토어의 정책에 따릅니다": "Pulni qaytarish siz xarid qilgan do‘konning siyosatiga bog‘liq",
 "회사": "Ish joyi",
 "토크버스 필수 회화": "Talkverse majburiy suhbatlari",
-"필수": "Muhim"
+"필수": "Muhim",
+"숫자 필수 회화 · 내 폰 어디 갔지?": "Raqamlar: muhim suhbat · Telefonim qani?",
+"시간 필수 회화 · 여덟 시의 반?": "Vaqt: muhim suhbat · Sakkizning yarmi?",
+"요일 필수 회화 · 운동은 무슨 요일에?": "Hafta kunlari: muhim suhbat · Qaysi kuni sport qilamiz?",
+"돈 필수 회화 · 오백 루피아는 어디에?": "Pul: muhim suhbat · Besh yuz rupiya qani?",
+"큰 숫자 필수 회화 · 방이 왜 이렇게 싸요?": "Katta sonlar: muhim suhbat · Xona nega bunchalik arzon?",
+"호칭 필수 회화 · 저분은 Mas 가 아니야": "Murojaat: muhim suhbat · U Mas emas",
+"때 필수 회화 · 과제 했어?": "Payt: muhim suhbat · Topshiriqni qildingmi?",
+"부정 필수 회화 · 눈물이 아니야": "Inkor: muhim suhbat · Bu ko'z yoshi emas",
+"우리 필수 회화 · kita 야 kami 야?": "Biz: muhim suhbat · kitami yoki kami?",
+"가족과 나이 필수 회화 · 동생은 두 살": "Oila va yosh: muhim suhbat · Ukam ikki yoshda"
 },
 "t": {
 "\n\n그림 번호: {0}": "\n\nRasm raqami: {0}",

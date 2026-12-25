@@ -1,0 +1,582 @@
+[
+{
+"ko": "학교 식당. 처음 보는 반찬 앞에서 아유에게 하나씩 물어보다가 빨간 소스를 듬뿍 뜬다.",
+"id": "tv_08"
+},
+{
+"ko": "아유, 이거 닭고기야?",
+"id": "Ayu, ini ayam?"
+},
+{
+"ko": "ayam = 닭·닭고기",
+"id": "Ayu, ini ayam?"
+},
+{
+"ko": "아니. 그건 닭고기가 아니야. 템페야.",
+"id": "Bukan. Itu bukan ayam. Itu tempe."
+},
+{
+"ko": "bukan + 명사 = …이/가 아니다. tempe = 콩을 발효시켜 굳힌 음식",
+"id": "Bukan. Itu bukan ayam. Itu tempe."
+},
+{
+"ko": "템페 매워?",
+"id": "Tempenya pedas?"
+},
+{
+"ko": "pedas = 맵다",
+"id": "Tempenya pedas?"
+},
+{
+"ko": "아니. 템페는 안 매워.",
+"id": "Tidak. Tempe tidak pedas."
+},
+{
+"ko": "tidak + 형용사·동사 = 안 …하다. 친구끼리 말할 때는 nggak 을 더 많이 쓴다",
+"id": "Tidak. Tempe tidak pedas."
+},
+{
+"ko": "이 빨간 건? 토마토소스?",
+"id": "Kalau yang merah ini? Saus tomat?"
+},
+{
+"ko": "yang merah = 빨간 것",
+"id": "Kalau yang merah ini? Saus tomat?"
+},
+{
+"ko": "아니야! 그건 토마토소스가 아니야. 삼발이야.",
+"id": "Bukan! Itu bukan saus tomat. Itu sambal."
+},
+{
+"ko": "sambal = 고추 양념. 명사를 부정하니까 또 bukan",
+"id": "Bukan! Itu bukan saus tomat. Itu sambal."
+},
+{
+"ko": "삼발? 난 안 무서워. 나 매운 거 좋아해!",
+"id": "Sambal? Aku tidak takut. Aku suka pedas!"
+},
+{
+"ko": "takut = 무서워하다. 형용사·동사니까 tidak",
+"id": "Sambal? Aku tidak takut. Aku suka pedas!"
+},
+{
+"ko": "안 돼! 많이 먹지 마!",
+"id": "Jangan! Jangan makan banyak-banyak!"
+},
+{
+"ko": "jangan + 동사 = …하지 마. banyak-banyak = 많이많이",
+"id": "Jangan! Jangan makan banyak-banyak!"
+},
+{
+"ko": "걱정 마. 이건 안… 아야! 매워! 매워!",
+"id": "Tenang. Ini tidak… Aduh! Pedas! Pedas!"
+},
+{
+"ko": "aduh = 아야·아이고",
+"id": "Tenang. Ini tidak… Aduh! Pedas! Pedas!"
+},
+{
+"ko": "거봐. 내가 하지 말랬잖아.",
+"id": "Tuh, kan. Aku sudah bilang, jangan."
+},
+{
+"ko": "tuh, kan = 거봐. bilang = 말하다",
+"id": "Tuh, kan. Aku sudah bilang, jangan."
+},
+{
+"ko": "나 안 울어. 이건 눈물이 아니야. 땀이야.",
+"id": "Aku tidak menangis. Ini bukan air mata. Ini keringat."
+},
+{
+"ko": "menangis(울다, 구어로는 nangis)는 동사라 tidak, air mata(눈물)는 명사라 bukan. keringat = 땀",
+"id": "Aku tidak menangis. Ini bukan air mata. Ini keringat."
+},
+{
+"ko": "눈물이 아니라고? 알았어. 움직이지 마.",
+"id": "Bukan air mata? Oke. Jangan bergerak, ya."
+},
+{
+"ko": "bergerak = 움직이다",
+"id": "Bukan air mata? Oke. Jangan bergerak, ya."
+},
+{
+"ko": "뭐? 너 뭐 해? 사진 찍지 마!",
+"id": "Hah? Kamu lagi apa? Jangan difoto!"
+},
+{
+"ko": "foto = 사진, difoto = 사진 찍히다. Jangan difoto! = 찍지 마!",
+"id": "Hah? Kamu lagi apa? Jangan difoto!"
+},
+{
+"ko": "이건 사진이 아니야. 동영상이야.",
+"id": "Ini bukan foto. Ini video."
+},
+{
+"ko": "반 단톡방에 보내지 마!",
+"id": "Jangan kirim ke grup kelas!"
+},
+{
+"ko": "grup kelas = 반 단체 대화방",
+"id": "Jangan kirim ke grup kelas!"
+},
+{
+"ko": "미안. 이미 보내졌어.",
+"id": "Maaf. Sudah terkirim."
+},
+{
+"ko": "terkirim = 보내져 버리다. 「아직 안」은 belum",
+"id": "Maaf. Sudah terkirim."
+},
+{
+"ko": "쉬는 시간 교실. 아유의 휴대폰 사진을 보며 가족 이야기를 한다.",
+"id": "tv_10"
+},
+{
+"ko": "아유, 너 형제 있어?",
+"id": "Ayu, kamu punya saudara?"
+},
+{
+"ko": "punya = 가지고 있다, saudara = 형제자매(넓게는 친척도). 친형제만 콕 집으면 saudara kandung",
+"id": "Ayu, kamu punya saudara?"
+},
+{
+"ko": "있어. 손위 하나, 동생 하나 있어.",
+"id": "Punya. Aku punya satu kakak dan satu adik."
+},
+{
+"ko": "kakak = 손위 형제(형·오빠·누나·언니 모두), adik = 동생",
+"id": "Punya. Aku punya satu kakak dan satu adik."
+},
+{
+"ko": "손위는 남자야, 여자야?",
+"id": "Kakak kamu laki-laki atau perempuan?"
+},
+{
+"ko": "kakak 만으로는 성별을 알 수 없어서 이렇게 묻는다. atau = 아니면",
+"id": "Kakak kamu laki-laki atau perempuan?"
+},
+{
+"ko": "여자야. 언니. 여기 사진.",
+"id": "Perempuan. Kakak perempuan. Ini fotonya."
+},
+{
+"ko": "kakak perempuan = 언니·누나, kakak laki-laki = 오빠·형",
+"id": "Perempuan. Kakak perempuan. Ini fotonya."
+},
+{
+"ko": "와, 예쁘다! 언니는 몇 살이야?",
+"id": "Wah, cantik! Kakak kamu umur berapa?"
+},
+{
+"ko": "umur berapa? = 몇 살이에요? cantik = 예쁘다",
+"id": "Wah, cantik! Kakak kamu umur berapa?"
+},
+{
+"ko": "스물여섯 살. 나는 스물둘.",
+"id": "Dua puluh enam tahun. Aku dua puluh dua."
+},
+{
+"ko": "숫자 + tahun = … 살. tahun 은 「해·년」",
+"id": "Dua puluh enam tahun. Aku dua puluh dua."
+},
+{
+"ko": "동생은? 남동생이야?",
+"id": "Kalau adik kamu? Adik laki-laki?"
+},
+{
+"ko": "adik laki-laki = 남동생, adik perempuan = 여동생",
+"id": "Kalau adik kamu? Adik laki-laki?"
+},
+{
+"ko": "응, 남동생. 이름은 비모야.",
+"id": "Iya, adik laki-laki. Namanya Bimo."
+},
+{
+"ko": "namanya = 이름은",
+"id": "Iya, adik laki-laki. Namanya Bimo."
+},
+{
+"ko": "비모는 몇 살이야?",
+"id": "Bimo umur berapa?"
+},
+{
+"ko": "두 살.",
+"id": "Dua tahun."
+},
+{
+"ko": "두 살? 엄청 어리네! 말은 할 줄 알아?",
+"id": "Dua tahun? Masih kecil banget! Sudah bisa bicara?"
+},
+{
+"ko": "kecil = 작다·어리다, bisa bicara = 말할 수 있다",
+"id": "Dua tahun? Masih kecil banget! Sudah bisa bicara?"
+},
+{
+"ko": "아직. 근데 생선을 잘 먹어.",
+"id": "Belum. Tapi dia suka makan ikan."
+},
+{
+"ko": "ikan = 생선·물고기",
+"id": "Belum. Tapi dia suka makan ikan."
+},
+{
+"ko": "두 살짜리가 생선을 좋아해? 기특하네! 사진 있어?",
+"id": "Anak dua tahun suka ikan? Pintar! Ada fotonya?"
+},
+{
+"ko": "anak = 아이, pintar = 똑똑하다",
+"id": "Anak dua tahun suka ikan? Pintar! Ada fotonya?"
+},
+{
+"ko": "있어. 얘가 비모야.",
+"id": "Ada. Ini Bimo."
+},
+{
+"ko": "아유… 이거 고양이잖아.",
+"id": "Ayu… ini kucing."
+},
+{
+"ko": "응. 그래도 우리 엄마가 제일 아끼는 자식이야.",
+"id": "Iya. Tapi dia anak kesayangan ibuku."
+},
+{
+"ko": "anak kesayangan = 가장 아끼는 자식, ibuku = 우리 엄마",
+"id": "Iya. Tapi dia anak kesayangan ibuku."
+},
+{
+"ko": "금요일 저녁, 메신저. 나디아가 내일 바다에 간다고 해서 나도 가는 줄 알고 신이 난다.",
+"id": "tv_09"
+},
+{
+"ko": "내일 우리 바다에 가!",
+"id": "Besok kami mau ke pantai!"
+},
+{
+"ko": "kami = 우리(듣는 사람은 빼고). pantai = 바닷가",
+"id": "Besok kami mau ke pantai!"
+},
+{
+"ko": "신난다! 우리 몇 시에 출발해?",
+"id": "Asyik! Kita berangkat jam berapa?"
+},
+{
+"ko": "kita = 우리(듣는 사람도 함께). asyik = 신난다, berangkat = 출발하다",
+"id": "Asyik! Kita berangkat jam berapa?"
+},
+{
+"ko": "어… 「kita」가 아니라 「kami」. 나랑 아유.",
+"id": "Eh… bukan \"kita\". \"Kami\". Aku dan Ayu."
+},
+{
+"ko": "dan = …와/과. 친구끼리는 sama 도 많이 쓴다: aku sama Ayu",
+"id": "Eh… bukan \"kita\". \"Kami\". Aku dan Ayu."
+},
+{
+"ko": "어, 「kita」랑 「kami」가 달라?",
+"id": "Lho, \"kita\" dan \"kami\" beda?"
+},
+{
+"ko": "beda = 다르다",
+"id": "Lho, \"kita\" dan \"kami\" beda?"
+},
+{
+"ko": "달라. 「kita」는 나와 너. 「kami」는 너를 빼고.",
+"id": "Beda. \"Kita\" itu aku dan kamu. \"Kami\" itu tanpa kamu."
+},
+{
+"ko": "tanpa = … 없이. 셋 이상이어도 듣는 사람이 들어 있으면 kita, 빠지면 kami",
+"id": "Beda. \"Kita\" itu aku dan kamu. \"Kami\" itu tanpa kamu."
+},
+{
+"ko": "그럼 「kami 가 바다에 간다」는… 나는 안 간다는 뜻이야?",
+"id": "Jadi \"kami ke pantai\" artinya… aku nggak ikut?"
+},
+{
+"ko": "artinya = …라는 뜻이다, ikut = 같이 가다",
+"id": "Jadi \"kami ke pantai\" artinya… aku nggak ikut?"
+},
+{
+"ko": "응. 미안해. 우리 오토바이 타고 가거든. 두 명밖에 못 타.",
+"id": "Iya. Maaf, ya. Kami naik motor. Cuma muat dua orang."
+},
+{
+"ko": "naik motor = 오토바이를 타다, muat = (자리에) 들어가다",
+"id": "Iya. Maaf, ya. Kami naik motor. Cuma muat dua orang."
+},
+{
+"ko": "그래… 조심히 다녀와.",
+"id": "Oke… Hati-hati di jalan, ya."
+},
+{
+"ko": "hati-hati di jalan = 길 조심해",
+"id": "Oke… Hati-hati di jalan, ya."
+},
+{
+"ko": "슬퍼하지 마. 일요일에 우리 영화 보자, 응?",
+"id": "Jangan sedih. Hari Minggu kita nonton film, ya?"
+},
+{
+"ko": "여기서는 kita — 듣는 사람인 「너」가 들어 있다",
+"id": "Jangan sedih. Hari Minggu kita nonton film, ya?"
+},
+{
+"ko": "「kita」? kita 가 누군데? 너, 아유, 그리고 나?",
+"id": "\"Kita\"? Kita itu siapa? Kamu, Ayu, dan aku?"
+},
+{
+"ko": "아니. kita. 나랑 너.",
+"id": "Bukan. Kita. Aku dan kamu."
+},
+{
+"ko": "둘이서만?",
+"id": "Berdua saja?"
+},
+{
+"ko": "berdua = 둘이서, saja = …만",
+"id": "Berdua saja?"
+},
+{
+"ko": "응. 이번에는 「kami」가 아니야. 「kita」.",
+"id": "Iya. Kali ini bukan \"kami\". \"Kita\"."
+},
+{
+"ko": "kali ini = 이번에는",
+"id": "Iya. Kali ini bukan \"kami\". \"Kita\"."
+},
+{
+"ko": "…나 「kita」라는 말 좋아.",
+"id": "…Aku suka kata \"kita\"."
+},
+{
+"ko": "kata = 낱말",
+"id": "…Aku suka kata \"kita\"."
+},
+{
+"ko": "저녁, 메신저. 같은 조 나디아가 밥 먹었냐고 묻더니 조별 과제 이야기를 꺼낸다.",
+"id": "tv_07"
+},
+{
+"ko": "안녕! 밥 먹었어?",
+"id": "Hai! Kamu sudah makan?"
+},
+{
+"ko": "sudah + 동사 = 이미 …했다. 동사 makan 은 모양이 바뀌지 않는다. 「Sudah makan?」은 인사처럼도 쓴다",
+"id": "Hai! Kamu sudah makan?"
+},
+{
+"ko": "응. 나 볶음밥 먹었어. 너는?",
+"id": "Sudah. Aku sudah makan nasi goreng. Kamu?"
+},
+{
+"ko": "대답은 Sudah(했어) 한 마디로도 된다",
+"id": "Sudah. Aku sudah makan nasi goreng. Kamu?"
+},
+{
+"ko": "아직. 나 지금 우리 과제 하는 중이야. 너 과제 읽어 봤어?",
+"id": "Belum. Aku lagi ngerjain tugas kita. Kamu sudah baca tugasnya?"
+},
+{
+"ko": "belum = 아직 안 했다. lagi + 동사 = …하는 중(글에서는 sedang). ngerjain tugas = 과제를 하다(구어, 글에서는 mengerjakan)",
+"id": "Belum. Aku lagi ngerjain tugas kita. Kamu sudah baca tugasnya?"
+},
+{
+"ko": "아직… 이따 밤에 읽을 거야.",
+"id": "Belum… Aku akan baca nanti malam."
+},
+{
+"ko": "akan + 동사 = …할 것이다. 친구끼리는 akan 대신 mau 도 많이 쓴다. 안 했을 때는 tidak 이 아니라 belum(아직)이라고 답한다",
+"id": "Belum… Aku akan baca nanti malam."
+},
+{
+"ko": "네 부분은 썼어?",
+"id": "Sudah tulis bagian kamu?"
+},
+{
+"ko": "tulis = 쓰다, bagian = 부분",
+"id": "Sudah tulis bagian kamu?"
+},
+{
+"ko": "아직. 내일 쓸 거야.",
+"id": "Belum. Besok aku tulis."
+},
+{
+"ko": "besok = 내일. 이렇게 때를 나타내는 말이 있으면 akan 은 빼도 된다",
+"id": "Belum. Besok aku tulis."
+},
+{
+"ko": "너 지금 뭐 하는 중이야?",
+"id": "Kamu lagi apa sekarang?"
+},
+{
+"ko": "lagi apa? = 뭐 하는 중이야?",
+"id": "Kamu lagi apa sekarang?"
+},
+{
+"ko": "드라마 보는 중이야. 아니… 공부하는 중!",
+"id": "Aku lagi nonton drama. Eh… lagi belajar!"
+},
+{
+"ko": "nonton = (영상을) 보다, belajar = 공부하다",
+"id": "Aku lagi nonton drama. Eh… lagi belajar!"
+},
+{
+"ko": "마감이 오늘인데.",
+"id": "Deadline-nya hari ini, lho."
+},
+{
+"ko": "deadline = 마감(글에서는 batas waktu). lho = 몰랐지? 하고 알려 주는 말끝",
+"id": "Deadline-nya hari ini, lho."
+},
+{
+"ko": "뭐?! 오늘? 나 아직 아무것도 안 썼어!",
+"id": "Hah?! Hari ini? Aku belum tulis apa-apa!"
+},
+{
+"ko": "belum … apa-apa = 아직 아무것도 안 …",
+"id": "Hah?! Hari ini? Aku belum tulis apa-apa!"
+},
+{
+"ko": "진정해. 과제는 내가 이미 보냈어.",
+"id": "Tenang. Tugasnya sudah aku kirim."
+},
+{
+"ko": "벌써? 와, 고마워, 나디아! 너 정말 착하다!",
+"id": "Sudah? Wah, makasih, Nadia! Kamu baik banget!"
+},
+{
+"ko": "천만에. 근데 네 이름은 아직 안 썼어.",
+"id": "Sama-sama. Tapi nama kamu belum aku tulis."
+},
+{
+"ko": "sudah aku kirim(이미 보냈다) ↔ belum aku tulis(아직 안 썼다)",
+"id": "Sama-sama. Tapi nama kamu belum aku tulis."
+},
+{
+"ko": "…나디아, 박소 먹을래? 내가 살게!",
+"id": "…Nadia, kamu mau bakso? Aku traktir!"
+},
+{
+"ko": "bakso = 고기 완자 국수. traktir = 한턱내다",
+"id": "…Nadia, kamu mau bakso? Aku traktir!"
+},
+{
+"ko": "첫 출근 날 사무실. 동료 라카가 누구를 어떻게 부르는지 알려 주고, 나는 커피 내리는 사람에게 바로 써 본다.",
+"id": "tv_06"
+},
+{
+"ko": "라카, 저분 누구야? 뭐라고 불러야 해?",
+"id": "Raka, itu siapa? Aku panggil apa?"
+},
+{
+"ko": "panggil = 부르다. 인도네시아어는 「당신」 대신 호칭으로 부른다",
+"id": "Raka, itu siapa? Aku panggil apa?"
+},
+{
+"ko": "저분은 리나 씨. 나이가 위인 여자는 「Bu」라고 불러.",
+"id": "Itu Bu Rina. Perempuan yang lebih tua, panggil \"Bu\"."
+},
+{
+"ko": "Bu = 손위 여성(Ibu 의 준말). 이름 앞에 붙인다: Bu Rina",
+"id": "Itu Bu Rina. Perempuan yang lebih tua, panggil \"Bu\"."
+},
+{
+"ko": "나이가 위인 남자는?",
+"id": "Kalau laki-laki yang lebih tua?"
+},
+{
+"ko": "laki-laki = 남자, perempuan = 여자, lebih tua = 나이가 더 많은",
+"id": "Kalau laki-laki yang lebih tua?"
+},
+{
+"ko": "「Pak」이라고 불러. 조코 씨, 부디 씨.",
+"id": "Panggil \"Pak\". Pak Joko, Pak Budi."
+},
+{
+"ko": "Pak = 손위 남성(Bapak 의 준말)",
+"id": "Panggil \"Pak\". Pak Joko, Pak Budi."
+},
+{
+"ko": "아직 젊으면?",
+"id": "Kalau masih muda?"
+},
+{
+"ko": "muda = 젊다",
+"id": "Kalau masih muda?"
+},
+{
+"ko": "젊은 남자는 「Mas」, 젊은 여자는 「Mbak」.",
+"id": "Laki-laki muda, \"Mas\". Perempuan muda, \"Mbak\"."
+},
+{
+"ko": "Mas·Mbak = 젊은 남성·여성. 자바 말에서 왔고 자카르타에서도 널리 쓴다",
+"id": "Laki-laki muda, \"Mas\". Perempuan muda, \"Mbak\"."
+},
+{
+"ko": "Pak, Bu, Mas, Mbak… 헷갈리면 어떡해?",
+"id": "Pak, Bu, Mas, Mbak… Kalau aku bingung?"
+},
+{
+"ko": "bingung = 헷갈리다",
+"id": "Pak, Bu, Mas, Mbak… Kalau aku bingung?"
+},
+{
+"ko": "그냥 「Kak」이라고 해. 「Kak」은 안전해.",
+"id": "Panggil \"Kak\" saja. \"Kak\" itu aman."
+},
+{
+"ko": "Kak = 남녀 가리지 않고 쓰는 호칭(Kakak 의 준말). aman = 안전하다. 단, 상사나 나이 차가 큰 윗사람에게는 Pak·Bu",
+"id": "Panggil \"Kak\" saja. \"Kak\" itu aman."
+},
+{
+"ko": "좋아! 어, 저 사람은 젊네. 그럼 「Mas」지? 안녕하세요! 커피 향이 엄청 좋네요.",
+"id": "Oke! Eh, dia masih muda. Berarti \"Mas\", ya? Pagi, Mas! Kopinya wangi banget."
+},
+{
+"ko": "dia = 그 사람(남녀 모두), berarti = 그렇다면, wangi = 향이 좋다",
+"id": "Oke! Eh, dia masih muda. Berarti \"Mas\", ya? Pagi, Mas! Kopinya wangi banget."
+},
+{
+"ko": "안녕하세요. 커피 드릴까요? 여기요.",
+"id": "Pagi. Mau kopi juga? Ini."
+},
+{
+"ko": "mau … juga? = …도 드릴까요?",
+"id": "Pagi. Mau kopi juga? Ini."
+},
+{
+"ko": "고마워요! 정말 친절하시네요.",
+"id": "Makasih, Mas! Masnya baik banget."
+},
+{
+"ko": "makasih = terima kasih 의 구어. Masnya = 「당신」 자리에 호칭을 쓴 것",
+"id": "Makasih, Mas! Masnya baik banget."
+},
+{
+"ko": "별말씀을요. 저는 먼저 회의실에 갈게요.",
+"id": "Sama-sama. Saya ke ruang rapat dulu, ya."
+},
+{
+"ko": "sama-sama = 천만에요, ruang rapat = 회의실",
+"id": "Sama-sama. Saya ke ruang rapat dulu, ya."
+},
+{
+"ko": "저분은 「Mas」가 아니야! 부디 씨, 우리 사장님이야!",
+"id": "Itu bukan \"Mas\"! Itu Pak Budi, bos kita!"
+},
+{
+"ko": "bos = 상사·사장. 윗사람에게는 젊어 보여도 Pak·Bu",
+"id": "Itu bukan \"Mas\"! Itu Pak Budi, bos kita!"
+},
+{
+"ko": "네?! 죄송합니다, 사장님!",
+"id": "Hah?! Maaf, Pak Budi!"
+},
+{
+"ko": "괜찮아요. 그냥 「Mas」라고 불러요. 젊어 보여서 기분 좋네요.",
+"id": "Tidak apa-apa. Panggil \"Mas\" saja. Saya senang kelihatan muda."
+},
+{
+"ko": "kelihatan muda = 젊어 보이다",
+"id": "Tidak apa-apa. Panggil \"Mas\" saja. Saya senang kelihatan muda."
+}
+]

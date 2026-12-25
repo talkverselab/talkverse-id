@@ -1,0 +1,142 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄별 검수 (요청 확인 줄 + 수정 필요 줄만)
+6편 9줄 → Oke! Eh, dia masih muda. Berarti "Mas", ya? Pagi, Mas! Kopinya wangi banget. (자카르타 구어에서 사람을 가리킬 때 itu 대신 dia가 훨씬 자연스럽습니다.)
+6편 15줄 → 이상 없음 (문법·뉘앙스는 자연스럽고, 다만 사장 캐릭터가 쿨하게 받아넘기는 설정이라 화자·관행 검수에서 짚을 점이 있습니다.)
+7편 3줄 → Belum. Aku lagi ngerjain tugas kita. Kamu udah baca tugasnya? (bikin tugas는 가능하지만 과제·업무 맥락에선 ngerjain tugas가 더 자연스럽고, sudah/udah 톤도 맞춥니다.)
+7편 4줄 → Belum… Nanti malam aku baru baca. / Belum… Nanti malam baru kubaca. (akan은 메신저에서 딱딱해 *nanti malam baru~*나 mau가 자연스럽습니다.)
+7편 6줄 → Belum. Besok baru aku tulis. (akan tulis 대신 besok baru aku tulis나 mau kutulis가 구어에 맞습니다.)
+7편 9줄 → Deadline-nya hari ini, lho. (실제 자카르타 사무·학교 구어에서는 batas waktu보다 deadline이 훨씬 흔합니다.)
+8편 13줄 → Hah? Kamu lagi ngapain? Jangan difoto! (*Jangan foto!*는 어색하며, 「찍지 마」는 수동형 Jangan difoto! 또는 *Jangan ambil foto!*가 맞습니다.)
+9편 5줄 → Beda. "Kita" itu aku, kamu, dan yang lain juga bisa. "Kami" itu aku dan orang lain, tapi bukan kamu. (초급 설명용으로는 「나 + 너 (+ 다른 사람)」로 풀어줘야 둘만 뜻한다는 오해를 줄일 수 있습니다.)
+2. 인도네시아 현실·말투·관행 검수
+6편 (호칭)
+Bu / Pak / Mas / Mbak 나이 기준 설명: 실제 자카르타에서는 나이뿐 아니라 직위·격식·지역색이 겹칩니다. Mas/Mbak은 자바계 색채가 강해 자카르타 직장에서도 편하게 쓰지만, Pak/Bu는 상사·거래처·연장자 전반의 기본값입니다.
+자카르타의 Bang: 남성 직원·바리스타·상인에게 Bang은 매우 흔합니다. 다만 초면의 직장 동료·사장에게는 Pak이나 Mas가 무난합니다.
+회사에서 "Kak" 안전 여부: 20~30대 동료 사이에서는 흔하지만, 사장·임원·연배가 뚜렷한 상사에게 쓰면 가벼워 보일 수 있습니다.
+9줄 itu masih muda & 커피 멘트: 사람을 itu로 가리키는 건 무례하게 들릴 수 있고, 처음 보는 사람에게 Kopinya wangi banget이라고 말을 거는 건 스몰토크로 아주 어색하진 않으나 「저분은 젊네」라는 앞말과 맞물려 뜬금없습니다.
+11줄 Masnya: 구어에서 -nya를 붙여 「그 Mas분」처럼 쓰는 건 자연스럽습니다.
+15줄 Saya senang kelihatan muda & 사장 호칭: 문장은 통하지만, 신입에게 Mas라고 부르라고 하는 건 유머 장치로는 가능하나 현실의 위계에서는 꽤 파격적입니다.
+7편 (sudah / belum / lagi / akan)
+4·6줄 akan: 친구 사이 메신저에서 akan은 번역투·문어체처럼 딱딱합니다. mau나 *nanti/besok baru~*가 훨씬 자연스럽습니다.
+3줄 bikin tugas / baca tugasnya: baca tugasnya는 「과제(안내·내용) 읽어 봤어?」로 통하지만, 과제 작성 자체는 ngerjain tugas가 더 자연스럽습니다.
+9줄 Batas waktunya vs deadline: 구어·메신저에서는 deadline이 압도적입니다.
+3줄 → 11줄 흐름: 「지금 하는 중」이었다가 「이미 보냈다」로 바뀌는 건 채팅 중 금방 끝낸 상황으로 넘길 수 있습니다.
+11줄 보낸 뒤 13줄 belum aku tulis: 논리적 모순이 있습니다. 「제출은 했는데(또는 파일은 올렸는데) 명단에 이름 넣는 걸 깜빡했다」는 맥락으로 바꾸는 편이 자연스럽습니다.
+8편 (bukan / tidak / jangan)
+7·11줄 tidak: 친구 사이에서 tidak은 다소 딱딱합니다. nggak이 자연스럽습니다.
+11줄 tidak nangis: 격식어(tidak)와 구어(nangis)가 섞여 어색합니다. Nggak nangis가 맞습니다.
+12줄 Jangan bergerak: 「움직이지 마」로 자연스럽습니다.
+13줄 Jangan foto!: 「나를 찍지 마」로 바로 쓰기 어렵고 *Jangan difoto!*가 맞습니다.
+16줄 Sudah terkirim: 「이미 전송됨」이라는 시스템·상황 보고라 시치미 떼는 농담으로 쓰기 좋습니다.
+9편 (kita / kami)
+1·7줄 kami: 메신저에서 kami를 쓰면 거리감·사무적 뉘앙스가 생깁니다. 친구끼리는 보통 aku sama Ayu처럼 말합니다.
+3줄 교정 장면: 실제 자카르타 구어에서는 상대를 빼고도 kita를 쓰는 경우가 많아, 학습용 설정 외에는 약간 작위적입니다.
+5줄 뜻풀이: 「나와 너」로만 요약하면 kita가 3인 이상(포괄적 우리)을 포함하는 점을 놓칠 수 있습니다.
+3·5줄 dan vs sama: 구어·메신저에서는 dan보다 sama가 훨씬 자연스럽습니다.
+7줄 Cuma muat dua orang: 오토바이 정원 표현으로 자연스럽습니다.
+10→11줄 Bukan: 「누구?」에 Bukan으로 답하는 건 살짝 어색하며, Bukan, kok이나 Bukan gitu가 자연스럽습니다.
+13·14줄: 「이번엔 kami 말고 kita」는 호감·썸 신호로 읽히기 충분합니다.
+10편 (가족과 나이)
+1줄 saudara: 「형제자매」로도 쓰이지만 친척·사촌까지 넓게 들릴 수 있습니다. saudara kandung이나 kakak-adik이 명확합니다.
+2~4줄 kakak 성별 되묻기: 인도네시아어 kakak에 성별이 없으므로 매우 자연스럽습니다.
+5·9줄 umur berapa: 구어에서 흔히 씁니다.
+8줄 Bimo & 고양이 adik laki-laki: Bimo는 사람·반려동물 이름 모두 그럴듯하고, 고양이를 adik laki-laki라고 부르는 농담도 통합니다.
+13줄 Pintar!: 아이가 음식을 잘 먹을 때 쓰는 칭찬으로 자연스럽습니다.
+16줄 anak kesayangan ibuku: 「엄마가 제일 아끼는 자식」으로 자연스럽습니다.
+전체 톤 일관성
+tidak/nggak, sudah/udah: 편마다 섞이거나 한쪽으로 치우친 편입니다. 초급 교재라면 각 편에서 구어 기본형(nggak, udah)을 주력으로 두고, 격식/문어 대비만 짚는 것이 덜 혼란스럽습니다.
+aku / kamu / saya: 직장(6편)의 saya와 친구(7~10편)의 aku/kamu 분배는 적절합니다.
+3. 초급 학습자용 쉬운 대안
+6편 ruang rapat / berarti → ruang meeting (또는 kantor), berarti 대신 jadi
+7편 batas waktu → deadline
+8편 air mata / terkirim → air mata는 유지하되 terkirim은 「전송됨」으로 주석 처리
+9편 muat → cukup buat dua orang
+10편 kesayangan → kesayangan은 유지하되 「제일 아끼는」으로 바로 풀이
+4. 반전(끝줄) 평가
+6편: 사장님이 Mas로 불러도 된다고 넘기는 건 가볍게 웃깁니다.
+7편: 과제 제출했는데 이름이 빠졌다는 반전은 현실 공감형으로 꽤 웃깁니다.
+8편: Sudah terkirim은 단톡방 테러라는 점에서 확실히 웃깁니다.
+9편: *Aku suka kata "kita"*는 개그보다는 로맨틱한 여운 쪽에 가깝습니다.
+10편: anak kesayangan ibuku는 반려동물 드립으로 무난하게 웃깁니다.
+5. 수정판 (인도네시아어만, 줄 번호 유지)
+6편
+Raka, itu siapa? Aku panggil apa?
+Itu Bu Rina. Perempuan yang lebih tua, panggil "Bu".
+Kalau laki-laki yang lebih tua?
+Panggil "Pak". Pak Joko, Pak Budi.
+Kalau masih muda?
+Laki-laki muda, "Mas". Perempuan muda, "Mbak".
+Pak, Bu, Mas, Mbak… Kalau aku bingung?
+Panggil "Kak" saja. "Kak" itu aman.
+Oke! Eh, dia masih muda. Berarti "Mas", ya? Pagi, Mas! Kopinya wangi banget.
+Pagi. Mau kopi juga? Ini.
+Makasih, Mas! Masnya baik banget.
+Sama-sama. Saya ke ruang rapat dulu, ya.
+Itu bukan "Mas"! Itu Pak Budi, bos kita!
+Hah?! Maaf, Pak Budi!
+Tidak apa-apa. Panggil "Mas" saja. Saya senang kelihatan muda.
+7편
+Hai! Kamu udah makan?
+Udah. Aku udah makan nasi goreng. Kamu?
+Belum. Aku lagi ngerjain tugas kita. Kamu udah baca tugasnya?
+Belum… Nanti malam baru aku baca.
+Udah tulis bagian kamu?
+Belum. Besok baru aku tulis.
+Kamu lagi ngapain sekarang?
+Aku lagi nonton drama. Eh… lagi belajar!
+Deadline-nya hari ini, lho.
+Hah?! Hari ini? Aku belum tulis apa-apa!
+Tenang. Tugasnya udah aku kirim.
+Udah? Wah, makasih, Nadia! Kamu baik banget!
+Sama-sama. Tapi nama kamu belum aku masukin.
+…Nadia, kamu mau bakso? Aku traktir!
+8편
+Ayu, ini ayam?
+Bukan. Itu bukan ayam. Itu tempe.
+Tempenya pedas?
+Nggak. Tempe nggak pedas.
+Kalau yang merah ini? Saus tomat?
+Bukan! Itu bukan saus tomat. Itu sambal.
+Sambal? Aku nggak takut. Aku suka pedas!
+Jangan! Jangan makan banyak-banyak!
+Tenang. Ini nggak… Aduh! Pedas! Pedas!
+Tuh, kan. Aku udah bilang, jangan.
+Aku nggak nangis. Ini bukan air mata. Ini keringat.
+Bukan air mata? Oke. Jangan bergerak, ya.
+Hah? Kamu lagi ngapain? Jangan difoto!
+Ini bukan foto. Ini video.
+Jangan kirim ke grup kelas!
+Maaf. Sudah terkirim.
+9편
+Besok aku sama Ayu mau ke pantai!
+Asyik! Kita berangkat jam berapa?
+Eh… bukan "kita". Aku sama Ayu aja.
+Lho, "kita" sama "kami" beda?
+Beda. "Kita" itu aku, kamu, dan yang lain juga bisa. "Kami" itu aku dan orang lain, tapi bukan kamu.
+Jadi "aku sama Ayu ke pantai" artinya… aku nggak ikut?
+Iya. Maaf, ya. Kita naik motor. Cuma muat dua orang.
+Oke… Hati-hati di jalan, ya.
+Jangan sedih. Hari Minggu kita nonton film, ya?
+"Kita"? Kita itu siapa? Kamu, Ayu, sama aku?
+Bukan gitu. Kita. Aku sama kamu.
+Berdua saja?
+Iya. Kali ini bukan "kami". "Kita".
+…Aku suka kata "kita".
+10편
+Ayu, kamu punya saudara kandung?
+Punya. Aku punya satu kakak dan satu adik.
+Kakak kamu laki-laki atau perempuan?
+Perempuan. Kakak perempuan. Ini fotonya.
+Wah, cantik! Kakak kamu umur berapa?
+Dua puluh enam tahun. Aku dua puluh dua.
+Kalau adik kamu? Adik laki-laki?
+Iya, adik laki-laki. Namanya Bimo.
+Bimo umur berapa?
+Dua tahun.
+Dua tahun? Masih kecil banget! Udah bisa bicara?
+Belum. Tapi dia suka makan ikan.
+Anak dua tahun suka ikan? Pintar! Ada fotonya?
+Ada. Ini Bimo.
+Ayu… ini kucing.
+Iya. Tapi dia anak kesayangan ibuku.

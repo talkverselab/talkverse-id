@@ -1,0 +1,104 @@
+당신은 자카르타에서 쓰는 표준 구어 인도네시아어 원어민 편집자입니다. 아래는 한국인 초급(A1~A2) 학습 앱의 짧은 회화 5편(6~10편) 초안입니다. 각 편은 한 가지 기초(6편 호칭, 7편 때를 나타내는 sudah/belum/lagi/akan, 8편 부정 bukan/tidak/jangan, 9편 kita/kami, 10편 가족과 나이)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 끝줄에 반전이 있습니다. 「나」는 학습자 본인입니다. 괄호 안은 한국어 뜻입니다.
+
+검수해 주세요:
+1. 각 줄이 실제 인도네시아 사람이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 편·줄 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요. 고칠 때는 그 편이 가르치는 기초 낱말을 되도록 살려 주세요. 특히 작성 쪽이 확신이 덜한 6편 9·15줄, 7편 3·4·6·9줄, 8편 13줄, 9편 5줄은 꼭 확인하고, 이 줄들만은 고칠 것이 없어도 「이상 없음」이라고 적어 주세요.
+2. 인도네시아 현실·말투와 안 맞는 것(호칭·관행·격식·말장난)이 있으면 지적해 주세요. 특히 다음이 자연스러운지 봐 주세요.
+   - 6편: 2·4·6줄처럼 Bu/Pak/Mas/Mbak을 나이로만 나누어 설명해도 되는지(직위·격식의 영향, 자카르타에서 Bang을 쓰는 경우), 8줄 회사에서 "Kak"이 정말 안전한 호칭인지, 9줄 사람을 "itu masih muda"라고 가리키는 것과 처음 보는 직원에게 "Kopinya wangi banget"이라고 말 거는 것, 11줄 "Masnya", 15줄 "Saya senang kelihatan muda"와 사장이 신입에게 "Mas"라고 부르라고 하는 것.
+   - 7편: 친구끼리 메신저에서 4·6줄 "akan"이 딱딱하지 않은지(mau, bakal 등과 비교), 3줄 "bikin tugas"와 "baca tugasnya", 9줄 "Batas waktunya"와 "deadline" 중 어느 쪽을 실제로 쓰는지, 3줄에서 아직 과제를 하는 중이라던 나디아가 11줄에서 이미 보냈다고 하는 흐름, 이미 보낸 뒤인데 13줄에서 "belum aku tulis"라고 하는 것이 맞는지.
+   - 8편: 7·11줄 "tidak"이 친구 사이 말투로 딱딱하지 않은지, 특히 11줄 "tidak nangis"처럼 격식 있는 말과 구어를 섞은 것, 12줄 "Jangan bergerak", 13줄 "Jangan foto!"가 「나를 찍지 마」로 통하는지(Jangan difoto 등과 비교), 16줄 "Sudah terkirim"이 웃기려고 시치미 떼는 말로 들리는지.
+   - 9편: 자카르타 친구끼리 메신저에서 1·7줄처럼 "kami"를 실제로 쓰는지, 상대를 뺀 뜻으로도 "kita"를 흔히 쓴다면 3줄에서 바로잡는 장면이 억지스럽지 않은지, 5줄 뜻풀이가 정확한지(kita가 둘만을 뜻한다고 오해할 여지), 3·5줄 "dan"과 "sama" 중 어느 쪽이 자연스러운지, 7줄 "Cuma muat dua orang", 10줄 「누구?」라는 물음에 11줄 "Bukan"으로 답하는 것, 13·14줄이 호감 표시로 읽히는지.
+   - 10편: 1줄 "saudara"가 형제자매로 바로 통하는지(친척으로 들릴 여지), 2~4줄 "kakak"의 성별을 되묻는 흐름, 5·9줄 "umur berapa"로 나이를 묻는 말투, 8줄 "Bimo"가 사람 이름으로도 고양이 이름으로도 그럴듯한지, 고양이를 "adik laki-laki"라고 소개하는 농담이 통하는지, 13줄 "Pintar!"가 생선을 잘 먹는 아이에게 할 만한 칭찬인지, 16줄 "anak kesayangan ibuku".
+   - 전체: "tidak"과 "nggak", "sudah"와 "udah"가 편마다 섞이거나 한쪽으로 치우친 것이 초급 교재로 괜찮은지, "aku/kamu/saya"가 각 관계에 맞는지.
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 인도네시아 사람에게도 웃긴지 편마다 짧게 평가해 주세요.
+위에서 확인을 부탁한 줄 말고는, 고칠 것이 없는 줄은 적지 마세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(인도네시아어만, 줄 번호 유지).
+
+## 6편 호칭 필수 회화 · 저분은 Mas 가 아니야
+(장면: 첫 출근 날 사무실. 동료 라카가 누구를 어떻게 부르는지 알려 주고, 나는 커피 내리는 사람에게 바로 써 본다.)
+1. 나: Raka, itu siapa? Aku panggil apa? (라카, 저분 누구야? 뭐라고 불러야 해?)
+2. Raka: Itu Bu Rina. Perempuan yang lebih tua, panggil "Bu". (저분은 리나 씨. 나이가 위인 여자는 「Bu」라고 불러.)
+3. 나: Kalau laki-laki yang lebih tua? (나이가 위인 남자는?)
+4. Raka: Panggil "Pak". Pak Joko, Pak Budi. (「Pak」이라고 불러. 조코 씨, 부디 씨.)
+5. 나: Kalau masih muda? (아직 젊으면?)
+6. Raka: Laki-laki muda, "Mas". Perempuan muda, "Mbak". (젊은 남자는 「Mas」, 젊은 여자는 「Mbak」.)
+7. 나: Pak, Bu, Mas, Mbak… Kalau aku bingung? (Pak, Bu, Mas, Mbak… 헷갈리면 어떡해?)
+8. Raka: Panggil "Kak" saja. "Kak" itu aman. (그냥 「Kak」이라고 해. 「Kak」은 안전해.)
+9. 나: Oke! Eh, itu masih muda. Berarti "Mas", ya? Pagi, Mas! Kopinya wangi banget. (좋아! 어, 저분은 젊네. 그럼 「Mas」지? 안녕하세요! 커피 향이 엄청 좋네요.)
+10. Pak Budi: Pagi. Mau kopi juga? Ini. (안녕하세요. 커피 드릴까요? 여기요.)
+11. 나: Makasih, Mas! Masnya baik banget. (고마워요! 정말 친절하시네요.)
+12. Pak Budi: Sama-sama. Saya ke ruang rapat dulu, ya. (별말씀을요. 저는 먼저 회의실에 갈게요.)
+13. Raka: Itu bukan "Mas"! Itu Pak Budi, bos kita! (저분은 「Mas」가 아니야! 부디 씨, 우리 사장님이야!)
+14. 나: Hah?! Maaf, Pak Budi! (네?! 죄송합니다, 사장님!)
+15. Pak Budi: Tidak apa-apa. Panggil "Mas" saja. Saya senang kelihatan muda. (괜찮아요. 그냥 「Mas」라고 불러요. 젊어 보여서 기분 좋네요.)
+
+## 7편 때 필수 회화 · 과제 했어?
+(장면: 저녁, 메신저. 같은 조 나디아가 밥 먹었냐고 묻더니 조별 과제 이야기를 꺼낸다.)
+1. Nadia: Hai! Kamu sudah makan? (안녕! 밥 먹었어?)
+2. 나: Sudah. Aku sudah makan nasi goreng. Kamu? (응. 나 볶음밥 먹었어. 너는?)
+3. Nadia: Belum. Aku lagi bikin tugas kita. Kamu sudah baca tugasnya? (아직. 나 지금 우리 과제 하는 중이야. 너 과제 읽어 봤어?)
+4. 나: Belum… Aku akan baca nanti malam. (아직… 이따 밤에 읽을 거야.)
+5. Nadia: Sudah tulis bagian kamu? (네 부분은 썼어?)
+6. 나: Belum. Aku akan tulis besok. (아직. 내일 쓸 거야.)
+7. Nadia: Kamu lagi apa sekarang? (너 지금 뭐 하는 중이야?)
+8. 나: Aku lagi nonton drama. Eh… lagi belajar! (드라마 보는 중이야. 아니… 공부하는 중!)
+9. Nadia: Batas waktunya hari ini, lho. (마감이 오늘인데.)
+10. 나: Hah?! Hari ini? Aku belum tulis apa-apa! (뭐?! 오늘? 나 아직 아무것도 안 썼어!)
+11. Nadia: Tenang. Tugasnya sudah aku kirim. (진정해. 과제는 내가 이미 보냈어.)
+12. 나: Sudah? Wah, makasih, Nadia! Kamu baik banget! (벌써? 와, 고마워, 나디아! 너 정말 착하다!)
+13. Nadia: Sama-sama. Tapi nama kamu belum aku tulis. (천만에. 근데 네 이름은 아직 안 썼어.)
+14. 나: …Nadia, kamu mau bakso? Aku traktir! (…나디아, 박소 먹을래? 내가 살게!)
+
+## 8편 부정 필수 회화 · 눈물이 아니야
+(장면: 학교 식당. 처음 보는 반찬 앞에서 아유에게 하나씩 물어보다가 빨간 소스를 듬뿍 뜬다.)
+1. 나: Ayu, ini ayam? (아유, 이거 닭고기야?)
+2. Ayu: Bukan. Itu bukan ayam. Itu tempe. (아니. 그건 닭고기가 아니야. 템페야.)
+3. 나: Tempenya pedas? (템페 매워?)
+4. Ayu: Tidak. Tempe tidak pedas. (아니. 템페는 안 매워.)
+5. 나: Kalau yang merah ini? Saus tomat? (이 빨간 건? 토마토소스?)
+6. Ayu: Bukan! Itu bukan saus tomat. Itu sambal. (아니야! 그건 토마토소스가 아니야. 삼발이야.)
+7. 나: Sambal? Aku tidak takut. Aku suka pedas! (삼발? 난 안 무서워. 나 매운 거 좋아해!)
+8. Ayu: Jangan! Jangan makan banyak-banyak! (안 돼! 많이 먹지 마!)
+9. 나: Tenang. Ini tidak… Aduh! Pedas! Pedas! (걱정 마. 이건 안… 아야! 매워! 매워!)
+10. Ayu: Tuh, kan. Aku sudah bilang, jangan. (거봐. 내가 하지 말랬잖아.)
+11. 나: Aku tidak nangis. Ini bukan air mata. Ini keringat. (나 안 울어. 이건 눈물이 아니야. 땀이야.)
+12. Ayu: Bukan air mata? Oke. Jangan bergerak, ya. (눈물이 아니라고? 알았어. 움직이지 마.)
+13. 나: Hah? Kamu lagi apa? Jangan foto! (뭐? 너 뭐 해? 사진 찍지 마!)
+14. Ayu: Ini bukan foto. Ini video. (이건 사진이 아니야. 동영상이야.)
+15. 나: Jangan kirim ke grup kelas! (반 단톡방에 보내지 마!)
+16. Ayu: Maaf. Sudah terkirim. (미안. 이미 보내졌어.)
+
+## 9편 우리 필수 회화 · kita 야 kami 야?
+(장면: 금요일 저녁, 메신저. 나디아가 내일 바다에 간다고 해서 나도 가는 줄 알고 신이 난다.)
+1. Nadia: Besok kami mau ke pantai! (내일 우리 바다에 가!)
+2. 나: Asyik! Kita berangkat jam berapa? (신난다! 우리 몇 시에 출발해?)
+3. Nadia: Eh… bukan "kita". "Kami". Aku dan Ayu. (어… 「kita」가 아니라 「kami」. 나랑 아유.)
+4. 나: Lho, "kita" dan "kami" beda? (어, 「kita」랑 「kami」가 달라?)
+5. Nadia: Beda. "Kita" itu aku dan kamu. "Kami" itu tanpa kamu. (달라. 「kita」는 나와 너. 「kami」는 너를 빼고.)
+6. 나: Jadi "kami ke pantai" artinya… aku nggak ikut? (그럼 「kami 가 바다에 간다」는… 나는 안 간다는 뜻이야?)
+7. Nadia: Iya. Maaf, ya. Kami naik motor. Cuma muat dua orang. (응. 미안해. 우리 오토바이 타고 가거든. 두 명밖에 못 타.)
+8. 나: Oke… Hati-hati di jalan, ya. (그래… 조심히 다녀와.)
+9. Nadia: Jangan sedih. Hari Minggu kita nonton film, ya? (슬퍼하지 마. 일요일에 우리 영화 보자, 응?)
+10. 나: "Kita"? Kita itu siapa? Kamu, Ayu, dan aku? (「kita」? kita 가 누군데? 너, 아유, 그리고 나?)
+11. Nadia: Bukan. Kita. Aku dan kamu. (아니. kita. 나랑 너.)
+12. 나: Berdua saja? (둘이서만?)
+13. Nadia: Iya. Kali ini bukan "kami". "Kita". (응. 이번에는 「kami」가 아니야. 「kita」.)
+14. 나: …Aku suka kata "kita". (…나 「kita」라는 말 좋아.)
+
+## 10편 가족과 나이 필수 회화 · 동생은 두 살
+(장면: 쉬는 시간 교실. 아유의 휴대폰 사진을 보며 가족 이야기를 한다.)
+1. 나: Ayu, kamu punya saudara? (아유, 너 형제 있어?)
+2. Ayu: Punya. Aku punya satu kakak dan satu adik. (있어. 손위 하나, 동생 하나 있어.)
+3. 나: Kakak kamu laki-laki atau perempuan? (손위는 남자야, 여자야?)
+4. Ayu: Perempuan. Kakak perempuan. Ini fotonya. (여자야. 언니. 여기 사진.)
+5. 나: Wah, cantik! Kakak kamu umur berapa? (와, 예쁘다! 언니는 몇 살이야?)
+6. Ayu: Dua puluh enam tahun. Aku dua puluh dua. (스물여섯 살. 나는 스물둘.)
+7. 나: Kalau adik kamu? Adik laki-laki? (동생은? 남동생이야?)
+8. Ayu: Iya, adik laki-laki. Namanya Bimo. (응, 남동생. 이름은 비모야.)
+9. 나: Bimo umur berapa? (비모는 몇 살이야?)
+10. Ayu: Dua tahun. (두 살.)
+11. 나: Dua tahun? Masih kecil banget! Sudah bisa bicara? (두 살? 엄청 어리네! 말은 할 줄 알아?)
+12. Ayu: Belum. Tapi dia suka makan ikan. (아직. 근데 생선을 잘 먹어.)
+13. 나: Anak dua tahun suka ikan? Pintar! Ada fotonya? (두 살짜리가 생선을 좋아해? 기특하네! 사진 있어?)
+14. Ayu: Ada. Ini Bimo. (있어. 얘가 비모야.)
+15. 나: Ayu… ini kucing. (아유… 이거 고양이잖아.)
+16. Ayu: Iya. Tapi dia anak kesayangan ibuku. (응. 그래도 우리 엄마가 제일 아끼는 자식이야.)

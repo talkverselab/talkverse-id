@@ -26,7 +26,6 @@
  "goal": "Must-know address terms: Pak, Bu, Mas, Mbak, Kak, panggil",
  "series": "토크버스 필수 회화",
  "written_by": "x",
- "draft": true,
  "topic": "호칭 (Pak·Bu·Mas·Mbak·Kak)",
  "why": "인도네시아어는 「너·당신」 대신 호칭으로 사람을 부르기 때문에, 첫날부터 누구를 뭐라고 부를지에서 막힌다.",
  "turns": [
@@ -113,7 +112,7 @@
    "id": "Panggil \"Kak\" saja. \"Kak\" itu aman.",
    "rd": "빵길 \"깍\" 사자. \"깍\" 이뚜 아만.",
    "ko": "그냥 「Kak」이라고 해. 「Kak」은 안전해.",
-   "note": "Kak = 남녀 가리지 않고 쓰는 호칭(Kakak 의 준말). aman = 안전하다",
+   "note": "Kak = 남녀 가리지 않고 쓰는 호칭(Kakak 의 준말). aman = 안전하다. 단, 상사나 나이 차가 큰 윗사람에게는 Pak·Bu",
    "emotion": "reassuring",
    "tags": [],
    "lemmas": []
@@ -121,10 +120,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Oke! Eh, itu masih muda. Berarti \"Mas\", ya? Pagi, Mas! Kopinya wangi banget.",
-   "rd": "오께! 에, 이뚜 마시흐 무다. 브라르띠 \"마스\", 야? 빠기, 마스! 꼬삐냐 왕이 방읏.",
-   "ko": "좋아! 어, 저분은 젊네. 그럼 「Mas」지? 안녕하세요! 커피 향이 엄청 좋네요.",
-   "note": "berarti = 그렇다면, wangi = 향이 좋다",
+   "id": "Oke! Eh, dia masih muda. Berarti \"Mas\", ya? Pagi, Mas! Kopinya wangi banget.",
+   "rd": "오께! 에, 디아 마시흐 무다. 브라르띠 \"마스\", 야? 빠기, 마스! 꼬삐냐 왕이 방읏.",
+   "ko": "좋아! 어, 저 사람은 젊네. 그럼 「Mas」지? 안녕하세요! 커피 향이 엄청 좋네요.",
+   "note": "dia = 그 사람(남녀 모두), berarti = 그렇다면, wangi = 향이 좋다",
    "emotion": "confident",
    "tags": [],
    "lemmas": []
@@ -197,5 +196,6 @@
    "tags": [],
    "lemmas": []
   }
- ]
+ ],
+ "reviewed": "gemini 2026-12-25"
 }

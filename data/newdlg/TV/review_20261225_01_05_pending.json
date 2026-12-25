@@ -1,0 +1,161 @@
+{
+ "edits": [
+  {
+   "ep": 1,
+   "num": 10,
+   "id": "Oke. Sembilan, nol. Dua belas digit, ya?",
+   "ko": null,
+   "note": "digit = (번호의) 자리. 휴대폰 번호는 08로 시작하고 10~13자리",
+   "why": "번호 자릿수를 셀 때는 angka보다 digit이 자연스럽다"
+  },
+  {
+   "ep": 1,
+   "num": 11,
+   "id": "Iya, dua belas digit. Cepat telepon!",
+   "ko": null,
+   "note": null,
+   "why": "10줄과 낱말을 맞춘다"
+  },
+  {
+   "ep": 1,
+   "num": 14,
+   "id": "Bunyinya dari kantong kamu.",
+   "ko": null,
+   "note": "kantong = 주머니(구어)",
+   "why": "친구끼리 말할 때는 saku보다 kantong이 자연스럽다"
+  },
+  {
+   "ep": 2,
+   "num": 14,
+   "id": "Tiketnya dua-duanya ada di kamu!",
+   "ko": null,
+   "note": "dua-duanya = 둘 다, ada di kamu = 너한테 있다",
+   "why": "dua tiketnya는 어색하고, '두 장 다'는 dua-duanya로 말한다"
+  },
+  {
+   "ep": 3,
+   "num": 1,
+   "id": "Raka, ayo olahraga! Gimana kalau hari Senin?",
+   "ko": null,
+   "note": "gimana kalau … = …은/는 어때?(구어), hari Senin = 월요일",
+   "why": "요일을 제안할 때 자연스러운 어순이다"
+  },
+  {
+   "ep": 5,
+   "num": 6,
+   "id": "Belum. Listrik dan air seratus lima puluh ribu.",
+   "ko": "아니요. 전기랑 수도 합쳐서 15만이에요.",
+   "note": null,
+   "why": "전기와 수도를 물었는데 수도 답이 빠져 있었다. 합친 금액으로 하면 7줄의 115만 합계도 맞는다"
+  }
+ ],
+ "rejected": [
+  {
+   "ep": 1,
+   "num": 3,
+   "why": "0을 kosong으로 읽는 것도 흔하지만 nol도 맞고, 각주에 이미 kosong을 적어 두었다"
+  },
+  {
+   "ep": 1,
+   "num": 14,
+   "why": "반전 대안(네가 든 게 내 휴대폰)은 전화를 걸어 찾는 앞 상황과 맞지 않는다"
+  },
+  {
+   "ep": 2,
+   "num": 3,
+   "why": "berarti를 jadi로 바꾸는 안: 원문이 자연스럽고 9줄의 jadi와 겹친다"
+  },
+  {
+   "ep": 2,
+   "num": 14,
+   "why": "환불(refund) 반전 대안은 앞 대화와 이어지지 않는다"
+  },
+  {
+   "ep": 3,
+   "num": 2,
+   "why": "akhir pekan 추가: 월요일 이야기라 Habis libur만으로 뜻이 통하고 문장만 길어진다"
+  },
+  {
+   "ep": 3,
+   "num": 3,
+   "why": "hari 빼기는 취향 차이이고, 요일 표현을 가르치는 편이라 hari가 있는 꼴도 보여 주는 것이 좋다"
+  },
+  {
+   "ep": 3,
+   "num": 7,
+   "why": "3줄과 같은 까닭으로 hari를 그대로 둔다"
+  },
+  {
+   "ep": 3,
+   "num": 6,
+   "why": "억지 핑계로 들린다는 지적: 핑계를 늘어놓는 편이라 의도한 효과다"
+  },
+  {
+   "ep": 3,
+   "num": 14,
+   "why": "구어에서는 yang 없이 bubur ayam enak도 자연스럽고, 반전 대안은 원문보다 낫지 않다"
+  },
+  {
+   "ep": 4,
+   "num": 1,
+   "why": "berapaan은 가능한 구어일 뿐이고, 이 편에서 가르치는 기본 표현은 berapa다"
+  },
+  {
+   "ep": 4,
+   "num": 3,
+   "why": "1줄과 같은 까닭으로 berapa를 유지한다"
+  },
+  {
+   "ep": 4,
+   "num": 9,
+   "why": "uang kecil도 가게에서 흔히 쓰고 초급자에게 쉽다. saya를 쓰는 정중한 말투라 tidak도 유지한다"
+  },
+  {
+   "ep": 4,
+   "num": 10,
+   "why": "tidak apa-apa는 점원 말로 자연스럽고 9줄의 tidak과 맞는다. kembalian은 거스름돈의 기본 낱말이라 sisa uang으로 바꾸지 않는다"
+  },
+  {
+   "ep": 4,
+   "num": 12,
+   "why": "9줄의 uang kecil과 낱말을 맞춘다. 사탕 거스름돈이 옛일이라는 점은 각주가 과거형으로 이미 밝혔다"
+  },
+  {
+   "ep": 4,
+   "num": 14,
+   "why": "계산 농담은 각주에 풀이가 있고 숫자를 가르치는 주제와 맞다. 대안은 13줄을 받아치는 맛이 약하다"
+  },
+  {
+   "ep": 5,
+   "num": 2,
+   "why": "sejuta도 자연스럽지만 satu juta도 맞고, 3·4줄의 큰 수 설명과 이어져야 한다"
+  },
+  {
+   "ep": 5,
+   "num": 5,
+   "why": "dan을 sama로 바꾸는 안: 집주인에게 saya로 정중히 말하는 편이라 dan이 알맞다. termasuk도 방을 구할 때 꼭 쓰는 낱말이다"
+  },
+  {
+   "ep": 5,
+   "num": 6,
+   "why": "airnya terpisah 안: 수도 요금이 따로 남아 7줄의 합계 115만과 어긋난다. 전기·수도 합산으로 고쳤다"
+  },
+  {
+   "ep": 5,
+   "num": 7,
+   "why": "2줄과 같은 까닭으로 satu juta를 유지한다"
+  },
+  {
+   "ep": 5,
+   "num": 13,
+   "why": "월 100만은 자카르타 셋방으로 싼 편이라 murah가 맞고, semurah ini는 초급자에게 어렵다"
+  },
+  {
+   "ep": 5,
+   "num": 14,
+   "why": "pelihara도 구어로 통하고 초급자가 사전에서 찾기 쉽다. 알람 반전 대안은 방값이 싼 까닭이 되지 않는다"
+  }
+ ],
+ "rewrite": [],
+ "summary": "다섯 편에서 6줄을 고쳤다. 1편은 digit·kantong, 2편은 dua-duanya, 3편은 gimana kalau로 어색한 말을 바로잡았고, 5편은 빠져 있던 수도 요금 답을 채워 합계와 맞췄다.\n4편은 고치지 않았다. 말투를 섞는 제안, 취향 차이, 앞뒤가 맞지 않는 반전 대안은 받지 않았고, 새로 써야 할 편은 없다."
+}
