@@ -457,5 +457,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 와 서로 어릴 때 얘기를 하는 긴 통화",
+  "turns": {}
+ }
 }

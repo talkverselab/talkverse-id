@@ -2,9 +2,9 @@
  "id": "r1_love_a3",
  "island": "love",
  "kind": "short",
- "title": "넌 내 거야",
+ "title": "너는 나의 별",
  "emoji": "📺",
- "scene": "Ayu 네 거실에서 드라마를 보는데 Ayu 가 대사를 따라 해 보라고 한다",
+ "scene": "Ayu 네 집 거실, 가족은 부엌에 있다. Ayu 와 드라마를 보는데 Ayu 가 대사를 따라 해 보라고 한다",
  "speakers": {
   "A": "{name}",
   "B": "Ayu"
@@ -22,7 +22,7 @@
   "love"
  ],
  "expressions": [
-  "Kau milikku",
+  "Kaulah bintangku",
   "seperti di drama",
   "Coba",
   "-lah"
@@ -38,10 +38,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Eh, dia bilang \"Kau milikku!\"",
-   "rd": "에, 디아 빌랑 \"까우 밀릭꾸!\"",
-   "ko": "어, 저 사람 「넌 내 거야!」라고 해.",
-   "note": "kau = 너(드라마·노랫말 말투) · -ku = 나의",
+   "id": "Eh, dia bilang \"Kaulah bintangku!\"",
+   "rd": "에, 디아 빌랑 \"까울라흐 빈땅꾸!\"",
+   "ko": "어, 저 사람 「너는 나의 별이야!」라고 해.",
+   "note": "kau = 너(드라마·노랫말 말투) · -lah = (강조) · bintang = 별",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a3_1.jpg",
    "lemmas": [
@@ -51,8 +51,8 @@
      ""
     ],
     [
-     "milikku",
-     "milik",
+     "bintangku",
+     "bintang",
      ""
     ]
    ],
@@ -107,16 +107,16 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Kau milikku... gitu?",
-   "rd": "까우 밀릭꾸... 기뚜?",
-   "ko": "넌… 내 거야… 이렇게?",
+   "id": "Kaulah bintangku... gitu?",
+   "rd": "까울라흐 빈땅꾸... 기뚜?",
+   "ko": "너는… 나의 별이야… 이렇게?",
    "note": "",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a3_2.jpg",
    "lemmas": [
     [
-     "milikku",
-     "milik",
+     "bintangku",
+     "bintang",
      ""
     ],
     [
@@ -186,10 +186,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Bukan sakit, bodoh. Diamlah, nonton saja!",
-   "rd": "부깐 사낏, 보도흐. 디암라흐, 논똔 사자!",
-   "ko": "아픈 거 아니야, 바보야. 조용히 보기나 해!",
-   "note": "-lah = (권유·강조)",
+   "id": "Bukan sakit! Ih, kamu ini. Ayo nonton lagi!",
+   "rd": "부깐 사낏! 이흐, 까무 이니. 아요 논똔 라기!",
+   "ko": "아픈 거 아니야! 어휴, 너도 참. 드라마나 계속 보자!",
+   "note": "Ih = 어휴(가볍게 핀잔할 때)",
    "tags": [],
    "art": "assets/images/scenes/r1_love_a3_4.jpg",
    "lemmas": [
@@ -204,18 +204,29 @@
      ""
     ],
     [
-     "bodoh",
-     "bodoh",
+     "nonton",
+     "nonton",
      ""
     ],
     [
-     "nonton",
-     "nonton",
+     "lagi",
+     "lagi",
      ""
     ]
    ],
-   "emotion": "annoyed"
+   "emotion": "teasing"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Raka 네 집 거실, 가족은 부엌에 있다. Raka 와 드라마를 보는데 Raka 가 대사를 따라 해 보라고 한다",
+  "turns": {}
+ }
 }

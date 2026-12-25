@@ -487,5 +487,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "독립기념일 동네 행사에서 Nadia 와 나누는 대화",
+  "turns": {}
+ }
 }

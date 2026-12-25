@@ -422,5 +422,43 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "turns": {
+   "8": {
+    "id": "Oke. Eh, Dimas, tadi itu... aku senang banget.",
+    "rd": "오께. 에, 디마스, 따디 이뚜... 아꾸 스낭 방읏.",
+    "ko": "응. 저기, Dimas, 오늘... 나 진짜 좋았어.",
+    "lemmas": [
+     [
+      "Oke",
+      "oke",
+      ""
+     ],
+     [
+      "tadi",
+      "tadi",
+      ""
+     ],
+     [
+      "senang",
+      "senang",
+      ""
+     ],
+     [
+      "banget",
+      "banget",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

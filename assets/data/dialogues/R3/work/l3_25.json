@@ -11,9 +11,9 @@
   "B": "Dimas"
  },
  "register": "casual",
- "kick": "한잔은 술이 아니라 첸돌이었고, 디마스는 내 입사 한 달째 날을 혼자 기억하고 있었다",
+ "kick": "한잔은 커피가 아니라 첸돌이었고, 디마스는 내 입사 한 달째 날을 혼자 기억하고 있었다",
  "expressions": [
-  "nggak kuat minum",
+  "nggak kuat kopi",
   "Bilang dong dari tadi",
   "kamu duluan aja",
   "aku susul",
@@ -23,8 +23,8 @@
  ],
  "expression_notes": [
   {
-   "id": "nggak kuat minum",
-   "ko": "술을 못 마신다, 술이 약하다 — 술자리를 사양할 때"
+   "id": "nggak kuat kopi",
+   "ko": "커피를 잘 못 마신다, 커피가 몸에 안 받는다 — 커피를 사양할 때"
   },
   {
    "id": "Bilang dong dari tadi",
@@ -88,9 +88,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Aduh, aku nggak kuat minum, segelas aja udah mabuk.",
-   "rd": "아두흐, 아꾸 응각 꾸앗 미눔, 스글라스 아자 우다흐 마북.",
-   "ko": "아이고, 나 술 못 해, 한 잔만 마셔도 취해.",
+   "id": "Aduh, aku nggak kuat kopi, segelas aja nggak bisa tidur.",
+   "rd": "아두흐, 아꾸 응각 꾸앗 꼬삐, 스글라스 아자 응각 비사 띠두르.",
+   "ko": "아이고, 나 커피 잘 못 마셔, 한 잔만 마셔도 잠을 못 자.",
    "tags": [],
    "emotion": "flustered",
    "lemmas": [
@@ -105,8 +105,8 @@
      ""
     ],
     [
-     "minum",
-     "minum",
+     "kopi",
+     "kopi",
      ""
     ],
     [
@@ -115,13 +115,13 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "bisa",
+     "bisa",
      ""
     ],
     [
-     "mabuk",
-     "mabuk",
+     "tidur",
+     "tidur",
      ""
     ]
    ]
@@ -129,15 +129,15 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Mabuk apaan, kita minum es cendol di depan kantor.",
-   "rd": "마북 아빠안, 끼따 미눔 에스 쯘돌 디 드빤 깐또르.",
-   "ko": "취하긴 뭘 취해, 회사 앞에서 첸돌 마시자는 거야.",
+   "id": "Kopi apaan, kita minum es cendol di depan kantor.",
+   "rd": "꼬삐 아빠안, 끼따 미눔 에스 쩬돌 디 드빤 깐또르.",
+   "ko": "커피는 무슨, 회사 앞에서 첸돌 마시자는 거야.",
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Mabuk",
-     "mabuk",
+     "Kopi",
+     "kopi",
      ""
     ],
     [
@@ -206,9 +206,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Makanya jangan mikir yang aneh-aneh dulu.",
-   "rd": "마까냐 장안 미끼르 양 아느흐-아느흐 둘루.",
-   "ko": "그러니까 이상한 생각부터 하지 마.",
+   "id": "Makanya dengerin dulu sampai selesai.",
+   "rd": "마까냐 등으린 둘루 삼빠이 슬르사이.",
+   "ko": "그러니까 말을 끝까지 들어 봐.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
@@ -218,23 +218,18 @@
      ""
     ],
     [
-     "jangan",
-     "jangan",
-     ""
-    ],
-    [
-     "mikir",
-     "mikir",
-     ""
-    ],
-    [
-     "aneh-aneh",
-     "aneh",
+     "dengerin",
+     "dengerin",
      ""
     ],
     [
      "dulu",
      "dulu",
+     ""
+    ],
+    [
+     "selesai",
+     "selesai",
      ""
     ]
    ]

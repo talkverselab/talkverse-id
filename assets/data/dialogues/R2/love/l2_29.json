@@ -447,5 +447,39 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "보고 싶다는 말을 처음 꺼내는 Raka 와의 영상 통화",
+  "turns": {
+   "1": {
+    "id": "Raka, kok diam aja? Flunya belum sembuh?",
+    "rd": "라까, 꼭 디암 아자? 프루냐 블룸 슴부흐?",
+    "ko": "Raka, 왜 말이 없어? 감기 아직 안 나았어?",
+    "lemmas": [
+     [
+      "diam",
+      "diam",
+      ""
+     ],
+     [
+      "belum",
+      "belum",
+      ""
+     ],
+     [
+      "sembuh",
+      "sembuh",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

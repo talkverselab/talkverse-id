@@ -189,9 +189,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Belum. Listrik seratus lima puluh ribu.",
-   "rd": "블룸. 리스뜨릭 스라뚜스 리마 뿔루흐 리부.",
-   "ko": "아니요. 전기는 15만이에요.",
+   "id": "Belum. Listrik dan air seratus lima puluh ribu.",
+   "rd": "블룸. 리스뜨릭 단 아이르 스라뚜스 리마 뿔루흐 리부.",
+   "ko": "아니요. 전기랑 수도 합쳐서 15만이에요.",
    "note": "seratus lima puluh ribu = 150,000",
    "emotion": "neutral",
    "tags": [],
@@ -199,6 +199,11 @@
     [
      "Belum",
      "belum",
+     ""
+    ],
+    [
+     "air",
+     "air",
      ""
     ],
     [

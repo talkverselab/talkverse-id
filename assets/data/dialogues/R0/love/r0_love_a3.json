@@ -190,5 +190,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "퇴근길 정류장. Nadia가 휴대폰 달력을 보며 묻는다",
+  "turns": {}
+ }
 }

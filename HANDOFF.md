@@ -1,3 +1,20 @@
+## ★★ 12-25 16:45 멈춤 — debug → world 계정으로 옮기는 중(사용자 지시). 재개하면 여기부터
+- **커밋 안 됨**: 고친 회화 원고(`assets/data/dialogues` 약 75편)·필수 회화 원본(`data/newdlg/TV`, `tools/newdlg_tv_id.py`)·`tools/rd_id.py`·번역 원본(`data/i18n/content_src`, `content_chunks/culture_swap_1225.json`)·이 문서. 되돌리지 말 것. 커밋된 마지막 = 64daf64.
+- **보관 폴더 `~/logs/rc/id_resume_20261225/`**: 끝난 번역 묶음 `tr_<언어들>_<번호>.json`, 스크립트(`tr.py`·`build_id.sh` 등). 임시 폴더가 없어졌으면 스크립트 안의 경로(S)를 이 폴더로 바꿀 것.
+- **1. 번역 이어서**: 201문장 × 20개 언어를 4개 언어씩·70문장씩 나눈 15묶음. `tr.py` 는 이미 있는 묶음은 건너뜀(Opus 5.6). 계정이 바뀌므로 `CLAUDE_CONFIG_DIR` 도 확인. 끝나면 `check_content.py <코드> culture_swap_1225` → `pack_content.py` → 시험 → 커밋 → `script_publish.py --publish`(지금 서버 rev 27, 미룬 25편은 저절로 빠짐, 「빠짐」 0 확인) → 다시 읽어 확인.
+- **2. 앱 빌드 75는 시작 못 함**: 공지(12-25 「빌드도 바로 하라고 해」)와 uk 지시로 하려 했으나 자동 권한 검사가 GitHub 빌드 실행과 맥 빌드(`build_turn.sh`)를 모두 막음. 사용자에게 「맥에서 빌드 75를 만들어 Zealot 에 올려도 될까요?」라고 물었고 **아직 답이 없음** — 답을 받기 전에는 다시 시도하지 말 것. 임시 worktree 가 `git worktree list` 에 남아 있음(제가 만든 것).
+- **3. 빌드가 올라간 뒤** `data/review/publish_hold.txt` 를 비우고 25편을 서버에 올림. uk 에 빌드 번호·커밋·주소, rev 를 한 줄로.
+
+## ★ 12-25 문화 점검·연애 상대 성별·구독 고침 (빌드 없음 — 앱 코드가 바뀌어 다음 일괄 빌드부터 보임)
+- **회화 고침**: 필수 회화 6줄(1·2·3·5편) + 문화 점검 23편. 점검 보고 `~/talkverse/READY/culture/id.md`. 고친 대사는 번역·검수 전부 Opus 5.6, 원어민 검수 없음.
+- **서버에 미룬 25편** = `data/review/publish_hold.txt`. 녹음된 줄이 바뀌었는데 깔린 앱(빌드 74)은 녹음 때의 글을 보여 이야기가 어긋난다. **다음 빌드를 올린 뒤 이 파일을 비우고 `script_publish.py --publish`.**
+- **연애 상대 = 학습자와 다른 성별**(사용자): 연애 53편에 `swap`(ms 9555882 방식). `applySwap`·`audioId`·`view()` 는 `lib/services/dialogue_service.dart`, 시험 `test/dialogue_swap_test.dart`. 새 연애 편도 swap 을 같이 쓴다. 바꾼 상대의 녹음 편 id 는 `<편>_swap` — `make_plan.py` 는 아직 swap 을 읽지 않으니 녹음 전에 넣을 것.
+- **다시 녹음 434줄** `~/talkverse/READY/rerecord/id.tsv`(대사 69·목소리 성별 28·바꾼 상대 300·학습자 줄 37). **사용자의 「PC 다시」 뒤에만.** 그 전에는 새 빌드에서 이 줄을 기기 음성으로 읽는다. 단 목소리 성별 28줄은 글이 그대로라 녹음 전까지 옛 목소리가 나온다.
+- **Fable 몫(한도 12-29 06:00 풀림)**: tv_08 13~16줄(문화 점검 중), tv_09 성별판(Nadia → Dimas). 다른 모델로 쓰지 말 것.
+- **그림**: 낱말 50개를 id 목록에서 숨김(uk 처리, 새 그림 요청서는 아직 없음). 장면 8장 숨김 요청함(l2_15#2·l2_27#4·l2_37#4·l3_03#4·r1_travel_a3_f#2~4·r1_travel_a2_f#4). 대사와 어긋나게 된 장면은 턴의 `art` 를 뺌(r1_travel_a3 3~8줄·r1_travel_a1 7~8줄·r1_work_a2 5~7줄·r1_travel_a2 7줄) — 그 줄은 낱말 그림이 나온다.
+- **아직 안 고친 것**: 낱말 설명의 중 등급 지적(bule·pendatang·bercinta 등, 보고서에 있음).
+- **앱(1e0b49d)**: 안드로이드 구독 바꾸기 때 옛 구독을 스토어에 물어 넘김(실제 결제로는 확인 못 함), iOS 최소 15.0, 홈에 L0·언어감각 메뉴.
+
 ## ★ 12-25 조연 이름 — 역할로만 적힌 17편에 이름을 지음, 서버 rev 27 (빌드 없음)
 - 필수 회화 tv_04(Wulan) + 나머지 16편. **이름표만** 바꿈 — 대사·음성은 그대로. 표는 `lib/services/learner_prefs.dart` `_koNames`, 목소리는 `tools/tts/make_plan.py` `NAMED`.
 - 이름표를 화면 언어 글자로: ja·th·hi·kk·mn 은 번역 묶음(Opus 5.6), 나머지 언어는 로마자 그대로. **앱 코드가 바뀌어 다음 일괄 빌드부터 보임** — 지금 깔린 앱은 한국어 화면에서도 새 이름이 로마자(Wulan)로 나온다.

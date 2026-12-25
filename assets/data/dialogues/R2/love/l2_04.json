@@ -497,5 +497,44 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 가 아침마다 안부 문자를 보내는 이유를 묻는 채팅",
+  "turns": {
+   "1": {
+    "id": "Nadia, aku boleh tanya sesuatu nggak?",
+    "rd": "나디아, 아꾸 볼레흐 따냐 스수아뚜 응각?",
+    "ko": "Nadia, 나 뭐 하나 물어봐도 돼?",
+    "lemmas": [
+     [
+      "boleh",
+      "boleh",
+      ""
+     ],
+     [
+      "tanya",
+      "tanya",
+      ""
+     ],
+     [
+      "sesuatu",
+      "sesuatu",
+      ""
+     ],
+     [
+      "nggak",
+      "nggak",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

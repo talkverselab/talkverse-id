@@ -110,21 +110,21 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Lho, itu nomor Bu Bos kok?",
-   "rd": "로, 이뚜 노모르 부 보스 꼭?",
-   "ko": "어, 그거 사장님 번호잖아요?",
-   "note": "bukan = 아니다(명사 부정)",
+   "id": "Lho, di layar kok tulisannya \"Mama\"?",
+   "rd": "로, 디 라야르 꼭 뚤리산냐 \"마마\"?",
+   "ko": "어, 화면에 「엄마」라고 떠 있는데요?",
+   "note": "layar = 화면, tulisannya = 적힌 글",
    "tags": [],
    "art": "assets/images/scenes/r1_work_a2_2.jpg",
    "lemmas": [
     [
-     "nomor",
-     "nomor",
+     "layar",
+     "layar",
      ""
     ],
     [
-     "Bos",
-     "bos",
+     "tulisannya",
+     "tulis",
      ""
     ]
    ],
@@ -133,16 +133,20 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Aduh! Nggak! Saya bilang sayang ke Bu Bos!",
-   "rd": "아두흐! 응각! 사야 빌랑 사양 끄 부 보스!",
-   "ko": "아이고! 아니! 사장님한테 자기야라고 했어요!",
+   "id": "Aduh! Salah sambung! Saya bilang sayang ke Mama!",
+   "rd": "아두흐! 살라흐 삼붕! 사야 빌랑 사양 끄 마마!",
+   "ko": "아이고! 잘못 걸었어요! 엄마한테 자기야라고 했어요!",
    "note": "salah sambung = 잘못 건 전화",
    "tags": [],
-   "art": "assets/images/scenes/r1_work_a2_3.jpg",
    "lemmas": [
     [
-     "Nggak",
-     "nggak",
+     "Salah",
+     "salah",
+     ""
+    ],
+    [
+     "sambung",
+     "sambung",
      ""
     ],
     [
@@ -153,11 +157,6 @@
     [
      "sayang",
      "sayang",
-     ""
-    ],
-    [
-     "Bos",
-     "bos",
      ""
     ]
    ],
@@ -166,16 +165,15 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Terus, Bu Bos bilang apa?",
-   "rd": "뜨루스, 부 보스 빌랑 아빠?",
-   "ko": "그래서 사장님이 뭐래요?",
+   "id": "Terus, mamanya bilang apa?",
+   "rd": "뜨루스, 마마냐 빌랑 아빠?",
+   "ko": "그래서 어머니가 뭐래요?",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_work_a2_3.jpg",
    "lemmas": [
     [
-     "Bos",
-     "bos",
+     "mamanya",
+     "mama",
      ""
     ],
     [
@@ -194,14 +192,18 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Dia bilang, besok ke ruangannya. Saya mati.",
-   "rd": "디아 빌랑, 베속 끄 루앙안냐. 사야 마띠.",
-   "ko": "내일 그 방으로 오래요. 나 죽었어.",
-   "note": "dia = 그·그녀",
+   "id": "Mama bilang, besok bawa pacarnya ke rumah. Mati saya.",
+   "rd": "마마 빌랑, 베속 바와 빠짜르냐 끄 루마흐. 마띠 사야.",
+   "ko": "내일 여자친구 집에 데려오래요. 나 죽었어.",
+   "note": "pacar = 애인, mati saya = 나 죽었다(큰일 났을 때)",
    "tags": [],
-   "art": "assets/images/scenes/r1_work_a2_4.jpg",
    "lemmas": [
     [
+     "Mama",
+     "mama",
+     ""
+    ],
+    [
      "bilang",
      "bilang",
      ""
@@ -212,17 +214,27 @@
      ""
     ],
     [
-     "ruangannya",
-     "ruang",
+     "bawa",
+     "bawa",
      ""
     ],
     [
-     "mati",
+     "pacarnya",
+     "pacar",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "Mati",
      "mati",
      ""
     ]
    ],
-   "emotion": "sad"
+   "emotion": "panicked"
   }
  ],
  "written_by": "x"

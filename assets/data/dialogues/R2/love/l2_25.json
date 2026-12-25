@@ -11,7 +11,7 @@
   "B": "Ayu"
  },
  "register": "casual",
- "kick": "웃을 때까지 따라가겠다는 말은 \"느끼해\"로 튕기고, 아이스크림 두 그릇에는 흔들리는 Ayu.",
+ "kick": "안 따라갈 테니 불러 달라는 말은 \"착한 척\"이라며 튕기고, 아이스크림 두 그릇에는 흔들리는 Ayu.",
  "expressions": [
   "Kamu sendiri yang bilang",
   "Itu bercanda",
@@ -315,15 +315,20 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Aku bakal kejar terus, sampai kamu senyum.",
-   "rd": "아꾸 바깔 끄자르 뜨루스, 삼빠이 까무 스늄.",
-   "ko": "계속 따라갈 거야, 네가 웃을 때까지.",
+   "id": "Oke, aku nggak kejar. Panggil aja kalau udah mau ngobrol.",
+   "rd": "오께, 아꾸 응각 끄자르. 빵길 아자 깔라우 우다흐 마우 은곱롤.",
+   "ko": "알았어, 안 따라갈게. 얘기하고 싶어지면 불러 줘.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
-     "bakal",
-     "bakal",
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
      ""
     ],
     [
@@ -332,8 +337,23 @@
      ""
     ],
     [
-     "senyum",
-     "senyum",
+     "Panggil",
+     "panggil",
+     ""
+    ],
+    [
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "ngobrol",
+     "ngobrol",
      ""
     ]
    ]
@@ -341,15 +361,20 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Gombal. Usahamu gagal, aku masih kesal.",
-   "rd": "곰발. 우사하무 가갈, 아꾸 마시흐 끄살.",
-   "ko": "느끼해. 작전 실패야, 나 아직 화 안 풀렸어.",
+   "id": "Sok manis. Usahamu gagal, aku masih kesal.",
+   "rd": "속 마니스. 우사하무 가갈, 아꾸 마시흐 끄살.",
+   "ko": "착한 척은. 작전 실패야, 나 아직 화 안 풀렸어.",
    "tags": [],
    "emotion": "tsukkomi",
    "lemmas": [
     [
-     "Gombal",
-     "gombal",
+     "Sok",
+     "sok",
+     ""
+    ],
+    [
+     "manis",
+     "manis",
      ""
     ],
     [
@@ -442,5 +467,44 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "사소한 말에 토라진 Raka 를 달래는 대화",
+  "turns": {
+   "1": {
+    "id": "Raka, tunggu! Jangan jalan cepat-cepat dong.",
+    "rd": "라까, 뚱구! 장안 잘란 쯔빳-쯔빳 동.",
+    "ko": "Raka, 기다려! 그렇게 빨리 걷지 마.",
+    "lemmas": [
+     [
+      "tunggu",
+      "tunggu",
+      ""
+     ],
+     [
+      "Jangan",
+      "jangan",
+      ""
+     ],
+     [
+      "jalan",
+      "jalan",
+      ""
+     ],
+     [
+      "cepat-cepat",
+      "cepat",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

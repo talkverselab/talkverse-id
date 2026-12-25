@@ -11,7 +11,7 @@
   "B": "Dimas"
  },
  "register": "casual",
- "kick": "답이 척척 맞아 얼싸안았는데 디마스는 배점 삼십 퍼센트짜리 뒷장을 통째로 못 봤다",
+ "kick": "답이 척척 맞아 하이파이브까지 했는데 디마스는 배점 삼십 퍼센트짜리 뒷장을 통째로 못 봤다",
  "expressions": [
   "kompak banget",
   "jangan senang dulu",
@@ -228,15 +228,15 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Sini, aku peluk dulu, teman seperjuanganku!",
-   "rd": "시니, 아꾸 쁠룩 둘루, 뜨만 스쁘르주앙안꾸!",
-   "ko": "이리 와, 한번 안아 보자, 내 전우여!",
+   "id": "Sini, tos dulu, teman seperjuanganku!",
+   "rd": "시니, 또스 둘루, 뜨만 스쁘르주앙안꾸!",
+   "ko": "이리 와, 하이파이브부터 하자, 내 전우여!",
    "tags": [],
    "emotion": "excited",
    "lemmas": [
     [
-     "peluk",
-     "peluk",
+     "tos",
+     "tos",
      ""
     ],
     [
@@ -465,20 +465,25 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Pelukannya aku kembalikan, ya, buat menghibur.",
-   "rd": "쁠루깐냐 아꾸 끔발리깐, 야, 부앗 믕히부르.",
-   "ko": "아까 그 포옹 돌려줄게, 위로하는 셈 치고.",
+   "id": "Ya udah, aku traktir gorengan, ya, buat menghibur.",
+   "rd": "야 우다흐, 아꾸 뜨락띠르 고렝안, 야, 부앗 믕히부르.",
+   "ko": "그럼 내가 튀김 살게, 위로하는 셈 치고.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
-     "Pelukannya",
-     "peluk",
+     "udah",
+     "udah",
      ""
     ],
     [
-     "kembalikan",
-     "kembali",
+     "traktir",
+     "traktir",
+     ""
+    ],
+    [
+     "gorengan",
+     "goreng",
      ""
     ],
     [
@@ -491,25 +496,40 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Peluk yang lama, aku butuh.",
-   "rd": "쁠룩 양 라마, 아꾸 부뚜흐.",
-   "ko": "오래 안아 줘, 나 지금 필요해.",
+   "id": "Es tehnya dua, ya, satu buat halaman belakang.",
+   "rd": "에스 떼흐냐 두아, 야, 사뚜 부앗 할라만 블라깡.",
+   "ko": "아이스티는 두 잔이야, 한 잔은 뒷장 몫으로.",
    "tags": [],
    "emotion": "sad",
    "lemmas": [
     [
-     "Peluk",
-     "peluk",
+     "Es",
+     "es",
      ""
     ],
     [
-     "lama",
-     "lama",
+     "tehnya",
+     "teh",
      ""
     ],
     [
-     "butuh",
-     "butuh",
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "halaman",
+     "halaman",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
      ""
     ]
    ]

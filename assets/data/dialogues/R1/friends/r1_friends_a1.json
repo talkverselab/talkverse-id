@@ -138,10 +138,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Nggak tau! Anjing sama seratus orang!",
-   "rd": "응각 따우! 안징 사마 스라뚜스 오랑!",
-   "ko": "몰라! 강아지에 백 명까지!",
-   "note": "anjing = 개",
+   "id": "Nggak tau! Nenek-nenek sama anak-anak juga ikutan!",
+   "rd": "응각 따우! 네넥-네넥 사마 아낙-아낙 주가 이꾸딴!",
+   "ko": "몰라! 할머니들이랑 애들까지 꼈어!",
+   "note": "nenek-nenek = 할머니들, ikutan = 끼다·따라 하다",
    "tags": [],
    "art": "assets/images/scenes/r1_friends_a1_3.jpg",
    "lemmas": [
@@ -156,13 +156,13 @@
      ""
     ],
     [
-     "seratus",
-     "ratus",
+     "anak-anak",
+     "anak",
      ""
     ],
     [
-     "orang",
-     "orang",
+     "ikutan",
+     "ikut",
      ""
     ]
    ],

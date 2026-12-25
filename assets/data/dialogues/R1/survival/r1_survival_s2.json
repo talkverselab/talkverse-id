@@ -10,6 +10,9 @@
   "A": "{name}",
   "B": "Eka"
  },
+ "genders": {
+  "B": "female"
+ },
  "register": "polite",
  "twist": 5,
  "twist_type": "chaos",

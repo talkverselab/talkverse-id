@@ -452,5 +452,44 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 가 주말에 같이 커피 마시자고 하는 채팅",
+  "turns": {
+   "2": {
+    "id": "Nggak ganggu kok. Ada apa, Ayu?",
+    "rd": "응각 강구 꼭. 아다 아빠, 아유?",
+    "ko": "방해 아니야. 무슨 일이야, Ayu?",
+    "lemmas": [
+     [
+      "Nggak",
+      "nggak",
+      ""
+     ],
+     [
+      "ganggu",
+      "ganggu",
+      ""
+     ],
+     [
+      "Ada",
+      "ada",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

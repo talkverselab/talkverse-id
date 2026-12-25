@@ -427,5 +427,44 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 의 SNS 에 뜬 낯선 사람 사진 때문에 묻는 채팅",
+  "turns": {
+   "1": {
+    "id": "Nadia, foto yang kamu pasang tadi itu siapa?",
+    "rd": "나디아, 포또 양 까무 빠상 따디 이뚜 시아빠?",
+    "ko": "Nadia, 아까 올린 사진 속 그 사람 누구야?",
+    "lemmas": [
+     [
+      "foto",
+      "foto",
+      ""
+     ],
+     [
+      "pasang",
+      "pasang",
+      ""
+     ],
+     [
+      "tadi",
+      "tadi",
+      ""
+     ],
+     [
+      "siapa",
+      "siapa",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

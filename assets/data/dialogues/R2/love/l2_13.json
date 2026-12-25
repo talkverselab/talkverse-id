@@ -372,5 +372,44 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Raka 가 자기 친구들에게 나를 소개하는 자리의 대화",
+  "turns": {
+   "12": {
+    "id": "Kecewa? Raka, maksudnya apa, jelasin dong!",
+    "rd": "끄쩨와? 라까, 막숫냐 아빠, 즐라신 동!",
+    "ko": "서운해? Raka, 그게 무슨 뜻이야, 말해 봐!",
+    "lemmas": [
+     [
+      "Kecewa",
+      "kecewa",
+      ""
+     ],
+     [
+      "maksudnya",
+      "maksud",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ],
+     [
+      "jelasin",
+      "jelasin",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

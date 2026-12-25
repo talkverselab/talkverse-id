@@ -408,8 +408,8 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Cepat banget! Jangan-jangan besok kamu ngajak kawin.",
-   "rd": "쯔빳 방읏! 장안-장안 베속 까무 은가작 까윈.",
+   "id": "Cepat banget! Jangan-jangan besok kamu ngajak nikah.",
+   "rd": "쯔빳 방읏! 장안-장안 베속 까무 은가작 니까흐.",
    "ko": "진도 엄청 빠르네! 내일은 결혼하자고 하겠다.",
    "tags": [],
    "emotion": "tsukkomi",
@@ -435,12 +435,23 @@
      ""
     ],
     [
-     "kawin",
-     "kawin",
+     "nikah",
+     "nikah",
      ""
     ]
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 가 우리 무슨 사이냐고 묻는 채팅",
+  "turns": {}
+ }
 }

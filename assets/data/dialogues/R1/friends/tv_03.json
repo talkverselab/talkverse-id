@@ -29,10 +29,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka, ayo olahraga! Hari Senin, gimana?",
-   "rd": "라까, 아요 올라흐라가! 하리 스닌, 기마나?",
+   "id": "Raka, ayo olahraga! Gimana kalau hari Senin?",
+   "rd": "라까, 아요 올라흐라가! 기마나 깔라우 하리 스닌?",
    "ko": "라카, 운동하자! 월요일 어때?",
-   "note": "hari Senin = 월요일, gimana = 어때(구어)",
+   "note": "gimana kalau … = …은/는 어때?(구어), hari Senin = 월요일",
    "emotion": "cheerful",
    "tags": [],
    "lemmas": [
@@ -42,13 +42,13 @@
      ""
     ],
     [
-     "Hari",
-     "hari",
+     "Gimana",
+     "gimana",
      ""
     ],
     [
-     "gimana",
-     "gimana",
+     "hari",
+     "hari",
      ""
     ]
    ]

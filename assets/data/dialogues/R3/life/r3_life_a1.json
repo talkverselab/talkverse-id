@@ -231,10 +231,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Nak, bisa masak nggak?",
-   "rd": "낙, 비사 마삭 응각?",
-   "ko": "요리할 줄 알아요?",
-   "note": "masak = 요리하다",
+   "id": "Nak, bisa benerin wifi nggak?",
+   "rd": "낙, 비사 브느린 와이파이 응각?",
+   "ko": "와이파이 고칠 줄 알아요?",
+   "note": "benerin = 고치다(구어)",
    "emotion": "curious",
    "tags": [],
    "lemmas": [
@@ -249,8 +249,13 @@
      ""
     ],
     [
-     "masak",
-     "masak",
+     "benerin",
+     "benerin",
+     ""
+    ],
+    [
+     "wifi",
+     "wifi",
      ""
     ],
     [
@@ -263,16 +268,16 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Masak? Kenapa tiba-tiba, Pak?",
-   "rd": "마삭? 끄나빠 띠바-띠바, 빡?",
-   "ko": "요리요? 갑자기 왜요?",
+   "id": "Wifi? Kenapa tiba-tiba, Pak?",
+   "rd": "와이파이? 끄나빠 띠바-띠바, 빡?",
+   "ko": "와이파이요? 갑자기 왜요?",
    "note": "tiba-tiba = 갑자기",
    "emotion": "confused",
    "tags": [],
    "lemmas": [
     [
-     "Masak",
-     "masak",
+     "Wifi",
+     "wifi",
      ""
     ],
     [
@@ -290,36 +295,36 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Istri saya pulang kampung tiga bulan.",
-   "rd": "이스뜨리 사야 뿔랑 깜뿡 띠가 불란.",
-   "ko": "아내가 석 달 동안 고향에 가요.",
-   "note": "pulang kampung = 고향에 가다",
+   "id": "Sudah seminggu mati, saya nggak ngerti.",
+   "rd": "수다흐 스밍구 마띠, 사야 응각 은그르띠.",
+   "ko": "일주일째 먹통인데, 저는 봐도 모르겠어요.",
+   "note": "mati = (기계·전기가) 나가다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
     [
-     "Istri",
-     "istri",
+     "Sudah",
+     "sudah",
      ""
     ],
     [
-     "pulang",
-     "pulang",
+     "seminggu",
+     "minggu",
      ""
     ],
     [
-     "kampung",
-     "kampung",
+     "mati",
+     "mati",
      ""
     ],
     [
-     "tiga",
-     "tiga",
+     "nggak",
+     "nggak",
      ""
     ],
     [
-     "bulan",
-     "bulan",
+     "ngerti",
+     "ngerti",
      ""
     ]
    ]
@@ -327,26 +332,31 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Pak butuh makan malam ya?",
-   "rd": "빡 부뚜흐 마깐 말람 야?",
-   "ko": "저녁밥이 필요하신 거예요?",
-   "note": "makan malam = 저녁밥",
+   "id": "Pantas Bapak nggak balas pesan saya ya?",
+   "rd": "빤따스 바빡 응각 발라스 쁘산 사야 야?",
+   "ko": "그래서 제 메시지에 답이 없으셨군요?",
+   "note": "pantas = 어쩐지, balas pesan = 답장하다",
    "emotion": "amused",
    "tags": [],
    "lemmas": [
     [
-     "butuh",
-     "butuh",
+     "Pantas",
+     "pantas",
      ""
     ],
     [
-     "makan",
-     "makan",
+     "nggak",
+     "nggak",
      ""
     ],
     [
-     "malam",
-     "malam",
+     "balas",
+     "balas",
+     ""
+    ],
+    [
+     "pesan",
+     "pesan",
      ""
     ]
    ]
@@ -354,26 +364,26 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Tiga kali seminggu, sewa nggak naik.",
-   "rd": "띠가 깔리 스밍구, 스와 응각 나익.",
-   "ko": "일주일에 세 번 해 주면 월세 안 올릴게요.",
-   "note": "tiga kali seminggu = 주 3회",
+   "id": "Kalau bisa nyala lagi, sewa nggak naik.",
+   "rd": "깔라우 비사 냘라 라기, 세와 응각 나익.",
+   "ko": "다시 되게 해 주면 월세 안 올릴게요.",
+   "note": "nyala = 켜지다",
    "emotion": "warm",
    "tags": [],
    "lemmas": [
     [
-     "Tiga",
-     "tiga",
+     "bisa",
+     "bisa",
      ""
     ],
     [
-     "kali",
-     "kali",
+     "nyala",
+     "nyala",
      ""
     ],
     [
-     "seminggu",
-     "minggu",
+     "lagi",
+     "lagi",
      ""
     ],
     [
@@ -396,21 +406,31 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Menu saya yang tentukan ya, Pak.",
-   "rd": "므누 사야 양 뜬뚜깐 야, 빡.",
-   "ko": "메뉴는 제가 정할게요.",
-   "note": "tentukan = 정하다",
+   "id": "Gampang, Pak. Kata sandinya apa?",
+   "rd": "감빵, 빡. 까따 산디냐 아빠?",
+   "ko": "그 정도야 쉽죠. 비밀번호가 뭐예요?",
+   "note": "kata sandi = 비밀번호, gampang = 쉽다",
    "emotion": "proud",
    "tags": [],
    "lemmas": [
     [
-     "Menu",
-     "menu",
+     "Gampang",
+     "gampang",
      ""
     ],
     [
-     "tentukan",
-     "tentu",
+     "Kata",
+     "kata",
+     ""
+    ],
+    [
+     "sandinya",
+     "sandi",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
      ""
     ]
    ]
@@ -418,41 +438,26 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Asal bukan mi instan setiap hari.",
-   "rd": "아살 부깐 미 인스딴 스띠압 하리.",
-   "ko": "매일 라면만 아니면 돼요.",
-   "note": "mi instan = 라면",
+   "id": "Nah, itu dia, saya lupa kata sandinya.",
+   "rd": "나흐, 이뚜 디아, 사야 루빠 까따 산디냐.",
+   "ko": "바로 그거예요, 비밀번호를 까먹었어요.",
+   "note": "itu dia = 바로 그거다",
    "emotion": "laughing",
    "tags": [],
    "lemmas": [
     [
-     "Asal",
-     "asal",
+     "lupa",
+     "lupa",
      ""
     ],
     [
-     "bukan",
-     "bukan",
+     "kata",
+     "kata",
      ""
     ],
     [
-     "mi",
-     "mi",
-     ""
-    ],
-    [
-     "instan",
-     "instan",
-     ""
-    ],
-    [
-     "setiap",
-     "tiap",
-     ""
-    ],
-    [
-     "hari",
-     "hari",
+     "sandinya",
+     "sandi",
      ""
     ]
    ]

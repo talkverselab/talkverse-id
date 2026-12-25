@@ -166,5 +166,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "대학 앞 노점. Raka가 먼저 음료를 고르고 묻는다",
+  "turns": {}
+ }
 }

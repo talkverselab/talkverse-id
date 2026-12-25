@@ -397,5 +397,29 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Raka 가 명절에 모인 대가족을 한 명씩 소개하는 대화",
+  "turns": {
+   "10": {
+    "id": "Halo, Dik. Aku {name}, sahabatnya Kak Raka.",
+    "rd": "할로, 딕. 아꾸 {name}, 사하밧냐 깍 라까.",
+    "ko": "안녕, 얘. 난 {name}, Raka 오빠랑 친한 친구야.",
+    "lemmas": [
+     [
+      "sahabatnya",
+      "sahabat",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

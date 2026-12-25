@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "매일 밤 노래",
  "emoji": "💌",
- "scene": "동네 카페. 옆자리 Raka가 자꾸 쳐다보다 말을 건다",
+ "scene": "동네 카페. 오가며 인사한 적 있는 이웃 Raka가 웃으며 말을 건다",
  "speakers": {
   "A": "{name}",
   "B": "Raka"
@@ -127,9 +127,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Raka, tetangga sebelah",
-   "rd": "라까, 뜨땅가 스블라흐",
-   "ko": "라카, 바로 옆집이야",
+   "id": "Raka, tetangga kamu. Ingat?",
+   "rd": "라까, 뜨땅가 까무. 잉앗?",
+   "ko": "라카, 네 이웃이야. 기억나?",
    "note": "tetangga = 이웃",
    "emotion": "teasing",
    "tags": [],
@@ -140,8 +140,8 @@
      ""
     ],
     [
-     "sebelah",
-     "belah",
+     "Ingat",
+     "ingat",
      ""
     ]
    ]
@@ -176,5 +176,57 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "동네 카페. 오가며 인사한 적 있는 이웃 Ayu가 웃으며 말을 건다",
+  "turns": {
+   "3": {
+    "id": "Nama kamu keren banget",
+    "rd": "나마 까무 께렌 방읏",
+    "ko": "이름 완전 멋지다",
+    "note": "keren = 멋지다",
+    "lemmas": [
+     [
+      "Nama",
+      "nama",
+      ""
+     ],
+     [
+      "keren",
+      "keren",
+      ""
+     ],
+     [
+      "banget",
+      "banget",
+      ""
+     ]
+    ]
+   },
+   "5": {
+    "id": "Ayu, tetangga kamu. Ingat?",
+    "rd": "아유, 뜨땅가 까무. 잉앗?",
+    "ko": "아유, 네 이웃이야. 기억나?",
+    "lemmas": [
+     [
+      "tetangga",
+      "tetangga",
+      ""
+     ],
+     [
+      "Ingat",
+      "ingat",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

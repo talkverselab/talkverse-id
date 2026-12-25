@@ -307,5 +307,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "퇴근길 갑자기 쏟아지는 비. Ayu 가 작은 우산을 펴 든다",
+  "turns": {}
+ }
 }

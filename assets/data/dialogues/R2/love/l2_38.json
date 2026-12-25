@@ -487,5 +487,86 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 가 금요일 종교 모임 뒤 삶과 믿음 얘기를 꺼내는 긴 통화",
+  "turns": {
+   "1": {
+    "id": "Halo, aku baru pulang pengajian Jumat. Kamu lagi apa?",
+    "rd": "할로, 아꾸 바루 뿔랑 쁭아지안 주맛. 까무 라기 아빠?",
+    "ko": "여보세요, 나 금요 종교 모임 마치고 막 왔어. 넌 뭐 해?",
+    "lemmas": [
+     [
+      "baru",
+      "baru",
+      ""
+     ],
+     [
+      "pulang",
+      "pulang",
+      ""
+     ],
+     [
+      "pengajian",
+      "aji",
+      ""
+     ],
+     [
+      "lagi",
+      "lagi",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   },
+   "2": {
+    "id": "Baru selesai kelas. Tadi ceramahnya tentang apa?",
+    "rd": "바루 슬르사이 끌라스. 따디 쯔라마흐냐 뜬땅 아빠?",
+    "ko": "수업이 막 끝났어. 오늘 설교는 무슨 내용이었어?",
+    "lemmas": [
+     [
+      "Baru",
+      "baru",
+      ""
+     ],
+     [
+      "selesai",
+      "selesai",
+      ""
+     ],
+     [
+      "kelas",
+      "kelas",
+      ""
+     ],
+     [
+      "Tadi",
+      "tadi",
+      ""
+     ],
+     [
+      "ceramahnya",
+      "ceramah",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

@@ -462,5 +462,49 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Raka 와 영화를 보고 나와서 나누는 대화",
+  "turns": {
+   "6": {
+    "id": "Kamu nangisnya manis, aku jadi nggak fokus.",
+    "rd": "까무 낭이스냐 마니스, 아꾸 자디 응각 포꾸스.",
+    "ko": "네가 우는 게 귀여워서 집중이 안 됐어.",
+    "lemmas": [
+     [
+      "nangisnya",
+      "nangisnya",
+      ""
+     ],
+     [
+      "manis",
+      "manis",
+      ""
+     ],
+     [
+      "jadi",
+      "jadi",
+      ""
+     ],
+     [
+      "nggak",
+      "nggak",
+      ""
+     ],
+     [
+      "fokus",
+      "fokus",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

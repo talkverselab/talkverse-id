@@ -472,5 +472,49 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "약속을 잊은 것 때문에 Dimas 에게 사과하는 통화",
+  "turns": {
+   "1": {
+    "id": "Dimas, maaf banget. Aku beneran lupa tadi.",
+    "rd": "디마스, 마아프 방읏. 아꾸 브느란 루빠 따디.",
+    "ko": "Dimas, 정말 미안해. 나 진짜 깜빡했어.",
+    "lemmas": [
+     [
+      "maaf",
+      "maaf",
+      ""
+     ],
+     [
+      "banget",
+      "banget",
+      ""
+     ],
+     [
+      "beneran",
+      "beneran",
+      ""
+     ],
+     [
+      "lupa",
+      "lupa",
+      ""
+     ],
+     [
+      "tadi",
+      "tadi",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

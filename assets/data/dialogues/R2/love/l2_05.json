@@ -452,5 +452,81 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Raka 가 보낸 셀카에 뭐라고 답할지 망설이다 보낸 채팅",
+  "turns": {
+   "8": {
+    "id": "Terus aku ngetik ganteng, tapi takut kamu kaget.",
+    "rd": "뜨루스 아꾸 은그띡 간뜽, 따삐 따꿋 까무 까긋.",
+    "ko": "그다음엔 잘생겼다고 썼는데, 네가 놀랄까 봐.",
+    "lemmas": [
+     [
+      "ngetik",
+      "ngetik",
+      ""
+     ],
+     [
+      "ganteng",
+      "ganteng",
+      ""
+     ],
+     [
+      "takut",
+      "takut",
+      ""
+     ],
+     [
+      "kaget",
+      "kaget",
+      ""
+     ]
+    ]
+   },
+   "10": {
+    "id": "Celaka... Oke. Kamu ganteng banget, kayak bintang.",
+    "rd": "쯜라까... 오께. 까무 간뜽 방읏, 까약 빈땅.",
+    "ko": "큰일 났네... 알았어. 너 진짜 잘생겼어, 별 같아.",
+    "lemmas": [
+     [
+      "Celaka",
+      "celaka",
+      ""
+     ],
+     [
+      "Oke",
+      "oke",
+      ""
+     ],
+     [
+      "ganteng",
+      "ganteng",
+      ""
+     ],
+     [
+      "banget",
+      "banget",
+      ""
+     ],
+     [
+      "kayak",
+      "kayak",
+      ""
+     ],
+     [
+      "bintang",
+      "bintang",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

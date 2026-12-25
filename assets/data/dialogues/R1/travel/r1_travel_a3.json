@@ -22,7 +22,7 @@
  "expressions": [
   "terlambat",
   "Pegangan",
-  "mampir dulu",
+  "jalan pintas",
   "masih ada"
  ],
  "region": "R1",
@@ -86,7 +86,6 @@
    "ko": "아저씨, 왜 골목으로 들어가요?",
    "note": "kenapa = 왜",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_2.jpg",
    "lemmas": [
     [
      "masuk",
@@ -109,7 +108,6 @@
    "ko": "지름길이야. 아저씨는 다 알아!",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_2.jpg",
    "lemmas": [
     [
      "Jalan",
@@ -137,16 +135,20 @@
   {
    "num": 5,
    "speaker": "A",
-   "id": "Pak, ini rumah Bapak ya?",
-   "rd": "빡, 이니 루마흐 바빡 야?",
-   "ko": "아저씨, 여기 아저씨 집이에요?",
+   "id": "Pak, ini pasar! Ramai banget!",
+   "rd": "빡, 이니 빠사르! 라마이 방읏!",
+   "ko": "아저씨, 여기 시장이잖아요! 사람이 너무 많아요!",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_3.jpg",
    "lemmas": [
     [
-     "rumah",
-     "rumah",
+     "pasar",
+     "pasar",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
      ""
     ]
    ],
@@ -155,40 +157,29 @@
   {
    "num": 6,
    "speaker": "B",
-   "id": "Iya! Rumah saya! Mampir, istri masak seember!",
-   "rd": "이야! 루마흐 사야! 맘삐르, 이스뜨리 마삭 스엠브르!",
-   "ko": "응! 우리 집이야! 들렀다 가, 아내가 한 솥 했어!",
-   "note": "mampir = 들르다",
+   "id": "Aduh, saya lupa! Hari ini hari pasar!",
+   "rd": "아두흐, 사야 루빠! 하리 이니 하리 빠사르!",
+   "ko": "아이고, 깜빡했다! 오늘 장날이네!",
+   "note": "hari pasar = 장날",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_3.jpg",
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "lupa",
+     "lupa",
      ""
     ],
     [
-     "Rumah",
-     "rumah",
+     "Hari",
+     "hari",
      ""
     ],
     [
-     "istri",
-     "istri",
-     ""
-    ],
-    [
-     "masak",
-     "masak",
-     ""
-    ],
-    [
-     "seember",
-     "ember",
+     "pasar",
+     "pasar",
      ""
     ]
    ],
-   "emotion": "excited"
+   "emotion": "panicked"
   },
   {
    "num": 7,
@@ -198,7 +189,6 @@
    "ko": "아저씨! 제 기차는요?",
    "note": "bagaimana = 어떻게",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_4.jpg",
    "lemmas": [
     [
      "Kereta",
@@ -216,26 +206,15 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Makan dulu deh, kereta masih ada!",
-   "rd": "마깐 둘루 데흐, 끄르따 마시흐 아다!",
-   "ko": "밥부터 먹어, 기차는 아직 있어!",
-   "note": "masih = 아직",
+   "id": "Tenang, masih ada! Itu stasiunnya, di belakang ayam!",
+   "rd": "뜨낭, 마시흐 아다! 이뚜 스따시운냐, 디 블라깡 아얌!",
+   "ko": "걱정 마, 아직 있어! 저기 역이야, 닭들 뒤에!",
+   "note": "di belakang = 뒤에, ayam = 닭",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a3_4.jpg",
    "lemmas": [
     [
-     "Makan",
-     "makan",
-     ""
-    ],
-    [
-     "dulu",
-     "dulu",
-     ""
-    ],
-    [
-     "kereta",
-     "kereta",
+     "Tenang",
+     "tenang",
      ""
     ],
     [
@@ -246,6 +225,21 @@
     [
      "ada",
      "ada",
+     ""
+    ],
+    [
+     "stasiunnya",
+     "stasiun",
+     ""
+    ],
+    [
+     "belakang",
+     "belakang",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
      ""
     ]
    ],

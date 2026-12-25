@@ -10,6 +10,9 @@
   "A": "{name}",
   "B": "Tri"
  },
+ "genders": {
+  "B": "male"
+ },
  "register": "casual",
  "kick": "싼 걸 권하던 점원이 이번엔 다음 주 할인을 기다리라며 손님을 돌려보낸다, 단 보너스는 챙기고",
  "expressions": [

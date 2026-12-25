@@ -110,9 +110,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Sepuluh. Eh, rumah ibu! Masuk dong!",
-   "rd": "스뿔루흐. 에, 루마흐 이부! 마숙 동!",
-   "ko": "10분. 어, 엄마 집이야! 들어가자!",
+   "id": "Sepuluh. Eh, itu ibu saya! Bu!",
+   "rd": "스뿔루흐. 에, 이뚜 이부 사야! 부!",
+   "ko": "10분. 어, 저기 우리 엄마다! 엄마!",
    "note": "eh = 어(갑자기 생각났을 때)",
    "tags": [],
    "art": "assets/images/scenes/r1_travel_a1_2.jpg",
@@ -120,16 +120,6 @@
     [
      "Sepuluh",
      "puluh",
-     ""
-    ],
-    [
-     "rumah",
-     "rumah",
-     ""
-    ],
-    [
-     "Masuk",
-     "masuk",
      ""
     ]
    ],
@@ -194,7 +184,6 @@
    "ko": "저 그냥 역에 가고 싶은데요…",
    "note": "cuma = 그냥·~만",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [
     [
      "mau",
@@ -212,30 +201,39 @@
   {
    "num": 8,
    "speaker": "B",
-   "id": "Udah! Sekarang kamu keluarga.",
-   "rd": "우다흐! 스까랑 까무 끌루아르가.",
-   "ko": "됐어! 이제 너 가족이야.",
+   "id": "Tenang, langsung ke stasiun! Pisangnya bagi dua, ya.",
+   "rd": "뜨낭, 랑숭 끄 스따시운! 삐상냐 바기 두아, 야.",
+   "ko": "걱정 마, 바로 역으로 갈게! 바나나는 반씩 나눠 먹자.",
    "note": "tenang = 진정해·걱정 마",
    "tags": [],
-   "art": "assets/images/scenes/r1_travel_a1_4.jpg",
    "lemmas": [
     [
-     "Udah",
-     "udah",
+     "Tenang",
+     "tenang",
      ""
     ],
     [
-     "Sekarang",
-     "sekarang",
+     "langsung",
+     "langsung",
      ""
     ],
     [
-     "keluarga",
-     "keluarga",
+     "stasiun",
+     "stasiun",
+     ""
+    ],
+    [
+     "bagi",
+     "bagi",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
      ""
     ]
    ],
-   "emotion": "warm"
+   "emotion": "cheerful"
   }
  ],
  "written_by": "x"

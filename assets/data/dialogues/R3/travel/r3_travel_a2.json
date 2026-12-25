@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "현지인 맛집",
  "emoji": "🍛",
- "scene": "족자카르타 골목. 오젝 기사 Pak Darto가 진짜 맛집을 알려 주겠다며 길을 돈다",
+ "scene": "족자카르타 골목. 오젝 기사 Pak Darto가 진짜 맛집이라며 아내의 가게로 안내한다",
  "speakers": {
   "A": "{name}",
   "B": "Pak Darto"
@@ -145,28 +145,33 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Tempatnya di dalam gang, Nak.",
-   "rd": "뜸빳냐 디 달람 강, 낙.",
-   "ko": "장소가 골목 안쪽이에요.",
+   "id": "Siap! Itu warung istri saya, di dalam gang.",
+   "rd": "시압! 이뚜 와룽 이스뜨리 사야, 디 달람 강.",
+   "ko": "좋아요! 제 아내 가게인데, 골목 안쪽이에요.",
    "note": "gang = 골목",
-   "emotion": "neutral",
+   "emotion": "proud",
    "tags": [
     "twist"
    ],
    "lemmas": [
     [
-     "Tempatnya",
-     "tempat",
+     "Siap",
+     "siap",
+     ""
+    ],
+    [
+     "warung",
+     "warung",
+     ""
+    ],
+    [
+     "istri",
+     "istri",
      ""
     ],
     [
      "gang",
      "gang",
-     ""
-    ],
-    [
-     "Nak",
-     "nak",
      ""
     ]
    ]
@@ -198,11 +203,11 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Sedikit lagi, kita lewat masjid ini lagi.",
-   "rd": "스디낏 라기, 끼따 르왓 마스짓 이니 라기.",
-   "ko": "조금 더요, 이 모스크 또 지나가요.",
+   "id": "Sedikit lagi, habis masjid ini belok kiri.",
+   "rd": "스디낏 라기, 하비스 마스짓 이니 벨록 끼리.",
+   "ko": "조금만 더요, 이 모스크 지나서 왼쪽이에요.",
    "note": "sedikit lagi = 조금 더",
-   "emotion": "embarrassed",
+   "emotion": "neutral",
    "tags": [],
    "lemmas": [
     [
@@ -216,13 +221,23 @@
      ""
     ],
     [
-     "lewat",
-     "lewat",
+     "habis",
+     "habis",
      ""
     ],
     [
      "masjid",
      "masjid",
+     ""
+    ],
+    [
+     "belok",
+     "belok",
+     ""
+    ],
+    [
+     "kiri",
+     "kiri",
      ""
     ]
    ]
@@ -230,11 +245,11 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Tarifnya sudah lumayan tinggi.",
-   "rd": "따리프냐 수다흐 루마얀 띵기.",
-   "ko": "요금이 벌써 꽤 나왔어요.",
+   "id": "Tarifnya tetap yang tadi, kan?",
+   "rd": "따리프냐 뜨땁 양 따디, 깐?",
+   "ko": "요금은 아까 정한 그대로죠?",
    "note": "tarif = 요금",
-   "emotion": "annoyed",
+   "emotion": "curious",
    "tags": [],
    "lemmas": [
     [
@@ -243,18 +258,13 @@
      ""
     ],
     [
-     "sudah",
-     "sudah",
+     "tetap",
+     "tetap",
      ""
     ],
     [
-     "lumayan",
-     "lumayan",
-     ""
-    ],
-    [
-     "tinggi",
-     "tinggi",
+     "tadi",
+     "tadi",
      ""
     ]
    ]
@@ -262,28 +272,28 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Ini warung langganan saya dari dulu.",
-   "rd": "이니 와룽 랑가난 사야 다리 둘루.",
-   "ko": "여기 제가 옛날부터 다니는 단골 와룽이에요.",
-   "note": "Langganan = 단골",
+   "id": "Tetap, Nak. Nah, ini warungnya.",
+   "rd": "뜨땁, 낙. 나흐, 이니 와룽냐.",
+   "ko": "그대로예요. 자, 여기가 그 와룽이에요.",
+   "note": "tetap = 그대로",
    "emotion": "proud",
    "tags": [
     "expr:Langganan"
    ],
    "lemmas": [
     [
-     "warung",
-     "warung",
+     "Tetap",
+     "tetap",
      ""
     ],
     [
-     "langganan",
-     "langgan",
+     "Nak",
+     "nak",
      ""
     ],
     [
-     "dulu",
-     "dulu",
+     "warungnya",
+     "warung",
      ""
     ]
    ]
@@ -291,21 +301,26 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Pemiliknya kenal Bapak?",
-   "rd": "쁘밀릭냐 끄날 바빡?",
-   "ko": "주인이 기사님을 아세요?",
-   "note": "pemilik = 주인",
+   "id": "Bapak makan di sini tiap hari?",
+   "rd": "바빡 마깐 디 시니 띠압 하리?",
+   "ko": "기사님은 매일 여기서 드세요?",
+   "note": "tiap hari = 매일",
    "emotion": "curious",
    "tags": [],
    "lemmas": [
     [
-     "Pemiliknya",
-     "milik",
+     "makan",
+     "makan",
      ""
     ],
     [
-     "kenal",
-     "kenal",
+     "tiap",
+     "tiap",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
      ""
     ]
    ]
@@ -313,16 +328,26 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Iya, itu istri saya.",
-   "rd": "이야, 이뚜 이스뜨리 사야.",
-   "ko": "네, 제 아내예요.",
-   "note": "istri = 아내",
+   "id": "Iya, kalau nggak, saya dimarahi istri.",
+   "rd": "이야, 깔라우 응각, 사야 디마라히 이스뜨리.",
+   "ko": "네, 안 그러면 아내한테 혼나요.",
+   "note": "dimarahi = 혼나다, istri = 아내",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
     [
      "Iya",
      "iya",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "dimarahi",
+     "marah",
      ""
     ],
     [
@@ -335,10 +360,10 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Kalau enak, saya bayar penuh.",
-   "rd": "깔라우 에낙, 사야 바야르 쁘누흐.",
-   "ko": "맛있으면 요금 다 낼게요.",
-   "note": "bayar penuh = 다 내다",
+   "id": "Kalau enak, saya jadi langganan juga.",
+   "rd": "깔라우 에낙, 사야 자디 랑가난 주가.",
+   "ko": "맛있으면 저도 단골 할게요.",
+   "note": "langganan = 단골",
    "emotion": "amused",
    "tags": [],
    "lemmas": [
@@ -348,13 +373,13 @@
      ""
     ],
     [
-     "bayar",
-     "bayar",
+     "jadi",
+     "jadi",
      ""
     ],
     [
-     "penuh",
-     "penuh",
+     "langganan",
+     "langgan",
      ""
     ]
    ]

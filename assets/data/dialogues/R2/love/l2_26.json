@@ -11,7 +11,7 @@
   "B": "Raka"
  },
  "register": "casual",
- "kick": "얼굴 보기 싫다는 답장을 문 앞에서 읽은 Raka — 손에는 마르타박과 A 의 열쇠가 들려 있다.",
+ "kick": "얼굴 보기 싫다던 A, 마르타박과 열쇠 얘기에 들르라고 하고는 마르타박부터 들여보낸다.",
  "expressions": [
   "kamu masih marah sama aku",
   "Aku tahu aku salah",
@@ -238,35 +238,40 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Yah, berarti aku harus pindah dari depan pintumu?",
-   "rd": "야흐, 브라르띠 아꾸 하루스 삔다흐 다리 드빤 삔뚜무?",
-   "ko": "아, 그럼 나 네 문 앞에서 비켜야 해?",
+   "id": "Oke, aku ngerti. Kalau aku antar martabak, boleh mampir?",
+   "rd": "오께, 아꾸 은그르띠. 깔라우 아꾸 안따르 마르따박, 볼레흐 맘삐르?",
+   "ko": "그래, 이해해. 마르타박 갖다주러 잠깐 들르는 건 돼?",
    "tags": [],
-   "emotion": "flustered",
+   "emotion": "worried",
    "lemmas": [
     [
-     "berarti",
-     "arti",
+     "Oke",
+     "oke",
      ""
     ],
     [
-     "harus",
-     "harus",
+     "ngerti",
+     "ngerti",
      ""
     ],
     [
-     "pindah",
-     "pindah",
+     "antar",
+     "antar",
      ""
     ],
     [
-     "depan",
-     "depan",
+     "martabak",
+     "martabak",
      ""
     ],
     [
-     "pintumu",
-     "pintu",
+     "boleh",
+     "boleh",
+     ""
+    ],
+    [
+     "mampir",
+     "mampir",
      ""
     ]
    ]
@@ -274,9 +279,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Hah? Jangan bercanda! Coba aku periksa dulu.",
-   "rd": "하? 장안 브르짠다! 쪼바 아꾸 쁘릭사 둘루.",
-   "ko": "뭐? 장난치지 마! 내가 확인해 볼게.",
+   "id": "Hah? Jangan bercanda! Martabak keju yang itu?",
+   "rd": "하? 장안 브르짠다! 마르따박 께주 양 이뚜?",
+   "ko": "뭐? 장난치지 마! 그 치즈 마르타박?",
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
@@ -291,18 +296,8 @@
      ""
     ],
     [
-     "Coba",
-     "coba",
-     ""
-    ],
-    [
-     "periksa",
-     "periksa",
-     ""
-    ],
-    [
-     "dulu",
-     "dulu",
+     "keju",
+     "keju",
      ""
     ]
    ]
@@ -310,20 +305,15 @@
   {
    "num": 9,
    "speaker": "B",
-   "id": "Aku bawa martabak. Sama kunci kamu yang ketinggalan.",
-   "rd": "아꾸 바와 마르따박. 사마 꾼찌 까무 양 끄띵갈란.",
-   "ko": "마르타박 사 왔어. 네가 두고 간 열쇠도.",
+   "id": "Iya, yang itu. Sama kunci kamu yang ketinggalan.",
+   "rd": "이야, 양 이뚜. 사마 꾼찌 까무 양 끄띵갈란.",
+   "ko": "응, 그거. 네가 두고 간 열쇠도.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
     [
-     "bawa",
-     "bawa",
-     ""
-    ],
-    [
-     "martabak",
-     "martabak",
+     "Iya",
+     "iya",
      ""
     ],
     [
@@ -341,9 +331,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Kunciku? Pantas dari tadi aku cari-cari!",
-   "rd": "꾼찌꾸? 빤따스 다리 따디 아꾸 짜리-짜리!",
-   "ko": "내 열쇠? 어쩐지 아까부터 찾아도 없더라!",
+   "id": "Kunciku? Pantas aku cari-cari! Ya udah, mampir aja.",
+   "rd": "꾼찌꾸? 빤따스 아꾸 짜리-짜리! 야 우다흐, 맘삐르 아자.",
+   "ko": "내 열쇠? 어쩐지 찾아도 없더라! 알았어, 들러.",
    "tags": [],
    "emotion": "surprised",
    "lemmas": [
@@ -353,13 +343,18 @@
      ""
     ],
     [
-     "tadi",
-     "tadi",
+     "cari-cari",
+     "cari",
      ""
     ],
     [
-     "cari-cari",
-     "cari",
+     "udah",
+     "udah",
+     ""
+    ],
+    [
+     "mampir",
+     "mampir",
      ""
     ]
    ]
@@ -367,20 +362,15 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Bukain dong. Di luar ada anjing galak, nih.",
-   "rd": "부까인 동. 디 루아르 아다 안징 갈락, 니흐.",
-   "ko": "문 좀 열어 줘. 밖에 사나운 개가 있어.",
+   "id": "Aku udah sampai. Bukain dong, ada anjing galak, nih.",
+   "rd": "아꾸 우다흐 삼빠이. 부까인 동, 아다 안징 갈락, 니흐.",
+   "ko": "나 도착했어. 문 좀 열어 줘, 사나운 개가 있어.",
    "tags": [],
    "emotion": "worried",
    "lemmas": [
     [
-     "Bukain",
-     "bukain",
-     ""
-    ],
-    [
-     "luar",
-     "luar",
+     "udah",
+     "udah",
      ""
     ],
     [
@@ -432,5 +422,39 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "다툰 뒤 Ayu 가 먼저 화해하자고 보내는 채팅",
+  "turns": {
+   "2": {
+    "id": "Menurut kamu sendiri gimana, Ayu?",
+    "rd": "므누룻 까무 슨디리 기마나, 아유?",
+    "ko": "네가 보기엔 어떨 것 같아, Ayu?",
+    "lemmas": [
+     [
+      "Menurut",
+      "turut",
+      ""
+     ],
+     [
+      "sendiri",
+      "sendiri",
+      ""
+     ],
+     [
+      "gimana",
+      "gimana",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

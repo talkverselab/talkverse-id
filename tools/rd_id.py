@@ -53,8 +53,15 @@ def vowel_jamo(v, glide):
     return base
 
 
+# 한 낱말에 강한 e·약한 e 가 섞이거나 접미사가 붙은 것 — 강한 자리만 é 로 적는다(2026-12-25)
+E_PART = {w.replace('é', 'e'): w for w in (
+    'béda bélok goréngan jénderal kecéwa kéju nékat némbak saténya séwa téhnya tétéh céndol').split()}
+
+
 def mark_e(word):
     """낱말 안의 e 를 é(강한) 또는 ə(약한)로."""
+    if word in E_PART:
+        return re.sub('e', 'ə', E_PART[word])
     if word in E_STRONG:
         return word.replace('e', 'é')
     # 기본: 약한 e. 단 낱말 끝 -e 와 「ai·au 앞」은 강하게(sore·kafe 류는 예외표)

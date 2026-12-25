@@ -422,5 +422,49 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "반둥에 사는 Raka 의 친척 집에서 호칭 때문에 헷갈리는 대화",
+  "turns": {
+   "3": {
+    "id": "Teteh Maria, kakak sepupuku. Mbok itu panggilan Jawa, bukan Sunda.",
+    "rd": "떼떼흐 마리아, 까깍 스뿌뿌꾸. 음복 이뚜 빵길란 자와, 부깐 순다.",
+    "ko": "Maria 테테, 내 사촌 누나야. 음복은 자와 호칭이지 순다 말이 아니야.",
+    "lemmas": [
+     [
+      "Teteh",
+      "teteh",
+      ""
+     ],
+     [
+      "kakak",
+      "kakak",
+      ""
+     ],
+     [
+      "sepupuku",
+      "sepupu",
+      ""
+     ],
+     [
+      "panggilan",
+      "panggil",
+      ""
+     ],
+     [
+      "bukan",
+      "bukan",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

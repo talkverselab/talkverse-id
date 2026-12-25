@@ -418,5 +418,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "1년 만에 우연히 만난 옛 연인 Ayu. 카페에서 그날 이야기를 꺼낸다",
+  "turns": {}
+ }
 }

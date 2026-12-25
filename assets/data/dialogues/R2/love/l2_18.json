@@ -412,5 +412,66 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 가 할 말이 있다며 뜸을 들이는 통화",
+  "turns": {
+   "4": {
+    "id": "Ayu, itu bukan hal yang mau kamu omongin kan?",
+    "rd": "아유, 이뚜 부깐 할 양 마우 까무 오몽인 깐?",
+    "ko": "Ayu, 하려던 말이 그건 아니잖아?",
+    "lemmas": [
+     [
+      "bukan",
+      "bukan",
+      ""
+     ],
+     [
+      "hal",
+      "hal",
+      ""
+     ],
+     [
+      "mau",
+      "mau",
+      ""
+     ],
+     [
+      "omongin",
+      "omongin",
+      ""
+     ]
+    ]
+   },
+   "8": {
+    "id": "Ayu! Kalau gitu aku cabut ya, ngantuk nih.",
+    "rd": "아유! 깔라우 기뚜 아꾸 짜붓 야, 은간뚝 니흐.",
+    "ko": "Ayu! 그럼 나 그만 끊는다, 졸려.",
+    "lemmas": [
+     [
+      "gitu",
+      "gitu",
+      ""
+     ],
+     [
+      "cabut",
+      "cabut",
+      ""
+     ],
+     [
+      "ngantuk",
+      "ngantuk",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

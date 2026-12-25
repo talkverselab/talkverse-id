@@ -442,5 +442,71 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Dimas 에게 마음을 전하려다 자꾸 말이 꼬이는 대화",
+  "turns": {
+   "1": {
+    "id": "Dimas, aku... minta izin ngomong sesuatu, boleh?",
+    "rd": "디마스, 아꾸... 민따 이진 은고몽 스수아뚜, 볼레흐?",
+    "ko": "Dimas, 나... 뭐 하나 말해도 될까?",
+    "lemmas": [
+     [
+      "minta",
+      "minta",
+      ""
+     ],
+     [
+      "izin",
+      "izin",
+      ""
+     ],
+     [
+      "ngomong",
+      "ngomong",
+      ""
+     ],
+     [
+      "sesuatu",
+      "sesuatu",
+      ""
+     ],
+     [
+      "boleh",
+      "boleh",
+      ""
+     ]
+    ]
+   },
+   "11": {
+    "id": "Jangan direkam! Aku suka kamu, Dimas. Kamu.",
+    "rd": "장안 디르깜! 아꾸 수까 까무, 디마스. 까무.",
+    "ko": "녹음하지 마! 나 너 좋아해, Dimas. 너.",
+    "lemmas": [
+     [
+      "Jangan",
+      "jangan",
+      ""
+     ],
+     [
+      "direkam",
+      "rekam",
+      ""
+     ],
+     [
+      "suka",
+      "suka",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

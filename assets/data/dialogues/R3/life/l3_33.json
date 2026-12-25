@@ -10,6 +10,9 @@
   "A": "{name}",
   "B": "Pak Wahyu"
  },
+ "genders": {
+  "B": "male"
+ },
  "register": "casual",
  "kick": "기차를 놓치면 옆 숙소는 아들 것, 앞 카페는 사위 것, 역은 아직 할부 중",
  "expressions": [

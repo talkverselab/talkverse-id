@@ -432,5 +432,71 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Raka 생일 선물을 고르려고 슬쩍 떠보는 채팅",
+  "turns": {
+   "1": {
+    "id": "Raka, kalau dikasih hadiah, kamu sukanya apa?",
+    "rd": "라까, 깔라우 디까시흐 하디아흐, 까무 수까냐 아빠?",
+    "ko": "Raka, 넌 선물 받는다면 뭐가 좋아?",
+    "lemmas": [
+     [
+      "dikasih",
+      "kasih",
+      ""
+     ],
+     [
+      "hadiah",
+      "hadiah",
+      ""
+     ],
+     [
+      "sukanya",
+      "suka",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   },
+   "7": {
+    "id": "Kalau topi gimana? Atau jam? Atau sepatu?",
+    "rd": "깔라우 또삐 기마나? 아따우 잠? 아따우 스빠뚜?",
+    "ko": "모자는 어때? 아니면 시계? 아니면 신발?",
+    "lemmas": [
+     [
+      "topi",
+      "topi",
+      ""
+     ],
+     [
+      "gimana",
+      "gimana",
+      ""
+     ],
+     [
+      "jam",
+      "jam",
+      ""
+     ],
+     [
+      "sepatu",
+      "sepatu",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

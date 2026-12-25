@@ -512,5 +512,133 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Dimas 가 친구의 고백 소문을 전해 주다 들키는 속마음 채팅",
+  "turns": {
+   "3": {
+    "id": "Cowok. Dulu pemuda pemalu, sekarang nekat banget.",
+    "rd": "쪼옥. 둘루 쁘무다 쁘말루, 스까랑 네깟 방읏.",
+    "ko": "남자애. 옛날엔 수줍은 소년이었는데 지금은 완전 겁이 없어.",
+    "lemmas": [
+     [
+      "Cowok",
+      "cowok",
+      ""
+     ],
+     [
+      "Dulu",
+      "dulu",
+      ""
+     ],
+     [
+      "pemuda",
+      "pemuda",
+      ""
+     ],
+     [
+      "pemalu",
+      "malu",
+      ""
+     ],
+     [
+      "sekarang",
+      "sekarang",
+      ""
+     ],
+     [
+      "nekat",
+      "nekat",
+      ""
+     ],
+     [
+      "banget",
+      "banget",
+      ""
+     ]
+    ]
+   },
+   "4": {
+    "id": "Kalau pria yang nembak wanita sih biasa. Dia suka siapa?",
+    "rd": "깔라우 쁘리아 양 넴박 와니따 시흐 비아사. 디아 수까 시아빠?",
+    "ko": "남자가 여자한테 고백하는 거야 흔하지. 누굴 좋아하는데?",
+    "lemmas": [
+     [
+      "pria",
+      "pria",
+      ""
+     ],
+     [
+      "nembak",
+      "nembak",
+      ""
+     ],
+     [
+      "wanita",
+      "wanita",
+      ""
+     ],
+     [
+      "biasa",
+      "biasa",
+      ""
+     ],
+     [
+      "suka",
+      "suka",
+      ""
+     ],
+     [
+      "siapa",
+      "siapa",
+      ""
+     ]
+    ]
+   },
+   "5": {
+    "id": "Rahasia. Yang jelas bukan cewek cantik di kantornya.",
+    "rd": "라하시아. 양 즐라스 부깐 쩨웩 짠띡 디 깐또르냐.",
+    "ko": "비밀. 확실한 건 회사의 그 예쁜 여자는 아니야.",
+    "lemmas": [
+     [
+      "Rahasia",
+      "rahasia",
+      ""
+     ],
+     [
+      "jelas",
+      "jelas",
+      ""
+     ],
+     [
+      "bukan",
+      "bukan",
+      ""
+     ],
+     [
+      "cewek",
+      "cewek",
+      ""
+     ],
+     [
+      "cantik",
+      "cantik",
+      ""
+     ],
+     [
+      "kantornya",
+      "kantor",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

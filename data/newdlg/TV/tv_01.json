@@ -35,7 +35,13 @@
    "note": "HP(하뻬) = 휴대폰, hilang = 없어지다",
    "emotion": "panicked",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "hilang",
+     "hilang",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -46,7 +52,28 @@
    "note": "nomor … berapa? = … 번호가 몇 번이에요?",
    "emotion": "calm",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Tenang",
+     "tenang",
+     ""
+    ],
+    [
+     "telepon",
+     "telepon",
+     ""
+    ],
+    [
+     "Nomor",
+     "nomor",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -57,7 +84,28 @@
    "note": "전화번호는 한 자리씩 읽는다. 0 = nol(kosong 이라고도 한다)",
    "emotion": "nervous",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Nol",
+     "nol",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +116,28 @@
    "note": "terus? = 그다음은?",
    "emotion": "neutral",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Nol",
+     "nol",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +148,28 @@
    "note": "3 tiga · 4 empat · 5 lima · 6 enam",
    "emotion": "neutral",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "empat",
+     "empat",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "enam",
+     "enam",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -90,7 +180,38 @@
    "note": "gampang = 쉽다, banget = 엄청(구어)",
    "emotion": "amused",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "empat",
+     "empat",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "enam",
+     "enam",
+     ""
+    ],
+    [
+     "gampang",
+     "gampang",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -101,7 +222,28 @@
    "note": "7 tujuh · 8 delapan · 9 sembilan",
    "emotion": "neutral",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "sembilan",
+     "sembilan",
+     ""
+    ],
+    [
+     "nol",
+     "nol",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -112,7 +254,23 @@
    "note": "",
    "emotion": "confused",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "sembilan",
+     "sembilan",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -123,29 +281,112 @@
    "note": "bukan = (그게) 아니다",
    "emotion": "impatient",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "Sembilan",
+     "sembilan",
+     ""
+    ],
+    [
+     "nol",
+     "nol",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
    "speaker": "B",
-   "id": "Oke. Sembilan, nol. Dua belas angka, ya?",
-   "rd": "오께. 슴빌란, 놀. 두아 블라스 앙까, 야?",
+   "id": "Oke. Sembilan, nol. Dua belas digit, ya?",
+   "rd": "오께. 슴빌란, 놀. 두아 블라스 디깃, 야?",
    "ko": "알았어. 구, 공. 열두 자리 맞지?",
-   "note": "angka = 숫자. 휴대폰 번호는 08로 시작하고 10~13자리",
+   "note": "digit = (번호의) 자리. 휴대폰 번호는 08로 시작하고 10~13자리",
    "emotion": "neutral",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "Sembilan",
+     "sembilan",
+     ""
+    ],
+    [
+     "nol",
+     "nol",
+     ""
+    ],
+    [
+     "Dua",
+     "dua",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ],
+    [
+     "digit",
+     "digit",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
    "speaker": "A",
-   "id": "Iya, dua belas angka. Cepat telepon!",
-   "rd": "이야, 두아 블라스 앙까. 쯔빳 뗄레뽄!",
+   "id": "Iya, dua belas digit. Cepat telepon!",
+   "rd": "이야, 두아 블라스 디깃. 쯔빳 뗄레뽄!",
    "ko": "응, 열두 자리. 빨리 걸어 봐!",
    "note": "cepat = 빨리",
    "emotion": "impatient",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ],
+    [
+     "digit",
+     "digit",
+     ""
+    ],
+    [
+     "Cepat",
+     "cepat",
+     ""
+    ],
+    [
+     "telepon",
+     "telepon",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -156,7 +397,23 @@
    "note": "nyambung = 연결되다(구어)",
    "emotion": "cheerful",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Sebentar",
+     "sebentar",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "nyambung",
+     "nyambung",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -167,20 +424,42 @@
    "note": "bunyi = 소리가 나다",
    "emotion": "confused",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "bunyi",
+     "bunyi",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
    "speaker": "B",
-   "id": "Bunyinya dari saku kamu.",
-   "rd": "부니냐 다리 사꾸 까무.",
+   "id": "Bunyinya dari kantong kamu.",
+   "rd": "부니냐 다리 깐똥 까무.",
    "ko": "네 주머니에서 나는데.",
-   "note": "saku = 주머니",
+   "note": "kantong = 주머니(구어)",
    "emotion": "deadpan",
    "tags": [
     "twist"
    ],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Bunyinya",
+     "bunyi",
+     ""
+    ],
+    [
+     "kantong",
+     "kantong",
+     ""
+    ]
+   ]
   }
  ]
 }

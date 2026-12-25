@@ -431,5 +431,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "처음 Raka의 집에 인사 가는 날. 문 앞에서 Raka가 마지막 주의를 준다",
+  "turns": {}
+ }
 }

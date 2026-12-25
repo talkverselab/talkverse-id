@@ -407,5 +407,120 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 의 오토바이 뒤에 처음 타는 날의 대화",
+  "turns": {
+   "5": {
+    "id": "Iya, di besi belakang itu, biar aman.",
+    "rd": "이야, 디 브시 블라깡 이뚜, 비아르 아만.",
+    "ko": "응, 거기 뒤쪽 손잡이 잡아, 그게 안전해.",
+    "lemmas": [
+     [
+      "Iya",
+      "iya",
+      ""
+     ],
+     [
+      "besi",
+      "besi",
+      ""
+     ],
+     [
+      "belakang",
+      "belakang",
+      ""
+     ],
+     [
+      "aman",
+      "aman",
+      ""
+     ]
+    ]
+   },
+   "6": {
+    "id": "Aduh, tegang... Jangan ngebut, jangan lawan arah ya.",
+    "rd": "아두흐, 뜨강... 장안 은그붓, 장안 라완 아라흐 야.",
+    "ko": "아, 긴장되는데... 과속하지 말고 역주행도 하지 마.",
+    "lemmas": [
+     [
+      "tegang",
+      "tegang",
+      ""
+     ],
+     [
+      "Jangan",
+      "jangan",
+      ""
+     ],
+     [
+      "ngebut",
+      "ngebut",
+      ""
+     ],
+     [
+      "lawan",
+      "lawan",
+      ""
+     ],
+     [
+      "arah",
+      "arah",
+      ""
+     ]
+    ]
+   },
+   "9": {
+    "id": "Makanya aku jalan pelan-pelan, biar hangat.",
+    "rd": "마까냐 아꾸 잘란 쁠란-쁠란, 비아르 항앗.",
+    "ko": "그러니까 천천히 갈게, 안 춥게.",
+    "lemmas": [
+     [
+      "Makanya",
+      "makanya",
+      ""
+     ],
+     [
+      "jalan",
+      "jalan",
+      ""
+     ],
+     [
+      "pelan-pelan",
+      "pelan",
+      ""
+     ],
+     [
+      "hangat",
+      "hangat",
+      ""
+     ]
+    ]
+   },
+   "12": {
+    "id": "Kedengaran kok... dari belakang sini.",
+    "rd": "끄등아란 꼭... 다리 블라깡 시니.",
+    "ko": "들려... 여기 뒤에서도.",
+    "lemmas": [
+     [
+      "Kedengaran",
+      "dengar",
+      ""
+     ],
+     [
+      "belakang",
+      "belakang",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

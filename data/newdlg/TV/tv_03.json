@@ -29,13 +29,29 @@
   {
    "num": 1,
    "speaker": "A",
-   "id": "Raka, ayo olahraga! Hari Senin, gimana?",
-   "rd": "라까, 아요 올라흐라가! 하리 스닌, 기마나?",
+   "id": "Raka, ayo olahraga! Gimana kalau hari Senin?",
+   "rd": "라까, 아요 올라흐라가! 기마나 깔라우 하리 스닌?",
    "ko": "라카, 운동하자! 월요일 어때?",
-   "note": "hari Senin = 월요일, gimana = 어때(구어)",
+   "note": "gimana kalau … = …은/는 어때?(구어), hari Senin = 월요일",
    "emotion": "cheerful",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "olahraga",
+     "olahraga",
+     ""
+    ],
+    [
+     "Gimana",
+     "gimana",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -46,7 +62,28 @@
    "note": "capek = 피곤하다, libur = 쉬는 날",
    "emotion": "lazy",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Senin",
+     "senin",
+     ""
+    ],
+    [
+     "capek",
+     "capek",
+     ""
+    ],
+    [
+     "Habis",
+     "habis",
+     ""
+    ],
+    [
+     "libur",
+     "libur",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -57,7 +94,13 @@
    "note": "Selasa = 화요일",
    "emotion": "neutral",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Hari",
+     "hari",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +111,18 @@
    "note": "lembur = 야근",
    "emotion": "tired",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Selasa",
+     "selasa",
+     ""
+    ],
+    [
+     "lembur",
+     "lembur",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +133,13 @@
    "note": "Rabu = 수요일, Kamis = 목요일",
    "emotion": "hopeful",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Rabu",
+     "rabu",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -90,7 +150,23 @@
    "note": "biasanya = 보통, hujan = 비",
    "emotion": "serious",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Rabu",
+     "rabu",
+     ""
+    ],
+    [
+     "biasanya",
+     "biasa",
+     ""
+    ],
+    [
+     "hujan",
+     "hujan",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -101,7 +177,13 @@
    "note": "Jumat = 금요일",
    "emotion": "doubtful",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Hari",
+     "hari",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -112,7 +194,33 @@
    "note": "macet = 길이 막히다. 자카르타 금요일 저녁은 특히 막힌다",
    "emotion": "tired",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jumat",
+     "jumat",
+     ""
+    ],
+    [
+     "macet",
+     "macet",
+     ""
+    ],
+    [
+     "banget",
+     "banget",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "malam",
+     "malam",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -123,7 +231,13 @@
    "note": "Sabtu = 토요일",
    "emotion": "annoyed",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Sabtu",
+     "sabtu",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -134,7 +248,23 @@
    "note": "sampai siang = 낮까지",
    "emotion": "honest",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Sabtu",
+     "sabtu",
+     ""
+    ],
+    [
+     "tidur",
+     "tidur",
+     ""
+    ],
+    [
+     "siang",
+     "siang",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -145,7 +275,23 @@
    "note": "Minggu = 일요일. 일요일 아침에는 큰길을 막고 걷고 뛰는 Car Free Day 가 열린다",
    "emotion": "hopeful",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ],
+    [
+     "Ada",
+     "ada",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -156,7 +302,28 @@
    "note": "ikut = 같이 가다·끼다",
    "emotion": "excited",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Minggu",
+     "minggu",
+     ""
+    ],
+    [
+     "pagi",
+     "pagi",
+     ""
+    ],
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "ikut",
+     "ikut",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -167,7 +334,28 @@
    "note": "lari = 달리다",
    "emotion": "surprised",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Serius",
+     "serius",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "lari",
+     "lari",
+     ""
+    ],
+    [
+     "hari",
+     "hari",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -180,7 +368,38 @@
    "tags": [
     "twist"
    ],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Lari",
+     "lari",
+     ""
+    ],
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ],
+    [
+     "bubur",
+     "bubur",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ],
+    [
+     "enak",
+     "enak",
+     ""
+    ]
+   ]
   }
  ]
 }

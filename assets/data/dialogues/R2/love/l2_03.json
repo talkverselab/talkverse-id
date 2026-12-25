@@ -532,5 +532,49 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Dimas 와 밤늦게까지 이어지는, 끊기 아쉬운 채팅",
+  "turns": {
+   "1": {
+    "id": "Dimas, udah jam satu, kamu belum tidur?",
+    "rd": "디마스, 우다흐 잠 사뚜, 까무 블룸 띠두르?",
+    "ko": "Dimas, 벌써 한 시야. 아직 안 자?",
+    "lemmas": [
+     [
+      "udah",
+      "udah",
+      ""
+     ],
+     [
+      "jam",
+      "jam",
+      ""
+     ],
+     [
+      "satu",
+      "satu",
+      ""
+     ],
+     [
+      "belum",
+      "belum",
+      ""
+     ],
+     [
+      "tidur",
+      "tidur",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

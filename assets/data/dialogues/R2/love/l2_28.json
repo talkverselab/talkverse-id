@@ -417,5 +417,44 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "시차 때문에 엇갈리는 Nadia 와의 채팅",
+  "turns": {
+   "1": {
+    "id": "Nadia, kamu belum tidur? Di sana kan tengah malam.",
+    "rd": "나디아, 까무 블룸 띠두르? 디 사나 깐 뜽아흐 말람.",
+    "ko": "Nadia, 아직 안 잤어? 거긴 한밤중이잖아.",
+    "lemmas": [
+     [
+      "belum",
+      "belum",
+      ""
+     ],
+     [
+      "tidur",
+      "tidur",
+      ""
+     ],
+     [
+      "tengah",
+      "tengah",
+      ""
+     ],
+     [
+      "malam",
+      "malam",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

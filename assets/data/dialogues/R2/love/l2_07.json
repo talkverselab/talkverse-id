@@ -472,5 +472,54 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "채팅만 하던 Dimas 를 카페에서 처음 만난 날의 대화",
+  "turns": {
+   "2": {
+    "id": "Dimas! Maaf telat, tadi hujan deras banget.",
+    "rd": "디마스! 마아프 뜰랏, 따디 후잔 드라스 방읏.",
+    "ko": "Dimas! 늦어서 미안, 아까 비가 엄청 왔어.",
+    "lemmas": [
+     [
+      "Maaf",
+      "maaf",
+      ""
+     ],
+     [
+      "telat",
+      "telat",
+      ""
+     ],
+     [
+      "tadi",
+      "tadi",
+      ""
+     ],
+     [
+      "hujan",
+      "hujan",
+      ""
+     ],
+     [
+      "deras",
+      "deras",
+      ""
+     ],
+     [
+      "banget",
+      "banget",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

@@ -10,6 +10,9 @@
   "A": "{name}",
   "B": "Dwi"
  },
+ "genders": {
+  "B": "male"
+ },
  "register": "polite",
  "twist": 6,
  "twist_type": "chaos",

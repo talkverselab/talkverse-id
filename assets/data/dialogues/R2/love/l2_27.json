@@ -462,5 +462,49 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "출국 전날 Dimas 와 나누는 대화",
+  "turns": {
+   "6": {
+    "id": "Dimas... Jangan gitu, nanti aku berat perginya.",
+    "rd": "디마스... 장안 기뚜, 난띠 아꾸 브랏 쁘르기냐.",
+    "ko": "Dimas... 그러지 마, 발이 안 떨어지잖아.",
+    "lemmas": [
+     [
+      "Jangan",
+      "jangan",
+      ""
+     ],
+     [
+      "gitu",
+      "gitu",
+      ""
+     ],
+     [
+      "nanti",
+      "nanti",
+      ""
+     ],
+     [
+      "berat",
+      "berat",
+      ""
+     ],
+     [
+      "perginya",
+      "pergi",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

@@ -252,5 +252,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "첫 데이트. Nadia가 고른 식당은 자기 어머니 가게였다",
+  "turns": {}
+ }
 }

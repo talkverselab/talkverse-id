@@ -452,5 +452,66 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Raka 와 사귀기로 한 다음 날 아침의 어색한 채팅",
+  "turns": {
+   "1": {
+    "id": "Selamat pagi, Raka. Eh... tidurnya nyenyak?",
+    "rd": "슬라맛 빠기, 라까. 에... 띠두르냐 느냑?",
+    "ko": "좋은 아침, Raka. 저... 잘 잤어?",
+    "lemmas": [
+     [
+      "Selamat",
+      "selamat",
+      ""
+     ],
+     [
+      "pagi",
+      "pagi",
+      ""
+     ],
+     [
+      "tidurnya",
+      "tidur",
+      ""
+     ],
+     [
+      "nyenyak",
+      "nyenyak",
+      ""
+     ]
+    ]
+   },
+   "4": {
+    "id": "Ya Raka aja. Selain itu mau manggil apa?",
+    "rd": "야 라까 아자. 슬라인 이뚜 마우 망길 아빠?",
+    "ko": "그냥 Raka 라고 해. 그거 말고 뭐라고 부르려고?",
+    "lemmas": [
+     [
+      "mau",
+      "mau",
+      ""
+     ],
+     [
+      "manggil",
+      "manggil",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

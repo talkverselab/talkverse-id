@@ -490,23 +490,23 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Dua tiketnya ada di kamu!",
-   "rd": "두아 띠끗냐 아다 디 까무!",
+   "id": "Tiketnya dua-duanya ada di kamu!",
+   "rd": "띠끗냐 두아-두아냐 아다 디 까무!",
    "ko": "표 두 장 다 너한테 있잖아!",
-   "note": "ada di kamu = 너한테 있다",
+   "note": "dua-duanya = 둘 다, ada di kamu = 너한테 있다",
    "emotion": "angry",
    "tags": [
     "twist"
    ],
    "lemmas": [
     [
-     "Dua",
-     "dua",
+     "Tiketnya",
+     "tiket",
      ""
     ],
     [
-     "tiketnya",
-     "tiket",
+     "dua-duanya",
+     "dua",
      ""
     ],
     [

@@ -109,11 +109,11 @@
   {
    "num": 3,
    "speaker": "A",
-   "id": "Lama banget. Eh, kulitmu kok jadi gelap begini?",
-   "rd": "라마 방읏. 에, 꿀릿무 꼭 자디 글랍 브기니?",
-   "ko": "진짜 오래됐지. 근데 너 피부가 왜 이렇게 탔어?",
+   "id": "Lama banget. Eh, kamu kelihatan beda, makin segar!",
+   "rd": "라마 방읏. 에, 까무 끌리하딴 베다, 마낀 스가르!",
+   "ko": "진짜 오래됐지. 근데 너 달라 보인다, 더 건강해 보여!",
    "tags": [],
-   "emotion": "amused",
+   "emotion": "cheerful",
    "lemmas": [
     [
      "Lama",
@@ -126,18 +126,23 @@
      ""
     ],
     [
-     "kulitmu",
-     "kulit",
+     "kelihatan",
+     "lihat",
      ""
     ],
     [
-     "jadi",
-     "jadi",
+     "beda",
+     "beda",
      ""
     ],
     [
-     "gelap",
-     "gelap",
+     "makin",
+     "makin",
+     ""
+    ],
+    [
+     "segar",
+     "segar",
      ""
     ]
    ]
@@ -145,9 +150,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "id": "Aku sekarang tinggal di daerah pantai, tiap hari kena matahari.",
-   "rd": "아꾸 스까랑 띵갈 디 다으라흐 빤따이, 띠압 하리 끄나 마따하리.",
-   "ko": "나 지금 바닷가 동네 살아. 날마다 햇볕 쬐거든.",
+   "id": "Aku sekarang tinggal di daerah pantai, tiap hari kena angin laut.",
+   "rd": "아꾸 스까랑 띵갈 디 다으라흐 빤따이, 띠압 하리 끄나 앙인 라웃.",
+   "ko": "나 지금 바닷가 동네 살아. 날마다 바닷바람 쐬거든.",
    "tags": [],
    "emotion": "cheerful",
    "lemmas": [
@@ -187,8 +192,13 @@
      ""
     ],
     [
-     "matahari",
-     "matahari",
+     "angin",
+     "angin",
+     ""
+    ],
+    [
+     "laut",
+     "laut",
      ""
     ]
    ]

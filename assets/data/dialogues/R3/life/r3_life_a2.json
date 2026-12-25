@@ -63,10 +63,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Perut sakit dan demam, Kak.",
-   "rd": "쁘룻 사낏 단 드맘, 깍.",
-   "ko": "배가 아프고 열이 나요.",
-   "note": "perut sakit = 배가 아프다",
+   "id": "Perut sakit dan mual, Kak.",
+   "rd": "쁘룻 사낏 단 무알, 깍.",
+   "ko": "배가 아프고 속이 울렁거려요.",
+   "note": "mual = 속이 울렁거리다",
    "emotion": "tired",
    "tags": [],
    "lemmas": [
@@ -81,8 +81,8 @@
      ""
     ],
     [
-     "demam",
-     "demam",
+     "mual",
+     "mual",
      ""
     ]
    ]
@@ -124,10 +124,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "id": "Sejak makan jajanan pinggir jalan sore tadi.",
-   "rd": "스작 마깐 자자난 삥기르 잘란 소레 따디.",
-   "ko": "오후에 길거리 음식 먹은 뒤부터요.",
-   "note": "jajanan pinggir jalan = 길거리 음식",
+   "id": "Sejak kebanyakan makan sore tadi.",
+   "rd": "스작 끄바냐깐 마깐 소레 따디.",
+   "ko": "오후에 너무 많이 먹은 뒤부터요.",
+   "note": "kebanyakan makan = 너무 많이 먹다",
    "emotion": "tired",
    "tags": [],
    "lemmas": [
@@ -137,23 +137,13 @@
      ""
     ],
     [
+     "kebanyakan",
+     "banyak",
+     ""
+    ],
+    [
      "makan",
      "makan",
-     ""
-    ],
-    [
-     "jajanan",
-     "jajan",
-     ""
-    ],
-    [
-     "pinggir",
-     "pinggir",
-     ""
-    ],
-    [
-     "jalan",
-     "jalan",
      ""
     ],
     [

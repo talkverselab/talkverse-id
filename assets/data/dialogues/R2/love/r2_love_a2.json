@@ -288,5 +288,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "저녁. Raka에게서 하트 이모티콘과 메시지가 온다",
+  "turns": {}
+ }
 }

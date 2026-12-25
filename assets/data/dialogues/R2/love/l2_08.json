@@ -11,7 +11,7 @@
   "B": "Dimas"
  },
  "register": "casual",
- "kick": "\"떨어질까 봐 겁난다\"는 말을 핑계 삼아 손을 잡은 Dimas, 그리고 놓지 말라는 A.",
+ "kick": "\"떨어질까 봐 겁난다\"는 말에 손잡아도 되냐고 묻는 Dimas, 그리고 사테 살 때까지 놓지 말라는 A.",
  "expressions": [
   "Gimana",
   "hampir kena",
@@ -336,20 +336,30 @@
   {
    "num": 10,
    "speaker": "A",
-   "id": "Dimas, yang kamu pegang itu tanganku, lho.",
-   "rd": "디마스, 양 까무 쁘강 이뚜 땅안꾸, 로.",
-   "ko": "Dimas, 지금 네가 잡은 거 내 손이야.",
+   "id": "Tunggu, Dimas! Makin ramai, nanti kita kepisah.",
+   "rd": "뚱구, 디마스! 마낀 라마이, 난띠 끼따 끄삐사흐.",
+   "ko": "기다려, Dimas! 사람이 더 많아졌어, 이러다 우리 떨어지겠어.",
    "tags": [],
-   "emotion": "flustered",
+   "emotion": "worried",
    "lemmas": [
     [
-     "pegang",
-     "pegang",
+     "Tunggu",
+     "tunggu",
      ""
     ],
     [
-     "tanganku",
-     "tangan",
+     "ramai",
+     "ramai",
+     ""
+    ],
+    [
+     "nanti",
+     "nanti",
+     ""
+    ],
+    [
+     "kepisah",
+     "pisah",
      ""
     ]
    ]
@@ -357,20 +367,15 @@
   {
    "num": 11,
    "speaker": "B",
-   "id": "Katanya takut kepisah. Ya udah, aku pegang aja.",
-   "rd": "까따냐 따꿋 끄삐사흐. 야 우다흐, 아꾸 쁘강 아자.",
-   "ko": "떨어질까 봐 겁난다며. 그래서 그냥 잡았지.",
+   "id": "Biar nggak kepisah, boleh aku pegang tanganmu?",
+   "rd": "비아르 응각 끄삐사흐, 볼레흐 아꾸 쁘강 땅안무?",
+   "ko": "안 떨어지게, 손 잡아도 돼?",
    "tags": [],
-   "emotion": "teasing",
+   "emotion": "shy",
    "lemmas": [
     [
-     "Katanya",
-     "kata",
-     ""
-    ],
-    [
-     "takut",
-     "takut",
+     "nggak",
+     "nggak",
      ""
     ],
     [
@@ -379,13 +384,18 @@
      ""
     ],
     [
-     "udah",
-     "udah",
+     "boleh",
+     "boleh",
      ""
     ],
     [
      "pegang",
      "pegang",
+     ""
+    ],
+    [
+     "tanganmu",
+     "tangan",
      ""
     ]
    ]
@@ -393,15 +403,15 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Ya udah... jangan dilepas ya.",
-   "rd": "야 우다흐... 장안 딜르빠스 야.",
-   "ko": "그럼... 놓지 마.",
+   "id": "Boleh... jangan dilepas ya, sampai satenya dapat.",
+   "rd": "볼레흐... 장안 딜르빠스 야, 삼빠이 사떼냐 다빳.",
+   "ko": "응... 놓지 마, 사테 살 때까지는.",
    "tags": [],
-   "emotion": "shy",
+   "emotion": "teasing",
    "lemmas": [
     [
-     "udah",
-     "udah",
+     "Boleh",
+     "boleh",
      ""
     ],
     [
@@ -413,9 +423,117 @@
      "dilepas",
      "lepas",
      ""
+    ],
+    [
+     "satenya",
+     "sate",
+     ""
+    ],
+    [
+     "dapat",
+     "dapat",
+     ""
     ]
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 와 처음 만나 야시장을 같이 걷는 대화",
+  "turns": {
+   "4": {
+    "id": "Aduh, hampir kena. Makasih ya, Nadia.",
+    "rd": "아두흐, 함삐르 끄나. 마까시흐 야, 나디아.",
+    "ko": "아이고, 부딪힐 뻔했네. 고마워, Nadia.",
+    "lemmas": [
+     [
+      "hampir",
+      "hampir",
+      ""
+     ],
+     [
+      "kena",
+      "kena",
+      ""
+     ],
+     [
+      "Makasih",
+      "makasih",
+      ""
+     ]
+    ]
+   },
+   "10": {
+    "id": "Tunggu, Nadia! Makin ramai, nanti kita kepisah.",
+    "rd": "뚱구, 나디아! 마낀 라마이, 난띠 끼따 끄삐사흐.",
+    "ko": "기다려, Nadia! 사람이 더 많아졌어, 이러다 우리 떨어지겠어.",
+    "lemmas": [
+     [
+      "Tunggu",
+      "tunggu",
+      ""
+     ],
+     [
+      "ramai",
+      "ramai",
+      ""
+     ],
+     [
+      "nanti",
+      "nanti",
+      ""
+     ],
+     [
+      "kepisah",
+      "pisah",
+      ""
+     ]
+    ]
+   },
+   "11": {
+    "id": "Biar nggak kepisah, boleh aku pegang tali tasmu?",
+    "rd": "비아르 응각 끄삐사흐, 볼레흐 아꾸 쁘강 딸리 따스무?",
+    "ko": "안 떨어지게, 네 가방 끈 잡아도 돼?",
+    "lemmas": [
+     [
+      "nggak",
+      "nggak",
+      ""
+     ],
+     [
+      "kepisah",
+      "pisah",
+      ""
+     ],
+     [
+      "boleh",
+      "boleh",
+      ""
+     ],
+     [
+      "pegang",
+      "pegang",
+      ""
+     ],
+     [
+      "tali",
+      "tali",
+      ""
+     ],
+     [
+      "tasmu",
+      "tas",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

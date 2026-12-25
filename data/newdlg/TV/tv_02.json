@@ -35,7 +35,28 @@
    "note": "jam berapa = 몇 시",
    "emotion": "cheerful",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "Sekarang",
+     "sekarang",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -46,7 +67,33 @@
    "note": "lewat = (몇 분) 지나서",
    "emotion": "cold",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "lewat",
+     "lewat",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -57,7 +104,38 @@
    "note": "telat = 늦다, nggak = tidak 의 구어",
    "emotion": "proud",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "lewat",
+     "lewat",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "belas",
+     "belas",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "telat",
+     "telat",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +146,28 @@
    "note": "",
    "emotion": "annoyed",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "telat",
+     "telat",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,7 +178,33 @@
    "note": "setengah = 반",
    "emotion": "confident",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jam",
+     "jam",
+     ""
+    ],
+    [
+     "setengah",
+     "tengah",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -90,7 +215,38 @@
    "note": "setengah delapan = 8시 되기 30분 전 = 7시 30분",
    "emotion": "exasperated",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -101,7 +257,28 @@
    "note": "",
    "emotion": "shocked",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ],
+    [
+     "delapan",
+     "delapan",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -112,7 +289,33 @@
    "note": "setengah sembilan = 8시 30분",
    "emotion": "patient",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Delapan",
+     "delapan",
+     ""
+    ],
+    [
+     "tiga",
+     "tiga",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "setengah",
+     "tengah",
+     ""
+    ],
+    [
+     "sembilan",
+     "sembilan",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -123,7 +326,38 @@
    "note": "menit = 분",
    "emotion": "embarrassed",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "telat",
+     "telat",
+     ""
+    ],
+    [
+     "empat",
+     "empat",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "menit",
+     "menit",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -134,7 +368,38 @@
    "note": "kurang = (몇 분) 전, tujuh kurang sepuluh = 6시 50분",
    "emotion": "annoyed",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "tunggu",
+     "tunggu",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "tujuh",
+     "tujuh",
+     ""
+    ],
+    [
+     "kurang",
+     "kurang",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -145,7 +410,33 @@
    "note": "masuk = 들어가다, dulu = 먼저",
    "emotion": "apologetic",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "dulu",
+     "dulu",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -156,7 +447,23 @@
    "note": "pakai = …(으)로·쓰다",
    "emotion": "sarcastic",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Masuk",
+     "masuk",
+     ""
+    ],
+    [
+     "Pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -167,20 +474,47 @@
    "note": "dong = 당연하다는 느낌을 주는 말끝",
    "emotion": "innocent",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "pakai",
+     "pakai",
+     ""
+    ],
+    [
+     "tiket",
+     "tiket",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
    "speaker": "B",
-   "id": "Dua tiketnya ada di kamu!",
-   "rd": "두아 띠끗냐 아다 디 까무!",
+   "id": "Tiketnya dua-duanya ada di kamu!",
+   "rd": "띠끗냐 두아-두아냐 아다 디 까무!",
    "ko": "표 두 장 다 너한테 있잖아!",
-   "note": "ada di kamu = 너한테 있다",
+   "note": "dua-duanya = 둘 다, ada di kamu = 너한테 있다",
    "emotion": "angry",
    "tags": [
     "twist"
    ],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Tiketnya",
+     "tiket",
+     ""
+    ],
+    [
+     "dua-duanya",
+     "dua",
+     ""
+    ],
+    [
+     "ada",
+     "ada",
+     ""
+    ]
+   ]
   }
  ]
 }

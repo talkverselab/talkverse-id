@@ -437,5 +437,54 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Nadia"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Nadia 가 아프다는 말에 죽을 사 들고 찾아간 대화",
+  "turns": {
+   "6": {
+    "id": "Biarin. Kamu kemarin kehujanan gitu, pantas sakit.",
+    "rd": "비아린. 까무 끄마린 끄후자난 기뚜, 빤따스 사낏.",
+    "ko": "괜찮아. 어제 비를 그렇게 맞았으니까 아프지.",
+    "lemmas": [
+     [
+      "Biarin",
+      "biarin",
+      ""
+     ],
+     [
+      "kemarin",
+      "kemarin",
+      ""
+     ],
+     [
+      "kehujanan",
+      "hujan",
+      ""
+     ],
+     [
+      "gitu",
+      "gitu",
+      ""
+     ],
+     [
+      "pantas",
+      "pantas",
+      ""
+     ],
+     [
+      "sakit",
+      "sakit",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

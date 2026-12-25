@@ -492,5 +492,34 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 와 같이 뉴스를 보며 티격태격하는 대화",
+  "turns": {
+   "12": {
+    "id": "Kamu sendiri yang titip, Bu Saksi!",
+    "rd": "까무 슨디리 양 띠띱, 부 삭시!",
+    "ko": "네가 직접 맡겼잖아, 목격자 여사님!",
+    "lemmas": [
+     [
+      "sendiri",
+      "sendiri",
+      ""
+     ],
+     [
+      "titip",
+      "titip",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

@@ -228,5 +228,23 @@
    "emotion": "shy"
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "영화관 매표소 앞. Raka 가 먼저 「누구랑 왔어?」 하고 묻는데, 대답할 때마다 사람이 늘어난다",
+  "turns": {
+   "4": {
+    "id": "Hai, kalian! Ayu, Nadia, Dimas?",
+    "rd": "하이, 깔리안! 아유, 나디아, 디마스?",
+    "ko": "어, 너희! Ayu, Nadia, Dimas?",
+    "lemmas": []
+   }
+  }
+ }
 }

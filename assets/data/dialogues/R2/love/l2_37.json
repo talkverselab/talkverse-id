@@ -47,9 +47,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Jahat banget! Raja mau bercerai dari Ratu demi kekuasaan.",
-   "rd": "자핫 방읏! 라자 마우 브르쯔라이 다리 라뚜 드미 끄꾸아사안.",
-   "ko": "진짜 나쁘다! 왕이 권력 때문에 왕비랑 이혼하려고 해.",
+   "id": "Jahat banget! Jenderal itu mau bercerai dari istrinya demi kekuasaan.",
+   "rd": "자핫 방읏! 젠드랄 이뚜 마우 브르쯔라이 다리 이스뜨리냐 드미 끄꾸아사안.",
+   "ko": "진짜 나쁘다! 저 장군이 권력 때문에 아내랑 이혼하려고 해.",
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
@@ -74,6 +74,11 @@
      ""
     ],
     [
+     "istrinya",
+     "istri",
+     ""
+    ],
+    [
      "demi",
      "demi",
      ""
@@ -88,9 +93,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "id": "Padahal Ratu lagi hamil. Aku amat benci raja ini.",
-   "rd": "빠다할 라뚜 라기 하밀. 아꾸 아맛 븐찌 라자 이니.",
-   "ko": "왕비는 임신 중인데. 난 이 왕이 몹시 싫어.",
+   "id": "Padahal istrinya lagi hamil. Aku amat benci jenderal ini.",
+   "rd": "빠다할 이스뜨리냐 라기 하밀. 아꾸 아맛 븐찌 젠드랄 이니.",
+   "ko": "아내는 임신 중인데. 난 이 장군이 몹시 싫어.",
    "tags": [],
    "emotion": "annoyed",
    "lemmas": [
@@ -100,6 +105,11 @@
      ""
     ],
     [
+     "istrinya",
+     "istri",
+     ""
+    ],
+    [
      "lagi",
      "lagi",
      ""
@@ -120,8 +130,8 @@
      ""
     ],
     [
-     "raja",
-     "raja",
+     "jenderal",
+     "jenderal",
      ""
     ]
    ]
@@ -129,9 +139,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "id": "Tunggu aja, nanti Ratu balas dendam pelan-pelan.",
-   "rd": "뚱구 아자, 난띠 라뚜 발라스 든담 쁠란-쁠란.",
-   "ko": "기다려 봐, 나중에 왕비가 천천히 복수해.",
+   "id": "Tunggu aja, nanti istrinya balas dendam pelan-pelan.",
+   "rd": "뚱구 아자, 난띠 이스뜨리냐 발라스 든담 쁠란-쁠란.",
+   "ko": "기다려 봐, 나중에 아내가 천천히 복수해.",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
@@ -143,6 +153,11 @@
     [
      "nanti",
      "nanti",
+     ""
+    ],
+    [
+     "istrinya",
+     "istri",
      ""
     ],
     [
@@ -293,9 +308,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Maaf. Tapi jiwa Raja nggak tenang, tubuhnya makin lemah, lalu…",
-   "rd": "마아프. 따삐 지와 라자 응각 뜨낭, 뚜부흐냐 마낀 르마흐, 랄루…",
-   "ko": "미안. 근데 왕의 영혼이 편치 않아서 몸이 점점 약해지고, 그러다가…",
+   "id": "Maaf. Tapi jiwa jenderal itu nggak tenang, tubuhnya makin lemah, lalu…",
+   "rd": "마아프. 따삐 지와 젠드랄 이뚜 응각 뜨낭, 뚜부흐냐 마낀 르마흐, 랄루…",
+   "ko": "미안. 근데 그 장군의 영혼이 편치 않아서 몸이 점점 약해지고, 그러다가…",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
@@ -307,6 +322,11 @@
     [
      "jiwa",
      "jiwa",
+     ""
+    ],
+    [
+     "jenderal",
+     "jenderal",
      ""
     ],
     [
@@ -497,5 +517,49 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "옛날 사극 드라마를 같이 보다 Dimas 와 다투는 대화",
+  "turns": {
+   "6": {
+    "id": "Dimas! Sekarang aku udah tahu semua ceritanya.",
+    "rd": "디마스! 스까랑 아꾸 우다흐 따후 스무아 쯔리따냐.",
+    "ko": "Dimas! 이제 나 줄거리 다 알아 버렸잖아.",
+    "lemmas": [
+     [
+      "Sekarang",
+      "sekarang",
+      ""
+     ],
+     [
+      "udah",
+      "udah",
+      ""
+     ],
+     [
+      "tahu",
+      "tahu",
+      ""
+     ],
+     [
+      "semua",
+      "semua",
+      ""
+     ],
+     [
+      "ceritanya",
+      "cerita",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

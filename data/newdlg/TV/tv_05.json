@@ -35,7 +35,33 @@
    "note": "kos = 달세 방, kosong = 비어 있다",
    "emotion": "curious",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "kamar",
+     "kamar",
+     ""
+    ],
+    [
+     "kos",
+     "kos",
+     ""
+    ],
+    [
+     "atas",
+     "atas",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "kosong",
+     "kosong",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -46,7 +72,28 @@
    "note": "juta = 백만, sewa = 세, sebulan = 한 달",
    "emotion": "friendly",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Masih",
+     "masih",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "juta",
+     "juta",
+     ""
+    ],
+    [
+     "sebulan",
+     "bulan",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -57,7 +104,23 @@
    "note": "seribu = 1,000",
    "emotion": "thinking",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Satu",
+     "satu",
+     ""
+    ],
+    [
+     "juta",
+     "juta",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -68,7 +131,28 @@
    "note": "1,000 × 1,000 = 1,000,000(satu juta)",
    "emotion": "patient",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Betul",
+     "betul",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "juta",
+     "juta",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -79,18 +163,70 @@
    "note": "listrik = 전기, termasuk = 포함",
    "emotion": "curious",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Listrik",
+     "listrik",
+     ""
+    ],
+    [
+     "air",
+     "air",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "termasuk",
+     "masuk",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
    "speaker": "B",
-   "id": "Belum. Listrik seratus lima puluh ribu.",
-   "rd": "블룸. 리스뜨릭 스라뚜스 리마 뿔루흐 리부.",
-   "ko": "아니요. 전기는 15만이에요.",
+   "id": "Belum. Listrik dan air seratus lima puluh ribu.",
+   "rd": "블룸. 리스뜨릭 단 아이르 스라뚜스 리마 뿔루흐 리부.",
+   "ko": "아니요. 전기랑 수도 합쳐서 15만이에요.",
    "note": "seratus lima puluh ribu = 150,000",
    "emotion": "neutral",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Belum",
+     "belum",
+     ""
+    ],
+    [
+     "air",
+     "air",
+     ""
+    ],
+    [
+     "seratus",
+     "ratus",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -101,7 +237,43 @@
    "note": "큰 단위부터 차례로: 1,150,000",
    "emotion": "thinking",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "juta",
+     "juta",
+     ""
+    ],
+    [
+     "seratus",
+     "ratus",
+     ""
+    ],
+    [
+     "lima",
+     "lima",
+     ""
+    ],
+    [
+     "puluh",
+     "puluh",
+     ""
+    ],
+    [
+     "ribu",
+     "ribu",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -112,7 +284,33 @@
    "note": "setahun = 1년. 1년 치를 미리 내면 깎아 주는 집이 많다",
    "emotion": "friendly",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Pintar",
+     "pintar",
+     ""
+    ],
+    [
+     "bayar",
+     "bayar",
+     ""
+    ],
+    [
+     "setahun",
+     "tahun",
+     ""
+    ],
+    [
+     "sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "juta",
+     "juta",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -123,7 +321,33 @@
    "note": "namanya apa? = 뭐라고 불러요?",
    "emotion": "curious",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Sepuluh",
+     "puluh",
+     ""
+    ],
+    [
+     "juta",
+     "juta",
+     ""
+    ],
+    [
+     "seribu",
+     "ribu",
+     ""
+    ],
+    [
+     "namanya",
+     "nama",
+     ""
+    ],
+    [
+     "apa",
+     "apa",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -134,7 +358,33 @@
    "note": "miliar = 10억(1,000 juta), Nak = 어른이 젊은 사람을 부르는 말",
    "emotion": "proud",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Satu",
+     "satu",
+     ""
+    ],
+    [
+     "miliar",
+     "miliar",
+     ""
+    ],
+    [
+     "harga",
+     "harga",
+     ""
+    ],
+    [
+     "rumah",
+     "rumah",
+     ""
+    ],
+    [
+     "Nak",
+     "nak",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -145,7 +395,28 @@
    "note": "saja = …만",
    "emotion": "amazed",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "satu",
+     "satu",
+     ""
+    ],
+    [
+     "miliar",
+     "miliar",
+     ""
+    ],
+    [
+     "sewa",
+     "sewa",
+     ""
+    ],
+    [
+     "kamar",
+     "kamar",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -156,7 +427,33 @@
    "note": "",
    "emotion": "happy",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Bagus",
+     "bagus",
+     ""
+    ],
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "sudah",
+     "sudah",
+     ""
+    ],
+    [
+     "bisa",
+     "bisa",
+     ""
+    ],
+    [
+     "masuk",
+     "masuk",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -167,7 +464,23 @@
    "note": "murah = 싸다, kenapa = 왜",
    "emotion": "suspicious",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "kenapa",
+     "kenapa",
+     ""
+    ],
+    [
+     "kamarnya",
+     "kamar",
+     ""
+    ],
+    [
+     "murah",
+     "murah",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -180,7 +493,33 @@
    "tags": [
     "twist"
    ],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Tetangga",
+     "tetangga",
+     ""
+    ],
+    [
+     "sebelah",
+     "belah",
+     ""
+    ],
+    [
+     "pelihara",
+     "pelihara",
+     ""
+    ],
+    [
+     "ayam",
+     "ayam",
+     ""
+    ],
+    [
+     "ekor",
+     "ekor",
+     ""
+    ]
+   ]
   }
  ]
 }

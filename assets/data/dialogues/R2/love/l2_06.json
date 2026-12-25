@@ -457,5 +457,39 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "Ayu 가 어떤 사람이 좋으냐고 묻는 채팅",
+  "turns": {
+   "12": {
+    "id": "Ayu... kamu barusan bilang apa?",
+    "rd": "아유... 까무 바루산 빌랑 아빠?",
+    "ko": "Ayu... 너 방금 뭐라고 했어?",
+    "lemmas": [
+     [
+      "barusan",
+      "barusan",
+      ""
+     ],
+     [
+      "bilang",
+      "bilang",
+      ""
+     ],
+     [
+      "apa",
+      "apa",
+      ""
+     ]
+    ]
+   }
+  }
+ }
 }

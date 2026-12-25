@@ -402,5 +402,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "Dimas 가 직접 만든 음식을 처음 맛보는 대화",
+  "turns": {}
+ }
 }

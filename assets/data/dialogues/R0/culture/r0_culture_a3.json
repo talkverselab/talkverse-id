@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "오른손 주의",
  "emoji": "🤝",
- "scene": "이웃집 방문. Pak Darto가 차를 내준다",
+ "scene": "이웃집 방문. Pak Darto가 차를 내준다. 인도네시아에서는 왼손잡이라도 물건을 주고받을 때 오른손을 쓰면 좋다",
  "speakers": {
   "A": "{name}",
   "B": "Pak Darto"
@@ -145,21 +145,26 @@
   {
    "num": 5,
    "speaker": "B",
-   "id": "Masih salah ya, hehe",
-   "rd": "마시흐 살라흐 야, 헤헤",
-   "ko": "또 틀리셨네요, 헤헤",
-   "note": "masih = 아직",
-   "emotion": "laughing",
+   "id": "Tidak apa-apa, pelan-pelan saja",
+   "rd": "띠닥 아빠-아빠, 쁠란-쁠란 사자",
+   "ko": "괜찮아요, 천천히 하세요",
+   "note": "tidak apa-apa = 괜찮다, pelan-pelan = 천천히",
+   "emotion": "warm",
    "tags": [],
    "lemmas": [
     [
-     "Masih",
-     "masih",
+     "Tidak",
+     "tidak",
      ""
     ],
     [
-     "salah",
-     "salah",
+     "apa-apa",
+     "apa",
+     ""
+    ],
+    [
+     "pelan-pelan",
+     "pelan",
      ""
     ]
    ]
@@ -167,16 +172,36 @@
   {
    "num": 6,
    "speaker": "A",
-   "id": "Saya kidal, Pak",
-   "rd": "사야 끼달, 빡",
-   "ko": "저 왼손잡이에요, 아저씨",
+   "id": "Saya kidal, tangan kanan masih belajar",
+   "rd": "사야 끼달, 땅안 까난 마시흐 블라자르",
+   "ko": "제가 왼손잡이라, 오른손은 아직 배우는 중이에요",
    "note": "kidal = 왼손잡이",
-   "emotion": "embarrassed",
+   "emotion": "laughing",
    "tags": [],
    "lemmas": [
     [
      "kidal",
      "kidal",
+     ""
+    ],
+    [
+     "tangan",
+     "tangan",
+     ""
+    ],
+    [
+     "kanan",
+     "kanan",
+     ""
+    ],
+    [
+     "masih",
+     "masih",
+     ""
+    ],
+    [
+     "belajar",
+     "ajar",
      ""
     ]
    ]

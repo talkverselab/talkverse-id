@@ -416,5 +416,16 @@
    ]
   }
  ],
- "written_by": "c"
+ "written_by": "c",
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Raka"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "언어교류 앱에서 친해진 Raka 가 처음으로 전화하자고 하는 채팅",
+  "turns": {}
+ }
 }

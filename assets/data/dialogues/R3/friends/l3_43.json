@@ -52,9 +52,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "id": "Santai aja. Keluargaku keluarga Islam biasa, semua ramah kok.",
-   "rd": "산따이 아자. 끌루아르가꾸 끌루아르가 이스람 비아사, 스무아 라마흐 꼭.",
-   "ko": "편하게 있어. 우리 집은 평범한 이슬람 가정이고 다들 친절해.",
+   "id": "Santai aja. Keluargaku ramah semua, kok.",
+   "rd": "산따이 아자. 끌루아르가꾸 라마흐 스무아, 꼭.",
+   "ko": "편하게 있어. 우리 가족 다 친절해.",
    "tags": [],
    "emotion": "gentle",
    "lemmas": [
@@ -64,23 +64,13 @@
      ""
     ],
     [
-     "keluarga",
-     "keluarga",
-     ""
-    ],
-    [
-     "biasa",
-     "biasa",
+     "ramah",
+     "ramah",
      ""
     ],
     [
      "semua",
      "semua",
-     ""
-    ],
-    [
-     "ramah",
-     "ramah",
      ""
     ]
    ]

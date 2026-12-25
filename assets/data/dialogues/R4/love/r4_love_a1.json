@@ -257,10 +257,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "id": "Terlalu jujur, takut kamu kabur.",
-   "rd": "뜨르랄루 주주르, 따꿋 까무 까부르.",
-   "ko": "너무 솔직해서 네가 도망갈까 봐 무서웠어.",
-   "note": "kabur = 도망가다",
+   "id": "Terlalu jujur, aku malu kalau kamu baca.",
+   "rd": "뜨르랄루 주주르, 아꾸 말루 깔라우 까무 바짜.",
+   "ko": "너무 솔직해서, 네가 읽으면 부끄러울 것 같았어.",
+   "note": "jujur = 솔직하다, malu = 부끄럽다",
    "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
@@ -275,13 +275,13 @@
      ""
     ],
     [
-     "takut",
-     "takut",
+     "malu",
+     "malu",
      ""
     ],
     [
-     "kabur",
-     "kabur",
+     "baca",
+     "baca",
      ""
     ]
    ]
@@ -289,10 +289,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "id": "Sekarang nggak bisa kabur lagi.",
-   "rd": "스까랑 응각 비사 까부르 라기.",
-   "ko": "이젠 도망 못 가.",
-   "note": "nggak bisa kabur = 도망 못 가다",
+   "id": "Sekarang nggak usah malu lagi.",
+   "rd": "스까랑 응각 우사흐 말루 라기.",
+   "ko": "이젠 부끄러워할 거 없어.",
+   "note": "nggak usah = …할 필요 없다",
    "emotion": "teasing",
    "tags": [
     "twist"
@@ -309,13 +309,13 @@
      ""
     ],
     [
-     "bisa",
-     "bisa",
+     "usah",
+     "usah",
      ""
     ],
     [
-     "kabur",
-     "kabur",
+     "malu",
+     "malu",
      ""
     ],
     [
@@ -406,9 +406,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "id": "Tak pernah kusangka aku benar-benar naik lagi.",
-   "rd": "딱 쁘르나흐 꾸상까 아꾸 브나르-브나르 나익 라기.",
-   "ko": "다음 날 정말 그 버스를 또 탈 줄은 몰랐어.",
+   "id": "Tak pernah kusangka kamu juga berharap ketemu lagi.",
+   "rd": "딱 쁘르나흐 꾸상까 까무 주가 브르하랍 끄뜨무 라기.",
+   "ko": "너도 다시 만나길 바랐을 줄은 꿈에도 몰랐어.",
    "note": "Tak pernah kusangka = 전혀 생각 못 했다",
    "emotion": "moved",
    "tags": [
@@ -431,13 +431,13 @@
      ""
     ],
     [
-     "benar-benar",
-     "benar",
+     "berharap",
+     "harap",
      ""
     ],
     [
-     "naik",
-     "naik",
+     "ketemu",
+     "ketemu",
      ""
     ],
     [
@@ -450,26 +450,31 @@
   {
    "num": 13,
    "speaker": "B",
-   "id": "Aku nunggu di halte dari subuh.",
-   "rd": "아꾸 눙구 디 할뜨 다리 수부흐.",
-   "ko": "새벽부터 정류장에서 기다렸어.",
-   "note": "nunggu = 기다리다",
-   "emotion": "warm",
+   "id": "Juga? Jadi kamu sengaja naik bus itu?",
+   "rd": "주가? 자디 까무 승아자 나익 부스 이뚜?",
+   "ko": "너도? 그럼 그 버스 일부러 탄 거야?",
+   "note": "sengaja = 일부러",
+   "emotion": "surprised",
    "tags": [],
    "lemmas": [
     [
-     "nunggu",
-     "nunggu",
+     "Jadi",
+     "jadi",
      ""
     ],
     [
-     "halte",
-     "halte",
+     "sengaja",
+     "sengaja",
      ""
     ],
     [
-     "subuh",
-     "subuh",
+     "naik",
+     "naik",
+     ""
+    ],
+    [
+     "bus",
+     "bus",
      ""
     ]
    ]
@@ -477,21 +482,36 @@
   {
    "num": 14,
    "speaker": "A",
-   "id": "Bukan kebetulan ya?",
-   "rd": "부깐 끄브뚤란 야?",
-   "ko": "우연이 아니었구나.",
-   "note": "kebetulan = 우연",
-   "emotion": "surprised",
+   "id": "Iya, padahal rumahku arah sebaliknya.",
+   "rd": "이야, 빠다할 루마흐꾸 아라흐 스발릭냐.",
+   "ko": "응, 사실 우리 집은 반대 방향이었어.",
+   "note": "arah sebaliknya = 반대 방향",
+   "emotion": "shy",
    "tags": [],
    "lemmas": [
     [
-     "Bukan",
-     "bukan",
+     "Iya",
+     "iya",
      ""
     ],
     [
-     "kebetulan",
-     "betul",
+     "padahal",
+     "padahal",
+     ""
+    ],
+    [
+     "rumahku",
+     "rumah",
+     ""
+    ],
+    [
+     "arah",
+     "arah",
+     ""
+    ],
+    [
+     "sebaliknya",
+     "balik",
      ""
     ]
    ]
@@ -499,9 +519,9 @@
   {
    "num": 15,
    "speaker": "B",
-   "id": "Besok aku nunggu lagi di ujung lorong.",
-   "rd": "베속 아꾸 눙구 라기 디 우중 로롱.",
-   "ko": "내일도 식장 복도 끝에서 기다릴게.",
+   "id": "Besok jangan salah arah ya, aku di ujung lorong.",
+   "rd": "베속 장안 살라흐 아라흐 야, 아꾸 디 우중 로롱.",
+   "ko": "내일은 방향 틀리면 안 돼, 식장 복도 끝에 있을게.",
    "note": "ujung lorong = 복도 끝",
    "emotion": "warm",
    "tags": [],
@@ -512,13 +532,18 @@
      ""
     ],
     [
-     "nunggu",
-     "nunggu",
+     "jangan",
+     "jangan",
      ""
     ],
     [
-     "lagi",
-     "lagi",
+     "salah",
+     "salah",
+     ""
+    ],
+    [
+     "arah",
+     "arah",
      ""
     ],
     [
@@ -534,5 +559,16 @@
    ]
   }
  ],
- "written_by": "x"
+ "written_by": "x",
+ "swap": {
+  "for": "male",
+  "speakers": {
+   "B": "Ayu"
+  },
+  "genders": {
+   "B": "female"
+  },
+  "scene": "결혼식 전날 밤. 오래 사귄 Ayu가 처음 만난 날 썼던 편지를 꺼낸다",
+  "turns": {}
+ }
 }
