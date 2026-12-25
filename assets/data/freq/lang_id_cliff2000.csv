@@ -519,7 +519,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 518,segala,0.00021719,79.9029,R4,,모든,root
 519,lawan,0.00021603,79.9245,R4,,상대·맞서다,root
 520,berangkat,0.00021574,79.946,R4,,출발하다,root
-521,maria,0.00021574,79.9676,R4,,마리아(이름),root
+521,maria,0.00021574,79.9676,R4,,마리아(이름),hidden
 522,ruang,0.0002137,79.989,R4,,방·공간,root
 523,kampung,0.00021282,80.0103,R4,,마을,root
 524,mandi,0.00021224,80.0315,R5,,목욕하다,root

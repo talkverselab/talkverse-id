@@ -3,6 +3,7 @@ import '../core/embed_env.dart';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import 'package:flutter/widgets.dart';
 import '../core/prefs.dart';
@@ -56,18 +57,20 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
-  final Map<int, String> _byRank = {}; // rank → key_512
-  final Map<String, int> _rankByWord = {}; // word → rank
   Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 
-  /// 단어(표제어) 또는 빈도 순위로 512px 그림 주소. 없으면 null.
-  Future<String?> urlFor(String word, {int? rank}) async {
+  /// 단어(표제어)가 정확히 맞는 512px 그림 주소. 없으면 null.
+  /// 순위로는 찾지 않는다 — 그림 목록의 순위가 단어표와 달라 엉뚱한 그림이 붙는다(sarap → langkah, 사용자 12-26).
+  Future<String?> urlFor(String word) async {
     await _ensure();
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
+    final key = _byWord[word];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
+
+  /// 사람·도시 이름으로도 쓰는 그림 낱말(여신 dewi·공주 putri·불운하다 malang) — 대문자로 적힌 Dewi·Malang 에는 붙이지 않는다(12-26).
+  static const _alsoNames = {'dewi', 'putri', 'malang'};
 
   /// 문장 안에 들어 있는 그림 단어 중 가장 긴 것의 그림. 핵심 단어에 그림이 없을 때의 보조.
   Future<MapEntry<String, String>?> urlInText(String text) async {
@@ -77,6 +80,7 @@ class ArtService {
     final words = text.toLowerCase().split(RegExp(r"[^a-z0-9'-]+")).toSet(); // 라틴 문자 — 낱말 단위로(di 가 dia 에 걸리지 않게)
     for (final w in _byWord.keys) {
       if (w.length < 2 || !words.contains(w.toLowerCase())) continue;
+      if (_alsoNames.contains(w) && !RegExp('\\b$w\\b').hasMatch(text)) continue; // 대문자로만 나오면 이름이다
       if (best == null || w.length > best.length) best = w;
     }
     if (best == null) return null;
@@ -85,8 +89,8 @@ class ArtService {
   }
 
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).
-  String? urlForSync(String word, {int? rank}) {
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
+  String? urlForSync(String word) {
+    final key = _byWord[word];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
@@ -119,6 +123,13 @@ class ArtService {
     if (cached != null) _apply(cached); // 오래된 캐시라도 쓴다
   }
 
+  /// 시험용 — 그림 목록을 바로 넣는다.
+  @visibleForTesting
+  void setForTest(String manifest) {
+    _apply(manifest);
+    _loading = Future.value();
+  }
+
   bool _apply(String body) {
     try {
       final j = json.decode(body) as Map<String, dynamic>;
@@ -127,20 +138,12 @@ class ArtService {
       if (base.isEmpty || items.isEmpty) return false;
       _base = base;
       _byWord.clear();
-      _byRank.clear();
-      _rankByWord.clear();
       for (final it in items) {
         final m = it as Map<String, dynamic>;
         final key = m['key_512'] as String? ?? m['key_1024'] as String?;
         if (key == null) continue;
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
-        final r = m['rank'];
-        final rank = r is int ? r : (r is String ? int.tryParse(r) : null);
-        if (rank != null) {
-          _byRank[rank] = key;
-          if (w != null && w.isNotEmpty) _rankByWord[w] = rank;
-        }
       }
       return _byWord.isNotEmpty;
     } catch (e) {
