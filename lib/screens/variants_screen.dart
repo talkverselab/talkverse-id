@@ -112,7 +112,7 @@ class _PairCard extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 4),
-            Text(pair.ko, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
+            Text(glossTr(pair.id, pair.ko), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600)),
             if (pair.note.isNotEmpty)
               Text(pair.note, style: const TextStyle(fontSize: 11, color: AppColors.kayuLight)),
           ],
