@@ -25,8 +25,6 @@
  "goal": "Must-know “we”: kita (you included) vs kami (you not included)",
  "series": "토크버스 필수 회화",
  "written_by": "x",
- "topic": "두 가지 「우리」 (kita·kami)",
- "why": "한국어 「우리」 하나가 듣는 사람을 넣는 kita 와 빼는 kami 로 나뉘어, 잘못 쓰면 상대를 끼워 주는지 빼는지가 뒤바뀐다.",
  "turns": [
   {
    "num": 1,
@@ -37,7 +35,23 @@
    "note": "kami = 우리(듣는 사람은 빼고). pantai = 바닷가",
    "emotion": "excited",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Besok",
+     "besok",
+     ""
+    ],
+    [
+     "mau",
+     "mau",
+     ""
+    ],
+    [
+     "pantai",
+     "pantai",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -48,7 +62,28 @@
    "note": "kita = 우리(듣는 사람도 함께). asyik = 신난다, berangkat = 출발하다",
    "emotion": "excited",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Asyik",
+     "asyik",
+     ""
+    ],
+    [
+     "berangkat",
+     "berangkat",
+     ""
+    ],
+    [
+     "jam",
+     "jam",
+     ""
+    ],
+    [
+     "berapa",
+     "berapa",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -59,7 +94,13 @@
    "note": "dan = …와/과. 친구끼리는 sama 도 많이 쓴다: aku sama Ayu",
    "emotion": "awkward",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "bukan",
+     "bukan",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -70,7 +111,13 @@
    "note": "beda = 다르다",
    "emotion": "confused",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "beda",
+     "beda",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -81,7 +128,18 @@
    "note": "tanpa = … 없이. 셋 이상이어도 듣는 사람이 들어 있으면 kita, 빠지면 kami",
    "emotion": "patient",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Beda",
+     "beda",
+     ""
+    ],
+    [
+     "tanpa",
+     "tanpa",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -92,7 +150,33 @@
    "note": "artinya = …라는 뜻이다, ikut = 같이 가다",
    "emotion": "hurt",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jadi",
+     "jadi",
+     ""
+    ],
+    [
+     "pantai",
+     "pantai",
+     ""
+    ],
+    [
+     "artinya",
+     "arti",
+     ""
+    ],
+    [
+     "nggak",
+     "nggak",
+     ""
+    ],
+    [
+     "ikut",
+     "ikut",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -103,7 +187,43 @@
    "note": "naik motor = 오토바이를 타다, muat = (자리에) 들어가다",
    "emotion": "apologetic",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "Maaf",
+     "maaf",
+     ""
+    ],
+    [
+     "naik",
+     "naik",
+     ""
+    ],
+    [
+     "motor",
+     "motor",
+     ""
+    ],
+    [
+     "muat",
+     "muat",
+     ""
+    ],
+    [
+     "dua",
+     "dua",
+     ""
+    ],
+    [
+     "orang",
+     "orang",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -114,7 +234,18 @@
    "note": "hati-hati di jalan = 길 조심해",
    "emotion": "sad",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Oke",
+     "oke",
+     ""
+    ],
+    [
+     "jalan",
+     "jalan",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -125,7 +256,33 @@
    "note": "여기서는 kita — 듣는 사람인 「너」가 들어 있다",
    "emotion": "gentle",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Jangan",
+     "jangan",
+     ""
+    ],
+    [
+     "sedih",
+     "sedih",
+     ""
+    ],
+    [
+     "Hari",
+     "hari",
+     ""
+    ],
+    [
+     "nonton",
+     "nonton",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -136,7 +293,13 @@
    "note": "siapa = 누구",
    "emotion": "doubtful",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "siapa",
+     "siapa",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -149,7 +312,13 @@
    "tags": [
     "twist"
    ],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Bukan",
+     "bukan",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -160,7 +329,13 @@
    "note": "berdua = 둘이서, saja = …만",
    "emotion": "surprised",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Berdua",
+     "dua",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -171,7 +346,23 @@
    "note": "kali ini = 이번에는",
    "emotion": "flirty",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "Iya",
+     "iya",
+     ""
+    ],
+    [
+     "Kali",
+     "kali",
+     ""
+    ],
+    [
+     "bukan",
+     "bukan",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -182,8 +373,42 @@
    "note": "kata = 낱말",
    "emotion": "smitten",
    "tags": [],
-   "lemmas": []
+   "lemmas": [
+    [
+     "suka",
+     "suka",
+     ""
+    ],
+    [
+     "kata",
+     "kata",
+     ""
+    ]
+   ]
   }
  ],
- "reviewed": "gemini 2026-12-25"
+ "swap": {
+  "for": "female",
+  "speakers": {
+   "B": "Dimas"
+  },
+  "genders": {
+   "B": "male"
+  },
+  "scene": "금요일 저녁, 메신저. 디마스가 내일 바다에 간다고 해서 나도 가는 줄 알고 신이 난다.",
+  "turns": {
+   "3": {
+    "id": "Eh… bukan \"kita\". \"Kami\". Aku dan Raka.",
+    "rd": "에… 부깐 \"끼따\". \"까미\". 아꾸 단 라까.",
+    "ko": "어… 「kita」가 아니라 「kami」. 나랑 라카.",
+    "note": "dan = …와/과. 친구끼리는 sama 도 많이 쓴다: aku sama Raka"
+   },
+   "10": {
+    "id": "\"Kita\"? Kita itu siapa? Kamu, Raka, dan aku?",
+    "rd": "\"끼따\"? 끼따 이뚜 시아빠? 까무, 라까, 단 아꾸?",
+    "ko": "「kita」? kita 가 누군데? 너, 라카, 그리고 나?",
+    "note": "siapa = 누구"
+   }
+  }
+ }
 }

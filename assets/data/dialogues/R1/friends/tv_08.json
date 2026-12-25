@@ -336,11 +336,11 @@
   {
    "num": 12,
    "speaker": "B",
-   "id": "Bukan air mata? Oke. Jangan bergerak, ya.",
-   "rd": "부깐 아이르 마따? 오께. 장안 브르그락, 야.",
-   "ko": "눈물이 아니라고? 알았어. 움직이지 마.",
-   "note": "bergerak = 움직이다",
-   "emotion": "mischievous",
+   "id": "Bukan air mata? Oke. Ini, minum dulu.",
+   "rd": "부깐 아이르 마따? 오께. 이니, 미눔 둘루.",
+   "ko": "눈물이 아니라고? 알았어. 자, 이거부터 마셔.",
+   "note": "minum = 마시다, dulu = 먼저·우선",
+   "emotion": "amused",
    "tags": [],
    "lemmas": [
     [
@@ -364,13 +364,13 @@
      ""
     ],
     [
-     "Jangan",
-     "jangan",
+     "minum",
+     "minum",
      ""
     ],
     [
-     "bergerak",
-     "gerak",
+     "dulu",
+     "dulu",
      ""
     ]
    ]
@@ -378,21 +378,16 @@
   {
    "num": 13,
    "speaker": "A",
-   "id": "Hah? Kamu lagi apa? Jangan difoto!",
-   "rd": "하? 까무 라기 아빠? 장안 디포또!",
-   "ko": "뭐? 너 뭐 해? 사진 찍지 마!",
-   "note": "foto = 사진, difoto = 사진 찍히다. Jangan difoto! = 찍지 마!",
-   "emotion": "suspicious",
+   "id": "Makasih. Jangan ketawa, ya!",
+   "rd": "마까시흐. 장안 끄따와, 야!",
+   "ko": "고마워. 웃지 마!",
+   "note": "makasih = 고마워(구어), ketawa = 웃다(구어)",
+   "emotion": "embarrassed",
    "tags": [],
    "lemmas": [
     [
-     "lagi",
-     "lagi",
-     ""
-    ],
-    [
-     "apa",
-     "apa",
+     "Makasih",
+     "makasih",
      ""
     ],
     [
@@ -401,8 +396,8 @@
      ""
     ],
     [
-     "difoto",
-     "foto",
+     "ketawa",
+     "ketawa",
      ""
     ]
    ]
@@ -410,26 +405,26 @@
   {
    "num": 14,
    "speaker": "B",
-   "id": "Ini bukan foto. Ini video.",
-   "rd": "이니 부깐 포또. 이니 비데오.",
-   "ko": "이건 사진이 아니야. 동영상이야.",
-   "note": "",
+   "id": "Aku tidak ketawa. Aku cuma senyum.",
+   "rd": "아꾸 띠닥 끄따와. 아꾸 쭈마 스늄.",
+   "ko": "나 안 웃어. 그냥 미소 짓는 거야.",
+   "note": "cuma = 그냥·단지, senyum = 미소 짓다",
    "emotion": "playful",
    "tags": [],
    "lemmas": [
     [
-     "bukan",
-     "bukan",
+     "tidak",
+     "tidak",
      ""
     ],
     [
-     "foto",
-     "foto",
+     "ketawa",
+     "ketawa",
      ""
     ],
     [
-     "video",
-     "video",
+     "senyum",
+     "senyum",
      ""
     ]
    ]
@@ -437,31 +432,26 @@
   {
    "num": 15,
    "speaker": "A",
-   "id": "Jangan kirim ke grup kelas!",
-   "rd": "장안 끼림 끄 그룹 끌라스!",
-   "ko": "반 단톡방에 보내지 마!",
-   "note": "grup kelas = 반 단체 대화방",
-   "emotion": "panicked",
+   "id": "Kok kamu tidak makan sambal?",
+   "rd": "꼭 까무 띠닥 마깐 삼발?",
+   "ko": "근데 넌 왜 삼발 안 먹어?",
+   "note": "kok = 왜(의아할 때 쓰는 구어)",
+   "emotion": "curious",
    "tags": [],
    "lemmas": [
     [
-     "Jangan",
-     "jangan",
+     "tidak",
+     "tidak",
      ""
     ],
     [
-     "kirim",
-     "kirim",
+     "makan",
+     "makan",
      ""
     ],
     [
-     "grup",
-     "grup",
-     ""
-    ],
-    [
-     "kelas",
-     "kelas",
+     "sambal",
+     "sambal",
      ""
     ]
    ]
@@ -469,28 +459,43 @@
   {
    "num": 16,
    "speaker": "B",
-   "id": "Maaf. Sudah terkirim.",
-   "rd": "마아프. 수다흐 뜨르끼림.",
-   "ko": "미안. 이미 보내졌어.",
-   "note": "terkirim = 보내져 버리다. 「아직 안」은 belum",
-   "emotion": "deadpan",
+   "id": "Jangan bilang siapa-siapa. Aku tidak kuat pedas.",
+   "rd": "장안 빌랑 시아빠-시아빠. 아꾸 띠닥 꾸앗 뻬다스.",
+   "ko": "아무한테도 말하지 마. 나 매운 거 못 먹어.",
+   "note": "siapa-siapa = 아무(에게)도. tidak kuat pedas = 매운 것을 못 먹다(kuat = 강하다)",
+   "emotion": "sheepish",
    "tags": [
     "twist"
    ],
    "lemmas": [
     [
-     "Maaf",
-     "maaf",
+     "Jangan",
+     "jangan",
      ""
     ],
     [
-     "Sudah",
-     "sudah",
+     "bilang",
+     "bilang",
      ""
     ],
     [
-     "terkirim",
-     "kirim",
+     "siapa-siapa",
+     "siapa",
+     ""
+    ],
+    [
+     "tidak",
+     "tidak",
+     ""
+    ],
+    [
+     "kuat",
+     "kuat",
+     ""
+    ],
+    [
+     "pedas",
+     "pedas",
      ""
     ]
    ]

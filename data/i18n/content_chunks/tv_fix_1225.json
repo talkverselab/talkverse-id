@@ -1,0 +1,85 @@
+[
+{
+"ko": "칠, 팔…",
+"id": "Tujuh delapan…"
+},
+{
+"ko": "칠, 육?",
+"id": "Tujuh, enam?"
+},
+{
+"ko": "육이 아니야. 팔! 칠, 팔.",
+"id": "Bukan enam. Delapan! Tujuh, delapan."
+},
+{
+"ko": "알았어. 칠, 팔. 아직 두 자리 모자라.",
+"id": "Oke. Tujuh, delapan. Masih kurang dua digit."
+},
+{
+"ko": "digit = (번호의) 자리, kurang = 모자라다. 휴대폰 번호는 08로 시작하고 10~13자리",
+"id": "Oke. Tujuh, delapan. Masih kurang dua digit."
+},
+{
+"ko": "이리 줘, 나머지는 내가 누를게. 수업이 아홉 시에 시작해!",
+"id": "Sini, sisanya aku yang tekan. Kelas mulai jam sembilan!"
+},
+{
+"ko": "tekan = 누르다, sisanya = 나머지. jam sembilan = 아홉 시(9 = sembilan)",
+"id": "Sini, sisanya aku yang tekan. Kelas mulai jam sembilan!"
+},
+{
+"ko": "눈물이 아니라고? 알았어. 자, 이거부터 마셔.",
+"id": "Bukan air mata? Oke. Ini, minum dulu."
+},
+{
+"ko": "minum = 마시다, dulu = 먼저·우선",
+"id": "Bukan air mata? Oke. Ini, minum dulu."
+},
+{
+"ko": "고마워. 웃지 마!",
+"id": "Makasih. Jangan ketawa, ya!"
+},
+{
+"ko": "makasih = 고마워(구어), ketawa = 웃다(구어)",
+"id": "Makasih. Jangan ketawa, ya!"
+},
+{
+"ko": "나 안 웃어. 그냥 미소 짓는 거야.",
+"id": "Aku tidak ketawa. Aku cuma senyum."
+},
+{
+"ko": "cuma = 그냥·단지, senyum = 미소 짓다",
+"id": "Aku tidak ketawa. Aku cuma senyum."
+},
+{
+"ko": "근데 넌 왜 삼발 안 먹어?",
+"id": "Kok kamu tidak makan sambal?"
+},
+{
+"ko": "kok = 왜(의아할 때 쓰는 구어)",
+"id": "Kok kamu tidak makan sambal?"
+},
+{
+"ko": "아무한테도 말하지 마. 나 매운 거 못 먹어.",
+"id": "Jangan bilang siapa-siapa. Aku tidak kuat pedas."
+},
+{
+"ko": "siapa-siapa = 아무(에게)도. tidak kuat pedas = 매운 것을 못 먹다(kuat = 강하다)",
+"id": "Jangan bilang siapa-siapa. Aku tidak kuat pedas."
+},
+{
+"ko": "금요일 저녁, 메신저. 디마스가 내일 바다에 간다고 해서 나도 가는 줄 알고 신이 난다."
+},
+{
+"ko": "어… 「kita」가 아니라 「kami」. 나랑 라카.",
+"id": "Eh… bukan \"kita\". \"Kami\". Aku dan Raka."
+},
+{
+"ko": "dan = …와/과. 친구끼리는 sama 도 많이 쓴다: aku sama Raka",
+"id": "Eh… bukan \"kita\". \"Kami\". Aku dan Raka."
+},
+{
+"ko": "「kita」? kita 가 누군데? 너, 라카, 그리고 나?",
+"id": "\"Kita\"? Kita itu siapa? Kamu, Raka, dan aku?"
+}
+]

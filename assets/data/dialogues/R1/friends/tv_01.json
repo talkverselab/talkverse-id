@@ -216,10 +216,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "id": "Tujuh delapan sembilan nol.",
-   "rd": "뚜주흐 들라빤 슴빌란 놀.",
-   "ko": "칠, 팔, 구, 공.",
-   "note": "7 tujuh · 8 delapan · 9 sembilan",
+   "id": "Tujuh delapan…",
+   "rd": "뚜주흐 들라빤…",
+   "ko": "칠, 팔…",
+   "note": "7 tujuh · 8 delapan",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -232,25 +232,15 @@
      "delapan",
      "delapan",
      ""
-    ],
-    [
-     "sembilan",
-     "sembilan",
-     ""
-    ],
-    [
-     "nol",
-     "nol",
-     ""
     ]
    ]
   },
   {
    "num": 8,
    "speaker": "B",
-   "id": "Tujuh, delapan, sembilan… tujuh?",
-   "rd": "뚜주흐, 들라빤, 슴빌란… 뚜주흐?",
-   "ko": "칠, 팔, 구… 칠?",
+   "id": "Tujuh, enam?",
+   "rd": "뚜주흐, 에남?",
+   "ko": "칠, 육?",
    "note": "",
    "emotion": "confused",
    "tags": [],
@@ -261,13 +251,8 @@
      ""
     ],
     [
-     "delapan",
-     "delapan",
-     ""
-    ],
-    [
-     "sembilan",
-     "sembilan",
+     "enam",
+     "enam",
      ""
     ]
    ]
@@ -275,9 +260,9 @@
   {
    "num": 9,
    "speaker": "A",
-   "id": "Bukan tujuh. Nol! Sembilan, nol.",
-   "rd": "부깐 뚜주흐. 놀! 슴빌란, 놀.",
-   "ko": "칠이 아니야. 공! 구, 공.",
+   "id": "Bukan enam. Delapan! Tujuh, delapan.",
+   "rd": "부깐 에남. 들라빤! 뚜주흐, 들라빤.",
+   "ko": "육이 아니야. 팔! 칠, 팔.",
    "note": "bukan = (그게) 아니다",
    "emotion": "impatient",
    "tags": [],
@@ -288,18 +273,13 @@
      ""
     ],
     [
-     "tujuh",
-     "tujuh",
+     "enam",
+     "enam",
      ""
     ],
     [
-     "Sembilan",
-     "sembilan",
-     ""
-    ],
-    [
-     "nol",
-     "nol",
+     "delapan",
+     "delapan",
      ""
     ]
    ]
@@ -307,10 +287,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "id": "Oke. Sembilan, nol. Dua belas digit, ya?",
-   "rd": "오께. 슴빌란, 놀. 두아 블라스 디깃, 야?",
-   "ko": "알았어. 구, 공. 열두 자리 맞지?",
-   "note": "digit = (번호의) 자리. 휴대폰 번호는 08로 시작하고 10~13자리",
+   "id": "Oke. Tujuh, delapan. Masih kurang dua digit.",
+   "rd": "오께. 뚜주흐, 들라빤. 마시흐 꾸랑 두아 디깃.",
+   "ko": "알았어. 칠, 팔. 아직 두 자리 모자라.",
+   "note": "digit = (번호의) 자리, kurang = 모자라다. 휴대폰 번호는 08로 시작하고 10~13자리",
    "emotion": "neutral",
    "tags": [],
    "lemmas": [
@@ -320,23 +300,23 @@
      ""
     ],
     [
-     "Sembilan",
-     "sembilan",
+     "delapan",
+     "delapan",
      ""
     ],
     [
-     "nol",
-     "nol",
+     "Masih",
+     "masih",
      ""
     ],
     [
-     "Dua",
+     "kurang",
+     "kurang",
+     ""
+    ],
+    [
      "dua",
-     ""
-    ],
-    [
-     "belas",
-     "belas",
+     "dua",
      ""
     ],
     [
@@ -349,41 +329,36 @@
   {
    "num": 11,
    "speaker": "A",
-   "id": "Iya, dua belas digit. Cepat telepon!",
-   "rd": "이야, 두아 블라스 디깃. 쯔빳 뗄레뽄!",
-   "ko": "응, 열두 자리. 빨리 걸어 봐!",
-   "note": "cepat = 빨리",
+   "id": "Sini, sisanya aku yang tekan. Kelas mulai jam sembilan!",
+   "rd": "시니, 시사냐 아꾸 양 뜨깐. 끌라스 물라이 잠 슴빌란!",
+   "ko": "이리 줘, 나머지는 내가 누를게. 수업이 아홉 시에 시작해!",
+   "note": "tekan = 누르다, sisanya = 나머지. jam sembilan = 아홉 시(9 = sembilan)",
    "emotion": "impatient",
    "tags": [],
    "lemmas": [
     [
-     "Iya",
-     "iya",
+     "sisanya",
+     "sisa",
      ""
     ],
     [
-     "dua",
-     "dua",
+     "tekan",
+     "tekan",
      ""
     ],
     [
-     "belas",
-     "belas",
+     "mulai",
+     "mulai",
      ""
     ],
     [
-     "digit",
-     "digit",
+     "jam",
+     "jam",
      ""
     ],
     [
-     "Cepat",
-     "cepat",
-     ""
-    ],
-    [
-     "telepon",
-     "telepon",
+     "sembilan",
+     "sembilan",
      ""
     ]
    ]

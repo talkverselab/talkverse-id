@@ -1,0 +1,24 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+자카르타 구어 인도네시아어(aku–kamu 톤, A1–A2 초급) 기준으로 검수했습니다.
+1. ★ 줄 검수 (자연스러움 판단·까닭·수정안)
+1편 · 내 폰 어디 갔지?
+7줄 (Tujuh delapan…): 자연스러움 — 전화번호를 끊어 읽는 흐름에 딱 맞고 초급 길이로도 무리 없습니다.
+8줄 (Tujuh, enam?): 자연스러움 — 앞서 들은 숫자를 되물으며 확인하는 자카르타 구어 반응으로 자연스럽습니다.
+9줄 (Bukan enam. Delapan! Tujuh, delapan.): 자연스러움 — 오인지를 바로잡고 앞자리부터 다시 짚어 주는 구어 리듬이 살아 있습니다.
+10줄 (Masih kurang dua digit.): 자연스러움 — 자릿수를 세는 상황이라 digit가 어색하지 않지만, 초급 회화에서는 Masih kurang dua angka.가 더 귀에 익습니다.
+11줄 (Sini, sisanya aku ketik. Kelas mulai jam sembilan!): 어색함 — 친구 폰을 받아 직접 키패드를 누르는 맥락에서는 ketik(타이핑/입력)보다 Sini, sisanya aku yang tekan. Kelas mulai jam sembilan!(또는 pencet)이 물리적 버튼·화면 누르는 느낌에 더 가깝습니다.
+8편 · 눈물이 아니야
+12줄 (Bukan air mata? Oke. Ini, minum dulu.): 자연스러움 — 상대 말을 한 번 받고 물이나 음료를 건네는 구어 호흡이 자연스럽습니다.
+13줄 (Makasih. Jangan ketawa, ya!): 자연스러움 — ya를 붙여 초급에서도 너무 딱딱하지 않은 항의/부탁 뉘앙스가 됩니다.
+14줄 (Aku tidak ketawa. Aku cuma senyum.): 자연스러움 — ketawa(웃다)와 senyum(미소 짓다)의 대비가 선명하고, tidak 규칙도 잘 지켜졌습니다.
+15줄 (Kok kamu tidak makan sambal?): 자연스러움 — kok으로 의외성을 살린 자연스러운 구어 질문입니다.
+16줄 (Jangan bilang siapa-siapa. Aku tidak kuat pedas.): 자연스러움 — tidak을 유지하는 조건에서 매운맛 내성을 말하는 표현으로 통하지만, 초급 학습자 입장에선 Jangan bilang siapa-siapa. Aku tidak tahan pedas. 쪽이 조금 더 직관적입니다.
+2. 핵심 포인트 점검
+1편 10줄 (Masih kurang dua digit): 뜻은 통하지만 학습 앱 A1–A2 기준으론 angka가 더 친숙합니다.
+1편 11줄 (Sini, sisanya aku ketik): 키보드 입력·메시지 작성 느낌이 강해, 전화번호를 직접 눌러 준다는 상황에선 tekan이나 pencet이 더 자연스럽습니다.
+8편 13·14줄 (ketawa vs senyum): "웃지 마" → "웃는 거 아니야, 그냥 웃음(미소) 짓는 거야"라는 대비가 깔끔하게 살아납니다.
+8편 16줄 (Aku tidak kuat pedas): 자카르타 구어에서도 쓰이는 표현이라 틀렸다고 보긴 어렵고, tahan과 나란히 기억해 두면 좋습니다.
+3. 편별 흐름 및 마지막 줄 코미디
+1편: 내 폰을 찾아 달라며 번호를 부르다 막판에 내 주머니에서 벨이 울리는 고전적 반전이라 흐름과 마지막 웃음이 잘 통합니다.
+8편: 매운맛을 허세 부리다 울먹인 뒤, 정작 권했던 친구가 맵찔이라 비밀로 해 달라는 반전으로 마무리되어 가볍게 웃기기 좋습니다.
