@@ -478,7 +478,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 477,tambah,0.00025043,78.9419,R4,,더하다,root
 478,pegang,0.00025014,78.967,R4,,잡다,root
 479,moga,0.00024956,78.9919,R4,,바라건대,root
-480,ha,0.00024926,79.0168,R4,,하·뭐,root
+480,ha,0.00024926,79.0168,R4,,하·뭐,hidden
 481,sedih,0.00024897,79.0417,R4,,슬픈,root
 482,rencana,0.00024839,79.0666,R4,,계획,root
 483,wanita,0.00024839,79.0914,R4,,여자,root
@@ -993,7 +993,7 @@ rank,word,freq,cum_pct,region,root,ko,kind
 992,emas,8.425e-05,86.3875,R5,,금,root
 993,kartu,8.425e-05,86.3959,R5,,카드,root
 994,damar,8.425e-05,86.4043,R5,,,hidden
-995,cing,8.425e-05,86.4128,R5,,"(구어 호칭, 순다)",root
+995,cing,8.425e-05,86.4128,R5,,야·친구(속어 부름말),root
 996,harta,8.396e-05,86.4212,R5,,재산,root
 997,bas,8.396e-05,86.4296,R5,,,hidden
 998,alamat,8.367e-05,86.4379,R5,,주소,root

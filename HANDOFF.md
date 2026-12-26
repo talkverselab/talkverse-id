@@ -3,6 +3,7 @@
 - 말이 있을 때만: 빌드(사용자), 437줄 재녹음(「PC 다시」 뒤, 먼저 make_plan.py 가 swap 을 읽게).
 - 다음 빌드 전까지 깔린 앱에서는 struk·berdiri·pasangan·kebetulan 칩이 뜻 없이 회색이다.
 - `claude -p` 는 `~/.claude-lab` 설정으로.
+- WORDFIX3(L2 힌트 지적 7개, rev 38): cing 뜻을 「야·친구(속어 부름말)」로(순다 말 아님), 웃음소리 ha 는 카드에서 숨김(다음 빌드). senyum·telat 읽기는 007a0a0 에서 이미 고침(다음 빌드) — 옛 원고 표 words_conv_id.csv 도 맞춤(114칸). heh·woi·selingkuh 는 그대로 둠.
 
 ## ★ 12-26 단어표 틀린 뜻·거친 말 (서버 rev 31 는 번역만, 나머지는 다음 빌드부터)
 - 목록의 욕설(bangsat 등)·이름·조각은 11-22 에 이미 숨김 상태였음. 새로 숨김: RED(중첩 표지). 다시 보임(뜻 넣음): iblis·didik·melati·wow. DB 9.
