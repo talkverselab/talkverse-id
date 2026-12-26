@@ -98,7 +98,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 2,
@@ -129,7 +130,8 @@
      "soal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 3,
@@ -165,7 +167,8 @@
      "umum",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 4,
@@ -211,7 +214,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_1.jpg"
   },
   {
    "num": 5,
@@ -242,7 +246,8 @@
      "jajan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 6,
@@ -293,7 +298,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 7,
@@ -329,7 +335,8 @@
      "lihat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 8,
@@ -360,7 +367,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_2.jpg"
   },
   {
    "num": 9,
@@ -391,7 +399,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 10,
@@ -427,7 +436,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 11,
@@ -458,7 +468,8 @@
      "libur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 12,
@@ -504,7 +515,8 @@
      "ajar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_3.jpg"
   },
   {
    "num": 13,
@@ -535,7 +547,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   },
   {
    "num": 14,
@@ -571,7 +584,8 @@
      "ngunci",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   },
   {
    "num": 15,
@@ -607,7 +621,8 @@
      "jam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   },
   {
    "num": 16,
@@ -633,7 +648,8 @@
      "bus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_20_4.jpg"
   }
  ],
  "written_by": "c"

@@ -58,7 +58,8 @@
      "ngapain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_1.jpg"
   },
   {
    "num": 2,
@@ -84,7 +85,8 @@
      "tangan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_1.jpg"
   },
   {
    "num": 3,
@@ -115,7 +117,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_2.jpg"
   },
   {
    "num": 4,
@@ -141,7 +144,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_2.jpg"
   },
   {
    "num": 5,
@@ -162,7 +166,8 @@
      "tahun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_2.jpg"
   },
   {
    "num": 6,
@@ -193,7 +198,8 @@
      "keluar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_3.jpg"
   },
   {
    "num": 7,
@@ -219,7 +225,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_3.jpg"
   },
   {
    "num": 8,
@@ -245,7 +252,8 @@
      "paket",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_24_4.jpg"
   }
  ],
  "written_by": "c"

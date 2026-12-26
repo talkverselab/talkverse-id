@@ -73,7 +73,8 @@
      "rapi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_1.jpg"
   },
   {
    "num": 2,
@@ -104,7 +105,8 @@
      "maaf",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_1.jpg"
   },
   {
    "num": 3,
@@ -135,7 +137,8 @@
      "sibuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_2.jpg"
   },
   {
    "num": 4,
@@ -166,7 +169,8 @@
      "milik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_2.jpg"
   },
   {
    "num": 5,
@@ -207,7 +211,8 @@
      "kamar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_3.jpg"
   },
   {
    "num": 6,
@@ -243,7 +248,8 @@
      "salah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_3.jpg"
   },
   {
    "num": 7,
@@ -269,7 +275,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_4.jpg"
   },
   {
    "num": 8,
@@ -300,7 +307,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_42_4.jpg"
   }
  ],
  "written_by": "c"

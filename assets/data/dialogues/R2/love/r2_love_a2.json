@@ -48,7 +48,8 @@
      "pesan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_1.jpg"
   },
   {
    "num": 2,
@@ -75,7 +76,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_1.jpg"
   },
   {
    "num": 3,
@@ -102,7 +104,8 @@
      "hati",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_1.jpg"
   },
   {
    "num": 4,
@@ -131,7 +134,8 @@
      "hapus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_2.jpg"
   },
   {
    "num": 5,
@@ -166,7 +170,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_2.jpg"
   },
   {
    "num": 6,
@@ -188,7 +193,8 @@
      "nenek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_3.jpg"
   },
   {
    "num": 7,
@@ -212,7 +218,8 @@
      "punya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_3.jpg"
   },
   {
    "num": 8,
@@ -239,7 +246,8 @@
      "maaf",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_3.jpg"
   },
   {
    "num": 9,
@@ -258,7 +266,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_4.jpg"
   },
   {
    "num": 10,
@@ -285,7 +294,8 @@
      "nama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a2_4.jpg"
   }
  ],
  "written_by": "x",
@@ -298,6 +308,37 @@
    "B": "male"
   },
   "scene": "저녁. Raka에게서 하트 이모티콘과 메시지가 온다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   }
+  }
  }
 }

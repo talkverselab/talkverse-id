@@ -58,7 +58,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_1.jpg"
   },
   {
    "num": 2,
@@ -84,7 +85,8 @@
      "mungkin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "lagu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_2.jpg"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "ngantuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "segar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_2.jpg"
   },
   {
    "num": 6,
@@ -208,7 +213,8 @@
      "kerja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_3.jpg"
   },
   {
    "num": 7,
@@ -239,7 +245,8 @@
      "ngantuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_4.jpg"
   },
   {
    "num": 8,
@@ -260,7 +267,8 @@
      "hasil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_13_4.jpg"
   }
  ],
  "written_by": "c"

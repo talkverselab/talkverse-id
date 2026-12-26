@@ -63,7 +63,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "sedih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "pacar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_2.jpg"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "punya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "sedih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_3.jpg"
   },
   {
    "num": 6,
@@ -218,7 +223,8 @@
      "hangat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_3.jpg"
   },
   {
    "num": 7,
@@ -244,7 +250,8 @@
      "coba",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_4.jpg"
   },
   {
    "num": 8,
@@ -270,7 +277,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_20_4.jpg"
   }
  ],
  "written_by": "c"

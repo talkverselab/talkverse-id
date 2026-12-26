@@ -69,7 +69,8 @@
      "besar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_1.jpg"
   },
   {
    "num": 2,
@@ -86,7 +87,8 @@
      "kenapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_1.jpg"
   },
   {
    "num": 3,
@@ -118,7 +120,8 @@
      "enak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_1.jpg"
   },
   {
    "num": 4,
@@ -140,7 +143,8 @@
      "langgan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_1.jpg"
   },
   {
    "num": 5,
@@ -174,7 +178,8 @@
      "gang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_2.jpg"
   },
   {
    "num": 6,
@@ -198,7 +203,8 @@
      "jauh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_3.jpg"
   },
   {
    "num": 7,
@@ -240,7 +246,8 @@
      "kiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_3.jpg"
   },
   {
    "num": 8,
@@ -267,7 +274,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_3.jpg"
   },
   {
    "num": 9,
@@ -296,7 +304,8 @@
      "warung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_4.jpg"
   },
   {
    "num": 10,
@@ -323,7 +332,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_4.jpg"
   },
   {
    "num": 11,
@@ -355,7 +365,8 @@
      "istri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_4.jpg"
   },
   {
    "num": 12,
@@ -382,7 +393,8 @@
      "langgan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_4.jpg"
   },
   {
    "num": 13,
@@ -414,7 +426,8 @@
      "gratis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a2_4.jpg"
   }
  ],
  "written_by": "x"

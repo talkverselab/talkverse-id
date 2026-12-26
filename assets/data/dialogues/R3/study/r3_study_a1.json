@@ -61,7 +61,8 @@
      "selesai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 2,
@@ -95,7 +96,8 @@
      "banyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 3,
@@ -137,7 +139,8 @@
      "merah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 4,
@@ -176,7 +179,8 @@
      "kurang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_1.jpg"
   },
   {
    "num": 5,
@@ -208,7 +212,8 @@
      "nak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_2.jpg"
   },
   {
    "num": 6,
@@ -237,7 +242,8 @@
      "baik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_2.jpg"
   },
   {
    "num": 7,
@@ -274,7 +280,8 @@
      "akademik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_2.jpg"
   },
   {
    "num": 8,
@@ -306,7 +313,8 @@
      "novelis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_3.jpg"
   },
   {
    "num": 9,
@@ -348,7 +356,8 @@
      "lihat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_3.jpg"
   },
   {
    "num": 10,
@@ -380,7 +389,8 @@
      "kering",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_3.jpg"
   },
   {
    "num": 11,
@@ -417,7 +427,8 @@
      "buang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_4.jpg"
   },
   {
    "num": 12,
@@ -434,7 +445,8 @@
      "kenapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_4.jpg"
   },
   {
    "num": 13,
@@ -461,7 +473,8 @@
      "cerita",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_study_a1_4.jpg"
   }
  ],
  "written_by": "x"

@@ -63,7 +63,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "tenang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "pantai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_2.jpg"
   },
   {
    "num": 4,
@@ -151,7 +154,8 @@
      "uang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "laut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_3.jpg"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "bareng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_3.jpg"
   },
   {
    "num": 7,
@@ -229,7 +235,8 @@
      "cukup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_4.jpg"
   },
   {
    "num": 8,
@@ -260,7 +267,8 @@
      "kelapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_25_4.jpg"
   }
  ],
  "written_by": "c"

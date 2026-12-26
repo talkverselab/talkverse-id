@@ -63,7 +63,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_1.jpg"
   },
   {
    "num": 2,
@@ -89,7 +90,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_1.jpg"
   },
   {
    "num": 3,
@@ -115,7 +117,8 @@
      "dompet",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_2.jpg"
   },
   {
    "num": 4,
@@ -151,7 +154,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_2.jpg"
   },
   {
    "num": 5,
@@ -182,7 +186,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_3.jpg"
   },
   {
    "num": 6,
@@ -213,7 +218,8 @@
      "lapar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_3.jpg"
   },
   {
    "num": 7,
@@ -244,7 +250,8 @@
      "bakso",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_4.jpg"
   },
   {
    "num": 8,
@@ -275,7 +282,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_12_4.jpg"
   }
  ],
  "written_by": "c"

@@ -63,7 +63,8 @@
      "bahasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "suara",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_1.jpg"
   },
   {
    "num": 3,
@@ -130,7 +132,8 @@
      "latih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_2.jpg"
   },
   {
    "num": 4,
@@ -166,7 +169,8 @@
      "pelan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_2.jpg"
   },
   {
    "num": 5,
@@ -192,7 +196,8 @@
      "benar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_3.jpg"
   },
   {
    "num": 6,
@@ -218,7 +223,8 @@
      "lapar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_3.jpg"
   },
   {
    "num": 7,
@@ -249,7 +255,8 @@
      "lapar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_4.jpg"
   },
   {
    "num": 8,
@@ -275,7 +282,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_33_4.jpg"
   }
  ],
  "written_by": "c"

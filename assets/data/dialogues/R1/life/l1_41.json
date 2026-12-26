@@ -68,7 +68,8 @@
      "pesan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "alamat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_1.jpg"
   },
   {
    "num": 3,
@@ -135,7 +137,8 @@
      "tahu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_2.jpg"
   },
   {
    "num": 4,
@@ -171,7 +174,8 @@
      "pesan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_2.jpg"
   },
   {
    "num": 5,
@@ -207,7 +211,8 @@
      "kepada",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_3.jpg"
   },
   {
    "num": 6,
@@ -248,7 +253,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_3.jpg"
   },
   {
    "num": 7,
@@ -269,7 +275,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_3.jpg"
   },
   {
    "num": 8,
@@ -285,7 +292,8 @@
      "alamat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_41_4.jpg"
   }
  ],
  "written_by": "c",

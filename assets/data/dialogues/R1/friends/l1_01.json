@@ -53,7 +53,8 @@
      "kenal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_1.jpg"
   },
   {
    "num": 2,
@@ -74,7 +75,8 @@
      "kenal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_1.jpg"
   },
   {
    "num": 3,
@@ -105,7 +107,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_2.jpg"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "hal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "pelan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_3.jpg"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "cantik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_3.jpg"
   },
   {
    "num": 7,
@@ -244,7 +250,8 @@
      "malu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_4.jpg"
   },
   {
    "num": 8,
@@ -275,7 +282,8 @@
      "benar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_01_4.jpg"
   }
  ],
  "written_by": "cg"

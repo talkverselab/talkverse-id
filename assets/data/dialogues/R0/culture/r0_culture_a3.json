@@ -54,7 +54,8 @@
      "teh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a3_1.jpg"
   },
   {
    "num": 2,
@@ -76,7 +77,8 @@
      "kasih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a3_1.jpg"
   },
   {
    "num": 3,
@@ -105,7 +107,8 @@
      "kanan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a3_3.jpg"
   },
   {
    "num": 4,
@@ -140,7 +143,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a3_3.jpg"
   },
   {
    "num": 5,
@@ -167,7 +171,8 @@
      "pelan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a3_3.jpg"
   },
   {
    "num": 6,
@@ -204,7 +209,8 @@
      "ajar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_culture_a3_4.jpg"
   }
  ],
  "written_by": "x"

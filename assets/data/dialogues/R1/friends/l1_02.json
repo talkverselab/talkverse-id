@@ -63,7 +63,8 @@
      "bahasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "goreng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "tuju",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_2.jpg"
   },
   {
    "num": 4,
@@ -171,7 +174,8 @@
      "nanti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_2.jpg"
   },
   {
    "num": 5,
@@ -207,7 +211,8 @@
      "lancar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_3.jpg"
   },
   {
    "num": 6,
@@ -243,7 +248,8 @@
      "salah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_3.jpg"
   },
   {
    "num": 7,
@@ -274,7 +280,8 @@
      "panggil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_4.jpg"
   },
   {
    "num": 8,
@@ -290,7 +297,8 @@
      "maaf",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_02_4.jpg"
   }
  ],
  "written_by": "cg"

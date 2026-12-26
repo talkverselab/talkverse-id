@@ -54,7 +54,8 @@
      "licin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_1.jpg"
   },
   {
    "num": 2,
@@ -91,7 +92,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_1.jpg"
   },
   {
    "num": 3,
@@ -128,7 +130,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_1.jpg"
   },
   {
    "num": 4,
@@ -170,7 +173,8 @@
      "puluh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_2.jpg"
   },
   {
    "num": 5,
@@ -207,7 +211,8 @@
      "merah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_2.jpg"
   },
   {
    "num": 6,
@@ -242,7 +247,8 @@
      "kata",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_3.jpg"
   },
   {
    "num": 7,
@@ -274,7 +280,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_3.jpg"
   },
   {
    "num": 8,
@@ -311,7 +318,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_4.jpg"
   },
   {
    "num": 9,
@@ -353,7 +361,8 @@
      "beda",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a2_4.jpg"
   }
  ],
  "written_by": "x"

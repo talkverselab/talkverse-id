@@ -83,7 +83,8 @@
      "gini",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 2,
@@ -114,7 +115,8 @@
      "tangga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 3,
@@ -150,7 +152,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 4,
@@ -181,7 +184,8 @@
      "akhir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_1.jpg"
   },
   {
    "num": 5,
@@ -217,7 +221,8 @@
      "khawatir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 6,
@@ -248,7 +253,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 7,
@@ -279,7 +285,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 8,
@@ -305,7 +312,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_2.jpg"
   },
   {
    "num": 9,
@@ -341,7 +349,8 @@
      "selingkuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 10,
@@ -367,7 +376,8 @@
      "manis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 11,
@@ -408,7 +418,8 @@
      "manis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 12,
@@ -429,7 +440,8 @@
      "tahu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_3.jpg"
   },
   {
    "num": 13,
@@ -460,7 +472,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   },
   {
    "num": 14,
@@ -496,7 +509,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   },
   {
    "num": 15,
@@ -532,7 +546,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   },
   {
    "num": 16,
@@ -558,7 +573,8 @@
      "awet",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_40_4.jpg"
   }
  ],
  "written_by": "c"

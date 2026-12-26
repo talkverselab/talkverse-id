@@ -58,7 +58,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_1.jpg"
   },
   {
    "num": 2,
@@ -79,7 +80,8 @@
      "cerita",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_1.jpg"
   },
   {
    "num": 3,
@@ -105,7 +107,8 @@
      "telat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_2.jpg"
   },
   {
    "num": 4,
@@ -126,7 +129,8 @@
      "marah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_2.jpg"
   },
   {
    "num": 5,
@@ -162,7 +166,8 @@
      "jawab",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_3.jpg"
   },
   {
    "num": 6,
@@ -193,7 +198,8 @@
      "parah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_3.jpg"
   },
   {
    "num": 7,
@@ -214,7 +220,8 @@
      "kenapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_4.jpg"
   },
   {
    "num": 8,
@@ -250,7 +257,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_38_4.jpg"
   }
  ],
  "written_by": "c"

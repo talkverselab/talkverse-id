@@ -88,7 +88,8 @@
      "pantai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_1.jpg"
   },
   {
    "num": 2,
@@ -124,7 +125,8 @@
      "keren",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_1.jpg"
   },
   {
    "num": 3,
@@ -175,7 +177,8 @@
      "muda",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_1.jpg"
   },
   {
    "num": 4,
@@ -211,7 +214,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_1.jpg"
   },
   {
    "num": 5,
@@ -262,7 +266,8 @@
      "kabut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_2.jpg"
   },
   {
    "num": 6,
@@ -298,7 +303,8 @@
      "emosi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_2.jpg"
   },
   {
    "num": 7,
@@ -329,7 +335,8 @@
      "fakta",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_2.jpg"
   },
   {
    "num": 8,
@@ -375,7 +382,8 @@
      "gunung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_2.jpg"
   },
   {
    "num": 9,
@@ -401,7 +409,8 @@
      "tinggi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_3.jpg"
   },
   {
    "num": 10,
@@ -432,7 +441,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_3.jpg"
   },
   {
    "num": 11,
@@ -478,7 +488,8 @@
      "pantai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_3.jpg"
   },
   {
    "num": 12,
@@ -504,7 +515,8 @@
      "renang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_3.jpg"
   },
   {
    "num": 13,
@@ -545,7 +557,8 @@
      "takut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_4.jpg"
   },
   {
    "num": 14,
@@ -581,7 +594,8 @@
      "danau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_4.jpg"
   },
   {
    "num": 15,
@@ -617,7 +631,8 @@
      "gunung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_4.jpg"
   },
   {
    "num": 16,
@@ -633,7 +648,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_17_4.jpg"
   }
  ],
  "written_by": "c"

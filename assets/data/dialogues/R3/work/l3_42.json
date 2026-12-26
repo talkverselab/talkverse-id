@@ -88,7 +88,8 @@
      "siap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_1.jpg"
   },
   {
    "num": 2,
@@ -129,7 +130,8 @@
      "lengkap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_1.jpg"
   },
   {
    "num": 3,
@@ -185,7 +187,8 @@
      "dua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_1.jpg"
   },
   {
    "num": 4,
@@ -231,7 +234,8 @@
      "rapat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_1.jpg"
   },
   {
    "num": 5,
@@ -282,7 +286,8 @@
      "langgan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_2.jpg"
   },
   {
    "num": 6,
@@ -323,7 +328,8 @@
      "informasi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_2.jpg"
   },
   {
    "num": 7,
@@ -364,7 +370,8 @@
      "pindah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_2.jpg"
   },
   {
    "num": 8,
@@ -390,7 +397,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_2.jpg"
   },
   {
    "num": 9,
@@ -431,7 +439,8 @@
      "sekitar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_3.jpg"
   },
   {
    "num": 10,
@@ -477,7 +486,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_3.jpg"
   },
   {
    "num": 11,
@@ -523,7 +533,8 @@
      "layan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_3.jpg"
   },
   {
    "num": 12,
@@ -569,7 +580,8 @@
      "daftar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_3.jpg"
   },
   {
    "num": 13,
@@ -605,7 +617,8 @@
      "daftar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_3.jpg"
   },
   {
    "num": 14,
@@ -646,7 +659,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_3.jpg"
   },
   {
    "num": 15,
@@ -687,7 +701,8 @@
      "selamat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_4.jpg"
   },
   {
    "num": 16,
@@ -718,7 +733,8 @@
      "tahu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_42_4.jpg"
   }
  ],
  "written_by": "c"

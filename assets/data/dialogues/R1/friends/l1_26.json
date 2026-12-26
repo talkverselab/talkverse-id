@@ -115,7 +115,8 @@
      "libur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_26_2.jpg"
   },
   {
    "num": 4,
@@ -141,7 +142,8 @@
      "tahun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_26_2.jpg"
   },
   {
    "num": 5,
@@ -162,7 +164,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_26_3.jpg"
   },
   {
    "num": 6,
@@ -188,7 +191,8 @@
      "mati",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_26_3.jpg"
   },
   {
    "num": 7,
@@ -219,7 +223,8 @@
      "bosan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_26_4.jpg"
   },
   {
    "num": 8,
@@ -245,7 +250,8 @@
      "mandi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_26_4.jpg"
   }
  ],
  "written_by": "c"

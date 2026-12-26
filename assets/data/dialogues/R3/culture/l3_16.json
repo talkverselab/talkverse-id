@@ -78,7 +78,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_1.jpg"
   },
   {
    "num": 2,
@@ -124,7 +125,8 @@
      "kenapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_1.jpg"
   },
   {
    "num": 3,
@@ -170,7 +172,8 @@
      "bagus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_1.jpg"
   },
   {
    "num": 4,
@@ -201,7 +204,8 @@
      "nonton",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_1.jpg"
   },
   {
    "num": 5,
@@ -232,7 +236,8 @@
      "tiket",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_2.jpg"
   },
   {
    "num": 6,
@@ -263,7 +268,8 @@
      "bisa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_2.jpg"
   },
   {
    "num": 7,
@@ -294,7 +300,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_2.jpg"
   },
   {
    "num": 8,
@@ -330,7 +337,8 @@
      "dua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_2.jpg"
   },
   {
    "num": 9,
@@ -361,7 +369,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_3.jpg"
   },
   {
    "num": 10,
@@ -392,7 +401,8 @@
      "keduluan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_3.jpg"
   },
   {
    "num": 11,
@@ -428,7 +438,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_3.jpg"
   },
   {
    "num": 12,
@@ -474,7 +485,8 @@
      "tegang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_3.jpg"
   },
   {
    "num": 13,
@@ -515,7 +527,8 @@
      "taksi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_3.jpg"
   },
   {
    "num": 14,
@@ -566,7 +579,8 @@
      "jemput",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_3.jpg"
   },
   {
    "num": 15,
@@ -592,7 +606,8 @@
      "nenek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_4.jpg"
   },
   {
    "num": 16,
@@ -633,7 +648,8 @@
      "piring",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_16_4.jpg"
   }
  ],
  "written_by": "c"

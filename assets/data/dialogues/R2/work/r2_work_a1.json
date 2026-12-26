@@ -59,7 +59,8 @@
      "kantor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_2.jpg"
   },
   {
    "num": 2,
@@ -101,7 +102,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_2.jpg"
   },
   {
    "num": 3,
@@ -138,7 +140,8 @@
      "pakai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_2.jpg"
   },
   {
    "num": 4,
@@ -172,7 +175,8 @@
      "tim",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_2.jpg"
   },
   {
    "num": 5,
@@ -199,7 +203,8 @@
      "kuning",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_2.jpg"
   },
   {
    "num": 6,
@@ -241,7 +246,8 @@
      "parkir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_3.jpg"
   },
   {
    "num": 7,
@@ -278,7 +284,8 @@
      "beliau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_3.jpg"
   },
   {
    "num": 8,
@@ -310,7 +317,8 @@
      "motor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_4.jpg"
   },
   {
    "num": 9,
@@ -355,7 +363,8 @@
      "sungkan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_work_a1_4.jpg"
   }
  ],
  "written_by": "x"

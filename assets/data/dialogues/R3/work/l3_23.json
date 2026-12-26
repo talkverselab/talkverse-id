@@ -78,7 +78,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_1.jpg"
   },
   {
    "num": 2,
@@ -109,7 +110,8 @@
      "jawab",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_1.jpg"
   },
   {
    "num": 3,
@@ -145,7 +147,8 @@
      "udara",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_1.jpg"
   },
   {
    "num": 4,
@@ -161,7 +164,8 @@
      "pilih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_1.jpg"
   },
   {
    "num": 5,
@@ -187,7 +191,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_2.jpg"
   },
   {
    "num": 6,
@@ -223,7 +228,8 @@
      "hasil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_2.jpg"
   },
   {
    "num": 7,
@@ -254,7 +260,8 @@
      "juang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_2.jpg"
   },
   {
    "num": 8,
@@ -295,7 +302,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_2.jpg"
   },
   {
    "num": 9,
@@ -326,7 +334,8 @@
      "aman",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_3.jpg"
   },
   {
    "num": 10,
@@ -362,7 +371,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_3.jpg"
   },
   {
    "num": 11,
@@ -388,7 +398,8 @@
      "ada",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_3.jpg"
   },
   {
    "num": 12,
@@ -424,7 +435,8 @@
      "persen",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_3.jpg"
   },
   {
    "num": 13,
@@ -460,7 +472,8 @@
      "cepat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_4.jpg"
   },
   {
    "num": 14,
@@ -491,7 +504,8 @@
      "hibur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_4.jpg"
   },
   {
    "num": 15,
@@ -532,7 +546,8 @@
      "belakang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_23_4.jpg"
   }
  ],
  "written_by": "c"

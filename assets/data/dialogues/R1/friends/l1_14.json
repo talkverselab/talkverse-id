@@ -68,7 +68,8 @@
      "film",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_1.jpg"
   },
   {
    "num": 3,
@@ -125,7 +127,8 @@
      "gimana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_2.jpg"
   },
   {
    "num": 4,
@@ -156,7 +159,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_2.jpg"
   },
   {
    "num": 5,
@@ -187,7 +191,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_3.jpg"
   },
   {
    "num": 6,
@@ -218,7 +223,8 @@
      "ngantuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_3.jpg"
   },
   {
    "num": 7,
@@ -249,7 +255,8 @@
      "gitu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_4.jpg"
   },
   {
    "num": 8,
@@ -265,7 +272,8 @@
      "gitu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_14_4.jpg"
   }
  ],
  "written_by": "c"

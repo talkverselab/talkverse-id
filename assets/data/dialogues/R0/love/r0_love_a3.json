@@ -52,7 +52,8 @@
      "waktu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a3_1.jpg"
   },
   {
    "num": 2,
@@ -69,7 +70,8 @@
      "kenapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a3_1.jpg"
   },
   {
    "num": 3,
@@ -96,7 +98,8 @@
      "bareng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a3_2.jpg"
   },
   {
    "num": 4,
@@ -126,7 +129,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a3_3.jpg"
   },
   {
    "num": 5,
@@ -153,7 +157,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a3_3.jpg"
   },
   {
    "num": 6,
@@ -187,7 +192,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a3_4.jpg"
   }
  ],
  "written_by": "x",
@@ -200,6 +206,25 @@
    "B": "female"
   },
   "scene": "퇴근길 정류장. Nadia가 휴대폰 달력을 보며 묻는다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   }
+  }
  }
 }

@@ -58,7 +58,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "minggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_1.jpg"
   },
   {
    "num": 3,
@@ -115,7 +117,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_2.jpg"
   },
   {
    "num": 4,
@@ -141,7 +144,8 @@
      "dokter",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_2.jpg"
   },
   {
    "num": 5,
@@ -162,7 +166,8 @@
      "jauh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_3.jpg"
   },
   {
    "num": 6,
@@ -188,7 +193,8 @@
      "henti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_3.jpg"
   },
   {
    "num": 7,
@@ -209,7 +215,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_4.jpg"
   },
   {
    "num": 8,
@@ -240,7 +247,8 @@
      "hadiah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_23_4.jpg"
   }
  ],
  "written_by": "c"

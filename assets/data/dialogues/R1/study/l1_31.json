@@ -58,7 +58,8 @@
      "kalimat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_1.jpg"
   },
   {
    "num": 2,
@@ -79,7 +80,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_1.jpg"
   },
   {
    "num": 3,
@@ -110,7 +112,8 @@
      "tiap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_2.jpg"
   },
   {
    "num": 4,
@@ -151,7 +154,8 @@
      "baru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_3.jpg"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_3.jpg"
   },
   {
    "num": 7,
@@ -224,7 +230,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_3.jpg"
   },
   {
    "num": 8,
@@ -255,7 +262,8 @@
      "kubeli",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_31_4.jpg"
   }
  ],
  "written_by": "c"

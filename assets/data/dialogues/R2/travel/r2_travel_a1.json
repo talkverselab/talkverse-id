@@ -166,7 +166,8 @@
      "cepat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a1_2.jpg"
   },
   {
    "num": 5,
@@ -200,7 +201,8 @@
      "buah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a1_3.jpg"
   },
   {
    "num": 6,
@@ -232,7 +234,8 @@
      "angkut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a1_3.jpg"
   },
   {
    "num": 7,
@@ -254,7 +257,8 @@
      "cara",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a1_3.jpg"
   },
   {
    "num": 8,
@@ -286,7 +290,8 @@
      "tengah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a1_4.jpg"
   },
   {
    "num": 9,
@@ -308,7 +313,8 @@
      "pelan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_travel_a1_4.jpg"
   }
  ],
  "written_by": "x"

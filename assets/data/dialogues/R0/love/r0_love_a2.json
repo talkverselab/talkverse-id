@@ -49,7 +49,8 @@
      "kopi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a2_1.jpg"
   },
   {
    "num": 2,
@@ -71,7 +72,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a2_1.jpg"
   },
   {
    "num": 3,
@@ -100,7 +102,8 @@
      "manis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a2_2.jpg"
   },
   {
    "num": 4,
@@ -117,7 +120,8 @@
      "suka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a2_3.jpg"
   },
   {
    "num": 5,
@@ -136,7 +140,8 @@
      "suka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a2_3.jpg"
   },
   {
    "num": 6,
@@ -163,7 +168,8 @@
      "mau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a2_3.jpg"
   }
  ],
  "written_by": "x",
@@ -176,6 +182,25 @@
    "B": "male"
   },
   "scene": "대학 앞 노점. Raka가 먼저 음료를 고르고 묻는다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   }
+  }
  }
 }

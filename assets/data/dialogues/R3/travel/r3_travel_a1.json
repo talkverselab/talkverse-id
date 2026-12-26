@@ -68,7 +68,8 @@
      "jam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_1.jpg"
   },
   {
    "num": 2,
@@ -102,7 +103,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_1.jpg"
   },
   {
    "num": 3,
@@ -134,7 +136,8 @@
      "check",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_1.jpg"
   },
   {
    "num": 4,
@@ -161,7 +164,8 @@
      "titip",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_1.jpg"
   },
   {
    "num": 5,
@@ -198,7 +202,8 @@
      "masuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_2.jpg"
   },
   {
    "num": 6,
@@ -232,7 +237,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_2.jpg"
   },
   {
    "num": 7,
@@ -259,7 +265,8 @@
      "gimana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_2.jpg"
   },
   {
    "num": 8,
@@ -303,7 +310,8 @@
      "duta",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_3.jpg"
   },
   {
    "num": 9,
@@ -340,7 +348,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_3.jpg"
   },
   {
    "num": 10,
@@ -367,7 +376,8 @@
      "bagasi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_3.jpg"
   },
   {
    "num": 11,
@@ -389,7 +399,8 @@
      "paspor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_4.jpg"
   },
   {
    "num": 12,
@@ -431,7 +442,8 @@
      "lain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_4.jpg"
   },
   {
    "num": 13,
@@ -448,7 +460,8 @@
      "mau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_travel_a1_4.jpg"
   }
  ],
  "written_by": "x"

@@ -17,6 +17,7 @@ void main() {
       final d = json.decode(f.readAsStringSync()) as Map;
       if (d['turns'] is! List) continue;
       for (final t in [...d['turns'] as List, ...(((d['swap'] as Map?)?['turns'] as Map?)?.values ?? const [])]) {
+        if (t['id'] == null) continue; // 그림만 비운 줄(swap 의 art: null)
         AffixUtil.parseSentence(t['id'] as String);
         for (final l in (t['lemmas'] as List? ?? const [])) {
           if (!(t['id'] as String).contains(l[0] as String)) bad.add('문장에 없음 ${l[0]}: ${t['id']}');

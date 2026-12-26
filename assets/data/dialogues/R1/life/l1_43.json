@@ -68,7 +68,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_1.jpg"
   },
   {
    "num": 3,
@@ -130,7 +132,8 @@
      "baru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_2.jpg"
   },
   {
    "num": 4,
@@ -161,7 +164,8 @@
      "pinjam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_2.jpg"
   },
   {
    "num": 5,
@@ -187,7 +191,8 @@
      "ajak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_3.jpg"
   },
   {
    "num": 6,
@@ -213,7 +218,8 @@
      "grup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_3.jpg"
   },
   {
    "num": 7,
@@ -259,7 +265,8 @@
      "gratis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_4.jpg"
   },
   {
    "num": 8,
@@ -290,7 +297,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_43_4.jpg"
   }
  ],
  "written_by": "c"

@@ -78,7 +78,8 @@
      "balap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_1.jpg"
   },
   {
    "num": 2,
@@ -104,7 +105,8 @@
      "selamat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_1.jpg"
   },
   {
    "num": 3,
@@ -150,7 +152,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_1.jpg"
   },
   {
    "num": 4,
@@ -181,7 +184,8 @@
      "ngebut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_1.jpg"
   },
   {
    "num": 5,
@@ -217,7 +221,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_2.jpg"
   },
   {
    "num": 6,
@@ -248,7 +253,8 @@
      "minggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_2.jpg"
   },
   {
    "num": 7,
@@ -284,7 +290,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_2.jpg"
   },
   {
    "num": 8,
@@ -325,7 +332,8 @@
      "lima",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_2.jpg"
   },
   {
    "num": 9,
@@ -356,7 +364,8 @@
      "ngebut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_3.jpg"
   },
   {
    "num": 10,
@@ -392,7 +401,8 @@
      "cincin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_3.jpg"
   },
   {
    "num": 11,
@@ -423,7 +433,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_3.jpg"
   },
   {
    "num": 12,
@@ -464,7 +475,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_3.jpg"
   },
   {
    "num": 13,
@@ -500,7 +512,8 @@
      "hidup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_4.jpg"
   },
   {
    "num": 14,
@@ -526,7 +539,8 @@
      "pelan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_4.jpg"
   },
   {
    "num": 15,
@@ -542,7 +556,8 @@
      "gitu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_21_4.jpg"
   }
  ],
  "written_by": "c"

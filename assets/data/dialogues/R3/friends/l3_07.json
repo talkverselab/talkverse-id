@@ -83,7 +83,8 @@
      "teman",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_1.jpg"
   },
   {
    "num": 2,
@@ -119,7 +120,8 @@
      "putih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_1.jpg"
   },
   {
    "num": 3,
@@ -160,7 +162,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_1.jpg"
   },
   {
    "num": 4,
@@ -186,7 +189,8 @@
      "calon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_1.jpg"
   },
   {
    "num": 5,
@@ -232,7 +236,8 @@
      "dekat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_2.jpg"
   },
   {
    "num": 6,
@@ -258,7 +263,8 @@
      "apotek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_2.jpg"
   },
   {
    "num": 7,
@@ -289,7 +295,8 @@
      "pucat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_2.jpg"
   },
   {
    "num": 8,
@@ -325,7 +332,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_2.jpg"
   },
   {
    "num": 9,
@@ -356,7 +364,8 @@
      "teriak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_3.jpg"
   },
   {
    "num": 10,
@@ -382,7 +391,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_3.jpg"
   },
   {
    "num": 11,
@@ -413,7 +423,8 @@
      "kaget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_3.jpg"
   },
   {
    "num": 12,
@@ -444,7 +455,8 @@
      "perut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_3.jpg"
   },
   {
    "num": 13,
@@ -475,7 +487,8 @@
      "gratis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_4.jpg"
   },
   {
    "num": 14,
@@ -511,7 +524,8 @@
      "suntik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_4.jpg"
   },
   {
    "num": 15,
@@ -537,7 +551,8 @@
      "lihat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_07_4.jpg"
   }
  ],
  "written_by": "c"

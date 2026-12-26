@@ -83,7 +83,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_1.jpg"
   },
   {
    "num": 2,
@@ -114,7 +115,8 @@
      "angkat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_1.jpg"
   },
   {
    "num": 3,
@@ -160,7 +162,8 @@
      "belas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_1.jpg"
   },
   {
    "num": 4,
@@ -206,7 +209,8 @@
      "teh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_1.jpg"
   },
   {
    "num": 5,
@@ -237,7 +241,8 @@
      "bakso",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_2.jpg"
   },
   {
    "num": 6,
@@ -273,7 +278,8 @@
      "kabur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_2.jpg"
   },
   {
    "num": 7,
@@ -314,7 +320,8 @@
      "tumpang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_2.jpg"
   },
   {
    "num": 8,
@@ -345,7 +352,8 @@
      "buka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_2.jpg"
   },
   {
    "num": 9,
@@ -376,7 +384,8 @@
      "buka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_3.jpg"
   },
   {
    "num": 10,
@@ -402,7 +411,8 @@
      "pribadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_3.jpg"
   },
   {
    "num": 11,
@@ -433,7 +443,8 @@
      "tahun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_3.jpg"
   },
   {
    "num": 12,
@@ -459,7 +470,8 @@
      "balikin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_3.jpg"
   },
   {
    "num": 13,
@@ -485,7 +497,8 @@
      "khianat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_4.jpg"
   },
   {
    "num": 14,
@@ -521,7 +534,8 @@
      "mangkuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_4.jpg"
   },
   {
    "num": 15,
@@ -562,7 +576,8 @@
      "segar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_4.jpg"
   },
   {
    "num": 16,
@@ -598,7 +613,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_13_4.jpg"
   }
  ],
  "written_by": "c"

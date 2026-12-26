@@ -63,7 +63,8 @@
      "percaya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_1.jpg"
   },
   {
    "num": 2,
@@ -84,7 +85,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_1.jpg"
   },
   {
    "num": 3,
@@ -115,7 +117,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_2.jpg"
   },
   {
    "num": 4,
@@ -141,7 +144,8 @@
      "kapan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_2.jpg"
   },
   {
    "num": 5,
@@ -167,7 +171,8 @@
      "panik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_3.jpg"
   },
   {
    "num": 6,
@@ -198,7 +203,8 @@
      "bagus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_3.jpg"
   },
   {
    "num": 7,
@@ -224,7 +230,8 @@
      "piyama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_3.jpg"
   },
   {
    "num": 8,
@@ -250,7 +257,8 @@
      "mal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_37_4.jpg"
   }
  ],
  "written_by": "c"

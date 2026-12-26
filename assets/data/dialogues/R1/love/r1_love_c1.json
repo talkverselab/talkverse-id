@@ -39,7 +39,6 @@
    "note": "udah = 벌써(sudah)",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_1.jpg",
    "lemmas": [
     [
      "Udah",
@@ -57,7 +56,8 @@
      ""
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "art": "assets/images/scenes/r1_love_c1_1.jpg"
   },
   {
    "num": 2,
@@ -68,7 +68,6 @@
    "note": "belum = 아직 아니다",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_1.jpg",
    "lemmas": [
     [
      "Belum",
@@ -76,7 +75,8 @@
      ""
     ]
    ],
-   "emotion": "warm"
+   "emotion": "warm",
+   "art": "assets/images/scenes/r1_love_c1_1.jpg"
   },
   {
    "num": 3,
@@ -87,7 +87,6 @@
    "note": "mimpi indah = 좋은 꿈",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_2.jpg",
    "lemmas": [
     [
      "Belum",
@@ -100,7 +99,8 @@
      ""
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "art": "assets/images/scenes/r1_love_c1_2.jpg"
   },
   {
    "num": 4,
@@ -111,9 +111,9 @@
    "note": "",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_2.jpg",
    "lemmas": [],
-   "emotion": "warm"
+   "emotion": "warm",
+   "art": "assets/images/scenes/r1_love_c1_2.jpg"
   },
   {
    "num": 5,
@@ -124,7 +124,6 @@
    "note": "kok = 왜(의아함)",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_3.jpg",
    "lemmas": [
     [
      "sepi",
@@ -142,7 +141,8 @@
      ""
     ]
    ],
-   "emotion": "confused"
+   "emotion": "confused",
+   "art": "assets/images/scenes/r1_love_c1_3.jpg"
   },
   {
    "num": 6,
@@ -153,7 +153,6 @@
    "note": "keluarga = 가족",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_3.jpg",
    "lemmas": [
     [
      "grup",
@@ -176,7 +175,8 @@
      ""
     ]
    ],
-   "emotion": "embarrassed"
+   "emotion": "embarrassed",
+   "art": "assets/images/scenes/r1_love_c1_3.jpg"
   },
   {
    "num": 7,
@@ -187,7 +187,6 @@
    "note": "mana = 어디(재촉)",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_4.jpg",
    "lemmas": [
     [
      "mana",
@@ -195,7 +194,8 @@
      ""
     ]
    ],
-   "emotion": "laughing"
+   "emotion": "laughing",
+   "art": "assets/images/scenes/r1_love_c1_4.jpg"
   },
   {
    "num": 8,
@@ -206,9 +206,9 @@
    "note": "",
    "tags": [],
    "ui": "bubble",
-   "art": "assets/images/scenes/r1_love_c1_4.jpg",
    "lemmas": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "art": "assets/images/scenes/r1_love_c1_4.jpg"
   }
  ],
  "written_by": "x",
@@ -221,6 +221,31 @@
    "B": "male"
   },
   "scene": "Raka 와의 채팅. 「잘 자」에 하트를 보내려다 엉뚱한 방에 하트 세 개를 보냈다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   }
+  }
  }
 }

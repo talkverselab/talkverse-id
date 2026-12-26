@@ -68,7 +68,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_1.jpg"
   },
   {
    "num": 3,
@@ -130,7 +132,8 @@
      "telepon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_1.jpg"
   },
   {
    "num": 4,
@@ -166,7 +169,8 @@
      "siap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_2.jpg"
   },
   {
    "num": 5,
@@ -197,7 +201,8 @@
      "malu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_2.jpg"
   },
   {
    "num": 6,
@@ -233,7 +238,8 @@
      "ketawa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_2.jpg"
   },
   {
    "num": 7,
@@ -269,7 +275,8 @@
      "paman",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_3.jpg"
   },
   {
    "num": 8,
@@ -300,7 +307,8 @@
      "lari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_3.jpg"
   },
   {
    "num": 9,
@@ -336,7 +344,8 @@
      "senang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_3.jpg"
   },
   {
    "num": 10,
@@ -372,7 +381,8 @@
      "telepon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_4.jpg"
   },
   {
    "num": 11,
@@ -413,7 +423,8 @@
      "telepon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_01_4.jpg"
   }
  ],
  "written_by": "c",
@@ -426,6 +437,40 @@
    "B": "male"
   },
   "scene": "언어교류 앱에서 친해진 Raka 가 처음으로 전화하자고 하는 채팅",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   }
+  }
  }
 }

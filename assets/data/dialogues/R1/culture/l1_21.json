@@ -68,7 +68,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "bunuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_1.jpg"
   },
   {
    "num": 3,
@@ -130,7 +132,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_2.jpg"
   },
   {
    "num": 4,
@@ -156,7 +159,8 @@
      "mama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_2.jpg"
   },
   {
    "num": 5,
@@ -192,7 +196,8 @@
      "gini",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_3.jpg"
   },
   {
    "num": 6,
@@ -228,7 +233,8 @@
      "berani",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_3.jpg"
   },
   {
    "num": 7,
@@ -259,7 +265,8 @@
      "seram",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_4.jpg"
   },
   {
    "num": 8,
@@ -295,7 +302,8 @@
      "mama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_21_4.jpg"
   }
  ],
  "written_by": "c"

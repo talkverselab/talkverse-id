@@ -93,7 +93,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 2,
@@ -129,7 +130,8 @@
      "nyangka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 3,
@@ -160,7 +162,8 @@
      "teriak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 4,
@@ -191,7 +194,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_1.jpg"
   },
   {
    "num": 5,
@@ -212,7 +216,8 @@
      "lawas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 6,
@@ -248,7 +253,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 7,
@@ -274,7 +280,8 @@
      "ceritain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 8,
@@ -335,7 +342,8 @@
      "lagu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_2.jpg"
   },
   {
    "num": 9,
@@ -371,7 +379,8 @@
      "kangen",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 10,
@@ -407,7 +416,8 @@
      "karun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 11,
@@ -433,7 +443,8 @@
      "nangis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 12,
@@ -474,7 +485,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_3.jpg"
   },
   {
    "num": 13,
@@ -505,7 +517,8 @@
      "dangdut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   },
   {
    "num": 14,
@@ -531,7 +544,8 @@
      "bagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   },
   {
    "num": 15,
@@ -567,7 +581,8 @@
      "pecah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   },
   {
    "num": 16,
@@ -598,7 +613,8 @@
      "parah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_15_4.jpg"
   }
  ],
  "written_by": "c"

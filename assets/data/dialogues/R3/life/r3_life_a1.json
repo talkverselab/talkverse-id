@@ -62,7 +62,8 @@
      "nak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "tahun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_1.jpg"
   },
   {
    "num": 3,
@@ -131,7 +133,8 @@
      "persen",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_1.jpg"
   },
   {
    "num": 4,
@@ -163,7 +166,8 @@
      "tinggi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_1.jpg"
   },
   {
    "num": 5,
@@ -202,7 +206,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_2.jpg"
   },
   {
    "num": 6,
@@ -226,7 +231,8 @@
      "negosiasi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_2.jpg"
   },
   {
    "num": 7,
@@ -263,7 +269,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_2.jpg"
   },
   {
    "num": 8,
@@ -290,7 +297,8 @@
      "tiba-tiba",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_3.jpg"
   },
   {
    "num": 9,
@@ -327,7 +335,8 @@
      "ngerti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_3.jpg"
   },
   {
    "num": 10,
@@ -359,7 +368,8 @@
      "pesan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_3.jpg"
   },
   {
    "num": 11,
@@ -401,7 +411,8 @@
      "naik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_3.jpg"
   },
   {
    "num": 12,
@@ -433,7 +444,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_3.jpg"
   },
   {
    "num": 13,
@@ -460,7 +472,8 @@
      "sandi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_life_a1_3.jpg"
   }
  ],
  "written_by": "x"

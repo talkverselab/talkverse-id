@@ -125,7 +125,8 @@
      "tipis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_27_2.jpg"
   },
   {
    "num": 4,
@@ -146,7 +147,8 @@
      "gratis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_27_2.jpg"
   },
   {
    "num": 5,
@@ -167,7 +169,8 @@
      "bisa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_27_3.jpg"
   },
   {
    "num": 6,
@@ -193,7 +196,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_27_3.jpg"
   },
   {
    "num": 7,
@@ -224,7 +228,8 @@
      "bos",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_27_4.jpg"
   },
   {
    "num": 8,
@@ -260,7 +265,8 @@
      "mangkuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_27_4.jpg"
   }
  ],
  "written_by": "c"

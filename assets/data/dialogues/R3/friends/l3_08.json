@@ -83,7 +83,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 2,
@@ -104,7 +105,8 @@
      "ngos",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 3,
@@ -135,7 +137,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 4,
@@ -176,7 +179,8 @@
      "panti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_1.jpg"
   },
   {
    "num": 5,
@@ -207,7 +211,8 @@
      "asuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 6,
@@ -238,7 +243,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 7,
@@ -269,7 +275,8 @@
      "menang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 8,
@@ -325,7 +332,8 @@
      "menit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_2.jpg"
   },
   {
    "num": 9,
@@ -361,7 +369,8 @@
      "anak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 10,
@@ -397,7 +406,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 11,
@@ -443,7 +453,8 @@
      "kerja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 12,
@@ -484,7 +495,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_3.jpg"
   },
   {
    "num": 13,
@@ -525,7 +537,8 @@
      "menit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   },
   {
    "num": 14,
@@ -566,7 +579,8 @@
      "taruh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   },
   {
    "num": 15,
@@ -602,7 +616,8 @@
      "guru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   },
   {
    "num": 16,
@@ -633,7 +648,8 @@
      "bungkus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_08_4.jpg"
   }
  ],
  "written_by": "c"

@@ -170,7 +170,8 @@
      "kantor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_1.jpg"
   },
   {
    "num": 4,
@@ -201,7 +202,8 @@
      "tadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_1.jpg"
   },
   {
    "num": 5,
@@ -232,7 +234,8 @@
      "selesai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_2.jpg"
   },
   {
    "num": 6,
@@ -263,7 +266,8 @@
      "duluan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_2.jpg"
   },
   {
    "num": 7,
@@ -304,7 +308,8 @@
      "sepeda",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_2.jpg"
   },
   {
    "num": 8,
@@ -345,7 +350,8 @@
      "janji",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_2.jpg"
   },
   {
    "num": 9,
@@ -381,7 +387,8 @@
      "kuat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_3.jpg"
   },
   {
    "num": 10,
@@ -417,7 +424,8 @@
      "siang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_3.jpg"
   },
   {
    "num": 11,
@@ -463,7 +471,8 @@
      "lapar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_3.jpg"
   },
   {
    "num": 12,
@@ -499,7 +508,8 @@
      "pulang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_3.jpg"
   },
   {
    "num": 13,
@@ -530,7 +540,8 @@
      "kerja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_4.jpg"
   },
   {
    "num": 14,
@@ -556,7 +567,8 @@
      "lupa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_4.jpg"
   },
   {
    "num": 15,
@@ -587,7 +599,8 @@
      "traktir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_4.jpg"
   },
   {
    "num": 16,
@@ -618,7 +631,8 @@
      "gelas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_25_4.jpg"
   }
  ],
  "written_by": "c"

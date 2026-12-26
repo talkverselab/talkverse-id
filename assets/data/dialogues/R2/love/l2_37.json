@@ -88,7 +88,8 @@
      "kuasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_1.jpg"
   },
   {
    "num": 2,
@@ -134,7 +135,8 @@
      "jenderal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_1.jpg"
   },
   {
    "num": 3,
@@ -175,7 +177,8 @@
      "pelan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_1.jpg"
   },
   {
    "num": 4,
@@ -216,7 +219,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_2.jpg"
   },
   {
    "num": 5,
@@ -267,7 +271,8 @@
      "palsu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_2.jpg"
   },
   {
    "num": 6,
@@ -303,7 +308,8 @@
      "cerita",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_2.jpg"
   },
   {
    "num": 7,
@@ -354,7 +360,8 @@
      "lemah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_3.jpg"
   },
   {
    "num": 8,
@@ -385,7 +392,8 @@
      "kamar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_3.jpg"
   },
   {
    "num": 9,
@@ -416,7 +424,8 @@
      "sumpah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_3.jpg"
   },
   {
    "num": 10,
@@ -452,7 +461,8 @@
      "tanpa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_3.jpg"
   },
   {
    "num": 11,
@@ -488,7 +498,8 @@
      "bareng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_3.jpg"
   },
   {
    "num": 12,
@@ -514,7 +525,8 @@
      "kunci",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_37_3.jpg"
   }
  ],
  "written_by": "c",
@@ -558,7 +570,41 @@
       "cerita",
       ""
      ]
-    ]
+    ],
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

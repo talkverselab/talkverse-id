@@ -63,7 +63,8 @@
      "profil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_1.jpg"
   },
   {
    "num": 2,
@@ -89,7 +90,8 @@
      "lucu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_1.jpg"
   },
   {
    "num": 3,
@@ -125,7 +127,8 @@
      "kepala",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_2.jpg"
   },
   {
    "num": 4,
@@ -151,7 +154,8 @@
      "turun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "turun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_3.jpg"
   },
   {
    "num": 6,
@@ -213,7 +218,8 @@
      "turun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_3.jpg"
   },
   {
    "num": 7,
@@ -244,7 +250,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_4.jpg"
   },
   {
    "num": 8,
@@ -270,7 +277,8 @@
      "kepala",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_05_4.jpg"
   }
  ],
  "written_by": "cg"

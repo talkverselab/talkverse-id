@@ -63,7 +63,8 @@
      "sakit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_1.jpg"
   },
   {
    "num": 2,
@@ -84,7 +85,8 @@
      "kolam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_1.jpg"
   },
   {
    "num": 3,
@@ -110,7 +112,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_2.jpg"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "baik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_2.jpg"
   },
   {
    "num": 5,
@@ -167,7 +171,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_3.jpg"
   },
   {
    "num": 6,
@@ -198,7 +203,8 @@
      "kembali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_3.jpg"
   },
   {
    "num": 7,
@@ -224,7 +230,8 @@
      "kirim",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_4.jpg"
   },
   {
    "num": 8,
@@ -250,7 +257,8 @@
      "rahasia",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_30_4.jpg"
   }
  ],
  "written_by": "c"

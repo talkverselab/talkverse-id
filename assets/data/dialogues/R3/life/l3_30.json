@@ -78,7 +78,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_1.jpg"
   },
   {
    "num": 2,
@@ -119,7 +120,8 @@
      "panjang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_1.jpg"
   },
   {
    "num": 3,
@@ -160,7 +162,8 @@
      "ribu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_1.jpg"
   },
   {
    "num": 4,
@@ -196,7 +199,8 @@
      "balik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_1.jpg"
   },
   {
    "num": 5,
@@ -227,7 +231,8 @@
      "kuliah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_2.jpg"
   },
   {
    "num": 6,
@@ -258,7 +263,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_2.jpg"
   },
   {
    "num": 7,
@@ -284,7 +290,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_2.jpg"
   },
   {
    "num": 8,
@@ -340,7 +347,8 @@
      "paksa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_2.jpg"
   },
   {
    "num": 9,
@@ -371,7 +379,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_3.jpg"
   },
   {
    "num": 10,
@@ -402,7 +411,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_3.jpg"
   },
   {
    "num": 11,
@@ -438,7 +448,8 @@
      "jodoh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_3.jpg"
   },
   {
    "num": 12,
@@ -469,7 +480,8 @@
      "kandung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_3.jpg"
   },
   {
    "num": 13,
@@ -500,7 +512,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_4.jpg"
   },
   {
    "num": 14,
@@ -541,7 +554,8 @@
      "yakin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_4.jpg"
   },
   {
    "num": 15,
@@ -567,7 +581,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_4.jpg"
   },
   {
    "num": 16,
@@ -598,7 +613,8 @@
      "jodoh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_30_4.jpg"
   }
  ],
  "written_by": "c"

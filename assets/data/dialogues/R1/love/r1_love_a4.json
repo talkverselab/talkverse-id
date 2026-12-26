@@ -47,7 +47,6 @@
    "ko": "너 누구랑 보러 온 거야?",
    "note": "dengan siapa = 누구와",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_1.jpg",
    "lemmas": [
     [
      "nonton",
@@ -60,7 +59,8 @@
      ""
     ]
    ],
-   "emotion": "curious"
+   "emotion": "curious",
+   "art": "assets/images/scenes/r1_love_a4_1.jpg"
   },
   {
    "num": 2,
@@ -70,7 +70,6 @@
    "ko": "그냥 혼자. 너는?",
    "note": "sendiri = 혼자",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_1.jpg",
    "lemmas": [
     [
      "Sendiri",
@@ -78,7 +77,8 @@
      ""
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "art": "assets/images/scenes/r1_love_a4_1.jpg"
   },
   {
    "num": 3,
@@ -88,7 +88,6 @@
    "ko": "나도. 같이 보자.",
    "note": "ayo = ~하자 · bareng = 함께",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_2.jpg",
    "lemmas": [
     [
      "nonton",
@@ -101,7 +100,8 @@
      ""
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "art": "assets/images/scenes/r1_love_a4_1.jpg"
   },
   {
    "num": 4,
@@ -111,9 +111,9 @@
    "ko": "어, 너희! Raka, Nadia, Dimas?",
    "note": "kalian = 너희",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_2.jpg",
    "lemmas": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "art": "assets/images/scenes/r1_love_a4_2.jpg"
   },
   {
    "num": 5,
@@ -123,7 +123,6 @@
    "ko": "왜 얘네가 다 여기 있는 거야? 완전 미쳤어!",
    "note": "mereka = 그들",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_3.jpg",
    "lemmas": [
     [
      "Kenapa",
@@ -146,7 +145,8 @@
      ""
     ]
    ],
-   "emotion": "shocked"
+   "emotion": "shocked",
+   "art": "assets/images/scenes/r1_love_a4_3.jpg"
   },
   {
    "num": 6,
@@ -156,7 +156,6 @@
    "ko": "우연치고 엄청나네.",
    "note": "sekali = 아주·몹시",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_3.jpg",
    "lemmas": [
     [
      "Kebetulan",
@@ -169,7 +168,8 @@
      ""
     ]
    ],
-   "emotion": "amused"
+   "emotion": "amused",
+   "art": "assets/images/scenes/r1_love_a4_3.jpg"
   },
   {
    "num": 7,
@@ -179,7 +179,6 @@
    "ko": "난 다섯 명이랑 보기 싫어.",
    "note": "tak = 안(tidak 줄임)",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_4.jpg",
    "lemmas": [
     [
      "tak",
@@ -207,7 +206,8 @@
      ""
     ]
    ],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "art": "assets/images/scenes/r1_love_a4_4.jpg"
   },
   {
    "num": 8,
@@ -217,7 +217,6 @@
    "ko": "그럼 나랑 너만?",
    "note": "saja = ~만",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a4_4.jpg",
    "lemmas": [
     [
      "Jadi",
@@ -225,7 +224,8 @@
      ""
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "art": "assets/images/scenes/r1_love_a4_4.jpg"
   }
  ],
  "written_by": "x",
@@ -243,7 +243,29 @@
     "id": "Hai, kalian! Ayu, Nadia, Dimas?",
     "rd": "하이, 깔리안! 아유, 나디아, 디마스?",
     "ko": "어, 너희! Ayu, Nadia, Dimas?",
-    "lemmas": []
+    "lemmas": [],
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
    }
   }
  }

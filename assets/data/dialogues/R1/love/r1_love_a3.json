@@ -43,7 +43,6 @@
    "ko": "어, 저 사람 「너는 나의 별이야!」라고 해.",
    "note": "kau = 너(드라마·노랫말 말투) · -lah = (강조) · bintang = 별",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a3_1.jpg",
    "lemmas": [
     [
      "bilang",
@@ -56,7 +55,8 @@
      ""
     ]
    ],
-   "emotion": "excited"
+   "emotion": "excited",
+   "art": "assets/images/scenes/r1_love_a3_1.jpg"
   },
   {
    "num": 2,
@@ -66,7 +66,6 @@
    "ko": "드라마에서나 하는 말이네, 그냥.",
    "note": "seperti = ~같이",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a3_1.jpg",
    "lemmas": [
     [
      "drama",
@@ -74,7 +73,8 @@
      ""
     ]
    ],
-   "emotion": "amused"
+   "emotion": "amused",
+   "art": "assets/images/scenes/r1_love_a3_1.jpg"
   },
   {
    "num": 3,
@@ -84,7 +84,6 @@
    "ko": "너도 그렇게 말해 봐.",
    "note": "coba = 한번 ~해 봐",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a3_2.jpg",
    "lemmas": [
     [
      "Coba",
@@ -102,7 +101,8 @@
      ""
     ]
    ],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "art": "assets/images/scenes/r1_love_a3_2.jpg"
   },
   {
    "num": 4,
@@ -112,7 +112,6 @@
    "ko": "너는… 나의 별이야… 이렇게?",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a3_2.jpg",
    "lemmas": [
     [
      "bintangku",
@@ -125,7 +124,8 @@
      ""
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "art": "assets/images/scenes/r1_love_a3_2.jpg"
   },
   {
    "num": 5,
@@ -135,7 +135,6 @@
    "ko": "아이고, 내 심장 터질 것 같아!",
    "note": "jantung = 심장",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a3_3.jpg",
    "lemmas": [
     [
      "jantungku",
@@ -153,7 +152,8 @@
      ""
     ]
    ],
-   "emotion": "excited"
+   "emotion": "excited",
+   "art": "assets/images/scenes/r1_love_a3_3.jpg"
   },
   {
    "num": 6,
@@ -163,7 +163,6 @@
    "ko": "터져? 병원 갈까?",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a3_3.jpg",
    "lemmas": [
     [
      "Meledak",
@@ -181,7 +180,8 @@
      ""
     ]
    ],
-   "emotion": "confused"
+   "emotion": "confused",
+   "art": "assets/images/scenes/r1_love_a3_3.jpg"
   },
   {
    "num": 7,
@@ -191,7 +191,6 @@
    "ko": "아픈 거 아니야! 어휴, 너도 참. 드라마나 계속 보자!",
    "note": "Ih = 어휴(가볍게 핀잔할 때)",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a3_4.jpg",
    "lemmas": [
     [
      "Bukan",
@@ -214,7 +213,8 @@
      ""
     ]
    ],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "art": "assets/images/scenes/r1_love_a3_4.jpg"
   }
  ],
  "written_by": "x",
@@ -227,6 +227,28 @@
    "B": "male"
   },
   "scene": "Raka 네 집 거실, 가족은 부엌에 있다. Raka 와 드라마를 보는데 Raka 가 대사를 따라 해 보라고 한다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   }
+  }
  }
 }

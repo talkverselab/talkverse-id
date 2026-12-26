@@ -53,7 +53,8 @@
      "nyala",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_1.jpg"
   },
   {
    "num": 2,
@@ -90,7 +91,8 @@
      "ganti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_1.jpg"
   },
   {
    "num": 3,
@@ -117,7 +119,8 @@
      "jauh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_2.jpg"
   },
   {
    "num": 4,
@@ -154,7 +157,8 @@
      "cuci",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_2.jpg"
   },
   {
    "num": 5,
@@ -189,7 +193,8 @@
      "jam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_3.jpg"
   },
   {
    "num": 6,
@@ -226,7 +231,8 @@
      "teh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_3.jpg"
   },
   {
    "num": 7,
@@ -248,7 +254,8 @@
      "gula",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_4.jpg"
   },
   {
    "num": 8,
@@ -270,7 +277,8 @@
      "panas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a2_4.jpg"
   }
  ],
  "written_by": "x"

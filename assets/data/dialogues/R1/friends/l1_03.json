@@ -58,7 +58,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_1.jpg"
   },
   {
    "num": 2,
@@ -79,7 +80,8 @@
      "jalan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_1.jpg"
   },
   {
    "num": 3,
@@ -105,7 +107,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_2.jpg"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "kantor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_2.jpg"
   },
   {
    "num": 5,
@@ -167,7 +171,8 @@
      "sendiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_3.jpg"
   },
   {
    "num": 6,
@@ -198,7 +203,8 @@
      "sebentar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_3.jpg"
   },
   {
    "num": 7,
@@ -224,7 +230,8 @@
      "halte",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_3.jpg"
   },
   {
    "num": 8,
@@ -265,7 +272,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_03_4.jpg"
   }
  ],
  "written_by": "cg"

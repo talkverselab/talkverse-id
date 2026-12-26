@@ -83,7 +83,8 @@
      "bikin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_1.jpg"
   },
   {
    "num": 2,
@@ -129,7 +130,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_1.jpg"
   },
   {
    "num": 3,
@@ -170,7 +172,8 @@
      "mungkin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_1.jpg"
   },
   {
    "num": 4,
@@ -201,7 +204,8 @@
      "tentara",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_1.jpg"
   },
   {
    "num": 5,
@@ -252,7 +256,8 @@
      "pantai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_2.jpg"
   },
   {
    "num": 6,
@@ -293,7 +298,8 @@
      "kemarau",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_2.jpg"
   },
   {
    "num": 7,
@@ -334,7 +340,8 @@
      "sakit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_2.jpg"
   },
   {
    "num": 8,
@@ -385,7 +392,8 @@
      "pribadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_2.jpg"
   },
   {
    "num": 9,
@@ -416,7 +424,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_3.jpg"
   },
   {
    "num": 10,
@@ -457,7 +466,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_3.jpg"
   },
   {
    "num": 11,
@@ -483,7 +493,8 @@
      "dua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_3.jpg"
   },
   {
    "num": 12,
@@ -509,7 +520,8 @@
      "ngapain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_3.jpg"
   },
   {
    "num": 13,
@@ -555,7 +567,8 @@
      "main",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_4.jpg"
   },
   {
    "num": 14,
@@ -581,7 +594,8 @@
      "protes",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_4.jpg"
   },
   {
    "num": 15,
@@ -617,7 +631,8 @@
      "lima",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_4.jpg"
   },
   {
    "num": 16,
@@ -653,7 +668,8 @@
      "siap",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_14_4.jpg"
   }
  ],
  "written_by": "c"

@@ -63,7 +63,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_2.jpg"
   },
   {
    "num": 4,
@@ -146,7 +149,8 @@
      "kuat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "bisa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_3.jpg"
   },
   {
    "num": 6,
@@ -208,7 +213,8 @@
      "bakar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_3.jpg"
   },
   {
    "num": 7,
@@ -234,7 +240,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_4.jpg"
   },
   {
    "num": 8,
@@ -260,7 +267,8 @@
      "susu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_22_4.jpg"
   }
  ],
  "written_by": "c"

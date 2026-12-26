@@ -83,7 +83,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_1.jpg"
   },
   {
    "num": 2,
@@ -114,7 +115,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_1.jpg"
   },
   {
    "num": 3,
@@ -155,7 +157,8 @@
      "kecil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_1.jpg"
   },
   {
    "num": 4,
@@ -181,7 +184,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_1.jpg"
   },
   {
    "num": 5,
@@ -222,7 +226,8 @@
      "cukup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 6,
@@ -268,7 +273,8 @@
      "tamu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 7,
@@ -309,7 +315,8 @@
      "kaget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 8,
@@ -330,7 +337,8 @@
      "dapur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 9,
@@ -361,7 +369,8 @@
      "tenang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 10,
@@ -412,7 +421,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 11,
@@ -443,7 +453,8 @@
      "selesai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 12,
@@ -469,7 +480,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_2.jpg"
   },
   {
    "num": 13,
@@ -515,7 +527,8 @@
      "tujuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_3.jpg"
   },
   {
    "num": 14,
@@ -561,7 +574,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_3.jpg"
   },
   {
    "num": 15,
@@ -592,7 +606,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_4.jpg"
   },
   {
    "num": 16,
@@ -633,7 +648,8 @@
      "pagar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_26_4.jpg"
   }
  ],
  "written_by": "c"

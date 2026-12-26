@@ -61,7 +61,8 @@
      "bareng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_1.jpg"
   },
   {
    "num": 2,
@@ -93,7 +94,8 @@
      "tahun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_1.jpg"
   },
   {
    "num": 3,
@@ -130,7 +132,8 @@
      "bisnis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_1.jpg"
   },
   {
    "num": 4,
@@ -159,7 +162,8 @@
      "berapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_1.jpg"
   },
   {
    "num": 5,
@@ -208,7 +212,8 @@
      "modal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_2.jpg"
   },
   {
    "num": 6,
@@ -242,7 +247,8 @@
      "optimis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_2.jpg"
   },
   {
    "num": 7,
@@ -281,7 +287,8 @@
      "gratis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_2.jpg"
   },
   {
    "num": 8,
@@ -308,7 +315,8 @@
      "tempat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_3.jpg"
   },
   {
    "num": 9,
@@ -330,7 +338,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_3.jpg"
   },
   {
    "num": 10,
@@ -347,7 +356,8 @@
      "rumah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_3.jpg"
   },
   {
    "num": 11,
@@ -389,7 +399,8 @@
      "barista",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_4.jpg"
   },
   {
    "num": 12,
@@ -416,7 +427,8 @@
      "belum",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_4.jpg"
   },
   {
    "num": 13,
@@ -445,7 +457,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_friends_a2_4.jpg"
   }
  ],
  "written_by": "x"

@@ -38,7 +38,6 @@
    "ko": "너 애인 있어?",
    "note": "punya = 가지다",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_1.jpg",
    "lemmas": [
     [
      "punya",
@@ -56,7 +55,8 @@
      ""
     ]
    ],
-   "emotion": "curious"
+   "emotion": "curious",
+   "art": "assets/images/scenes/r1_love_a2_1.jpg"
   },
   {
    "num": 2,
@@ -66,7 +66,6 @@
    "ko": "없어. 왜?",
    "note": "nggak = 아니다(동사·형용사 부정)",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_1.jpg",
    "lemmas": [
     [
      "Nggak",
@@ -84,7 +83,8 @@
      ""
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "art": "assets/images/scenes/r1_love_a2_1.jpg"
   },
   {
    "num": 3,
@@ -94,7 +94,6 @@
    "ko": "아니야. 그냥 물어본 거야.",
    "note": "aja = 그냥·~만",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_2.jpg",
    "lemmas": [
     [
      "Nggak",
@@ -112,7 +111,8 @@
      ""
     ]
    ],
-   "emotion": "embarrassed"
+   "emotion": "embarrassed",
+   "art": "assets/images/scenes/r1_love_a2_2.jpg"
   },
   {
    "num": 4,
@@ -122,7 +122,6 @@
    "ko": "너는 있어?",
    "note": "sendiri = 자신",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_2.jpg",
    "lemmas": [
     [
      "sendiri",
@@ -135,7 +134,8 @@
      ""
     ]
    ],
-   "emotion": "curious"
+   "emotion": "curious",
+   "art": "assets/images/scenes/r1_love_a2_2.jpg"
   },
   {
    "num": 5,
@@ -145,7 +145,6 @@
    "ko": "아직. 너 엄청 기다리고 있어... 아, 내 커피!",
    "note": "-ku = 나의",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_3.jpg",
    "lemmas": [
     [
      "Belum",
@@ -168,7 +167,8 @@
      ""
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "art": "assets/images/scenes/r1_love_a2_3.jpg"
   },
   {
    "num": 6,
@@ -178,7 +178,6 @@
    "ko": "네 커피 아까부터 와 있었어.",
    "note": "-mu = 너의 · tadi = 아까",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_3.jpg",
    "lemmas": [
     [
      "Kopimu",
@@ -201,7 +200,8 @@
      ""
     ]
    ],
-   "emotion": "amused"
+   "emotion": "amused",
+   "art": "assets/images/scenes/r1_love_a2_3.jpg"
   },
   {
    "num": 7,
@@ -211,7 +211,6 @@
    "ko": "됐어. 그렇게 쳐다보지 마!",
    "note": "jangan = ~하지 마",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_4.jpg",
    "lemmas": [
     [
      "udah",
@@ -234,7 +233,8 @@
      ""
     ]
    ],
-   "emotion": "embarrassed"
+   "emotion": "embarrassed",
+   "art": "assets/images/scenes/r1_love_a2_4.jpg"
   },
   {
    "num": 8,
@@ -244,7 +244,6 @@
    "ko": "나 네 커피만 보는 거야.",
    "note": "",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a2_4.jpg",
    "lemmas": [
     [
      "lihat",
@@ -257,7 +256,8 @@
      ""
     ]
    ],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "art": "assets/images/scenes/r1_love_a2_4.jpg"
   }
  ],
  "written_by": "x",
@@ -270,6 +270,31 @@
    "B": "male"
   },
   "scene": "단골 카페. Raka 가 먼저 「애인 있어?」 하고 묻더니 말이 꼬인다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   }
+  }
  }
 }

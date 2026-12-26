@@ -73,7 +73,8 @@
      "nyenyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_1.jpg"
   },
   {
    "num": 2,
@@ -114,7 +115,8 @@
      "nenek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_1.jpg"
   },
   {
    "num": 3,
@@ -150,7 +152,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_1.jpg"
   },
   {
    "num": 4,
@@ -176,7 +179,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_2.jpg"
   },
   {
    "num": 5,
@@ -207,7 +211,8 @@
      "malu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_2.jpg"
   },
   {
    "num": 6,
@@ -238,7 +243,8 @@
      "sehat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_2.jpg"
   },
   {
    "num": 7,
@@ -274,7 +280,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_3.jpg"
   },
   {
    "num": 8,
@@ -305,7 +312,8 @@
      "subuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_3.jpg"
   },
   {
    "num": 9,
@@ -346,7 +354,8 @@
      "deg",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_3.jpg"
   },
   {
    "num": 10,
@@ -382,7 +391,8 @@
      "ingat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_4.jpg"
   },
   {
    "num": 11,
@@ -408,7 +418,8 @@
      "bunga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_4.jpg"
   },
   {
    "num": 12,
@@ -449,7 +460,8 @@
      "ngingetin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_21_4.jpg"
   }
  ],
  "written_by": "c",
@@ -488,7 +500,8 @@
       "nyenyak",
       ""
      ]
-    ]
+    ],
+    "art": null
    },
    "4": {
     "id": "Ya Raka aja. Selain itu mau manggil apa?",
@@ -510,7 +523,38 @@
       "apa",
       ""
      ]
-    ]
+    ],
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

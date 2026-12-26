@@ -47,7 +47,8 @@
      "toilet",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a2_1.jpg"
   },
   {
    "num": 2,
@@ -74,7 +75,8 @@
      "kanan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a2_1.jpg"
   },
   {
    "num": 3,
@@ -98,7 +100,8 @@
      "kasih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a2_2.jpg"
   },
   {
    "num": 4,
@@ -130,7 +133,8 @@
      "kiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a2_3.jpg"
   },
   {
    "num": 5,
@@ -154,7 +158,8 @@
      "kanan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a2_3.jpg"
   },
   {
    "num": 6,
@@ -171,7 +176,8 @@
      "ikut",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_life_a2_4.jpg"
   }
  ],
  "written_by": "x"

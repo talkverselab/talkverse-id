@@ -63,7 +63,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "diam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_1.jpg"
   },
   {
    "num": 3,
@@ -130,7 +132,8 @@
      "waktu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_2.jpg"
   },
   {
    "num": 4,
@@ -156,7 +159,8 @@
      "marah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_2.jpg"
   },
   {
    "num": 5,
@@ -177,7 +181,8 @@
      "nungguin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_3.jpg"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "sedikit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_3.jpg"
   },
   {
    "num": 7,
@@ -229,7 +235,8 @@
      "banyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_4.jpg"
   },
   {
    "num": 8,
@@ -265,7 +272,8 @@
      "menit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_06_4.jpg"
   }
  ],
  "written_by": "c"

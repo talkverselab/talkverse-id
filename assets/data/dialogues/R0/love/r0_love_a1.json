@@ -49,7 +49,8 @@
      "nama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_1.jpg"
   },
   {
    "num": 2,
@@ -68,7 +69,8 @@
      "nama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_1.jpg"
   },
   {
    "num": 3,
@@ -95,7 +97,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_2.jpg"
   },
   {
    "num": 4,
@@ -122,7 +125,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_3.jpg"
   },
   {
    "num": 5,
@@ -144,7 +148,8 @@
      "ingat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_3.jpg"
   },
   {
    "num": 6,
@@ -173,7 +178,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_love_a1_4.jpg"
   }
  ],
  "written_by": "x",
@@ -208,7 +214,8 @@
       "banget",
       ""
      ]
-    ]
+    ],
+    "art": null
    },
    "5": {
     "id": "Ayu, tetangga kamu. Ingat?",
@@ -225,7 +232,20 @@
       "ingat",
       ""
      ]
-    ]
+    ],
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "6": {
+    "art": null
    }
   }
  }

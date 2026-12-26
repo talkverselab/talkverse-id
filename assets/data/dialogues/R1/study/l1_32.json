@@ -58,7 +58,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_1.jpg"
   },
   {
    "num": 3,
@@ -115,7 +117,8 @@
      "kemarin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_2.jpg"
   },
   {
    "num": 4,
@@ -136,7 +139,8 @@
      "kirim",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_2.jpg"
   },
   {
    "num": 5,
@@ -162,7 +166,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_3.jpg"
   },
   {
    "num": 6,
@@ -188,7 +193,8 @@
      "teman",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_3.jpg"
   },
   {
    "num": 7,
@@ -219,7 +225,8 @@
      "kusimpan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_4.jpg"
   },
   {
    "num": 8,
@@ -245,7 +252,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_32_4.jpg"
   }
  ],
  "written_by": "c"

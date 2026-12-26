@@ -63,7 +63,8 @@
      "belum",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_1.jpg"
   },
   {
    "num": 3,
@@ -125,7 +127,8 @@
      "sibuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_2.jpg"
   },
   {
    "num": 4,
@@ -161,7 +164,8 @@
      "sempat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_2.jpg"
   },
   {
    "num": 5,
@@ -187,7 +191,8 @@
      "enak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_3.jpg"
   },
   {
    "num": 6,
@@ -223,7 +228,8 @@
      "dua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_3.jpg"
   },
   {
    "num": 7,
@@ -249,7 +255,8 @@
      "satu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_4.jpg"
   },
   {
    "num": 8,
@@ -275,7 +282,8 @@
      "habis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_09_4.jpg"
   }
  ],
  "written_by": "c"

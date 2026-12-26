@@ -39,7 +39,6 @@
    "ko": "이 자리 비었어요?",
    "note": "kosong = 비어 있다",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a1_1.jpg",
    "lemmas": [
     [
      "Kursinya",
@@ -57,7 +56,8 @@
      ""
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "art": "assets/images/scenes/r1_love_a1_1.jpg"
   },
   {
    "num": 2,
@@ -67,7 +67,6 @@
    "ko": "네, 비었어요. 앉으세요.",
    "note": "silakan = 어서 ~하세요(권유)",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a1_1.jpg",
    "lemmas": [
     [
      "Iya",
@@ -80,7 +79,8 @@
      ""
     ]
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "art": "assets/images/scenes/r1_love_a1_1.jpg"
   },
   {
    "num": 3,
@@ -90,7 +90,6 @@
    "ko": "고마워요. 여기 자주 와요?",
    "note": "makasih = 고마워(terima kasih 줄임)",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a1_2.jpg",
    "lemmas": [
     [
      "Makasih",
@@ -98,7 +97,8 @@
      ""
     ]
    ],
-   "emotion": "curious"
+   "emotion": "curious",
+   "art": "assets/images/scenes/r1_love_a1_2.jpg"
   },
   {
    "num": 4,
@@ -108,7 +108,6 @@
    "ko": "꽤요. 커피가 정말 맛있어요.",
    "note": "lumayan = 꽤·그럭저럭",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a1_2.jpg",
    "lemmas": [
     [
      "Lumayan",
@@ -126,7 +125,8 @@
      ""
     ]
    ],
-   "emotion": "warm"
+   "emotion": "warm",
+   "art": "assets/images/scenes/r1_love_a1_2.jpg"
   },
   {
    "num": 5,
@@ -136,7 +136,6 @@
    "ko": "매주 토요일 저 여기 오는데... 커피 때문은 아니에요.",
    "note": "bukan karena = ~ 때문이 아니라",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a1_3.jpg",
    "lemmas": [
     [
      "Tiap",
@@ -154,7 +153,8 @@
      ""
     ]
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "art": "assets/images/scenes/r1_love_a1_3.jpg"
   },
   {
    "num": 6,
@@ -164,7 +164,6 @@
    "ko": "어, 그럼 뭐 때문에요?",
    "note": "terus = 그러면·그래서",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a1_3.jpg",
    "lemmas": [
     [
      "apa",
@@ -172,7 +171,8 @@
      ""
     ]
    ],
-   "emotion": "curious"
+   "emotion": "curious",
+   "art": "assets/images/scenes/r1_love_a1_3.jpg"
   },
   {
    "num": 7,
@@ -182,7 +182,6 @@
    "ko": "헤헤, 커피도 맛있긴 해요.",
    "note": "kok = (말끝) ~인걸·~거든",
    "tags": [],
-   "art": "assets/images/scenes/r1_love_a1_4.jpg",
    "lemmas": [
     [
      "kopinya",
@@ -195,7 +194,8 @@
      ""
     ]
    ],
-   "emotion": "amused"
+   "emotion": "amused",
+   "art": "assets/images/scenes/r1_love_a1_4.jpg"
   }
  ],
  "written_by": "x",
@@ -208,6 +208,28 @@
    "B": "male"
   },
   "scene": "단골 카페, Raka 가 먼저 옆자리에 앉으며 말을 건다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   }
+  }
  }
 }

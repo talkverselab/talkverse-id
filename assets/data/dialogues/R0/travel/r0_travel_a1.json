@@ -47,7 +47,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_1.jpg"
   },
   {
    "num": 2,
@@ -71,7 +72,8 @@
      "ojek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_1.jpg"
   },
   {
    "num": 3,
@@ -93,7 +95,8 @@
      "bus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_2.jpg"
   },
   {
    "num": 4,
@@ -122,7 +125,8 @@
      "cepat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_3.jpg"
   },
   {
    "num": 5,
@@ -146,7 +150,8 @@
      "harga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_3.jpg"
   },
   {
    "num": 6,
@@ -168,7 +173,8 @@
      "tamu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_travel_a1_4.jpg"
   }
  ],
  "written_by": "x"

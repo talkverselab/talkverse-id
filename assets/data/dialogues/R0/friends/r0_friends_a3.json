@@ -49,7 +49,8 @@
      "foto",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a3_1.jpg"
   },
   {
    "num": 2,
@@ -80,7 +81,8 @@
      "tiga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a3_1.jpg"
   },
   {
    "num": 3,
@@ -109,7 +111,8 @@
      "jelek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a3_2.jpg"
   },
   {
    "num": 4,
@@ -131,7 +134,8 @@
      "capek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a3_3.jpg"
   },
   {
    "num": 5,
@@ -161,7 +165,8 @@
      "puluh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a3_3.jpg"
   },
   {
    "num": 6,
@@ -183,7 +188,8 @@
      "sakit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r0_friends_a3_4.jpg"
   }
  ],
  "written_by": "x"

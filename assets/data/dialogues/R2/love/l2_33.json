@@ -88,7 +88,8 @@
      "nanti",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_1.jpg"
   },
   {
    "num": 2,
@@ -114,7 +115,8 @@
      "cowok",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_1.jpg"
   },
   {
    "num": 3,
@@ -160,7 +162,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_1.jpg"
   },
   {
    "num": 4,
@@ -201,7 +204,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 5,
@@ -242,7 +246,8 @@
      "kantor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 6,
@@ -268,7 +273,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 7,
@@ -324,7 +330,8 @@
      "terima",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 8,
@@ -355,7 +362,8 @@
      "pesta",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 9,
@@ -396,7 +404,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_2.jpg"
   },
   {
    "num": 10,
@@ -437,7 +446,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_3.jpg"
   },
   {
    "num": 11,
@@ -478,7 +488,8 @@
      "baru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_3.jpg"
   },
   {
    "num": 12,
@@ -509,7 +520,8 @@
      "datang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_33_4.jpg"
   }
  ],
  "written_by": "c",
@@ -563,7 +575,8 @@
       "banget",
       ""
      ]
-    ]
+    ],
+    "art": null
    },
    "4": {
     "id": "Kalau pria yang nembak wanita sih biasa. Dia suka siapa?",
@@ -600,7 +613,8 @@
       "siapa",
       ""
      ]
-    ]
+    ],
+    "art": null
    },
    "5": {
     "id": "Rahasia. Yang jelas bukan cewek cantik di kantornya.",
@@ -637,7 +651,35 @@
       "kantor",
       ""
      ]
-    ]
+    ],
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
    }
   }
  }

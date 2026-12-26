@@ -68,7 +68,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "besar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_1.jpg"
   },
   {
    "num": 3,
@@ -145,7 +147,8 @@
      "panjang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_2.jpg"
   },
   {
    "num": 4,
@@ -176,7 +179,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_2.jpg"
   },
   {
    "num": 5,
@@ -207,7 +211,8 @@
      "subuh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_3.jpg"
   },
   {
    "num": 6,
@@ -243,7 +248,8 @@
      "pagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_3.jpg"
   },
   {
    "num": 7,
@@ -279,7 +285,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_4.jpg"
   },
   {
    "num": 8,
@@ -310,7 +317,8 @@
      "teman",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_44_4.jpg"
   }
  ],
  "written_by": "c"

@@ -64,7 +64,8 @@
      "baik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_1.jpg"
   },
   {
    "num": 2,
@@ -86,7 +87,8 @@
      "kasih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_1.jpg"
   },
   {
    "num": 3,
@@ -118,7 +120,8 @@
      "gaji",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_1.jpg"
   },
   {
    "num": 4,
@@ -152,7 +155,8 @@
      "persen",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_1.jpg"
   },
   {
    "num": 5,
@@ -181,7 +185,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_2.jpg"
   },
   {
    "num": 6,
@@ -228,7 +233,8 @@
      "lipat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_2.jpg"
   },
   {
    "num": 7,
@@ -250,7 +256,8 @@
      "sering",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_2.jpg"
   },
   {
    "num": 8,
@@ -282,7 +289,8 @@
      "minggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_3.jpg"
   },
   {
    "num": 9,
@@ -309,7 +317,8 @@
      "masalah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_3.jpg"
   },
   {
    "num": 10,
@@ -336,7 +345,8 @@
      "tolak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_3.jpg"
   },
   {
    "num": 11,
@@ -388,7 +398,8 @@
      "orang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_4.jpg"
   },
   {
    "num": 12,
@@ -410,7 +421,8 @@
      "benar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_4.jpg"
   },
   {
    "num": 13,
@@ -447,7 +459,8 @@
      "enam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a1_4.jpg"
   }
  ],
  "written_by": "x"

@@ -77,7 +77,8 @@
      "percaya",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_1.jpg"
   },
   {
    "num": 2,
@@ -104,7 +105,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_1.jpg"
   },
   {
    "num": 3,
@@ -141,7 +143,8 @@
      "temu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_1.jpg"
   },
   {
    "num": 4,
@@ -178,7 +181,8 @@
      "halte",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_1.jpg"
   },
   {
    "num": 5,
@@ -220,7 +224,8 @@
      "lembar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_2.jpg"
   },
   {
    "num": 6,
@@ -252,7 +257,8 @@
      "kasih",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_2.jpg"
   },
   {
    "num": 7,
@@ -284,7 +290,8 @@
      "baca",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_2.jpg"
   },
   {
    "num": 8,
@@ -323,7 +330,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_2.jpg"
   },
   {
    "num": 9,
@@ -350,7 +358,8 @@
      "akhir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_3.jpg"
   },
   {
    "num": 10,
@@ -367,7 +376,8 @@
      "dengerin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_3.jpg"
   },
   {
    "num": 11,
@@ -401,7 +411,8 @@
      "nikah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_3.jpg"
   },
   {
    "num": 12,
@@ -445,7 +456,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_3.jpg"
   },
   {
    "num": 13,
@@ -477,7 +489,8 @@
      "bus",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_4.jpg"
   },
   {
    "num": 14,
@@ -514,7 +527,8 @@
      "balik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_4.jpg"
   },
   {
    "num": 15,
@@ -556,7 +570,8 @@
      "lorong",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r4_love_a1_4.jpg"
   }
  ],
  "written_by": "x",
@@ -569,6 +584,52 @@
    "B": "female"
   },
   "scene": "결혼식 전날 밤. 오래 사귄 Ayu가 처음 만난 날 썼던 편지를 꺼낸다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   },
+   "13": {
+    "art": null
+   },
+   "14": {
+    "art": null
+   },
+   "15": {
+    "art": null
+   }
+  }
  }
 }

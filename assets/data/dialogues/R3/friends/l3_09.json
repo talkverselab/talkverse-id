@@ -83,7 +83,8 @@
      "minggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_1.jpg"
   },
   {
    "num": 2,
@@ -114,7 +115,8 @@
      "kemarin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_1.jpg"
   },
   {
    "num": 3,
@@ -160,7 +162,8 @@
      "sepi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_1.jpg"
   },
   {
    "num": 4,
@@ -196,7 +199,8 @@
      "total",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_1.jpg"
   },
   {
    "num": 5,
@@ -232,7 +236,8 @@
      "servis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_2.jpg"
   },
   {
    "num": 6,
@@ -278,7 +283,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_2.jpg"
   },
   {
    "num": 7,
@@ -319,7 +325,8 @@
      "dikit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_2.jpg"
   },
   {
    "num": 8,
@@ -350,7 +357,8 @@
      "satu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_2.jpg"
   },
   {
    "num": 9,
@@ -371,7 +379,8 @@
      "siapa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_3.jpg"
   },
   {
    "num": 10,
@@ -392,7 +401,8 @@
      "nomor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_3.jpg"
   },
   {
    "num": 11,
@@ -423,7 +433,8 @@
      "telepon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_3.jpg"
   },
   {
    "num": 12,
@@ -459,7 +470,8 @@
      "marah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_3.jpg"
   },
   {
    "num": 13,
@@ -490,7 +502,8 @@
      "hilang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_4.jpg"
   },
   {
    "num": 14,
@@ -531,7 +544,8 @@
      "dewasa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_4.jpg"
   },
   {
    "num": 15,
@@ -567,7 +581,8 @@
      "polisi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_4.jpg"
   },
   {
    "num": 16,
@@ -593,7 +608,8 @@
      "hafal",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_09_4.jpg"
   }
  ],
  "written_by": "c"

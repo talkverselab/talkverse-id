@@ -68,7 +68,8 @@
      "call",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_1.jpg"
   },
   {
    "num": 2,
@@ -99,7 +100,8 @@
      "enak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_1.jpg"
   },
   {
    "num": 3,
@@ -135,7 +137,8 @@
      "kantor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_2.jpg"
   },
   {
    "num": 4,
@@ -161,7 +164,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_2.jpg"
   },
   {
    "num": 5,
@@ -192,7 +196,8 @@
      "santai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_3.jpg"
   },
   {
    "num": 6,
@@ -223,7 +228,8 @@
      "kamar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_3.jpg"
   },
   {
    "num": 7,
@@ -254,7 +260,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_4.jpg"
   },
   {
    "num": 8,
@@ -280,7 +287,8 @@
      "berantakan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_19_4.jpg"
   }
  ],
  "written_by": "c"

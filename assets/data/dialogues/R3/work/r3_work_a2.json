@@ -56,7 +56,8 @@
      "klien",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_1.jpg"
   },
   {
    "num": 2,
@@ -83,7 +84,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_1.jpg"
   },
   {
    "num": 3,
@@ -125,7 +127,8 @@
      "lipat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_1.jpg"
   },
   {
    "num": 4,
@@ -147,7 +150,8 @@
      "baik",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_2.jpg"
   },
   {
    "num": 5,
@@ -179,7 +183,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_2.jpg"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "harga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_2.jpg"
   },
   {
    "num": 7,
@@ -240,7 +246,8 @@
      "kali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_2.jpg"
   },
   {
    "num": 8,
@@ -272,7 +279,8 @@
      "benar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_3.jpg"
   },
   {
    "num": 9,
@@ -306,7 +314,8 @@
      "telepon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_3.jpg"
   },
   {
    "num": 10,
@@ -333,7 +342,8 @@
      "sekarang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_3.jpg"
   },
   {
    "num": 11,
@@ -350,7 +360,8 @@
      "marah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_4.jpg"
   },
   {
    "num": 12,
@@ -397,7 +408,8 @@
      "banyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_4.jpg"
   },
   {
    "num": 13,
@@ -429,7 +441,8 @@
      "bayar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r3_work_a2_4.jpg"
   }
  ],
  "written_by": "x"

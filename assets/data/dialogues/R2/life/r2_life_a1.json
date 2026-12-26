@@ -59,7 +59,8 @@
      "bawa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_1.jpg"
   },
   {
    "num": 2,
@@ -101,7 +102,8 @@
      "nunggu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_1.jpg"
   },
   {
    "num": 3,
@@ -138,7 +140,8 @@
      "buka",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_1.jpg"
   },
   {
    "num": 4,
@@ -165,7 +168,8 @@
      "buku",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_2.jpg"
   },
   {
    "num": 5,
@@ -209,7 +213,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_2.jpg"
   },
   {
    "num": 6,
@@ -236,7 +241,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_3.jpg"
   },
   {
    "num": 7,
@@ -273,7 +279,8 @@
      "resep",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_3.jpg"
   },
   {
    "num": 8,
@@ -295,7 +302,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_4.jpg"
   },
   {
    "num": 9,
@@ -327,7 +335,8 @@
      "kotor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_life_a1_4.jpg"
   }
  ],
  "written_by": "x"

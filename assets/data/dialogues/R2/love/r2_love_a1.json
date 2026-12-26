@@ -54,7 +54,8 @@
      "bareng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_1.jpg"
   },
   {
    "num": 2,
@@ -86,7 +87,8 @@
      "kecil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_1.jpg"
   },
   {
    "num": 4,
@@ -152,7 +155,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_4.jpg"
   },
   {
    "num": 5,
@@ -179,7 +183,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_4.jpg"
   },
   {
    "num": 6,
@@ -211,7 +216,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_4.jpg"
   },
   {
    "num": 7,
@@ -245,7 +251,8 @@
      "besar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_4.jpg"
   },
   {
    "num": 8,
@@ -277,7 +284,8 @@
      "besar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_4.jpg"
   },
   {
    "num": 9,
@@ -304,7 +312,8 @@
      "deket",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_love_a1_4.jpg"
   }
  ],
  "written_by": "x",
@@ -317,6 +326,34 @@
    "B": "female"
   },
   "scene": "퇴근길 갑자기 쏟아지는 비. Ayu 가 작은 우산을 펴 든다",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   }
+  }
  }
 }

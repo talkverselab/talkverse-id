@@ -88,7 +88,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_1.jpg"
   },
   {
    "num": 2,
@@ -134,7 +135,8 @@
      "kiri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_1.jpg"
   },
   {
    "num": 3,
@@ -170,7 +172,8 @@
      "buru",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_1.jpg"
   },
   {
    "num": 4,
@@ -211,7 +214,8 @@
      "menit",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_1.jpg"
   },
   {
    "num": 5,
@@ -257,7 +261,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_2.jpg"
   },
   {
    "num": 6,
@@ -293,7 +298,8 @@
      "bunga",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_2.jpg"
   },
   {
    "num": 7,
@@ -334,7 +340,8 @@
      "stasiun",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_2.jpg"
   },
   {
    "num": 8,
@@ -360,7 +367,8 @@
      "banget",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_2.jpg"
   },
   {
    "num": 9,
@@ -406,7 +414,8 @@
      "marah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_3.jpg"
   },
   {
    "num": 10,
@@ -442,7 +451,8 @@
      "istri",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_3.jpg"
   },
   {
    "num": 11,
@@ -468,7 +478,8 @@
      "cepat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_3.jpg"
   },
   {
    "num": 12,
@@ -499,7 +510,8 @@
      "pintas",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_3.jpg"
   },
   {
    "num": 13,
@@ -535,7 +547,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_4.jpg"
   },
   {
    "num": 14,
@@ -571,7 +584,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_4.jpg"
   },
   {
    "num": 15,
@@ -602,7 +616,8 @@
      "cukup",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_06_4.jpg"
   }
  ],
  "written_by": "c"

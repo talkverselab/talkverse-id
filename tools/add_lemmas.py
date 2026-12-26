@@ -38,6 +38,8 @@ miss = Counter(); ex = {}; tot = hit = 0; changed = 0
 for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
     d = json.load(open(f, encoding='utf-8')); ch = False
     for t in [*d['turns'], *((d.get('swap') or {}).get('turns') or {}).values()]:  # 성별판(swap)의 바뀐 줄도
+        if 'id' not in t:  # 그림만 비운 줄(swap 의 art: null)
+            continue
         out, seen = [], set()
         for i, m in enumerate(WORD.finditer(VAR.sub(' ', t['id']))):
             surf = m.group(0); low = surf.lower()

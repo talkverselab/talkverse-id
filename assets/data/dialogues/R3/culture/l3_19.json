@@ -98,7 +98,8 @@
      "malam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_1.jpg"
   },
   {
    "num": 2,
@@ -129,7 +130,8 @@
      "masakin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_1.jpg"
   },
   {
    "num": 3,
@@ -160,7 +162,8 @@
      "repot",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_1.jpg"
   },
   {
    "num": 4,
@@ -211,7 +214,8 @@
      "jadi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_1.jpg"
   },
   {
    "num": 5,
@@ -257,7 +261,8 @@
      "lama",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_2.jpg"
   },
   {
    "num": 6,
@@ -283,7 +288,8 @@
      "main",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_2.jpg"
   },
   {
    "num": 7,
@@ -319,7 +325,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_2.jpg"
   },
   {
    "num": 8,
@@ -360,7 +367,8 @@
      "dapur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_2.jpg"
   },
   {
    "num": 9,
@@ -406,7 +414,8 @@
      "kubeli",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_3.jpg"
   },
   {
    "num": 10,
@@ -432,7 +441,8 @@
      "gampang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_3.jpg"
   },
   {
    "num": 11,
@@ -473,7 +483,8 @@
      "jauh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_3.jpg"
   },
   {
    "num": 12,
@@ -504,7 +515,8 @@
      "bawang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_3.jpg"
   },
   {
    "num": 13,
@@ -535,7 +547,8 @@
      "beneran",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_4.jpg"
   },
   {
    "num": 14,
@@ -581,7 +594,8 @@
      "lagi",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_4.jpg"
   },
   {
    "num": 15,
@@ -612,7 +626,8 @@
      "hari",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_4.jpg"
   },
   {
    "num": 16,
@@ -643,7 +658,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l3_19_4.jpg"
   }
  ],
  "written_by": "c"

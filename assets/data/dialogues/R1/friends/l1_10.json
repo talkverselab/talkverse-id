@@ -63,7 +63,8 @@
      "ngapain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_1.jpg"
   },
   {
    "num": 2,
@@ -94,7 +95,8 @@
      "rendang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_1.jpg"
   },
   {
    "num": 3,
@@ -120,7 +122,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_2.jpg"
   },
   {
    "num": 4,
@@ -151,7 +154,8 @@
      "asin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_2.jpg"
   },
   {
    "num": 5,
@@ -172,7 +176,8 @@
      "makan",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_3.jpg"
   },
   {
    "num": 6,
@@ -203,7 +208,8 @@
      "goreng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_3.jpg"
   },
   {
    "num": 7,
@@ -229,7 +235,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_4.jpg"
   },
   {
    "num": 8,
@@ -255,7 +262,8 @@
      "ayam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l1_10_4.jpg"
   }
  ],
  "written_by": "c"

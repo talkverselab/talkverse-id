@@ -54,7 +54,8 @@
      "kerja",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_1.jpg"
   },
   {
    "num": 2,
@@ -76,7 +77,8 @@
      "belum",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_1.jpg"
   },
   {
    "num": 3,
@@ -108,7 +110,8 @@
      "sekali",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_1.jpg"
   },
   {
    "num": 4,
@@ -135,7 +138,8 @@
      "kumpul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_2.jpg"
   },
   {
    "num": 5,
@@ -164,7 +168,8 @@
      "tenang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_2.jpg"
   },
   {
    "num": 6,
@@ -196,7 +201,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_3.jpg"
   },
   {
    "num": 7,
@@ -228,7 +234,8 @@
      "selesaiin",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_3.jpg"
   },
   {
    "num": 8,
@@ -250,7 +257,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_3.jpg"
   },
   {
    "num": 9,
@@ -282,7 +290,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_4.jpg"
   },
   {
    "num": 10,
@@ -309,7 +318,8 @@
      "simpul",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_study_a2_4.jpg"
   }
  ],
  "written_by": "x"

@@ -58,7 +58,8 @@
      "habis",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_1.jpg"
   },
   {
    "num": 2,
@@ -85,7 +86,8 @@
      "mana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_1.jpg"
   },
   {
    "num": 3,
@@ -117,7 +119,8 @@
      "opor",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_1.jpg"
   },
   {
    "num": 4,
@@ -144,7 +147,8 @@
      "pinjam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_2.jpg"
   },
   {
    "num": 5,
@@ -168,7 +172,8 @@
      "please",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_2.jpg"
   },
   {
    "num": 6,
@@ -200,7 +205,8 @@
      "jam",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_3.jpg"
   },
   {
    "num": 7,
@@ -237,7 +243,8 @@
      "banyak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_3.jpg"
   },
   {
    "num": 8,
@@ -269,7 +276,8 @@
      "nyetir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_4.jpg"
   },
   {
    "num": 9,
@@ -296,7 +304,8 @@
      "supir",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/r2_culture_a1_4.jpg"
   }
  ],
  "written_by": "x"
