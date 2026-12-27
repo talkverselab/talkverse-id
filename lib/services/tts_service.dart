@@ -6,7 +6,7 @@ import '../core/constants.dart';
 ///
 /// 화자별 음성: 기기에 남/여 보이스가 있으면 voice 전환,
 /// 없으면 피치(남 0.72 / 여 1.12)로 구분한다.
-/// [variant] 를 바꾸면 인도네시아어 ↔ 말레이어 로케일이 전환된다.
+/// [variant] 를 바꾸면 인도네시아어 ↔ 말레이어 로케일이 전환된다(기본은 이 앱의 말).
 class TtsService {
   TtsService._();
   static final TtsService instance = TtsService._();
@@ -14,7 +14,7 @@ class TtsService {
   final FlutterTts _tts = FlutterTts();
   bool _initialized = false;
   String? _speaking;
-  LangVariant _variant = LangVariant.id;
+  LangVariant _variant = LangVariant.own;
 
   final Map<LangVariant, Map<String, String>?> _maleVoice = {};
   final Map<LangVariant, Map<String, String>?> _femaleVoice = {};

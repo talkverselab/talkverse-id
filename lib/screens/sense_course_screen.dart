@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
@@ -186,7 +187,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                     ),
                   ),
                   Expanded(
-                    child: Text(ls['title'] as String,
+                    child: Text(tr(ls['title'] as String),
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   ),
                   if (_locked(lv, ls))
@@ -309,7 +310,7 @@ class _Point extends StatelessWidget {
       ),
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text(point['head'] as String,
+        Text(tr(point['head'] as String),
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.ai)),
         const SizedBox(height: 8),
         Container(
@@ -328,7 +329,7 @@ class _Point extends StatelessWidget {
                     s['id'] as String,
                     style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35),
                   ),
-                  Text(s['ko'] as String,
+                  Text(tr(s['ko'] as String),
                       style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)),
                 ]),
               ),
@@ -345,7 +346,7 @@ class _Point extends StatelessWidget {
 }
 
 /// 「외울 대화」 회차 — 영상 → 안내 한 줄 → 문장만(규칙 설명은 아래 각주에만).
-/// 문장 표시 `{글자|번호}` = 견줄 자리. 같은 번호는 인도네시아어·한국어에서 같은 색(일본어앱과 같은 규칙).
+/// 문장 표시 `{글자|번호}` = 견줄 자리. 같은 번호는 배우는 말·한국어에서 같은 색(일본어앱과 같은 규칙).
 const _kMarkColors = [
   Color(0xFFD83A3A), Color(0xFF2F6FDB), Color(0xFF1E9E5A), Color(0xFFE08A00), Color(0xFF8E44AD),
   Color(0xFF00897B), Color(0xFFC2185B), Color(0xFF5D4037), Color(0xFF3949AB), Color(0xFF7CB342),
@@ -402,7 +403,7 @@ class _Memorize extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                if (sentences[i]['who'] != null) Text(sentences[i]['who'] as String, style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                if (sentences[i]['who'] != null) Text(tr(sentences[i]['who'] as String), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                 Text.rich(TextSpan(style: jaStyle, children: markedSpans(sentences[i]['id'] as String, jaStyle))),
                 const SizedBox(height: 4),
                 Text.rich(TextSpan(style: koStyle, children: markedSpans(tr(sentences[i]['ko'] as String), koStyle))),
@@ -422,7 +423,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
       if (lesson['link'] == 'loanword') ...[
@@ -440,13 +441,13 @@ class _Memorize extends StatelessWidget {
   }
 }
 
-/// 서버의 정해진 자리(`video/id/sense_L<급>.mp4`)에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
+/// 서버의 정해진 자리(`video/<코드>/sense_L<급>.mp4`)에 영상이 있으면 보여 준다 — 없으면 아무것도 안 그린다.
 class ServerLessonVideo extends StatefulWidget {
   final String lessonId; // 'L3-talk'
   final String video; // 원고의 video — 서버 파일 이름 또는 전체 주소(비면 id 에서)
   const ServerLessonVideo({super.key, required this.lessonId, this.video = ''});
 
-  static const root = 'https://auth.talkverse.uk/art/video/id/';
+  static const root = 'https://auth.talkverse.uk/art/video/${Lang.code}/';
 
   /// 테스트에서 갈아 끼우는 확인 함수 — 주소를 주면 (있음, 지문).
   static Future<(bool, String)> Function(String url) probe = _head;

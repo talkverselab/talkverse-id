@@ -70,7 +70,7 @@ class AffixUtil {
     _Prefix('ber', AffixKind.ber, ['']),
     _Prefix('be', AffixKind.ber, ['', 'r']),
     _Prefix('di', AffixKind.di, ['']),
-    _Prefix('ter', AffixKind.ter, ['']),
+    _Prefix('ter', AffixKind.ter, ['', 'r']),
     _Prefix('ke', AffixKind.circum, ['']),
     _Prefix('se', AffixKind.other, ['']),
   ];

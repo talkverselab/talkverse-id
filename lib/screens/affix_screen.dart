@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Text;
@@ -22,8 +23,8 @@ class AffixScreen extends StatefulWidget {
 
 class _AffixScreenState extends State<AffixScreen> {
   List<AffixRow> _affixes = [];
-  final _ctrl = TextEditingController(text: 'Saya belajar bahasa Indonesia di perpustakaan.');
-  String _input = 'Saya belajar bahasa Indonesia di perpustakaan.';
+  final _ctrl = TextEditingController(text: Lang.sampleSentence);
+  String _input = Lang.sampleSentence;
 
   @override
   void initState() {
@@ -50,7 +51,7 @@ class _AffixScreenState extends State<AffixScreen> {
 
     return Scaffold(
       backgroundColor: AppColors.gading,
-      appBar: AppBar(title: const Text('접사 · Afiks')),
+      appBar: AppBar(title: const Text('접사')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
@@ -139,7 +140,7 @@ class _AffixTile extends StatelessWidget {
           child: Text(affix.form,
               style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 12)),
         ),
-        title: Text(affix.meaningKo ?? '', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
+        title: Text(UiLang.trWord(affix.meaningKo ?? ''), style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
         subtitle: affix.allomorphs != null
             ? Text('변이형: ${affix.allomorphs}', style: const TextStyle(fontSize: 11))
             : null,

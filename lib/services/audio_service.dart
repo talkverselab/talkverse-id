@@ -42,7 +42,7 @@ class AudioService {
     if (path == null) return false;
     try {
       await _player.stop();
-      // 통합 앱이면 에셋이 packages/indo_universe/ 아래 — 앞 접두(assets/) 없이 전체 경로로 찾는다
+      // 통합 앱이면 에셋이 packages/<패키지>/ 아래 — 앞 접두(assets/) 없이 전체 경로로 찾는다
       _player.audioCache = AudioCache(prefix: '');
       await _player.play(AssetSource(assetPath(path)));
       return true;

@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -14,7 +15,7 @@ import 'custom_script_screen.dart' show kCustomScriptLive;
 import '../core/embed_env.dart' show embedded;
 
 /// 스토어에 보이는 앱 이름 — 통합 앱이면 Talkverse(출시 심사 점검 11-23).
-String get _storeName => embedded ? 'Talkverse' : '인도네시아어유니버스';
+String get _storeName => embedded ? 'Talkverse' : tr(Lang.appName);
 
 /// 이용권 시트 — 상품 고르기 + 인앱 결제(일본어앱 출시 점검판을 옮김, 가격 = ~/talkverse/PRICING.md 2026-11-09).
 /// 스토어 규정: 가격·기간·자동 갱신·해지 방법을 구매 버튼 가까이, 평생은 「서비스 운영 기간 동안」, 구매 복원, 미리 선택된 상품 없음,
@@ -92,23 +93,23 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const SizedBox(height: 10),
                   _row(Icons.check_circle, tr('토크버스 커리큘럼 2단계 이상')),
                   _row(Icons.check_circle, tr('회화 모든 편(단계마다 무료 편 말고 전부)')),
-                  _row(Icons.check_circle, trf('언어감각 익히기 S{0} 이상', [CurriculumService.instance.freeSenseLevels + 1])),
+                  _row(Icons.check_circle, trf('언어감각 익히기 {0}단계 이상', [CurriculumService.instance.freeSenseLevels + 1])),
                   if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                   _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
-                  _row(Icons.check_circle_outline, trf('자주 쓰는 문장 전부 · 회화 왕초보 전부, 초보 절반, 중급 이상 다섯 편씩 · 커리큘럼 1단계 · 언어감각 S{0}까지 · 글자·발음·어근·접사·단어 기본은 무료', [CurriculumService.instance.freeSenseLevels]), muted: true),
+                  _row(Icons.check_circle_outline, trf('무료: 자주 쓰는 문장 전부, 토크버스 필수 회화, 회화 왕초보 전부와 초보 절반, 중급·고급·최상급 다섯 편씩, 커리큘럼 1단계, 언어감각 익히기 {0}단계까지, 글자·발음·어근·접사·단어 기본', [CurriculumService.instance.freeSenseLevels]), muted: true),
                   if (noStore) ...[
                     const SizedBox(height: 10),
                     Text(tr('스토어에 연결하지 못했어요. 잠시 뒤 다시 시도해 주세요.'), key: const ValueKey('paywall-nostore'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
                     const SizedBox(height: 6),
                     Row(children: [
-                      Expanded(child: FilledButton(onPressed: Purchase.requery, child: Text(tr('다시 시도')))),
+                      Expanded(child: FilledButton(key: const ValueKey('paywall-retry'), onPressed: Purchase.requery, child: Text(tr('다시 시도')))),
                       const SizedBox(width: 8),
                       Expanded(child: OutlinedButton(onPressed: () => Navigator.maybePop(context), child: Text(tr('닫기')))),
                     ]),
                   ],
                   const SizedBox(height: 10),
                   if (langPlans.isNotEmpty) ...[
-                    Text(tr('인도네시아어'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                    Text(tr(Lang.ko), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                     const SizedBox(height: 6),
                     for (final p in langPlans) _planTile(p, busy),
                     const SizedBox(height: 8),
@@ -181,6 +182,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 top: 0,
                 right: 4,
                 child: IconButton(
+                  key: const ValueKey('paywall-close'),
                   tooltip: tr('닫기'),
                   icon: const Icon(Icons.close, color: AppColors.sumi),
                   onPressed: () => Navigator.maybePop(c),

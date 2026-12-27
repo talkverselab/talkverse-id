@@ -16,6 +16,16 @@ ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 
 
+def lang_values():
+    """lib/core/lang.dart 의 글자 값 {이름: 값} — 문구 속 `${Lang.ko}` 를 이 앱의 말로 바꿔 뽑는다(두 앱이 같은 코드를 쓰므로, 2026-12-27)."""
+    src = (ROOT / 'lib/core/lang.dart').read_text(encoding='utf-8')
+    return dict(re.findall(r"\b(\w+) = '([^']*)'", src))
+
+
+def source(p, vals):
+    return re.sub(r'\$\{Lang\.(\w+)\}', lambda m: vals.get(m[1], m[0]), Path(p).read_text(encoding='utf-8'))
+
+
 def literals(src):
     """(문자열 조각 목록)들을 낸다 — 붙여 쓴 것끼리 한 묶음."""
     i, n, group, out = 0, len(src), [], []
@@ -76,9 +86,9 @@ def literals(src):
 
 
 def main():
-    S, T = {}, {}
+    S, T, vals = {}, {}, lang_values()
     for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
-        for g in literals(Path(p).read_text(encoding='utf-8')):
+        for g in literals(source(p, vals)):
             flat = [x for parts in g for x in parts]
             text = ''.join('\0' if x is None else x for x in flat)
             if not HAN.search(text): continue
@@ -93,8 +103,8 @@ def main():
     # 다른 문자열의 ${…} 안에 든 tr('…')·trf('…') 는 위 훑기가 건너뛴다 — 따로 찾아 문장으로 넣는다(12-08: 9개가 빠져 있었음)
     inner = re.compile(r"\btrf?\(\s*'((?:[^'\\$]|\\.)*)'")
     for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
-        for m in inner.finditer(Path(p).read_text(encoding='utf-8')):
-            k = m.group(1).replace("\\'", "'")
+        for m in inner.finditer(source(p, vals)):
+            k = re.sub(r"\\(.)", lambda x: {"n": "\n", "t": "\t"}.get(x[1], x[1]), m.group(1))
             if HAN.search(k) and k not in T: S.setdefault(k, Path(p).name)
     # 커리큘럼 단계 제목·설명(assets/curriculum_*.json) — 코드 밖 파일이라 따로(NOTICES 12-10 10:55)
     for p in sorted(glob.glob(str(ROOT / 'assets/curriculum_*.json'))):

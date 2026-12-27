@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -59,7 +60,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             child: const Row(
               children: [
-                BadgeStamp(text: 'ID', size: 60),
+                BadgeStamp(text: Lang.badge, size: 60),
                 SizedBox(width: 14),
                 Expanded(
                   child: Column(
@@ -73,7 +74,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             letterSpacing: 2,
                           )),
                       SizedBox(height: 4),
-                      Text('Hari 1 · 입문',
+                      Text(Lang.ko,
                           style: TextStyle(
                             color: AppColors.emasBright,
                             fontSize: 13,
@@ -234,7 +235,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ListTile(
                   leading: _leadIcon(Icons.privacy_tip_outlined),
                   title: const Text('개인정보처리방침', style: TextStyle(fontWeight: FontWeight.w700, color: AppColors.kayu)),
-                  subtitle: const Text('talkverse.uk/talkverse/id/privacy', style: TextStyle(color: AppColors.kayuLight, fontSize: 11)),
+                  subtitle: const Text('talkverse.uk/talkverse/${Lang.code}/privacy', style: TextStyle(color: AppColors.kayuLight, fontSize: 11)),
                   trailing: const Icon(Icons.open_in_new, color: AppColors.merah, size: 16),
                   onTap: () => Legal.open(Legal.privacy),
                 ),

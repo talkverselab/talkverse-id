@@ -1,3 +1,5 @@
+import '../core/ui_lang.dart';
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 import '../core/l10n.dart';
@@ -45,7 +47,7 @@ class _RootsScreenState extends State<RootsScreen> {
     final list = _phase == null ? _roots : _roots.where((r) => r.phase == _phase).toList();
     return Scaffold(
       backgroundColor: AppColors.gading,
-      appBar: AppBar(title: Text('어근 · Kata Dasar (${_known.length}/${_roots.length})')),
+      appBar: AppBar(title: Text('${UiLang.tr('어근')} (${_known.length}/${_roots.length})')),
       body: Column(
         children: [
           SizedBox(
@@ -122,7 +124,7 @@ class _RootCard extends StatelessWidget {
           ],
         ),
         subtitle: Text(
-          '${glossTr(root.root, root.meaningKo ?? '')}${root.msForm != null ? '   ·  MS: ${root.msForm}' : ''}',
+          '${glossTr(root.root, root.meaningKo ?? '')}${root.msForm != null ? '   ·  ${Lang.otherFormMark} ${root.msForm}' : ''}',
           style: const TextStyle(fontSize: 12),
         ),
         trailing: Row(

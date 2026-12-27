@@ -1,8 +1,10 @@
+import 'lang.dart';
+
 /// 앱 전역 상수.
 class AppInfo {
-  static const appName = '인도네시아어유니버스';
-  static const appNameLatin = 'IndoUniverse';
-  static const packageId = 'com.talkverse.indo_universe';
+  static const appName = Lang.appName;
+  static const appNameLatin = Lang.appNameLatin;
+  static const packageId = Lang.packageId;
   static const year = 2026;
 }
 
@@ -19,7 +21,10 @@ enum LangVariant {
   const LangVariant(this.code, this.labelKo, this.labelNative, this.ttsLocale);
 
   static LangVariant fromCode(String? code) =>
-      code == 'ms' ? LangVariant.ms : LangVariant.id;
+      values.firstWhere((v) => v.code == code, orElse: () => own);
+
+  /// 이 앱이 가르치는 말.
+  static LangVariant get own => values.byName(Lang.code);
 }
 
 /// 학습 레벨 — zh 와 동일한 L1/L2/L3 3단.

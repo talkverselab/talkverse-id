@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io' show Platform;
@@ -35,7 +36,7 @@ class Plan {
 class Purchase {
   Purchase._();
 
-  static String lang = 'id';
+  static String lang = Lang.code;
   static List<Plan> plans = const [];
   /// 상품 ID → 만료 시각(ms, 평생이면 0)
   static final owned = ValueNotifier<Map<String, int>>(const {});
@@ -52,8 +53,6 @@ class Purchase {
   static bool ownStream = true;
   static bool _restoring = false, _restoredAny = false;
   static bool _isSub(String id) => id.startsWith('lang_${lang}_') && !id.endsWith('_life');
-  /// 옛 평생 상품 ID(2026-11-02 첫 판) — 복원·영수증에 오면 `lang_<코드>_life` 로 친다.
-  static const _legacy = {'com.talkverse.indoUniverse.lifetime': 'lang_id_life', 'lang_id': 'lang_id_life'};
 
   static Plan? plan(String id) => plans.where((p) => p.id == id).firstOrNull;
 
@@ -173,7 +172,7 @@ class Purchase {
       await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 30));
     } catch (_) {
       _restoring = false;
-      status.value = 'error'; // 스토어 예외·시간 초과
+      status.value = _restoredAny ? 'restored' : 'error'; // 스토어 예외·시간 초과 — 그 전에 복원된 것이 있으면 복원됨
       return;
     }
     // 복원할 것이 없으면 스트림에 아무것도 안 오는 플랫폼이 있다 — 잠시 뒤 결과를 정한다
@@ -186,11 +185,11 @@ class Purchase {
   }
 
   static String? _known(String productId) {
-    final id = _legacy[productId] ?? productId;
+    final id = Lang.legacyProducts[productId] ?? productId;
     return plan(id) != null || id.startsWith('lang_') || id.startsWith('all_') ? id : null;
   }
 
-  /// 구매 갱신 처리. 단독 앱은 스토어 스트림이 직접 부르고, 통합 앱은 공용 결제가 이 언어 상품(lang_id_*·all_*)만 골라 부른다.
+  /// 구매 갱신 처리. 단독 앱은 스토어 스트림이 직접 부르고, 통합 앱은 공용 결제가 이 언어 상품(lang_<코드>_*·all_*)만 골라 부른다.
   static Future<void> onPurchaseUpdates(List<PurchaseDetails> list) async {
     for (final pd in list) {
       final id = _known(pd.productID);

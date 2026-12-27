@@ -1,3 +1,4 @@
+import '../core/constants.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 import '../core/l10n.dart';
@@ -19,15 +20,29 @@ class WordAnalysisSheet extends StatelessWidget {
   final List<RootFamilyItem> family;
   const WordAnalysisSheet({super.key, required this.parse, required this.root, required this.family});
 
+  /// 규칙으로 쪼갠 어근 → 없으면 그 단어 자체.
+  /// 어근으로는 뜻을 알 수 없는 말(terlalu ≠ lalu, biasanya …)이 낱말로 실려 있으면 쪼개지 않고 그 낱말의 뜻을 보인다(12-26).
+  static Future<(AffixParse, RootRow?)> resolve(RootRepository repo, AffixParse parse) async {
+    final word = parse.word.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
+    final row = await repo.find(parse.root);
+    if (row != null && (parse.root == word || repo.familyOf(row).any((f) => f.word == word && f.ko.isNotEmpty))) return (parse, row);
+    final whole = await repo.find(word);
+    if (whole == null) return (parse, row);
+    return (AffixParse(word: parse.word, segments: [AffixSegment(parse.word, AffixKind.root)], root: word, rootKnown: true), whole);
+  }
+
   /// [lemmas] = 그 문장의 낱말 칩 — 있으면 칩의 어근을 그대로 쓴다(규칙 분해가 berapa → apa 처럼 딴 뜻을 보이던 문제, 12-26).
   static Future<void> show(BuildContext context, AffixParse parse, {List<Lemma> lemmas = const []}) async {
     final base = lemmas.where((l) => l.surface.toLowerCase() == parse.word.toLowerCase()).firstOrNull?.base;
     if (base != null) parse = AffixUtil.parse(parse.word, root: base);
     final word = parse.word.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
     if (word.isEmpty) return;
-    // 어근: 분해기가 찾은 어근 → 없으면 그 단어 자체가 어근인지
-    var row = await rootRepo.find(parse.root);
-    row ??= await rootRepo.find(word);
+    RootRow? row;
+    if (base != null) {
+      row = await rootRepo.find(parse.root) ?? await rootRepo.find(word);
+    } else {
+      (parse, row) = await resolve(rootRepo, parse);
+    }
     final fam = row == null ? <RootFamilyItem>[] : rootRepo.familyOf(row);
     if (!context.mounted) return;
     TtsService.instance.speak(word);

@@ -119,7 +119,8 @@ void main() {
         rects['label ${p.id}'] = t.getRect(find.byKey(ValueKey('l0-pin-label-${p.id}')));
         expect(t.getSize(find.byKey(ValueKey('l0-pin-${p.id}'))).width, greaterThanOrEqualTo(44 - 1e-6), reason: p.id);
       }
-      final map = t.getRect(find.byType(L0PlaceMap));
+      // 좁은 화면에서는 그림 지도가 옆으로 밀린다(최소 폭) — 그림 전체(Stack) 안에 들어오는지 본다
+      final map = t.getRect(find.descendant(of: find.byType(L0PlaceMap), matching: find.byType(Stack)).first);
       final keys = rects.keys.toList();
       for (var i = 0; i < keys.length; i++) {
         expect(map.inflate(0.5).contains(rects[keys[i]]!.topLeft) && map.inflate(0.5).contains(rects[keys[i]]!.bottomRight), isTrue, reason: '${keys[i]} 지도 밖');

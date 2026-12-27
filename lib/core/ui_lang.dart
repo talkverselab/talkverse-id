@@ -1,3 +1,4 @@
+import 'lang.dart';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' show Locale;
@@ -24,7 +25,8 @@ class UiLang {
     ('zh-Hant', '繁體中文', '중국어 번체'),
     ('th', 'ไทย', '태국어'),
     ('vi', 'Tiếng Việt', '베트남어'),
-    ('ms', 'Bahasa Melayu', '말레이어'),
+    if (Lang.code != 'id') ('id', 'Bahasa Indonesia', '인도네시아어'), // 배우는 말은 고르기에 넣지 않는다
+    if (Lang.code != 'ms') ('ms', 'Bahasa Melayu', '말레이어'),
     ('fil', 'Filipino', '필리핀어'),
     ('my', 'မြန်မာ', '미얀마어'),
     ('km', 'ខ្មែរ', '크메르어'),
@@ -49,7 +51,11 @@ class UiLang {
 
   static const _key = 'ui_lang';
   static Map<String, String> _s = const {};
+  static Map<String, String> _ui = const {}; // 화면 문구 묶음에만 있는 번역(뜻풀이에 덮이기 전) — [trUi]
   static List<(RegExp, String)> _t = const [];
+  static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「저」= Low / I, 「금」= Fri / gold)
+  static final _lead0 = RegExp(r'^([^\p{L}\p{N}「(\[<]+\s)(.+)$', unicode: true, dotAll: true);
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
 
@@ -62,6 +68,7 @@ class UiLang {
     'th': ['จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส', 'อา'],
     'vi': ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'],
     'ms': ['Is', 'Se', 'Ra', 'Kh', 'Ju', 'Sa', 'Ah'],
+    'id': ['Sn', 'Sl', 'Rb', 'Km', 'Jm', 'Sb', 'Mg'],
     'fil': ['Lu', 'Ma', 'Mi', 'Hu', 'Bi', 'Sa', 'Li'],
     'my': ['လာ', 'ဂါ', 'ဟူး', 'တေး', 'ကြာ', 'နေ', 'နွေ'],
     'km': ['ច', 'អ', 'ព', 'ព្រ', 'សុ', 'ស', 'អា'],
@@ -99,7 +106,8 @@ class UiLang {
     final p = await Prefs.getInstance();
     final c = p.getString(_key);
     chosen = c != null;
-    // 아직 안 골랐으면 기기 언어로 짐작해 둔다 — 첫 실행의 내려받기 화면이 언어 고르기보다 먼저 나온다(12-25). chosen 은 false 그대로라 고르기 화면은 나온다.
+    // 아직 안 골랐으면 기기 언어로 짐작해 둔다 — 첫 실행의 내려받기 화면이 언어 고르기보다 먼저 나온다(12-25).
+    // chosen 은 false 그대로라 고르기 화면은 나온다.
     final use = c ?? guess();
     if (langs.any((l) => l.$1 == use)) {
       code = use;
@@ -127,8 +135,11 @@ class UiLang {
 
   static Future<void> _load() => _load0();
 
-  /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽는다.
-  static Future<void> reload() => _load0(fetch: false);
+  /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽는다(새로 생긴 언어도).
+  static Future<void> reload() async {
+    await _scan();
+    await _load0(fetch: false);
+  }
 
   /// 지금 표가 어느 언어 것인지 — 같은 언어를 다시 읽는 동안에는 있던 표를 그대로 둔다(잠깐 한국어로 보이지 않게).
   static String? _tableOf;
@@ -140,20 +151,33 @@ class UiLang {
     _tableOf = c;
     _s = s;
     _t = const [];
+    _c = const {};
     _memo.clear();
   }
 
   static Future<void> _load0({bool fetch = true}) async {
     final want = code;
+    final cw = <String, String>{};
+    if (want == 'ko') {
+      _memo.clear();
+      _s = const {};
+      _ui = const {};
+      _t = const [];
+      _c = const {};
+      _tableOf = want;
+      return;
+    }
     if (_tableOf != want) {
       _memo.clear();
       _s = const {};
+      _ui = const {};
       _t = const [];
+      _c = const {};
       _tableOf = want;
     }
-    if (want == 'ko') return;
     final s = <String, String>{};
-    final t = <(RegExp, String)>[];
+    // 문장은 나중 묶음이 이기지만 틀은 먼저 맞는 것을 쓴다 → 묶음마다 모아 화면 문구 → 고른 언어 → 영어 차례로 잇는다(12-26)
+    final ts = <List<(RegExp, String)>>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     final texts = <String>[];
     try {
@@ -175,14 +199,22 @@ class UiLang {
         }
       } catch (_) {}
     }
-    _content = content;
-    var uiT = 0; // 화면 문구 틀의 수
+    final ui = <String, String>{};
     for (final (i, text) in texts.indexed) {
-      final ts = <(RegExp, String)>[];
+      final t = <(RegExp, String)>[];
+      ts.add(t);
       try {
         final j = json.decode(text) as Map<String, dynamic>;
+        if (i < uiCount) {
+          (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+            if (v is String && v.isNotEmpty) ui[k] = v;
+          });
+        }
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) s[k] = v;
+        });
+        (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+          if (v is String && v.isNotEmpty) cw[k] = v;
         });
         for (final e in (j['t'] as List? ?? const [])) {
           final ko = e[0] as String, tr = e[1] as String;
@@ -195,21 +227,18 @@ class UiLang {
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          ts.add((re, out));
+          t.add((re, out));
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
-      // 문장(s)은 나중 것이 이기지만 틀(t)은 먼저 맞는 것을 쓴다 — 화면 문구 → 고른 언어 뜻풀이 → 영어 뜻풀이 차례가 되게 끼운다(12-26, 이름 든 문장이 영어로 나오던 문제)
-      if (i < uiCount) {
-        t.addAll(ts);
-        uiT = t.length;
-      } else {
-        t.insertAll(uiT, ts);
-      }
     }
-    if (code != want) return; // 읽는 사이에 언어를 바꿨으면 그쪽이 다시 읽는다
+    if (code != want) return; // 읽는 사이에 언어를 바꿨다 — 새 언어 것을 덮지 않는다
+    // 다 읽은 뒤에 한 번에 바꾼다 — 뒤에서 다시 읽는 동안 화면이 한국어로 보이지 않게
     _memo.clear();
+    _content = content;
     _s = s;
-    _t = t;
+    _ui = ui;
+    _t = [for (final x in ts.take(uiCount)) ...x, for (final x in ts.skip(uiCount).toList().reversed) ...x];
+    _c = cw;
     if (fetch) {
       if (code != 'en') _fetchContent('en').ignore();
       _fetchContent(code).ignore();
@@ -227,7 +256,7 @@ class UiLang {
       final tagKey = 'i18n_content_etag_$c';
       final f = await _contentFile(c);
       final r = await http.get(
-        Uri.parse('https://auth.talkverse.uk/art/script/id/i18n_content/$c.json'),
+        Uri.parse('https://auth.talkverse.uk/art/script/${Lang.code}/i18n_content/$c.json'),
         headers: {if (f.existsSync() && p.getString(tagKey) != null) 'If-None-Match': p.getString(tagKey)!},
       ).timeout(const Duration(seconds: 40));
       if (r.statusCode != 200) return;
@@ -250,9 +279,10 @@ class UiLang {
     return out;
   }
 
-  /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
+  /// 번역 표에 [key] 그대로 있는 글(없으면 null).
   static String? gloss(String key) => _s[key];
 
+  /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
     if (code == 'ko' || ko.isEmpty || !_hangul.hasMatch(ko)) return ko;
     final hit = _s[ko];
@@ -264,6 +294,9 @@ class UiLang {
     final h2 = trimmed.length != ko.length ? _s[trimmed] : null;
     if (h2 != null) {
       out = ko.replaceFirst(trimmed, h2);
+    } else if (_lead0.firstMatch(trimmed) case final l? when _s[l[2]!] != null) {
+      // 「💡 메모」 — 뒤 글이 통째로 표에 있으면 틀(「{0}어」)보다 먼저 쓴다. 틀에 먼저 걸리면 「드디 Wörter」처럼 깨진다(12-26)
+      out = ko.replaceFirst(trimmed, '${l[1]}${_s[l[2]!]}');
     } else {
       for (final (re, tpl) in _t) {
         final mm = re.firstMatch(ko);
@@ -272,15 +305,34 @@ class UiLang {
         break;
       }
     }
+    // 「💡 baru = 새로운」「☕ 수업 끝나고」처럼 앞에 그림 글자·기호가 붙은 내용 — 앞을 떼고 뒤만 옮긴다
+    if (identical(out, ko)) {
+      final pm = _lead.firstMatch(trimmed);
+      if (pm != null) {
+        final rest = tr(pm[2]!);
+        if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+      }
+    }
     if (_memo.length > 4000) _memo.clear();
     return _memo[ko] = out;
   }
+
+  /// 화면 문구 우선 — 낱말 뜻풀이(「학교」= school 같은 소문자 뜻)가 같은 한국어의 화면 문구를 덮지 않게(지도 장소 이름 등).
+  static String trUi(String ko) => code == 'ko' ? ko : (_ui[ko] ?? tr(ko));
+
+  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
+  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
+
+  /// 테스트용 — 겹친 낱말 뜻 표를 넣는다.
+  @visibleForTesting
+  static void setWordsForTest(Map<String, String> c) => _c = c;
 }
 
-/// 낱말 뜻 — 화면 문구와 한국어가 같은 뜻(시=시간/시(詩) 등)은 「낱말|뜻」 열쇠를 먼저 본다.
+/// 낱말 뜻 — 한국어가 겹치는 뜻(시=시간/시(詩), 저=Low/I)을 가르는 열쇠를 먼저 본다.
+/// 묶음의 꼴이 둘이다: 인도네시아어 묶음은 「낱말|뜻」 열쇠, 말레이어 묶음은 `c` 표. 깔린 앱이 읽으므로 두 꼴을 다 읽는다.
 String glossTr(String word, String ko) {
   if (UiLang.code == 'ko' || ko.isEmpty) return ko;
-  return UiLang.gloss('$word|$ko') ?? UiLang.tr(ko);
+  return UiLang.gloss('$word|$ko') ?? UiLang.trWord(ko);
 }
 
 extension UiLangString on String {

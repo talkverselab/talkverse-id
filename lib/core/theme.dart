@@ -31,7 +31,7 @@ class AppColors {
   // 보조 강조 — 차분한 청록(완료·학습됨)
   static const Color laut = Color(0xFF0E7C8C);
 
-  // 인도네시아어 카드색 — talkverse.uk 언어 카드의 `--c`
+  // 언어 카드색(인도네시아어·말레이어 같은 색) — talkverse.uk 언어 카드의 `--c`
   static const Color bahasa = Color(0xFFD04A4A);
 
   // 말레이 변이(ms) 강조 — 말레이시아 국기 파랑/노랑
@@ -54,7 +54,7 @@ class AppColors {
   static const Color brand = merah;
 
   // ── 일본어앱에서 옮긴 화면(회화 리더·그림 카드·성과)이 쓰는 이름 — 2026-11-02 ──
-  // 일본어앱은 워드마크 구리색 자리에 자기 언어색을 쓴다. 인도네시아어 = talkverse.uk 언어 페이지 `--a #c75b39`(테라코타) 잉크판.
+  // 일본어앱은 워드마크 구리색 자리에 자기 언어색을 쓴다. 두 말 모두 talkverse.uk 언어 페이지 `--a #c75b39`(테라코타) 잉크판.
   static const Color beni = Color(0xFFB4512F); // 강조(버튼·현재 턴·성과)
   static const Color beniDeep = Color(0xFF933F23);
   static const Color beniLight = Color(0xFFC75B39); // 사이트 `--a`
@@ -68,7 +68,7 @@ class AppColors {
   static const Color line = Color(0xFFE6EBF1);
   static const Color muted = emasDeep;
 
-  /// 「인도네시아어」 워드마크 그라데이션(테라코타 → 옅은 장밋빛 갈색). 제목 글자·구분선.
+  /// 언어 이름 워드마크 그라데이션(테라코타 → 옅은 장밋빛 갈색). 제목 글자·구분선.
   static const LinearGradient wordmark = LinearGradient(colors: [beni, kinDeep]);
 }
 

@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -50,7 +51,7 @@ class _VariantsScreenState extends State<VariantsScreen> {
     final list = _cat == '전체' ? repo.all : repo.byCategory(_cat);
     return Scaffold(
       backgroundColor: AppColors.gading,
-      appBar: AppBar(title: const Text('ID ↔ MS · 변이')),
+      appBar: AppBar(title: const Text('${Lang.variantTitle} · 변이')),
       body: !_loaded
           ? const Center(child: CircularProgressIndicator())
           : Column(

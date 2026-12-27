@@ -1,3 +1,4 @@
+import '../../core/lang.dart';
 import 'dart:convert';
 import '../../core/embed_env.dart';
 
@@ -12,7 +13,7 @@ import 'app_database.dart';
 /// assets/data → SQLite 시딩.
 /// 번들 `assets/data/version.json` 의 `db`(업데이트 번호)와 저장된 번호가 다르면 어근·접사·빈도 단어를 다시 채운다
 /// (사용자 지시 2026-11-04, 일본어앱과 같은 규칙 — 데이터를 바꾸면 version.json 의 번호만 올린다. 옛 `db_seeded_v2`·`db_roots_words_v3` 키는 더 쓰지 않음).
-/// 옛 L1 턴(`Turns`)은 학습 기록(`UserProgress`)이 턴 번호에 걸려 있어 비어 있을 때만 채운다.
+/// 옛 L1 턴(`Turns`)도 함께 다시 채우고, 턴 id 에 걸린 학습 기록(`UserProgress`)은 새 id 에 되붙인다(사용자 결정 2026-12-26).
 class SeedLoader {
   static const _kDbVersion = 'db_version';
 
@@ -28,7 +29,7 @@ class SeedLoader {
     await _seedAffixes();
     await db.delete(db.words).go();
     await _seedWords();
-    if (await turnCount() == 0) await _seedTurns();
+    await _seedTurns();
     await prefs.setInt(_kDbVersion, bundled);
   }
 
@@ -115,7 +116,7 @@ class SeedLoader {
   Future<void> _seedWords() async {
     final String raw;
     try {
-      raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_id_cliff2000.csv'));
+      raw = await rootBundle.loadString(assetPath('assets/data/freq/lang_${Lang.code}_cliff2000.csv'));
     } catch (_) {
       return;
     }
@@ -176,11 +177,36 @@ class SeedLoader {
       }
     }
     if (batch.isNotEmpty) {
-      // 재시딩: 이전 버전 턴·진행 기록 제거 후 삽입 (turnId 재발급)
-      await db.delete(db.userProgress).go();
-      await db.delete(db.turns).go();
-      await db.batch((b) => b.insertAll(db.turns, batch));
+      // turnId 가 새로 발급되므로 학습 기록은 (단계·편·턴 번호)로 기억했다가 새 turnId 에 되붙인다.
+      // 한 트랜잭션이라 중간에 앱이 꺼져도 턴과 기록이 옛 상태 그대로 남는다.
+      await db.transaction(() async {
+        final saved = await _snapshotProgress();
+        await db.delete(db.userProgress).go();
+        await db.delete(db.turns).go();
+        await db.batch((b) => b.insertAll(db.turns, batch));
+        await _restoreProgress(saved);
+      });
     }
+  }
+
+  static (String, String?, int) _turnKey(TurnRow t) => (t.level, t.episodeId, t.num);
+
+  Future<Map<(String, String?, int), UserProgressRow>> _snapshotProgress() async {
+    final byId = {for (final t in await db.select(db.turns).get()) t.id: t};
+    return {
+      for (final p in await db.select(db.userProgress).get())
+        if (byId[p.turnId] case final t?) _turnKey(t): p,
+    };
+  }
+
+  /// 없어진 턴의 기록만 버린다.
+  Future<void> _restoreProgress(Map<(String, String?, int), UserProgressRow> saved) async {
+    if (saved.isEmpty) return;
+    final rows = [
+      for (final t in await db.select(db.turns).get())
+        if (saved[_turnKey(t)] case final p?) p.copyWith(turnId: t.id),
+    ];
+    await db.batch((b) => b.insertAll(db.userProgress, rows));
   }
 
   Future<int> turnCount() => db.turns.count().getSingle();

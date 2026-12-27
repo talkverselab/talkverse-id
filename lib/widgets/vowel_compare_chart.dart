@@ -1,10 +1,11 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
 import '../core/theme.dart';
 import '../services/id_phonetics.dart';
 
-/// IPA 모음 사다리꼴 한 장에 인도네시아어 모음(강조색 ●)과 가까운 한국어 모음(인디고 ●)을 함께 찍는다 — 일본어앱 vowel_compare_chart 와 같은 그림.
+/// IPA 모음 사다리꼴 한 장에 배우는 말 모음(강조색 ●)과 가까운 한국어 모음(인디고 ●)을 함께 찍는다 — 일본어앱 vowel_compare_chart 와 같은 그림.
 class VowelCompareChart extends StatelessWidget {
   final VowelChartData data;
   const VowelCompareChart({super.key, required this.data});
@@ -24,7 +25,7 @@ class VowelCompareChart extends StatelessWidget {
         ),
         const SizedBox(height: 6),
         // 한국어 모음 점·범례·설명은 한국어 화면에서만(uk 12-10 영어 화면 확인)
-        if (UiLang.code == 'ko') Row(children: [_dot(AppColors.beni, '인도네시아어'), const SizedBox(width: 12), _dot(AppColors.ai, '한국어')]),
+        if (UiLang.code == 'ko') Row(children: [_dot(AppColors.beni, Lang.ko), const SizedBox(width: 12), _dot(AppColors.ai, '한국어')]),
         const SizedBox(height: 4),
         if (UiLang.code == 'ko') Text(data.note, style: const TextStyle(fontSize: 11.5, color: AppColors.sumi, height: 1.45)),
       ],

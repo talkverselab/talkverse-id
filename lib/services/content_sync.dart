@@ -1,3 +1,6 @@
+import 'dialogue_service.dart';
+import 'art_service.dart';
+import '../core/lang.dart';
 import 'dart:async';
 import '../core/embed_env.dart';
 import 'dart:convert';
@@ -10,12 +13,12 @@ import '../core/prefs.dart';
 /// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04
 /// "앱 시작할 때 로딩하면서 다운로드 받고, 업데이트 번호가 다르면 갱신".
 ///
-/// - 시작 때 매니페스트 둘(단어 그림 `/art/id/manifest`, 장면 컷 `/art/id/scene/manifest`)을 받아
+/// - 시작 때 매니페스트 둘(단어 그림 `/art/<코드>/manifest`, 장면 컷 `/art/<코드>/scene/manifest`)을 받아
 ///   기기에 맞는 크기(폰 584·512, 태블릿 1168·512)의 파일 목록을 만들고, 그 목록의 `?v=` 해시로 **그림 버전**을 계산한다.
 /// - 저장된 버전과 다르면(처음 설치 포함) `SyncScreen` 이 개수·크기를 보여 주고 먼저 묻는다 — 누르기 전에는 받지 않는다(12-25). 바뀐 파일만 받는다(같은 `?v=` 는 건너뜀).
 ///   「나중에」면 받지 않고 다음에 켤 때도 다시 묻지 않는다(프로필 · 설정에서 이어 받기) — 아직 없는 그림·음성은 네트워크로 바로 나온다.
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
-/// - 회화 음성(mp4, `/art/id/audio/manifest`)도 같은 목록·버전에 들어가 같은 폴더에 받는다(2026-11-07, 일본어앱과 같음). 재생은 `DialogueAudio`.
+/// - 회화 음성(mp4, `/art/<코드>/audio/manifest`)도 같은 목록·버전에 들어가 같은 폴더에 받는다(2026-11-07, 일본어앱과 같음). 재생은 `DialogueAudio`.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
 /// - 장면 컷은 그림 저장소에 있고(2026-11-05) `sceneVariant` 가 [sceneIndex] 로 찾는다. 앱에 넣어 둔 `assets/images/scenes/` 는 오프라인 첫 실행용 예비.
 /// - 회화·단어 DB 버전은 번들 `assets/data/version.json` 의 `db` 번호(SeedLoader 가 비교).
@@ -28,7 +31,7 @@ class SyncProgress {
 }
 
 /// 회화 음성 한 줄 = 편·턴·판(m 남성판 / f 여성판). 모든 턴에 두 판이 다 있고, 그 음성이 읽는 본문 넷도 항상 들어 있다.
-/// key 는 `?v=` 포함. text = 인도네시아어 본문, reading = 빈 값, rd = 한글 독음, ko = 한국어 뜻.
+/// key 는 `?v=` 포함. text = 배우는 말 본문, reading = 빈 값, rd = 한글 독음, ko = 한국어 뜻.
 class AudioLine {
   final String key;
   final int ms;
@@ -40,15 +43,18 @@ class ContentSync {
   ContentSync._();
   static final ContentSync instance = ContentSync._();
 
-  static const wordsManifestUrl = 'https://auth.talkverse.uk/art/id/manifest';
-  static const sceneManifestUrl = 'https://auth.talkverse.uk/art/id/scene/manifest';
-  /// 회화 음성: `GET …/art/id/audio/manifest` → items[{episode,turn,voice(m·f),key,ms,text,reading,rd,ko}], 파일 = base+key(mp4).
+  static const _art = 'https://auth.talkverse.uk/art';
+  static const wordsManifestUrl = '$_art/${Lang.code}/manifest';
+  static const sceneManifestUrl = '$_art/${Lang.code}/scene/manifest';
+  /// 회화 음성: `GET …/art/<코드>/audio/manifest` → items[{episode,turn,voice(m·f),key,ms,text,reading,rd,ko}], 파일 = base+key(mp4).
   /// 아직 없거나 실패해도 그림 동기화는 그대로 간다.
-  static const audioManifestUrl = 'https://auth.talkverse.uk/art/id/audio/manifest';
+  static const audioManifestUrl = '$_art/${Lang.code}/audio/manifest'; // 음성은 언어끼리 빌려 쓰지 않는다
   static const _prefAudio = 'art_audio_manifest_v1';
   static const _prefVersion = 'art_version_v1';
   static const _prefScene = 'art_scene_manifest_v1';
   static const _prefLater = 'art_later_v1'; // 「나중에」를 고름 — 다 받으면 지운다
+  static const _prefLaterOld = 'art_download_later'; // 말레이어앱 빌드 14 까지 쓰던 이름(참·거짓) — 읽기만 한다
+  static const _prefBorrowScene = 'art_scene_manifest_borrow_v1';
   static const _concurrency = 6;
 
   final ValueNotifier<SyncProgress> progress = ValueNotifier(const SyncProgress('idle', 0, 0, false));
@@ -79,6 +85,8 @@ class ContentSync {
     // 저장된 장면 매니페스트가 있으면 먼저 색인으로(오프라인 대비)
     final cachedScene = prefs.getString(_prefScene);
     if (cachedScene != null) _applyScene(cachedScene);
+    final cachedBorrow = Lang.borrowArt == null ? null : prefs.getString(_prefBorrowScene);
+    if (cachedBorrow != null) _applyScene(cachedBorrow, borrowed: true);
     final cachedAudio = prefs.getString(_prefAudio);
     if (cachedAudio != null) _applyAudio(cachedAudio);
     progress.value = const SyncProgress('manifest', 0, 0, true);
@@ -92,7 +100,7 @@ class ContentSync {
     final need = missing > 0 && stored != _wantedVersion;
     progress.value = SyncProgress(need ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
     if (!need && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
-    return need && prefs.getString(_prefLater) == null;
+    return need && prefs.getString(_prefLater) == null && prefs.getBool(_prefLaterOld) != true;
   }
 
   /// 「나중에」·「그만 받고 앱 열기」 — 받기를 멈추고, 다음에 켤 때 내려받기 화면을 띄우지 않는다.
@@ -116,6 +124,7 @@ class ContentSync {
       }
       _applyScene(s);
       await prefs.setString(_prefScene, s);
+      await _fetchBorrowed(prefs);
       try {
         final a = await audio;
         if (a != null && _applyAudio(a)) {
@@ -134,6 +143,34 @@ class ContentSync {
       return false;
     }
   }
+
+  /// 빌려 쓰는 그림([Lang.borrowArt]) — 낱말은 표에 적은 것만, 장면은 이 앱 원고의 `art` 가 가리키는 편만 받는다. 실패해도 이 언어 것은 그대로 간다.
+  Future<void> _fetchBorrowed(Prefs prefs) async {
+    const from = Lang.borrowArt;
+    if (from == null) return;
+    try {
+      final words = (await ArtService.borrowed()).values.toSet();
+      final (w, s) = await (_get('$_art/$from/manifest'), _get('$_art/$from/scene/manifest')).wait;
+      for (final it in w == null ? const [] : (json.decode(w) as Map)['items'] as List? ?? const []) {
+        final k = (it as Map)['key_512'] as String?;
+        if (k != null && words.contains(it['word'])) _put(k);
+      }
+      final scene = s ?? prefs.getString(_prefBorrowScene);
+      if (scene == null) return;
+      await DialogueService.instance.ensureLoaded();
+      _applyScene(scene, borrowed: true);
+      if (s != null) await prefs.setString(_prefBorrowScene, s);
+    } catch (e) {
+      debugPrint('ContentSync: 빌려 쓸 그림 목록 실패 $e');
+    }
+  }
+
+  /// 이 앱 원고가 쓰는 장면 편(여자판 포함).
+  static Set<String> get _usedScenes => {
+        for (final d in DialogueService.instance.all)
+          for (final t in d.turns)
+            if (sceneCut(t.art) case final c?) ...{c.$1, '${c.$1}_f'},
+      };
 
   /// 그림 버전 — 음성은 두 성별 판을 모두 넣어 센다. 다 받은 뒤 성별을 바꿔도 켤 때 다시 묻지 않게(12-25; 그 판은 주소로 바로 재생되고 설정에서 받을 수 있다).
   String _versionOf() {
@@ -156,8 +193,10 @@ class ContentSync {
     return (_versionOf(), _wanted.length);
   }
 
-  void _applyScene(String body) {
+  /// [borrowed] = 다른 언어의 장면 — 이 언어의 같은 편이 있으면 덮지 않고, 원고가 쓰는 편만 받을 목록에 넣는다.
+  void _applyScene(String body, {bool borrowed = false}) {
     try {
+      final used = borrowed ? _usedScenes : null;
       final sj = json.decode(body) as Map<String, dynamic>;
       _base = (sj['base'] as String? ?? _base).replaceAll(RegExp(r'/$'), '');
       final idx = <String, Map<int, String>>{};
@@ -168,9 +207,9 @@ class ContentSync {
         final cut = m['cut'];
         if (k == null || ep == null || cut is! int) continue;
         idx.putIfAbsent(ep, () => {})[cut] = k;
-        _put(k);
+        if (used == null || (used.contains(ep) && !sceneIndex.containsKey(ep))) _put(k);
       }
-      sceneIndex = idx;
+      sceneIndex = borrowed ? {...idx, ...sceneIndex} : idx;
     } catch (e) {
       debugPrint('ContentSync: 장면 매니페스트 해석 실패 $e');
     }
@@ -251,6 +290,7 @@ class ContentSync {
       final prefs = await Prefs.getInstance();
       await prefs.setString(_prefVersion, _wantedVersion!);
       await prefs.remove(_prefLater);
+      await prefs.remove(_prefLaterOld);
     }
     progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
   }
@@ -264,7 +304,7 @@ class ContentSync {
       final client = HttpClient()..connectionTimeout = const Duration(seconds: 10);
       try {
         final req = await client.getUrl(Uri.parse('$_base/$key${v == '0' ? '' : '?v=$v'}'));
-        req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-id/0.1');
+        req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-${Lang.code}/0.1');
         final res = await req.close().timeout(const Duration(seconds: 40));
         if (res.statusCode != 200) return false;
         final tmp = File('${f.path}.part');
@@ -310,10 +350,10 @@ class ContentSync {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
       final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-id/0.1');
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-${Lang.code}/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
+      return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 15));
     } finally {
       client.close(force: true);
     }

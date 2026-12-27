@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -97,7 +98,7 @@ class _SyncScreenState extends State<SyncScreen> {
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 420),
               child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                Center(child: GradText(tr('인도네시아어유니버스'), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900))),
+                Center(child: GradText(tr(Lang.appName), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900))),
                 const SizedBox(height: 28),
                 Text(_started ? tr('그림과 음성을 내려받는 중') : tr('그림·음성 내려받기'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 const SizedBox(height: 8),

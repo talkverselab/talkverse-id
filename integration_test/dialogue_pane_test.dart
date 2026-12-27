@@ -5,7 +5,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:indo_universe/main.dart';
 import 'package:indo_universe/services/art_service.dart';
 import 'package:indo_universe/services/content_sync.dart';
-import 'package:indo_universe/services/learner_prefs.dart';
 import 'package:integration_test/integration_test.dart';
 
 void main() {

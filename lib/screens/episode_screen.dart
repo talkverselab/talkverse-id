@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -368,14 +369,14 @@ class _WordSheet extends StatelessWidget {
               const SizedBox(height: 10),
               if (root != null) ...[
                 Text(
-                  '${root.root}  —  ${root.meaningKo ?? ''}'
+                  '${root.root}  —  ${glossTr(root.root, root.meaningKo ?? '')}'
                   '${root.pos != null ? '  (${root.pos})' : ''}',
                   style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
                 ),
                 if (root.msForm != null)
                   Padding(
                     padding: const EdgeInsets.only(top: 2),
-                    child: Text('MS: ${root.msForm}',
+                    child: Text('${Lang.otherFormMark} ${root.msForm}',
                         style: const TextStyle(fontSize: 12, color: AppColors.biruMs)),
                   ),
                 if (family.isNotEmpty) ...[
@@ -389,7 +390,7 @@ class _WordSheet extends StatelessWidget {
                     children: [
                       for (final f in family)
                         Chip(
-                          label: Text('${f.word}  ${f.ko}', style: const TextStyle(fontSize: 12)),
+                          label: Text('${f.word}  ${glossTr(f.word, f.ko)}', style: const TextStyle(fontSize: 12)),
                           visualDensity: VisualDensity.compact,
                         ),
                     ],

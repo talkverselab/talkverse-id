@@ -12,7 +12,7 @@ import '../core/theme.dart';
 import '../services/tts_service.dart';
 import 'loanword_quiz_screen.dart';
 
-/// 외국어에서 온 말(kata serapan) — 영어·네덜란드어가 인도네시아어 철자로 바뀌는 규칙 + 줄기별 단어.
+/// 외국어에서 온 말(kata serapan) — 영어 등이 이 말의 철자로 바뀌는 규칙 + 줄기별 단어.
 /// 일본어앱 빌드 110(외국어 단어 3단계·퀴즈 복습)과 같은 구성(2026-11-18). 데이터 `assets/data/vocab/loanwords.json`.
 class LoanwordScreen extends StatefulWidget {
   const LoanwordScreen({super.key});
@@ -151,7 +151,7 @@ class _LoanwordScreenState extends State<LoanwordScreen> {
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(color: AppColors.washi, borderRadius: BorderRadius.circular(10), border: Border.all(color: AppColors.line)),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text('${r[0]}  →  ${r[1]}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                Text('${UiLang.tr(r[0])}  →  ${UiLang.tr(r[1])}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 if (r.length > 2) Text(r[2], style: const TextStyle(fontSize: 12.5, color: AppColors.ai, fontWeight: FontWeight.w600)),
               ]),
             ),

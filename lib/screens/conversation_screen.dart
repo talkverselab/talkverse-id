@@ -40,7 +40,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
     final catalog = dialogueRepo.catalog;
     return Scaffold(
       backgroundColor: AppColors.gading,
-      appBar: AppBar(title: const Text('회화 · Percakapan')),
+      appBar: AppBar(title: const Text('회화')),
       body: _loading
           ? const Center(child: CircularProgressIndicator())
           : catalog.isEmpty

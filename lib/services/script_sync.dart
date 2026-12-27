@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 import 'dart:io';
 
@@ -30,7 +31,7 @@ class ScriptSync {
         _fetch = fetch,
         _testBaseline = baseline;
 
-  static const root = 'https://auth.talkverse.uk/art/script/id';
+  static const root = 'https://auth.talkverse.uk/art/script/${Lang.code}';
   static const _kBaseline = 'assets/data/script_rev.json';
   static const startupWait = Duration(seconds: 3); // 15초였음 — 바뀐 원고가 많으면 첫 화면이 그만큼 늦었다(12-25)
 
@@ -95,7 +96,7 @@ class ScriptSync {
 
   /// 받은 파일 자리 — 이름에 판(해시)을 붙인다. 새 판을 받는 동안 옛 판 파일을 덮지 않아, 도중에 앱이 꺼져도
   /// state.json(옛 목록)과 파일이 어긋나지 않는다(외부 리뷰 12-13). 해시 없는 옛 이름은 읽기만 한다.
-  File _file(String rel, String? hash) => File('${_dir!.path}/files/$rel${hash == null ? '' : '.$hash'}');
+  File _file(String rel, String? hash) => File('${_dir!.path}/files/$rel${hash == null ? '' : '${Lang.scriptFileMark}$hash'}');
 
   /// 원고 한 파일 — 덮어쓴 것이 있으면 그것, 없으면 앱 안 것. [rel] = `assets/data/` 아래 경로.
   Future<String> load(String rel) async {
@@ -189,7 +190,7 @@ class ScriptSync {
   Future<String?> _get(String url) async {
     final client = _client ??= HttpClient()..connectionTimeout = const Duration(seconds: 8); // 파일마다 새로 연결하지 않는다
     final req = await client.getUrl(Uri.parse(url));
-    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-id/0.1');
+    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-${Lang.code}/0.1');
     final res = await req.close().timeout(const Duration(seconds: 12));
     if (res.statusCode != 200) {
       await res.drain<void>();

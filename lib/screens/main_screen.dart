@@ -1,3 +1,5 @@
+import '../services/curriculum_service.dart';
+import '../core/lang.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -153,7 +155,7 @@ class HomeScreen extends StatelessWidget {
                           const Row(
                             children: [
                               Text(
-                                'Halo!',
+                                Lang.hello,
                                 style: TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: AppColors.kayu, letterSpacing: -1),
                               ),
                               SizedBox(width: 6),
@@ -162,13 +164,21 @@ class HomeScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           const Text(
-                            '한국 학습자, 오늘도 시작해요',
+                            '오늘도 시작해요',
                             style: TextStyle(fontSize: 13, color: AppColors.kayuLight, fontWeight: FontWeight.w500),
                           ),
                         ],
                       ),
                     ),
-                    const StreakChip(days: 1),
+                    // 연속 학습 일수 — 커리큘럼 기록(외부 리뷰 12-13: 늘 1 이던 것). 0 이면 칩을 숨긴다.
+                    ValueListenableBuilder<int>(
+                      valueListenable: CurriculumService.instance.changed,
+                      builder: (_, _, _) {
+                        final cs = CurriculumService.instance;
+                        final n = cs.state.streakShown(cs.today);
+                        return n > 0 ? StreakChip(days: n) : const SizedBox.shrink();
+                      },
+                    ),
                     const SizedBox(width: 8),
                     Container(
                       width: 36,
@@ -194,7 +204,7 @@ class HomeScreen extends StatelessWidget {
                 const SizedBox(height: 22),
                 const Row(
                   children: [
-                    BadgeStamp(text: 'ID', size: 22),
+                    BadgeStamp(text: Lang.badge, size: 22),
                     SizedBox(width: 8),
                     Text(
                       '메인 메뉴',
@@ -227,16 +237,16 @@ class _MenuGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final items = <_MenuItem>[
       // 학습 탭과 같은 메뉴(L0·언어감각이 홈에 없던 것을 채움, 앱 비교 12-25). 자주 쓰는 것부터.
-      _MenuItem(icon: Icons.record_voice_over_rounded, label: 'L0 자주 쓰는 문장', sub: 'Kalimat sehari-hari', seal: 'L0', color: AppColors.ai, builder: (_) => const L0CourseScreen()),
-      _MenuItem(icon: Icons.chat_bubble_rounded, label: '회화', sub: 'Percakapan', seal: 'L1', color: AppColors.merah, builder: (_) => const DialogueHomeScreen()),
-      _MenuItem(icon: Icons.psychology_rounded, label: '언어감각 익히기', sub: 'Rasa bahasa', seal: 'RSA', color: AppColors.ai, builder: (_) => const SenseCourseScreen()),
-      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: 'Frekuensi', seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
-      _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: 'Afiks meN-/ber-/-kan', seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
-      _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: 'Kata dasar', seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
-      _MenuItem(icon: Icons.abc_rounded, label: '알파벳과 발음', sub: 'Abjad', seal: 'ABC', color: AppColors.beni, builder: (_) => const AlphabetScreen()),
-      _MenuItem(icon: Icons.translate_rounded, label: '외국어에서 온 말', sub: 'Kata serapan', seal: 'SRP', color: AppColors.laut, builder: (_) => const LoanwordScreen()),
-      _MenuItem(icon: Icons.style_rounded, label: '복습', sub: 'Flashcard', seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
-      _MenuItem(icon: Icons.compare_arrows_rounded, label: 'ID ↔ MS', sub: '인니어·말레이어 차이', seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
+      _MenuItem(icon: Icons.record_voice_over_rounded, label: 'L0 자주 쓰는 문장', sub: Lang.subL0, seal: 'L0', color: AppColors.ai, builder: (_) => const L0CourseScreen()),
+      _MenuItem(icon: Icons.chat_bubble_rounded, label: '회화', sub: Lang.subDialogue, seal: 'L1', color: AppColors.merah, builder: (_) => const DialogueHomeScreen()),
+      _MenuItem(icon: Icons.psychology_rounded, label: '언어감각 익히기', sub: Lang.subSense, seal: 'RSA', color: AppColors.ai, builder: (_) => const SenseCourseScreen()),
+      _MenuItem(icon: Icons.layers_rounded, label: '단어', sub: Lang.subWords, seal: 'TOP', color: AppColors.laut, builder: (_) => const WordFreqScreen()),
+      _MenuItem(icon: Icons.extension_rounded, label: '접사', sub: Lang.subAffix, seal: 'AFX', color: AppColors.affixMe, builder: (_) => const AffixScreen()),
+      _MenuItem(icon: Icons.account_tree_rounded, label: '어근', sub: Lang.subRoots, seal: '√', color: AppColors.sogan, builder: (_) => const RootsScreen()),
+      _MenuItem(icon: Icons.abc_rounded, label: '알파벳과 발음', sub: Lang.subAlphabet, seal: 'ABC', color: AppColors.beni, builder: (_) => const AlphabetScreen()),
+      _MenuItem(icon: Icons.translate_rounded, label: '외국어에서 온 말', sub: Lang.subLoan, seal: 'SRP', color: AppColors.laut, builder: (_) => const LoanwordScreen()),
+      _MenuItem(icon: Icons.style_rounded, label: '복습', sub: Lang.subReview, seal: 'ULG', color: AppColors.emasDeep, builder: (_) => const FlashcardScreen()),
+      _MenuItem(icon: Icons.compare_arrows_rounded, label: Lang.variantTitle, sub: Lang.variantMenu, seal: 'MS', color: AppColors.biruMs, builder: (_) => const VariantsScreen()),
       // AI 회화 작성(맞춤 회화) — 작성기가 켜지고 사용자가 정할 때까지 숨김(kCustomScriptLive=false, 일본어앱과 같게 2026-11-22)
       if (kCustomScriptLive) _MenuItem(icon: Icons.auto_awesome, label: 'AI 회화', sub: '맞춤 회화 만들기', seal: 'AI', color: AppColors.kinDeep, builder: (_) => const CustomScriptScreen()),
     ];
@@ -331,7 +341,7 @@ class LearnScreen extends StatelessWidget {
     _LessonItem('회화', '만화책 읽기 회화', '장면 컷 + 대화 스크립트 · 모든 문장 듣기 · 그림 카드', Icons.auto_stories_outlined, AppColors.beni, (_) => const DialogueHomeScreen()),
     _LessonItem('단어', '절벽 단어 L0~L3', '빈도 2,000 · 20어 단원 · 회화 단어 포함', Icons.format_list_numbered, AppColors.laut, (_) => const WordFreqScreen()),
     _LessonItem('복습', '복습 플래시카드', '학습한 문장 랜덤 복습', Icons.style_outlined, AppColors.emasDeep, (_) => const FlashcardScreen()),
-    _LessonItem('참고', '인니어 ↔ 말레이어', '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsScreen()),
+    _LessonItem('참고', Lang.variantLesson, '어휘·철자·대명사 차이', Icons.compare_arrows, AppColors.biruMs, (_) => const VariantsScreen()),
   ];
 
   @override

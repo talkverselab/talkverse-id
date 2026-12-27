@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:convert';
 import 'dart:math';
 
@@ -299,10 +300,10 @@ class CurriculumService {
   DateTime Function() now = DateTime.now;
   String get today => ymd(now());
 
-  /// 단계 목록(§12, 11-23) — 서버 `GET /api/curriculum/id` 가 앱 묶음(`assets/curriculum_id.json`)보다 rev 가 높으면 그것. 읽기 실패면 회화 레벨(R) 그대로.
+  /// 단계 목록(§12, 11-23) — 서버 `GET /api/curriculum/<코드>` 가 앱 묶음(`assets/curriculum_id.json`)보다 rev 가 높으면 그것. 읽기 실패면 회화 레벨(R) 그대로.
   List<CurStage> stages = const [];
   int contentRev = -1;
-  static const contentUrl = 'https://talkverse.uk/api/curriculum/id';
+  static const contentUrl = 'https://talkverse.uk/api/curriculum/${Lang.code}';
   static const _contentKey = 'curriculum_content';
 
   Future<void> ensureLoaded() async {

@@ -1,7 +1,9 @@
-/// 인도네시아어 알파벳·발음 단위 — IPA · 조음 위치/입모양 · 한국어 화자 비교 (일본어앱 kana_phonetics 와 같은 역할).
+/// 배우는 말 알파벳·발음 단위 — IPA · 조음 위치/입모양 · 한국어 화자 비교 (일본어앱 kana_phonetics 와 같은 역할).
 ///
-/// IPA 는 표준 인도네시아어(bahasa baku) 음운 기준. 한글 독음은 docs/DIALOGUE.md §4 표와 같다(원어민 검수 전 초안).
+/// IPA 는 표준 배우는 말(bahasa baku) 음운 기준. 한글 독음은 docs/DIALOGUE.md §4 표와 같다(원어민 검수 전 초안).
 /// 조음 위치 그림 번호 = assets/images/ipa/places_of_articulation.png 의 번호([placeNames]).
+import '../core/lang.dart';
+
 class IdSound {
   final String unit; // 화면에 보이는 글자 단위: a, b, ng, -k …
   final String name; // 알파벳 이름(읽는 법) 또는 묶음 설명
@@ -24,7 +26,7 @@ class VowelPoint {
   const VowelPoint(this.x, this.y, this.ipa, this.label);
 }
 
-/// 인도네시아어 모음 1개 vs 가까운 한국어 모음들 — 같은 사다리꼴 위 비교.
+/// 배우는 말 모음 1개 vs 가까운 한국어 모음들 — 같은 사다리꼴 위 비교.
 class VowelChartData {
   final VowelPoint id;
   final List<VowelPoint> ko;
@@ -147,7 +149,7 @@ const _finals = [
       [('besar', '브사르', '크다'), ('pasar', '빠사르', '시장'), ('pintar', '삔따르', '똑똑하다')], 'besar, pasar'),
   IdSound('-l', '끝소리 l', 'ㄹ', 'l', '혀끝을 잇몸에 붙인 채 끝낸다.', [4, 17], 'ㄹ받침', '받침 ㄹ과 같다(mahal 마할).',
       [('mahal', '마할', '비싸다'), ('kecil', '끄찔', '작다'), ('jual', '주알', '팔다')], 'mahal, kecil'),
-  IdSound('-s', '끝소리 s', '스', 's', '모음 뒤에서 s 바람을 그대로 낸다.', [4, 16], '(없음)', '받침 ㅅ은 ㄷ 소리로 닫히지만 인도네시아어 -s 는 「스」 바람을 낸다(habis 하비스, panas 빠나스).',
+  IdSound('-s', '끝소리 s', '스', 's', '모음 뒤에서 s 바람을 그대로 낸다.', [4, 16], '(없음)', '받침 ㅅ은 ㄷ 소리로 닫히지만 ${Lang.ko} -s 는 「스」 바람을 낸다(habis 하비스, panas 빠나스).',
       [('habis', '하비스', '다 떨어지다'), ('panas', '빠나스', '덥다'), ('jelas', '즐라스', '분명하다')], 'habis, panas'),
   IdSound('-ng', '끝소리 ng', 'ㅇ', 'ŋ', '혀 뒤를 여린입천장에 대고 코로 끝낸다.', [8, 14], 'ㅇ받침', '받침 ㅇ과 같다. -n(ㄴ)과 구별(datang 다땅 / makan 마깐).',
       [('datang', '다땅', '오다'), ('orang', '오랑', '사람'), ('senang', '스낭', '기쁘다')], 'datang, orang'),

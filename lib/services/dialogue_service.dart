@@ -1,7 +1,8 @@
+import '../core/lang.dart';
 import 'dart:convert';
 import '../core/embed_env.dart';
 
-import 'package:flutter/foundation.dart' show ValueNotifier;
+import 'package:flutter/foundation.dart' show ValueNotifier, visibleForTesting;
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import '../core/prefs.dart';
 
@@ -14,8 +15,8 @@ import 'script_sync.dart';
 ///
 /// 지금 데이터는 옛 `assets/data/dialogues/id/L1.json`(ep1·ep2, 각 40턴) 하나뿐이라 그것을 그대로 읽어 이 모양으로 바꾼다.
 /// 회화 콘텐츠는 바꾸지 않는다(사용자 지시 2026-11-02 "회화는 아직 하지마") — 새 구조(R0~R4·주제별 편 파일)는 회화 작성이 풀리면.
-/// 칸: tl = 인도네시아어, gloss = 단어별 뜻, rd = 한글 독음(아직 없음), ko = 한국어.
-/// 문장 내용어 한 개: 표면형(문장 속 모양)·어근(kata dasar)·읽기(인도네시아어는 비움) — 단어장 연결(2026-11-04, tools/add_lemmas.py).
+/// 칸: tl = 배우는 말, gloss = 단어별 뜻, rd = 한글 독음(아직 없음), ko = 한국어.
+/// 문장 내용어 한 개: 표면형(문장 속 모양)·어근(kata dasar)·읽기(비움) — 단어장 연결(2026-11-04, tools/add_lemmas.py).
 class Lemma {
   final String surface, base, reading;
   const Lemma(this.surface, this.base, this.reading);
@@ -153,6 +154,9 @@ Map<String, dynamic> applySwap(Map<String, dynamic> m, String gender) {
   };
 }
 
+/// 옛 40턴 이야기 편(ep1·ep2)은 회화 홈·목록·「오늘의 컷」에 올리지 않는다(uk 판단 12-09). 자료는 그대로 두고 꺼 둠.
+const bool kShowLegacyStories = false;
+
 class DialogueService {
   DialogueService._();
   static final DialogueService instance = DialogueService._();
@@ -222,7 +226,7 @@ class DialogueService {
     await sync.init();
     final next = <Dialogue>[];
     const legacy = 'dialogues/id/L1.json';
-    if (!sync.removed.contains(legacy)) {
+    if (kShowLegacyStories && !sync.removed.contains(legacy)) {
       try {
         final j = json.decode(await sync.load(legacy)) as Map<String, dynamic>;
         final chars = (j['characters'] as Map<String, dynamic>? ?? const {});
@@ -255,10 +259,6 @@ class DialogueService {
       ..addAll(next);
   }
 
-  /// 고정 인물(data/review/uxui/CHARACTERS.md) 목소리 성별. A = 학습자 프로필.
-  static const _voice = {'Ayu': 'female', 'Raka': 'male', 'Bu Sri': 'female', 'Pak Darto': 'male', 'Nadia': 'female', 'Dimas': 'male',
-    'Eka': 'male', 'Rizky': 'male', 'Pak Agus': 'male', 'Pak Yanto': 'male', 'Pak Hendra': 'male', 'Pak Wahyu': 'male', 'Pak Hadi': 'male', 'Pak Budi': 'male'};
-
   /// 새 회화(일본어앱 구조): assets/data/dialogues/R<레벨>/<주제>/<편id>.json — 2026-11-03.
   /// 편 목록 = 앱 안 편 + 서버에서 받은 새 편 − 서버 판에서 빠진 편.
   Future<List<Dialogue>> _readNew(ScriptSync sync) async {
@@ -288,7 +288,7 @@ class DialogueService {
           speakers: sp,
           genders: {
             for (final e in sp.entries)
-              if (_voice.containsKey(e.value)) e.key: _voice[e.value]!,
+              if (Lang.voices.containsKey(e.value)) e.key: Lang.voices[e.value]!,
             // 편 파일이 정한 성별(점원·기사처럼 고정 인물이 아닌 상대)
             for (final e in ((m['genders'] as Map?) ?? const {}).entries) e.key.toString(): e.value.toString(),
           },
@@ -316,6 +316,12 @@ class DialogueService {
     final has = _all.where((d) => d.region == region).map((d) => d.island).toSet();
     return islands.where(has.contains).toList();
   }
+
+  /// 시험용: 편 목록을 바로 채운다.
+  @visibleForTesting
+  void debugSetAll(List<Dialogue> ds) => _all
+    ..clear()
+    ..addAll(ds);
 
   /// 「토크버스 필수 회화」 편 — 편 id 순.
   List<Dialogue> get essentials => _all.where((d) => d.essential).toList()..sort((a, b) => a.id.compareTo(b.id));

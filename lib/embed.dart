@@ -1,3 +1,5 @@
+import 'dart:async';
+import 'core/lang.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'services/dialogue_service.dart';
@@ -20,6 +22,9 @@ import 'data/repositories/root_repository.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/achievement_service.dart';
+import 'services/audio_service.dart';
+import 'services/dialogue_audio.dart';
+import 'services/tts_service.dart';
 import 'services/content_sync.dart';
 import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
@@ -38,6 +43,10 @@ bool _inited = false;
 
 /// 켤 때 할 일의 결과 — null 이면 아직 하는 중(시작 화면), 끝나면 내려받기 화면을 띄울지.
 ValueNotifier<bool?> _startup = ValueNotifier(null);
+Completer<void> _startupDone = Completer();
+
+/// 켤 때 할 일이 끝나면 끝난다(기기 시험이 화면을 바로 띄울 때 기다리는 자리).
+Future<void> get startupDone => _startupDone.future;
 
 /// 그림 목록 확인을 기다리는 한도 — 넘으면 이번에는 내려받기 화면 없이 연다(그림은 네트워크로 바로 보인다).
 const artWait = Duration(seconds: 5);
@@ -58,14 +67,15 @@ Future<void> embedInit({bool standalone = false}) async {
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
+  WidgetsBinding.instance.addObserver(_StopSoundOnPause());
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Purchase.ownStream = standalone; // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다
   // 가격·상품 ID = Talkverse 공통(~/talkverse/PRICING.md, 사용자 확정 2026-11-09). 앱 할인가(30%) / 앱 정가. 스토어 등록은 사용자(docs/STORE_PRODUCTS.md).
   Purchase.configure(Entitlement.lang, const [
-    Plan('lang_id_1m', 1, 3900, listKrw: 5500),
-    Plan('lang_id_3m', 3, 9000, listKrw: 12900),
-    Plan('lang_id_1y', 12, 19900, listKrw: 28500),
-    Plan('lang_id_life', 0, 65000, listKrw: 92900),
+    Plan('lang_${Lang.code}_1m', 1, 3900, listKrw: 5500),
+    Plan('lang_${Lang.code}_3m', 3, 9000, listKrw: 12900),
+    Plan('lang_${Lang.code}_1y', 12, 19900, listKrw: 28500),
+    Plan('lang_${Lang.code}_life', 0, Lang.lifetimeKrw, listKrw: Lang.lifetimeListKrw),
     Plan('all_1y', 12, 79000, listKrw: 112900, bundle: true),
     Plan('all_life', 0, 329000, bundle: true), // 종합 평생은 할인 없음 — 정가 표시를 하지 않는다
   ]);
@@ -74,7 +84,8 @@ Future<void> embedInit({bool standalone = false}) async {
     L0Data.clearCache();
   }; // 서버 원고가 바뀌면 문법(언어감각) 과정도 다시 읽는다(2026-11-23)
   final startup = _startup = ValueNotifier<bool?>(null);
-  _startupWork().then((v) => startup.value = v); // 기다리지 않는다 — 시작 화면을 먼저 그린다(12-25)
+  final done = _startupDone = Completer<void>();
+  _startupWork().then((v) => startup.value = v).whenComplete(done.complete); // 기다리지 않는다 — 시작 화면을 먼저 그린다(12-25)
 }
 
 /// 시간이 걸리는 시작 일 셋(낱말 저장 · 서버 원고와 번역 · 그림 목록)을 시작 화면 뒤에서 함께 한다. 하나가 실패해도 앱은 열린다.
@@ -148,7 +159,7 @@ class IndoUniverseApp extends StatelessWidget {
         home: ValueListenableBuilder<bool?>(
           valueListenable: startup,
           builder: (_, sync, _) => sync == null
-              ? const _Starting()
+              ? const BootScreen()
               : sync && !SyncScreen.passed
                   ? const SyncScreen(next: _FirstLang())
                   : const _FirstLang(),
@@ -158,20 +169,35 @@ class IndoUniverseApp extends StatelessWidget {
   }
 }
 
-/// 켤 때 할 일을 하는 동안 바로 보이는 시작 화면. 화면 언어를 아직 모르므로 글자는 배우는 언어 이름만.
-class _Starting extends StatelessWidget {
-  const _Starting();
+/// 켜자마자 보이는 시작 화면 — `main()` 이 준비보다 먼저 그리고, 켤 때 할 일을 하는 동안에도 보인다.
+/// 화면 언어를 아직 모르므로 글자는 배우는 언어 이름만.
+class BootScreen extends StatelessWidget {
+  const BootScreen({super.key});
   @override
-  Widget build(BuildContext context) => const Scaffold(
-        backgroundColor: AppColors.washi,
-        body: Center(
-          child: Column(mainAxisSize: MainAxisSize.min, children: [
-            Text('Bahasa Indonesia', style: TextStyle(fontSize: 30, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-            SizedBox(height: 24),
-            SizedBox(width: 28, height: 28, child: CircularProgressIndicator(strokeWidth: 3, color: AppColors.muted)),
-          ]),
+  Widget build(BuildContext context) => const Directionality(
+        textDirection: TextDirection.ltr,
+        child: ColoredBox(
+          color: AppColors.washi,
+          child: Center(
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              Text(Lang.native, style: TextStyle(fontSize: 30, fontWeight: FontWeight.w800, color: AppColors.sumi, decoration: TextDecoration.none)),
+              SizedBox(height: 24),
+              SizedBox(width: 28, height: 28, child: CircularProgressIndicator(strokeWidth: 3, color: AppColors.muted)),
+            ]),
+          ),
         ),
       );
+}
+
+/// 앱이 뒤로 갈 때(홈 버튼·다른 앱) 회화 음성·TTS·효과음을 멈춘다(외부 리뷰 12-13). 영상은 LessonVideo 가 스스로 멈춘다.
+class _StopSoundOnPause with WidgetsBindingObserver {
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.paused && state != AppLifecycleState.hidden) return;
+    DialogueAudio.instance.stop().ignore();
+    TtsService.instance.stop().ignore();
+    AudioService.instance.stop().ignore();
+  }
 }
 
 /// 처음 켰을 때 한 번 화면 언어를 고른다(이 앱은 로그인 없이 시작하므로 첫 화면에서). 그 뒤에는 프로필 → 설정에서 바꾼다.

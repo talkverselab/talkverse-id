@@ -12,15 +12,17 @@ double bottomInset(BuildContext context) => MediaQuery.paddingOf(context).bottom
 const wideMin = 720.0;
 bool isWide(BuildContext context) => MediaQuery.sizeOf(context).width >= wideMin;
 
-/// 두 화면·접는 기기(듀오 등) 가림 비키기 — 앱 틀 한 곳(embed.dart MaterialApp builder)에서(외부 리뷰 12-13, ko core/platform.dart 와 같음).
-/// - 좌우 시스템 여백(듀오의 옆 상태 표시줄 MediaQuery.padding.right=84 등): 그만큼 비키고 그 자리는 흰색. 안쪽 SafeArea 가 두 번 더하지 않게 MediaQuery 에서 뺀다.
-/// - 가운데를 가르는 경첩·접힘: 한쪽 화면에만 그린다(DisplayFeatureSubScreen).
-/// - 가장자리에 붙은 가림: 그 깊이만큼 안쪽 여백.
+/// 두 화면·접는 기기(듀오 등) — MediaQuery.displayFeatures 를 읽어 가려지는 만큼 비킨다(외부 리뷰 12-13, 앱 틀 한 곳 = app.dart builder).
+/// - 가운데를 가르는 경첩·접힘: 한쪽 화면에만 그린다(DisplayFeatureSubScreen — 글자가 경첩에 걸리지 않게).
+/// - 가장자리에 붙은 가림(카메라 구멍 등): 그 깊이만큼 안쪽 여백.
 Widget avoidDisplayFeatures(BuildContext context, Widget child) {
   final mq = MediaQuery.of(context);
-  if (mq.padding.left > 0 || mq.padding.right > 0) {
+  // 좌우 시스템 여백(듀오의 옆 상태 표시줄, 가로 아이폰의 노치 쪽 등) — 화면마다 SafeArea 를 두지 않아도 앱 틀에서 한 번에 비킨다(uk 12-13).
+  // 비킨 만큼은 MediaQuery 에서 빼 안쪽 SafeArea 가 두 번 더하지 않게 한다. 세로 아이폰·아이패드는 좌우가 0 이라 그대로.
+  final side = mq.padding.left > 0 || mq.padding.right > 0;
+  if (side) {
     child = ColoredBox(
-      color: const Color(0xFFFFFFFF),
+      color: const Color(0xFFFFFFFF), // 비킨 자리(상태 표시줄 밑)는 앱 바탕색 흰색 — 검은 띠가 남지 않게
       child: Padding(
         padding: EdgeInsets.only(left: mq.padding.left, right: mq.padding.right),
         child: MediaQuery.removePadding(context: context, removeLeft: true, removeRight: true, child: child),
@@ -35,10 +37,10 @@ Widget avoidDisplayFeatures(BuildContext context, Widget child) {
   for (final f in feats) {
     final x = f.bounds;
     final edge = x.left <= 0 || x.top <= 0 || x.right >= size.width || x.bottom >= size.height;
-    final spansV = x.top <= 0 && x.bottom >= size.height;
+    final spansV = x.top <= 0 && x.bottom >= size.height; // 위아래로 가로지름(세로 경첩)
     final spansH = x.left <= 0 && x.right >= size.width;
     if ((spansV && x.left > 0 && x.right < size.width) || (spansH && x.top > 0 && x.bottom < size.height)) {
-      splits = true;
+      splits = true; // 화면을 둘로 가름
     } else if (edge) {
       if (x.left <= 0 && !spansH) l = l > x.right ? l : x.right;
       if (x.right >= size.width && !spansH) r = r > size.width - x.left ? r : size.width - x.left;
@@ -46,6 +48,7 @@ Widget avoidDisplayFeatures(BuildContext context, Widget child) {
       if (x.bottom >= size.height && !spansV) b = b > size.height - x.top ? b : size.height - x.top;
     }
   }
+  // 시스템 여백이 이미 덮는 만큼은 빼고 모자란 만큼만 더한다
   final p = mq.padding;
   final extra = EdgeInsets.fromLTRB((l - p.left).clamp(0, double.infinity), (t - p.top).clamp(0, double.infinity),
       (r - p.right).clamp(0, double.infinity), (b - p.bottom).clamp(0, double.infinity));

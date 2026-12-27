@@ -7,7 +7,7 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// 릴리스 서명: android/key.properties 의 릴리스 키로만(없으면 빌드 멈춤 — 외부 리뷰 12-13).
+// 릴리스 서명: android/key.properties(키는 Doppler keys/prd SIGNKEY_*)로만. 없으면 릴리스 빌드를 멈춘다 — 기기마다 다른 debug 키로 서명돼 덮어 설치가 깨지지 않게(외부 리뷰 12-13).
 val keystoreProperties = Properties()
 val keystorePropertiesFile = rootProject.file("key.properties")
 val hasReleaseKey = keystorePropertiesFile.exists()
@@ -24,6 +24,7 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
+
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
@@ -49,9 +50,10 @@ android {
 
     buildTypes {
         release {
-            // 릴리스는 릴리스 키로만 — 키가 없으면 디버그 서명으로 떨어지지 않고 빌드를 멈춘다(외부 리뷰 12-13)
-            if (!hasReleaseKey) throw GradleException("android/key.properties 가 없어 릴리스 서명을 할 수 없습니다")
-            signingConfig = signingConfigs.getByName("release")
+            if (!hasReleaseKey && gradle.startParameter.taskNames.any { it.contains("Release", ignoreCase = true) }) {
+                throw GradleException("android/key.properties 가 없습니다 — Doppler keys/prd 의 서명 키를 복원한 뒤 릴리스 빌드하세요.")
+            }
+            signingConfig = if (hasReleaseKey) signingConfigs.getByName("release") else signingConfigs.getByName("debug")
         }
     }
 }

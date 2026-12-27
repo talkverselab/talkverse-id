@@ -1,6 +1,8 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- GitHub 릴리스에서 업데이트 APK를 받아 설치 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- 앱 안 APK 설치 권한은 뺀다(Play 정책, 외부 리뷰 12-13) — 묶음이 넣는 것도 지움. 업데이트는 스토어·Zealot 으로만. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove"/>
     <application
         android:label="@string/app_name"
         android:name="${applicationName}"

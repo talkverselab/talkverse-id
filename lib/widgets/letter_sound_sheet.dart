@@ -1,3 +1,4 @@
+import '../core/lang.dart';
 import 'dart:async';
 import '../core/embed_env.dart';
 
@@ -94,7 +95,7 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
             if (s.chart != null) ...[
               const SizedBox(height: 14),
               _box(color, [
-                Text('📍 모음 위치 — 인도네시아어 vs 한국어', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
+                Text('📍 모음 위치 — ${Lang.ko} vs 한국어', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
                 const SizedBox(height: 10),
                 VowelCompareChart(data: s.chart!),
               ]),
@@ -122,12 +123,11 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
                   ),
                 ),
                 const SizedBox(height: 6),
-                Text(placeNames.entries.map((e) => '${e.key} ${e.value}').join(' · '), style: const TextStyle(fontSize: 11, color: AppColors.sumiLight, height: 1.5)),
+                Text(placeNames.entries.map((e) => '${e.key} ${UiLang.tr(e.value)}').join(' · '), style: const TextStyle(fontSize: 11, color: AppColors.sumiLight, height: 1.5)),
               ],
             ],
             const SizedBox(height: 14),
-            if (UiLang.code == 'ko') // 한국어 소리 비교(한글 표기)는 한국어 화면만
-            _section('🇰🇷 한국어와 비교', '비슷한 소리: ${s.korSim}\n\n${s.korDiff}', color),
+            _section('🇰🇷 한국어와 비교', _compareBody(s), color),
             const SizedBox(height: 14),
             _box(color, [
               Text('🔊 예시 낱말 — 누르면 듣기', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
@@ -153,6 +153,13 @@ class _LetterSoundSheetState extends State<_LetterSoundSheet> {
         ),
       ),
     );
+  }
+
+  /// 한글 독음(아이·오이 같은 완성 글자만의 소리)은 한국어 화면에서만 — 다른 화면 언어에서는 같은 글자의 낱말 뜻(아이 = child)으로 옮겨지므로 뺀다.
+  String _compareBody(IdSound s) {
+    if (UiLang.code == 'ko') return '비슷한 소리: ${s.korSim}\n\n${s.korDiff}';
+    if (RegExp(r'^[가-힣·\s]+$').hasMatch(s.korSim)) return UiLang.tr(s.korDiff);
+    return UiLang.tr('비슷한 소리: {0}\n\n{1}').replaceAll('{0}', UiLang.tr(s.korSim)).replaceAll('{1}', UiLang.tr(s.korDiff));
   }
 
   Widget _box(Color color, List<Widget> children) => Container(

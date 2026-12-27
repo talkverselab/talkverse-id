@@ -1,12 +1,18 @@
+import '../../core/lang.dart';
+import 'dart:io';
+
 import 'package:drift/drift.dart';
 import 'package:drift_flutter/drift_flutter.dart';
+import 'package:path_provider/path_provider.dart';
+
+import '../../core/embed_env.dart';
 
 part 'app_database.g.dart';
 
 // ─── Tables ─────────────────────────────────────────────────────────────────
 
 /// 대화 턴. zh 의 Turns 와 동일 구조 — zh/pinyin/tones 대신
-/// body(인도네시아어) / ms(말레이어 변이) / gloss(단어별 뜻).
+/// body(배우는 말) / ms(말레이어 변이) / gloss(단어별 뜻).
 @DataClassName('TurnRow')
 class Turns extends Table {
   IntColumn get id => integer().autoIncrement()();
@@ -15,7 +21,7 @@ class Turns extends Table {
   TextColumn get episodeId => text().nullable()(); // 'ep1' .. 'ep5'
   IntColumn get num => integer()();
   TextColumn get speaker => text()(); // 'A' | 'B'
-  TextColumn get body => text()(); // 인도네시아어 원문
+  TextColumn get body => text()(); // 배우는 말 원문
   TextColumn get ms => text().nullable()(); // 말레이어 대응문 (있을 때만)
   TextColumn get ko => text().nullable()();
   TextColumn get gloss => text().nullable()(); // "Nama=이름 saya=나의 Mark"
@@ -131,6 +137,22 @@ class AppDatabase extends _$AppDatabase {
   int get schemaVersion => 1;
 
   static QueryExecutor _openConnection() {
-    return driftDatabase(name: 'indo_universe');
+    return driftDatabase(name: Lang.dbName, native: DriftNativeOptions(databaseDirectory: _dbDir));
+  }
+
+  /// 단독 앱에 옛 이름의 파일([Lang.oldDbName])이 남아 있으면 새 이름으로 옮긴다. 통합 앱의 옛 파일은 다른 언어 것일 수 있어 건드리지 않는다.
+  static Future<Directory> _dbDir() async {
+    final d = await getApplicationDocumentsDirectory();
+    const old = Lang.oldDbName;
+    if (embedded || old == null) return d;
+    try {
+      if (!File('${d.path}/${Lang.dbName}.sqlite').existsSync() && File('${d.path}/$old.sqlite').existsSync()) {
+        for (final ext in const ['', '-wal', '-shm']) {
+          final f = File('${d.path}/$old.sqlite$ext');
+          if (f.existsSync()) f.renameSync('${d.path}/${Lang.dbName}.sqlite$ext');
+        }
+      }
+    } catch (_) {}
+    return d;
   }
 }

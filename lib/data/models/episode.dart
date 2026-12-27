@@ -1,3 +1,5 @@
+import '../../core/lang.dart';
+
 /// 에피소드(L1) / 대화(L2·L3) 메타 — assets JSON 의 turns 를 제외한 헤더.
 class EpisodeMeta {
   final String level; // L1 | L2 | L3
@@ -52,6 +54,6 @@ class Speaker {
 
   static const defaults = {
     'A': Speaker(code: 'A', name: 'Mark', role: '외국인 학습자(남)', gender: 'male'),
-    'B': Speaker(code: 'B', name: 'Sari', role: '인도네시아 여성(여)', gender: 'female'),
+    'B': Speaker(code: 'B', name: 'Sari', role: '${Lang.nation} 여성(여)', gender: 'female'),
   };
 }

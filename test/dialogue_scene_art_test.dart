@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:indo_universe/core/lang.dart';
 import 'package:indo_universe/services/art_service.dart';
 import 'package:indo_universe/services/content_sync.dart';
 import 'package:indo_universe/services/dialogue_service.dart';
@@ -29,7 +30,7 @@ void main() {
       if (last > 0) linked++;
     }
     expect(bad, isEmpty);
-    expect(linked, greaterThan(170));
+    expect(linked, greaterThan(Lang.borrowArt == null ? 170 : 150));
   });
 
   test('상대역을 바꾼 판에는 원래 상대역이 그려진 그림이 없고, 대사는 그대로 있다', () {

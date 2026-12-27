@@ -4,9 +4,9 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart' hide Text;
 
 import '../core/embed_env.dart';
-import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../core/tr_text.dart';
+import '../core/ui_lang.dart';
 import '../services/script_sync.dart';
 
 /// 동네 지도의 장소 하나 — `assets/data/map_places.json`(서버 원고가 있으면 그것). 본보기 = 한국어앱 `features/l0/l0_map.dart`.
@@ -34,8 +34,9 @@ class L0Place {
   static Future<List<L0Place>> load() => _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
 }
 
-/// L0 상황 지도 — 인도네시아 동네 그림(서버 art/map/id/l0_town.jpg 를 앱에 넣음, 12-13 깃발 지운 판) 위에 장소 핀(ix·iy). 핀을 누르면 [onTap].
-/// 그림을 못 읽으면 코드로 그린 동네(_TownPainter).
+/// L0 상황 지도 — 앱마다 다른 동네 그림(assets/images/map/l0_town.jpg = 서버 art/map/<코드>/l0_town.jpg) 위에 장소 핀(ix·iy). 핀을 누르면 [onTap].
+/// 그림은 3:2 그대로 늘리지 않는다 — 좁은 화면에서는 [minPicW] 폭으로 그리고 옆으로 밀어 보게 해 핀·이름표가 겹치지 않게 한다.
+/// 그림을 못 읽으면 코드로 그린 동네(_TownPainter)가 바탕이 된다.
 /// 핀 44pt 이상, 이름표는 한 줄(넘치면 글자를 줄임)이고 이름표 칸은 이웃 핀·이름표와 겹치지 않는 폭까지만(vi 7df0bf1f).
 /// 지도는 3:2 가 기본이고, 좁은 화면에서는 위아래 핀(학교·공원)이 겹치지 않을 만큼 높이를 늘린다.
 class L0PlaceMap extends StatelessWidget {
@@ -45,52 +46,42 @@ class L0PlaceMap extends StatelessWidget {
   final void Function(L0Place) onTap;
   const L0PlaceMap({super.key, required this.places, required this.done, required this.total, required this.onTap});
 
+  /// 그림 지도 최소 폭 — 우리 집·학교(세로 차 0.217)가 핀 44pt + 이름표 높이보다 떨어지는 폭.
+  static const minPicW = 560.0;
+
   @override
   Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
-        final w = c.maxWidth;
+        final viewW = c.maxWidth;
+        final w = math.max(viewW, minPicW);
+        final picH = w / 1.5;
         final pin = (w / 11).clamp(44.0, 64.0);
         final font = (pin * 0.24).clamp(10.0, 13.0);
         final labelH = font * 1.3 + 6;
-        final itemH = pin + 2 + labelH; // 핀 + 이름표 한 칸의 높이
-        // 위아래로 가장 가까운 두 장소(세로 차이가 가장 작은 쌍 중 가로로 핀 하나보다 가까운 것)가 겹치지 않는 높이
-        var h = w / 1.5;
-        for (final a in places) {
-          for (final b in places) {
-            final dy = (a.iy - b.iy).abs();
-            if (dy > 0.001 && (a.ix - b.ix).abs() * w < pin) h = math.max(h, (itemH + 2) / dy);
-          }
-        }
-        // 맨 아래 장소의 이름표가 지도 안에 들어오게
-        final maxY = places.fold<double>(0, (m, p) => math.max(m, p.iy));
-        if (maxY < 1) h = math.max(h, (itemH - pin / 2 + 2) / (1 - maxY));
-
-        double cx(L0Place p) => p.ix * w;
-        double top(L0Place p) => (p.iy * h - pin / 2).clamp(0.0, math.max(0.0, h - itemH));
-        // 이름표 칸 폭: 세로로 겹치는 이웃이 있으면 그 이웃까지 거리 안으로
+        final itemH = pin + 2 + labelH;
+        double top(L0Place p) => (p.iy * picH - pin * 0.6).clamp(0.0, math.max(0.0, picH - itemH));
         double slot(L0Place p) {
           var s = pin * 2.6;
           for (final q in places) {
             if (identical(p, q)) continue;
-            final overlapY = top(p) < top(q) + itemH && top(q) < top(p) + itemH;
-            if (!overlapY) continue;
-            final dx = (cx(p) - cx(q)).abs();
+            if (!(top(p) < top(q) + itemH && top(q) < top(p) + itemH)) continue;
+            final dx = (p.ix - q.ix).abs() * w;
             s = math.min(s, math.min(dx, 2 * (dx - pin / 2)));
           }
           return math.max(s, pin);
         }
 
-        return Container(
-          height: h,
+        final map = Container(
+          width: w,
+          height: picH,
           clipBehavior: Clip.antiAlias,
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.line)),
           child: Stack(children: [
-            // 그림은 3:2 — 좁은 화면에서 핀이 겹치지 않게 지도를 높이면 그만큼 세로로 늘려 핀 자리(ix·iy)와 맞춘다
-            Positioned.fill(child: Image.asset(assetPath('assets/images/map/l0_town.jpg'), fit: BoxFit.fill, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter()))),
+            Positioned.fill(child: Image.asset(assetPath('assets/images/map/l0_town.jpg'), fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter()))),
             for (final p in places)
               Builder(builder: (_) {
                 final s = slot(p);
                 return Positioned(
-                  left: (cx(p) - s / 2).clamp(0.0, math.max(0.0, w - s)),
+                  left: (p.ix * w - s / 2).clamp(0.0, math.max(0.0, w - s)),
                   top: top(p),
                   width: s,
                   height: itemH,
@@ -99,6 +90,8 @@ class L0PlaceMap extends StatelessWidget {
               }),
           ]),
         );
+        if (w <= viewW) return map;
+        return SingleChildScrollView(key: const ValueKey('l0-map-scroll'), scrollDirection: Axis.horizontal, child: map);
       });
 }
 
@@ -178,7 +171,7 @@ class _Pin extends StatelessWidget {
     final all = total > 0 && done >= total;
     return Semantics(
       button: true,
-      label: tr(place.name),
+      label: UiLang.trUi(place.name),
       child: GestureDetector(
         key: ValueKey('l0-pin-${place.id}'),
         behavior: HitTestBehavior.opaque,
@@ -221,7 +214,7 @@ class _Pin extends StatelessWidget {
                   key: ValueKey('l0-pin-label-${place.id}'),
                   padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
                   decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(8)),
-                  child: Text(tr(place.name), maxLines: 1, style: TextStyle(fontSize: font, height: 1.2, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Text(UiLang.trUi(place.name), maxLines: 1, style: TextStyle(fontSize: font, height: 1.2, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
               ),
             ),
