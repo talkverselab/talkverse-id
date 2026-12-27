@@ -81,3 +81,11 @@ android/.kotlin/
 # Drift generated
 **/*.g.dart
 !lib/data/db/app_database.g.dart
+
+# 도구가 만드는 것·계정 정보·전달문
+__pycache__/
+.wrangler/
+RELAY_*.md
+ios/Podfile.lock
+data/review/scenes/rejected/
+data/review/scenes/room/
