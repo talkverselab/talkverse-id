@@ -3,6 +3,7 @@
   ~/.venvs/img/bin/python tools/scene_upload.py [편id ...]    (없으면 data/review/scenes 의 컷 전부. 여자판은 편id = <편>_f)
 - 원본 = data/review/scenes/<편id>_<n>.jpg. Grok 화면 캡처의 둥근 모서리를 2.5% 잘라내고 가로 1168 로 맞춘 뒤 webp q86,
   scene/id/<편id>/cut<n>.webp 와 가로 584 판 cut<n>_584.webp. 3:2(±5%) 밖이면 올리지 않는다.
+- 환경변수 KLEIN=<폴더> = 그 폴더의 <편id>/cut<n>.jpg 를 올린다(편id 를 꼭 적는다. `<편>_f`·`<편>_swap` 가능). 캡처가 아니라 자르지 않는다.
 - 환경변수 SKIP="편id:n,…" = 그 컷은 올리지 않는다(검수에서 떨어진 새 컷 — 서버의 기존 컷 유지).
 - D1 은 lang='id' 행만 INSERT OR REPLACE. sha1(원본)이 같으면 건너뜀. 키에 ?v= 를 붙이지 않는다(매니페스트가 sha1 앞 8자리를 붙임).
 """
@@ -21,6 +22,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'data/review/scenes')
+KLEIN = os.path.expanduser(os.environ.get('KLEIN', ''))
 W = ['npx', '-y', 'wrangler@4']
 KNOWN = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(ROOT, 'assets/data/dialogues/R*/*/*.json'))}
 
@@ -35,6 +37,16 @@ def d1_sha():
 
 
 def cuts(only):
+    if KLEIN:
+        if not only:
+            sys.exit('KLEIN 은 올릴 편id 를 적어야 한다')
+        for ep in sorted(only):
+            fs = [os.path.join(KLEIN, ep, f'cut{n}.jpg') for n in (1, 2, 3, 4)]
+            if re.sub(r'_(f|swap)$', '', ep) not in KNOWN or not all(map(os.path.exists, fs)):
+                sys.exit(f'{ep}: 없는 편이거나 네 컷이 다 있지 않다')
+            for n, f in enumerate(fs, 1):
+                yield ep, n, f
+        return
     for f in sorted(glob.glob(os.path.join(SRC, '*.jpg'))):
         m = re.fullmatch(r'(.+?)(_f)?_(\d)\.jpg', os.path.basename(f))
         if not m or m[1] not in KNOWN:
@@ -66,7 +78,7 @@ def main():
             skip += 1
             continue
         im = Image.open(src).convert('RGB')
-        d = round(im.width * 0.025)
+        d = 0 if KLEIN else round(im.width * 0.025)
         im = im.crop((d, d, im.width - d, im.height - d))
         if abs(im.width / im.height - 1.5) > 0.075:
             bad.append(f'{ep}/{n} {im.size}')

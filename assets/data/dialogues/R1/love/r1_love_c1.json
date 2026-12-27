@@ -223,28 +223,28 @@
   "scene": "Raka 와의 채팅. 「잘 자」에 하트를 보내려다 엉뚱한 방에 하트 세 개를 보냈다",
   "turns": {
    "1": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_1.jpg"
    },
    "2": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_1.jpg"
    },
    "3": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_2.jpg"
    },
    "4": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_2.jpg"
    },
    "5": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_3.jpg"
    },
    "6": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_3.jpg"
    },
    "7": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_4.jpg"
    },
    "8": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_c1_swap_4.jpg"
    }
   }
  }
