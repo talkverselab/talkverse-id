@@ -244,28 +244,28 @@
     "rd": "하이, 깔리안! 아유, 나디아, 디마스?",
     "ko": "어, 너희! Ayu, Nadia, Dimas?",
     "lemmas": [],
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_2.jpg"
    },
    "1": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_1.jpg"
    },
    "2": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_1.jpg"
    },
    "3": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_1.jpg"
    },
    "5": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_3.jpg"
    },
    "6": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_3.jpg"
    },
    "7": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_4.jpg"
    },
    "8": {
-    "art": null
+    "art": "assets/images/scenes/r1_love_a4_swap_4.jpg"
    }
   }
  }
