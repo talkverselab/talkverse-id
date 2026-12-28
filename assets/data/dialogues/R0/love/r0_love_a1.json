@@ -215,7 +215,7 @@
       ""
      ]
     ],
-    "art": null
+    "art": "assets/images/scenes/r0_love_a1_swap_2.jpg"
    },
    "5": {
     "id": "Ayu, tetangga kamu. Ingat?",
@@ -233,19 +233,19 @@
       ""
      ]
     ],
-    "art": null
+    "art": "assets/images/scenes/r0_love_a1_swap_3.jpg"
    },
    "1": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a1_swap_1.jpg"
    },
    "2": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a1_swap_1.jpg"
    },
    "4": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a1_swap_3.jpg"
    },
    "6": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a1_swap_4.jpg"
    }
   }
  }

@@ -208,22 +208,22 @@
   "scene": "퇴근길 정류장. Nadia가 휴대폰 달력을 보며 묻는다",
   "turns": {
    "1": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a3_swap_1.jpg"
    },
    "2": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a3_swap_1.jpg"
    },
    "3": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a3_swap_2.jpg"
    },
    "4": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a3_swap_3.jpg"
    },
    "5": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a3_swap_3.jpg"
    },
    "6": {
-    "art": null
+    "art": "assets/images/scenes/r0_love_a3_swap_4.jpg"
    }
   }
  }
