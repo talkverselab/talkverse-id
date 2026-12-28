@@ -310,34 +310,34 @@
   "scene": "저녁. Raka에게서 하트 이모티콘과 메시지가 온다",
   "turns": {
    "1": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_1.jpg"
    },
    "2": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_1.jpg"
    },
    "3": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_1.jpg"
    },
    "4": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_2.jpg"
    },
    "5": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_2.jpg"
    },
    "6": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_3.jpg"
    },
    "7": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_3.jpg"
    },
    "8": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_3.jpg"
    },
    "9": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_4.jpg"
    },
    "10": {
-    "art": null
+    "art": "assets/images/scenes/r2_love_a2_swap_4.jpg"
    }
   }
  }

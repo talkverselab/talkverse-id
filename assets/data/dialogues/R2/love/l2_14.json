@@ -83,7 +83,8 @@
      "ngantuk",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_1.jpg"
   },
   {
    "num": 2,
@@ -119,7 +120,8 @@
      "gimana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_1.jpg"
   },
   {
    "num": 3,
@@ -155,7 +157,8 @@
      "pohon",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_1.jpg"
   },
   {
    "num": 4,
@@ -181,7 +184,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_2.jpg"
   },
   {
    "num": 5,
@@ -222,7 +226,8 @@
      "ada",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_2.jpg"
   },
   {
    "num": 6,
@@ -263,7 +268,8 @@
      "les",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_2.jpg"
   },
   {
    "num": 7,
@@ -294,7 +300,8 @@
      "nggak",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_3.jpg"
   },
   {
    "num": 8,
@@ -330,7 +337,8 @@
      "tidur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_3.jpg"
   },
   {
    "num": 9,
@@ -361,7 +369,8 @@
      "kecil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_3.jpg"
   },
   {
    "num": 10,
@@ -397,7 +406,8 @@
      "gimana",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_4.jpg"
   },
   {
    "num": 11,
@@ -428,7 +438,8 @@
      "jagain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_4.jpg"
   },
   {
    "num": 12,
@@ -454,7 +465,8 @@
      "lupain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_14_4.jpg"
   }
  ],
  "written_by": "c",
@@ -467,6 +479,43 @@
    "B": "female"
   },
   "scene": "Ayu 와 서로 어릴 때 얘기를 하는 긴 통화",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   }
+  }
  }
 }

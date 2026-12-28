@@ -78,7 +78,8 @@
      "kecil",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_1.jpg"
   },
   {
    "num": 2,
@@ -109,7 +110,8 @@
      "hotel",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_1.jpg"
   },
   {
    "num": 3,
@@ -150,7 +152,8 @@
      "nenek",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_1.jpg"
   },
   {
    "num": 4,
@@ -191,7 +194,8 @@
      "lain",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_2.jpg"
   },
   {
    "num": 5,
@@ -227,7 +231,8 @@
      "sawah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_2.jpg"
   },
   {
    "num": 6,
@@ -273,7 +278,8 @@
      "sawah",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_2.jpg"
   },
   {
    "num": 7,
@@ -309,7 +315,8 @@
      "kejar",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_3.jpg"
   },
   {
    "num": 8,
@@ -350,7 +357,8 @@
      "gapura",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_3.jpg"
   },
   {
    "num": 9,
@@ -381,7 +389,8 @@
      "lihat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_3.jpg"
   },
   {
    "num": 10,
@@ -407,7 +416,8 @@
      "apa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_4.jpg"
   },
   {
    "num": 11,
@@ -438,7 +448,8 @@
      "desa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_4.jpg"
   },
   {
    "num": 12,
@@ -469,7 +480,8 @@
      "dulu",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_32_4.jpg"
   }
  ],
  "written_by": "c",
@@ -508,7 +520,41 @@
       "dulu",
       ""
      ]
-    ]
+    ],
+    "art": null
+   },
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
    }
   }
  }
