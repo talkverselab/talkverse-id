@@ -4,6 +4,7 @@
 - 원본 = data/review/scenes/<편id>_<n>.jpg. Grok 화면 캡처의 둥근 모서리를 2.5% 잘라내고 가로 1168 로 맞춘 뒤 webp q86,
   scene/id/<편id>/cut<n>.webp 와 가로 584 판 cut<n>_584.webp. 3:2(±5%) 밖이면 올리지 않는다.
 - 환경변수 KLEIN=<폴더> = 그 폴더의 <편id>/cut<n>.jpg 를 올린다(편id 를 꼭 적는다. `<편>_f`·`<편>_swap` 가능). 캡처가 아니라 자르지 않는다.
+  폴더에 일부 컷만 있으면 나머지 컷이 서버에 있을 때만 그 컷들을 바꾼다.
 - 환경변수 SKIP="편id:n,…" = 그 컷은 올리지 않는다(검수에서 떨어진 새 컷 — 서버의 기존 컷 유지).
 - D1 은 lang='id' 행만 INSERT OR REPLACE. sha1(원본)이 같으면 건너뜀. 키에 ?v= 를 붙이지 않는다(매니페스트가 sha1 앞 8자리를 붙임).
 """
@@ -36,15 +37,16 @@ def d1_sha():
     return {(x['episode'], int(x['cut'])): x['sha1'] for x in json.loads(r.stdout)[0]['results']}
 
 
-def cuts(only):
+def cuts(only, have):
     if KLEIN:
         if not only:
             sys.exit('KLEIN 은 올릴 편id 를 적어야 한다')
         for ep in sorted(only):
-            fs = [os.path.join(KLEIN, ep, f'cut{n}.jpg') for n in (1, 2, 3, 4)]
-            if re.sub(r'_(f|swap)$', '', ep) not in KNOWN or not all(map(os.path.exists, fs)):
-                sys.exit(f'{ep}: 없는 편이거나 네 컷이 다 있지 않다')
-            for n, f in enumerate(fs, 1):
+            fs = {n: os.path.join(KLEIN, ep, f'cut{n}.jpg') for n in (1, 2, 3, 4)}
+            new = {n: f for n, f in fs.items() if os.path.exists(f)}
+            if re.sub(r'_(f|swap)$', '', ep) not in KNOWN or not new or any(n not in new and (ep, n) not in have for n in fs):
+                sys.exit(f'{ep}: 없는 편이거나, 폴더와 서버를 합쳐도 네 컷이 다 있지 않다')
+            for n, f in new.items():
                 yield ep, n, f
         return
     for f in sorted(glob.glob(os.path.join(SRC, '*.jpg'))):
@@ -72,7 +74,7 @@ def main():
     tmp = tempfile.mkdtemp()
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S')
     jobs, sql, bad, skip = [], [], [], 0
-    for ep, n, src in cuts(set(sys.argv[1:])):
+    for ep, n, src in cuts(set(sys.argv[1:]), have):
         sha = hashlib.sha1(open(src, 'rb').read()).hexdigest()
         if have.get((ep, n)) == sha:
             skip += 1
