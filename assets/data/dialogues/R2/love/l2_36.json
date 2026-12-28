@@ -83,7 +83,8 @@
      "mulai",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_1.jpg"
   },
   {
    "num": 2,
@@ -119,7 +120,8 @@
      "semua",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_1.jpg"
   },
   {
    "num": 3,
@@ -155,7 +157,8 @@
      "sarung",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_1.jpg"
   },
   {
    "num": 4,
@@ -196,7 +199,8 @@
      "tambang",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_2.jpg"
   },
   {
    "num": 5,
@@ -232,7 +236,8 @@
      "kuat",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_2.jpg"
   },
   {
    "num": 6,
@@ -263,7 +268,8 @@
      "bendera",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_2.jpg"
   },
   {
    "num": 7,
@@ -304,7 +310,8 @@
      "negara",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_3.jpg"
   },
   {
    "num": 8,
@@ -335,7 +342,8 @@
      "bangsa",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_3.jpg"
   },
   {
    "num": 9,
@@ -381,7 +389,8 @@
      "kaleng",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_3.jpg"
   },
   {
    "num": 10,
@@ -417,7 +426,8 @@
      "lumpur",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_4.jpg"
   },
   {
    "num": 11,
@@ -458,7 +468,8 @@
      "pula",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_4.jpg"
   },
   {
    "num": 12,
@@ -484,7 +495,8 @@
      "boleh",
      ""
     ]
-   ]
+   ],
+   "art": "assets/images/scenes/l2_36_4.jpg"
   }
  ],
  "written_by": "c",
@@ -497,6 +509,43 @@
    "B": "female"
   },
   "scene": "독립기념일 동네 행사에서 Nadia 와 나누는 대화",
-  "turns": {}
+  "turns": {
+   "1": {
+    "art": null
+   },
+   "2": {
+    "art": null
+   },
+   "3": {
+    "art": null
+   },
+   "4": {
+    "art": null
+   },
+   "5": {
+    "art": null
+   },
+   "6": {
+    "art": null
+   },
+   "7": {
+    "art": null
+   },
+   "8": {
+    "art": null
+   },
+   "9": {
+    "art": null
+   },
+   "10": {
+    "art": null
+   },
+   "11": {
+    "art": null
+   },
+   "12": {
+    "art": null
+   }
+  }
  }
 }

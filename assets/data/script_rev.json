@@ -10,7 +10,7 @@
 "dialogues/R0/life/r0_life_a2.json": "7cffd993208f",
 "dialogues/R0/life/r0_life_a3.json": "c68540184a55",
 "dialogues/R0/love/r0_love_a1.json": "21eb6f76b4f6",
-"dialogues/R0/love/r0_love_a2.json": "01d41cbde360",
+"dialogues/R0/love/r0_love_a2.json": "8a458defcff5",
 "dialogues/R0/love/r0_love_a3.json": "46f3c5232372",
 "dialogues/R0/travel/r0_travel_a1.json": "2ea0b11902bf",
 "dialogues/R0/travel/r0_travel_a2.json": "e33e2234214c",
@@ -117,10 +117,10 @@
 "dialogues/R2/love/l2_09.json": "bd6992b44722",
 "dialogues/R2/love/l2_10.json": "49f0bc055897",
 "dialogues/R2/love/l2_11.json": "879bc6a7e6b6",
-"dialogues/R2/love/l2_12.json": "aa79fb724f8c",
+"dialogues/R2/love/l2_12.json": "40fe5c5867c9",
 "dialogues/R2/love/l2_13.json": "b9daa1364110",
 "dialogues/R2/love/l2_14.json": "405da2185bf8",
-"dialogues/R2/love/l2_15.json": "e05fc3fb4b32",
+"dialogues/R2/love/l2_15.json": "07a28a6d27cc",
 "dialogues/R2/love/l2_16.json": "c7d569558ecc",
 "dialogues/R2/love/l2_17.json": "364bece25bfe",
 "dialogues/R2/love/l2_18.json": "e027310fc538",
@@ -130,7 +130,7 @@
 "dialogues/R2/love/l2_22.json": "2d61b0ca3f08",
 "dialogues/R2/love/l2_23.json": "2418697b918e",
 "dialogues/R2/love/l2_24.json": "9f097a27248c",
-"dialogues/R2/love/l2_25.json": "5e20e759910e",
+"dialogues/R2/love/l2_25.json": "d23dafea2a6f",
 "dialogues/R2/love/l2_26.json": "b6f177b01725",
 "dialogues/R2/love/l2_27.json": "58b0861659e6",
 "dialogues/R2/love/l2_28.json": "e046c7b11f3c",
@@ -140,8 +140,8 @@
 "dialogues/R2/love/l2_32.json": "7a1ecae2b052",
 "dialogues/R2/love/l2_33.json": "a7d542630ca8",
 "dialogues/R2/love/l2_34.json": "81bed41ef5cc",
-"dialogues/R2/love/l2_35.json": "f01706cba5fb",
-"dialogues/R2/love/l2_36.json": "d04397abb5e9",
+"dialogues/R2/love/l2_35.json": "0ebbfb2706f9",
+"dialogues/R2/love/l2_36.json": "a1f19e74e149",
 "dialogues/R2/love/l2_37.json": "06be5596662c",
 "dialogues/R2/love/l2_38.json": "5b5c7e8127b2",
 "dialogues/R2/love/l2_39.json": "010602b8c208",
@@ -257,5 +257,5 @@
 "sentences/id_l0_bundles.json": "b0fbad55cd56",
 "sentences/id_l0_sentences.json": "3ba3f5e12857"
 },
-"rev": 44
+"rev": 45
 }
